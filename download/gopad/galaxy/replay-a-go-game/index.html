@@ -26,9 +26,9 @@
         <p class="download-title">Try this with your own Go games</p>
         <p class="download-description">Get GoPad for your Android phone or tablet.</p>
         <nav class="store-buttons" aria-label="Download GoPad from an app store">
-        <a id="play-top" class="install" data-store="google_play" data-placement="top" href="https://play.google.com/store/apps/details?id=com.amao.gopad">Get it on Google Play</a>
-        <a id="galaxy-top" class="install install-secondary" data-store="galaxy_store" data-placement="top" href="https://galaxystore.samsung.com/detail/com.amao.gopad">Galaxy Store</a>
-      </nav>
+          <a id="play-top" class="install" data-store="google_play" data-placement="top" href="https://play.google.com/store/apps/details?id=com.amao.gopad">Get it on Google Play</a>
+          <a id="galaxy-top" class="install install-secondary" data-store="galaxy_store" data-placement="top" href="https://galaxystore.samsung.com/detail/com.amao.gopad">Galaxy Store</a>
+        </nav>
         <p class="store-note">Galaxy Store is available for compatible Samsung devices.</p>
       </aside>
 
@@ -62,9 +62,9 @@
         <p class="download-title">Ready to review your next Go game?</p>
         <p class="download-description">Play, save and replay your games with GoPad.</p>
         <nav class="store-buttons" aria-label="Download GoPad from an app store">
-        <a id="play-bottom" class="install" data-store="google_play" data-placement="bottom" href="https://play.google.com/store/apps/details?id=com.amao.gopad">Get it on Google Play</a>
-        <a id="galaxy-bottom" class="install install-secondary" data-store="galaxy_store" data-placement="bottom" href="https://galaxystore.samsung.com/detail/com.amao.gopad">Galaxy Store</a>
-      </nav>
+          <a id="play-bottom" class="install" data-store="google_play" data-placement="bottom" href="https://play.google.com/store/apps/details?id=com.amao.gopad">Get it on Google Play</a>
+          <a id="galaxy-bottom" class="install install-secondary" data-store="galaxy_store" data-placement="bottom" href="https://galaxystore.samsung.com/detail/com.amao.gopad">Galaxy Store</a>
+        </nav>
         <p class="store-note"><a href="../../">GoPad download page</a></p>
       </div>
     </footer>
@@ -81,25 +81,39 @@
   };
   let host = '';
   try { host = new URL(document.referrer).hostname; } catch (_) {}
+  const matches = domain => host === domain || host.endsWith('.' + domain);
   const tagged = incoming.get('utm_source');
-  const isAGA = host === 'usgo.org' || host.endsWith('.usgo.org') ||
-    host === 'aga-news-archive-viewer.azurewebsites.net';
-  let source = 'gopad_guide', medium = 'website', campaign = 'replay_guide';
-  if (Object.prototype.hasOwnProperty.call(channels, tagged)) {
+  let source = 'unknown', medium = 'unknown', campaign = 'replay_guide';
+  const explicit = Object.prototype.hasOwnProperty.call(channels, tagged);
+  if (explicit) {
     source = tagged;
     [medium, campaign] = channels[tagged];
-  } else if (isAGA) {
+  } else if (matches('usgo.org') ||
+      host === 'aga-news-archive-viewer.azurewebsites.net') {
     source = 'aga_referral';
     medium = 'referral';
     campaign = 'aga_unverified_article';
+  } else if (matches('reddit.com') || matches('redd.it')) {
+    source = 'reddit_referral';
+    medium = 'referral';
+  } else if (matches('online-go.com')) {
+    source = 'ogs_referral';
+    medium = 'referral';
+  } else if (matches('youtube.com') || matches('youtu.be')) {
+    source = 'youtube_referral';
+    medium = 'referral';
   }
-  // Only attach controlled campaign labels; no cookies or personal data.
+  // Use only non-personal, predefined promotion slugs in shared links.
+  const rawContent = incoming.get('utm_content') || '';
+  const content = explicit && /^[a-zA-Z0-9_-]{1,48}$/.test(rawContent)
+    ? rawContent : 'unspecified';
   document.querySelectorAll('a[data-store="google_play"]').forEach(link => {
     const tracking = new URLSearchParams({
       utm_source: source,
       utm_medium: medium,
       utm_campaign: campaign,
-      utm_content: 'guide_' + link.dataset.placement
+      utm_content: content,
+      placement: 'guide_' + link.dataset.placement
     });
     const url = new URL(link.href);
     tracking.forEach((value, key) => url.searchParams.set(key, value));
