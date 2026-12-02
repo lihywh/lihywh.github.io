@@ -31,3 +31,20 @@ a:focus-visible { outline: 3px solid #704d18; outline-offset: 4px; }
   section { grid-template-columns: 1fr; gap: 12px; }
   figure { width: min(100%, 285px); margin-inline: auto; }
 }
+
+/* GoPad guide store links */
+.download-box { margin: 24px 0 32px; padding: 22px; border: 1px solid #d9d6c9; border-radius: 12px; background: #f0eee5; }
+.download-title { font-size: 1.12rem; font-weight: 700; margin-bottom: 6px; }
+.download-description { font-size: .95rem; color: #55574d; margin-bottom: 16px; }
+.store-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+.store-buttons .install { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; text-align: center; }
+.install-secondary { color: #305d4f; background: transparent; border: 1px solid #305d4f; }
+.install-secondary:hover { color: #23493c; background: #e4e9e0; }
+.store-note { font-size: .82rem; color: #55574d; margin: 12px 0 0; }
+.store-note a { color: #305d4f; }
+footer .download-box { margin: 0; }
+@media (max-width: 600px) {
+  .download-box { padding: 16px; }
+  .store-buttons { flex-direction: column; }
+  .store-buttons .install { width: 100%; }
+}
