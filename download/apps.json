@@ -4,6 +4,7 @@
     "en": "Gomoku",
     "hans": "五子连珠",
     "hant": "五子連珠",
+    "galaxy": true,
     "group": "game"
   },
   {
@@ -11,6 +12,7 @@
     "en": "Reversi",
     "hans": "黑白棋",
     "hant": "黑白棋",
+    "galaxy": true,
     "group": "game"
   },
   {
@@ -18,6 +20,7 @@
     "en": "GoPad",
     "hans": "GoPad 围棋",
     "hant": "GoPad 圍棋",
+    "galaxy": true,
     "group": "game"
   },
   {
@@ -25,6 +28,7 @@
     "en": "Junqi Table",
     "hans": "军棋同桌",
     "hant": "軍棋同桌",
+    "galaxy": true,
     "group": "game"
   },
   {
@@ -53,6 +57,7 @@
     "en": "PicPuzzle",
     "hans": "趣味拼图",
     "hant": "趣味拼圖",
+    "galaxy": true,
     "group": "game"
   },
   {
@@ -60,6 +65,7 @@
     "en": "PaperFold Studio",
     "hans": "折纸手帖",
     "hant": "摺紙手帖",
+    "galaxy": true,
     "group": "utility"
   },
   {

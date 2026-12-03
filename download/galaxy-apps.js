@@ -1,13 +1,12 @@
 'use strict';
 (async () => {
-  const published = new Set(['/download/gomoku/', '/download/reversi/', '/download/gopad/', '/download/junqi/']);
   const current = location.pathname.replace(/galaxy\/$/, '');
   const response = await fetch('/download/apps.json');
   if (!response.ok) return;
   const apps = await response.json();
   const list = document.getElementById('galaxy-apps');
   for (const app of apps) {
-    if (!published.has(app.page) || app.page === current) continue;
+    if (app.galaxy !== true || app.page === current) continue;
     const item = document.createElement('li');
     const link = document.createElement('a');
     link.href = app.page + 'galaxy/';
