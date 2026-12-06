@@ -1,0 +1,134 @@
+* { box-sizing: border-box; }
+
+:root {
+  color-scheme: light;
+  --canvas: #f5f6f0;
+  --surface: #fff;
+  --ink: #1c3229;
+  --muted: #4b5d52;
+  --line: #ccd7cc;
+  --accent: #2a5a43;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 1rem/1.6 system-ui, "PingFang SC", sans-serif;
+}
+
+body { margin: 0; }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.app-home { width: min(100%, 73rem); margin: auto; padding: clamp(1rem, 4vw, 3.25rem); }
+.preview-notice { color: var(--muted); margin: 0 0 .7rem; font-size: .875rem; }
+
+.app-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 1.75rem;
+  padding: clamp(1.25rem, 4vw, 3.25rem);
+  background: var(--surface);
+}
+
+.app-icon { display: block; border-radius: 1.15rem; }
+h1, h2 { font-family: "Avenir Next", system-ui, "PingFang SC", sans-serif; line-height: 1.16; }
+h1 { font-size: clamp(2rem, 4.6vw, 4.25rem); margin: .75rem 0 .65rem; overflow-wrap: anywhere; }
+h2 { margin: 0 0 .85rem; font-size: clamp(1.25rem, 2.4vw, 1.75rem); }
+.app-description { color: var(--muted); margin: 0 0 1.35rem; max-width: 34em; }
+
+.app-art {
+  margin: 0;
+  padding: clamp(.5rem, 1.3vw, .9rem);
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  background: var(--canvas);
+}
+
+.app-art img { display: block; width: 100%; height: auto; border-radius: .65rem; }
+.install-actions { display: flex; align-items: start; flex-wrap: wrap; gap: .55rem; }
+.install-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  flex-wrap: wrap;
+  max-width: 100%;
+  min-height: 3rem;
+  padding: .64rem .88rem;
+  border: 1px solid var(--accent);
+  border-radius: .65rem;
+  font-weight: 680;
+  text-decoration: none;
+}
+
+.install-link:hover { background: var(--canvas); }
+.install-link.primary { color: #fff; background: var(--accent); }
+.install-link.primary:hover { background: var(--ink); }
+.install-link small { opacity: .88; font-weight: 500; }
+.install-note, .install-meta { margin: .55rem 0 0; color: var(--muted); font-size: .875rem; }
+.install-help { margin-top: .35rem; font-size: .875rem; }
+.install-help p, .share-content p { margin: .4rem 0 0; }
+.install-help code { display: block; max-width: 100%; overflow-wrap: anywhere; }
+summary { width: fit-content; padding: .62rem .2rem; color: var(--accent); cursor: pointer; }
+.share-panel { margin-top: .55rem; }
+.share-panel summary { font-weight: 650; }
+.share-content { font-size: .875rem; }
+.share-content input { width: 100%; padding: .55rem; margin-block: .4rem; border: 1px solid var(--line); border-radius: .4rem; font: inherit; }
+.share-actions { display: flex; flex-wrap: wrap; gap: .55rem; }
+.share-actions button {
+  background: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: .5rem;
+  color: var(--accent);
+  cursor: pointer;
+  font: inherit;
+  min-height: 2.75rem;
+  padding: .4rem .65rem;
+}
+
+.share-actions button:hover { background: var(--canvas); }
+.share-content [role="status"]:empty { margin: 0; }
+
+.screenshots { margin-block: clamp(1.9rem, 5vw, 3.9rem); }
+.screenshots ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: clamp(.8rem, 2vw, 1.25rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.screenshots a { display: block; text-decoration: none; }
+.screenshots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: .9rem;
+}
+
+.screenshots span { display: block; padding-top: .6rem; color: var(--ink); font-weight: 650; }
+.screenshots a:hover span { text-decoration: underline; }
+.app-privacy { padding-block: 1.4rem; border-top: 1px solid var(--line); }
+.app-privacy p { margin: 0 0 .65rem; max-width: 42em; color: var(--muted); }
+.app-home .app-catalog { border-color: var(--line); margin-top: .3rem; }
+.app-home .app-catalog h2 { font-size: clamp(1.25rem, 2.4vw, 1.75rem); }
+
+@media (max-width: 42rem) {
+  .app-hero { grid-template-columns: 1fr; gap: .9rem; }
+  .app-icon { width: 3.5rem; height: 3.5rem; border-radius: .9rem; }
+  .screenshots ul {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: min(78%, 17rem);
+    overflow-x: auto;
+    padding: .25rem;
+    scroll-padding-inline: .25rem;
+    scroll-snap-type: inline proximity;
+  }
+  .screenshots li { scroll-snap-align: start; }
+}

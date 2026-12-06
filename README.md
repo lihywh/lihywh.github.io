@@ -4,4 +4,33 @@
 
 List publicly downloadable apps in `download/apps.json`. Each listed path needs an `index.html` with a primary install action and an `icon.png`. The catalogue displays every other listed app, with apps in the same group first.
 
-After adding or removing an app, run `python3 scripts/update-app-catalog.py` and commit the regenerated pages. `python3 scripts/update-app-catalog.py --check` verifies that the committed sections match the catalogue.
+After adding or removing an app, run `python3 scripts/render-app-home.py` and `python3 scripts/update-app-catalog.py`, then commit the affected pages. Both commands support `--check`.
+
+## App 首页模板
+
+[在线预览](https://lihywh.github.io/download/app-home-preview/)使用斗兽棋同桌的已公开 APK、正式隐私政策和实际界面。模板渲染为静态 HTML，聊天客户端可直接读取分享卡片，关闭 JavaScript 仍可浏览、下载安装、查看隐私政策和手动复制官网地址。
+
+### 新建或迁移应用页
+
+1. 复制 [`app-home.json`](download/app-home-preview/app-home.json) 到 `/download/<app>/`，或迁入已有官网目录以保留已发出的链接。移除 `preview` 和 `catalog_page`，填写名称、介绍、包名、图标、应用截图、分享图和真实隐私政策地址。目录页以同目录 `icon.png` 为应用图标。分享图建议 1200 × 630，截图填写实际像素和可理解的说明。`lang` 支持 `en`、`zh-Hans`、`zh-Hant`，页面文案与截图选用对应语言。
+2. `stores` 按主入口优先顺序填写已通过公开安装核对的商店，每项形如 `{"name":"Google Play","url":"https://play.google.com/store/apps/details?id=实际包名"}`。没有公开商店时填空数组。如果商店和直装都待开放，用 `availability_note` 告知当前状态，测试链接仅发给获准的测试用户。
+3. 获准公开直装时，`apk` 填 GitHub Release 的 `repo`、`tag`、`asset`，以及随该签名包核对的 `version`、`min_android`、`size_bytes`、`sha256`。页面自动生成下载和发行说明链接。站点仓库同时发布多个应用，必须使用对应版本的标签。独立应用发行仓库可省略 `tag` 并使用固定资产名，模板会指向最新正式 Release，文件校验值以该次 Release 为准。无直装渠道时删除 `apk`。商店和 APK 并存时，首个商店为主入口。
+4. 仅将有公开可安装渠道的应用加入 `download/apps.json`。运行下面的命令并提交配置、素材、生成页及目录变更。应用有渠道子页时保留该次分享的渠道页地址，可用 `catalog_page` 指定同一 App 的目录地址并在「更多应用」中排除它。模板预览不加入目录。
+
+```sh
+python3 scripts/render-app-home.py
+python3 scripts/update-app-catalog.py
+python3 scripts/render-app-home.py --check
+```
+
+### App 内分享与隐私授权
+
+用 `python3 scripts/render-app-home.py --links download/<app>/app-home.json` 读取两个地址并写入该 App 的构建配置或资源。Android 将 `official_url` 传给共享库的 `ShareSite`，再由 `SystemShare` 打开系统分享面板。原有战绩、二维码、邀请和附件沿用各自的载荷，以同一官网地址作为安装入口。Web 模板使用同一 `official_url`，提供系统分享、复制链接及可选中的地址。
+
+App 的隐私授权组件、设置页、官网和商店资料共用 `privacy_url`。按实际功能说明权限的用途、请求时机、拒绝后的可用功能，以及 App 内的管理入口。`privacy_hint` 可把这段指引展示在官网。授权记录和撤回状态由 App 内组件管理，网站只展示政策和指引。多语言政策可在同一公开页面提供切换。按项目已发行版本核对政策中的渠道、数据、SDK 与生效日期。
+
+### 发布回查
+
+- 以匿名移动端打开官网。核对 320 CSS 像素视口中的安装操作、目标包名或 Bundle ID、隐私链接和「更多应用」。聊天卡片单独核对名称、描述与预览图。
+- 从签名候选 App 发起系统分享，在收件端打开并核对官网地址。已有内容、二维码和附件分享按 `appOperation` 工作区的《统一分享模块产品与验收规范》补验。
+- 对应授权地区核对商店可安装状态。官网直装实际下载、验签、比对 SHA-256 并用系统安装器验证。分别记录商店审核、公开可安装、实机安装及卡片测试的结果。

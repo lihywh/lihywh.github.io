@@ -1,0 +1,33 @@
+{
+  "lang": "zh-Hans",
+  "name": "斗兽棋同桌",
+  "description": "一部手机就能和朋友下斗兽棋。也可以离线练习，或用两部手机在附近对弈。",
+  "package_id": "com.amao.jungletable",
+  "group": "game",
+  "preview": true,
+  "catalog_page": "/download/jungletable/",
+  "icon": "/download/jungletable/icon.png",
+  "preview_image": {
+    "path": "/download/jungletable/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "斗兽棋同桌的木质象棋子和鼠棋子"
+  },
+  "stores": [],
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "jungletable-android-1.0.4",
+    "asset": "JungleTable-1.0.4.apk",
+    "version": "1.0.4",
+    "min_android": "8.0+",
+    "size_bytes": 8494733,
+    "sha256": "e88698d1d042e80823247b2ce8875ad3af1971db87f6423c8012049605c9ef4c"
+  },
+  "screenshots": [
+    {"path": "/download/app-home-preview/screens/home.jpg", "width": 810, "height": 1440, "caption": "选择练习、同机或附近对战"},
+    {"path": "/download/app-home-preview/screens/board.jpg", "width": 810, "height": 1440, "caption": "和朋友在同一块棋盘轮流走棋"},
+    {"path": "/download/app-home-preview/screens/nearby.jpg", "width": 810, "height": 1440, "caption": "两部手机连接到同一局"}
+  ],
+  "privacy_policy": "/download/jungletable/privacy.html",
+  "privacy_hint": "附近对战和扫码时，Android 可能要求相应权限。拒绝授权后，仍可离线练习或同机对战。"
+}
