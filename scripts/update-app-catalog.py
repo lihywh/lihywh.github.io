@@ -33,6 +33,16 @@ DIRECTORY_TEXT = {
         'empty': '目前沒有可公開安裝的應用程式。', 'apk': '下載 APK', 'downloads': '{name}的下載管道',
     },
 }
+ANALYTICS_ASSETS = ('  <link rel="stylesheet" href="/download/site-analytics.css">\n'
+                    '  <script src="/download/site-analytics.js" defer></script>')
+ANALYTICS_TEXT = {
+    'en': ('Website analytics settings', 'Allow Google Analytics to count visits and install-link clicks?',
+           'Analytics privacy notice', 'Allow analytics', 'Decline analytics'),
+    'zh-Hans': ('网站统计设置', '是否允许 Google Analytics 统计访问和安装入口点击？',
+                '网站统计隐私说明', '允许统计', '拒绝统计'),
+    'zh-Hant': ('網站統計設定', '是否允許 Google Analytics 統計瀏覽和安裝入口點擊？',
+                '網站統計隱私說明', '允許統計', '拒絕統計'),
+}
 START = '<!-- app-catalog:start -->'
 END = '<!-- app-catalog:end -->'
 ASSETS = (
@@ -62,6 +72,21 @@ def render_language_nav(lang, urls, label, css_class):
             explicit = '?lang=' + locale if locale == default else ''
             choices.append(f'<a lang="{locale}" hreflang="{locale}" href="{escape(url + explicit)}">{name}</a>')
     return f'<nav class="{css_class}" aria-label="{escape(label)}"{detect}>{"".join(choices)}</nav>'
+
+def render_analytics_settings(lang):
+    title, prompt, privacy, allow, decline = (escape(text) for text in ANALYTICS_TEXT[lang])
+    return '\n'.join([
+        '  <footer class="analytics-settings" data-analytics-settings hidden>',
+        '    <details>',
+        f'      <summary>{title}</summary>',
+        f'      <p>{prompt} <a href="/privacy/#{lang.lower()}">{privacy}</a></p>',
+        '      <div class="analytics-choices">',
+        f'        <button type="button" data-analytics-choice="allow" aria-pressed="false">{allow}</button>',
+        f'        <button type="button" data-analytics-choice="decline" aria-pressed="false">{decline}</button>',
+        '      </div>',
+        '    </details>',
+        '  </footer>',
+    ])
 
 def render_catalog(apps, current, channel=None):
     others = [app for app in apps if app['page'] != current['page'] and (not channel or app.get(channel) is True)]
@@ -119,7 +144,7 @@ def directory_card(app, lang, labels):
         primary = ' primary' if index == 0 else ''
         downloads.append(f'            <a class="app-download{primary}" href="{escape(url)}">{escape(label)}</a>')
     return '\n'.join([
-        '        <li class="app-card">',
+        f'        <li class="app-card" data-analytics-app="{escape(config["package_id"])}">',
         f'          <a class="app-link" href="{escape(official)}">',
         f'            <img src="{escape(page)}icon.png" width="52" height="52" alt="" loading="lazy">',
         '            <div>',
@@ -169,6 +194,7 @@ def render_directory(apps, lang):
     return template.substitute(
         lang=lang, heading=escape(labels['heading']), description=escape(labels['description']),
         canonical=SITE + DIRECTORY_URLS[lang], alternates='\n'.join(alternates),
+        analytics_assets=ANALYTICS_ASSETS, analytics_settings=render_analytics_settings(lang),
         languages='        ' + render_language_nav(lang, DIRECTORY_URLS, labels['language'], 'directory-languages'),
         navigation='\n'.join([categories, *navigation, '        </nav>']) if navigation else '',
         shelf='\n'.join(['      <div class="icon-shelf" aria-hidden="true">', *shelf, '      </div>']) if shelf else '',

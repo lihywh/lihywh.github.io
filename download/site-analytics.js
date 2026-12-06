@@ -1,0 +1,107 @@
+(() => {
+  const measurementId = 'G-R1W5GKRBRT';
+  const settings = document.querySelector('[data-analytics-settings]');
+  if (!/^G-[A-Z0-9]+$/.test(measurementId) || !settings || location.hostname !== 'lihywh.github.io'
+      || document.querySelector('[data-detect-language][data-redirecting]')) return;
+
+  const preferenceKey = 'amao-website-analytics-v1';
+  const disableKey = `ga-disable-${measurementId}`;
+  const options = settings.querySelector('details');
+  const buttons = [...settings.querySelectorAll('[data-analytics-choice]')];
+  const app = document.querySelector('main[data-analytics-app]');
+  const context = { page_location: location.origin + location.pathname, page_title: document.title };
+  if (app) context.app_package = app.dataset.analyticsApp;
+  if (document.referrer) context.page_referrer = new URL(document.referrer).origin;
+  const noAds = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
+  let choice;
+  let tagLoaded = false;
+  let counted = false;
+
+  function enableAnalytics() {
+    window[disableKey] = false;
+    if (!tagLoaded) {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('consent', 'default', { ...noAds, analytics_storage: 'denied' });
+    }
+    window.gtag('consent', 'update', { ...noAds, analytics_storage: 'granted' });
+    if (!tagLoaded) {
+      tagLoaded = true;
+      window.gtag('js', new Date());
+      window.gtag('config', measurementId, {
+        send_page_view: false,
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false,
+        cookie_expires: 90 * 24 * 60 * 60,
+        ...context,
+      });
+      const tag = document.createElement('script');
+      tag.async = true;
+      tag.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
+      document.head.append(tag);
+    }
+    if (!counted) {
+      counted = true;
+      window.gtag('event', 'page_view', context);
+    }
+  }
+
+  function applyChoice(value) {
+    choice = value;
+    settings.toggleAttribute('data-pending', !choice);
+    options.open = !choice;
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.analyticsChoice === choice));
+    if (choice === 'allow') {
+      enableAnalytics();
+    } else {
+      window[disableKey] = true;
+      if (tagLoaded) window.gtag('consent', 'update', { ...noAds, analytics_storage: 'denied' });
+      if (choice === 'decline') {
+        for (const name of ['_ga', `_ga_${measurementId.slice(2)}`]) {
+          const expired = `${name}=; Max-Age=0; path=/; Secure; SameSite=Lax`;
+          document.cookie = expired;
+          document.cookie = `${expired}; Domain=${location.hostname}`;
+        }
+      }
+    }
+  }
+
+  function readChoice() {
+    try { return localStorage.getItem(preferenceKey); }
+    catch { return null; }
+  }
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      const value = button.dataset.analyticsChoice;
+      try { localStorage.setItem(preferenceKey, value); } catch { /* This page still honors the choice. */ }
+      applyChoice(value);
+      options.querySelector('summary').focus({ preventScroll: true });
+    });
+  }
+  window.addEventListener('storage', event => {
+    if (event.key === preferenceKey || event.key === null) applyChoice(readChoice());
+  });
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) {
+      counted = false;
+      applyChoice(readChoice());
+    }
+  });
+
+  function recordInstallClick(event) {
+    if (choice !== 'allow' || event.defaultPrevented || (event.type === 'auxclick' && event.button !== 1)) return;
+    const link = event.target.closest('.app-downloads a.app-download, .install-actions a.install-link');
+    if (!link) return;
+    const url = new URL(link.href);
+    const events = { 'play.google.com': 'google_play_click', 'galaxystore.samsung.com': 'galaxy_store_click' };
+    const name = url.hostname === 'github.com' && url.pathname.endsWith('.apk') ? 'apk_click' : events[url.hostname];
+    const appPackage = link.closest('[data-analytics-app]')?.dataset.analyticsApp;
+    if (!name || !appPackage) return;
+    window.gtag('event', name, { ...context, app_package: appPackage });
+  }
+  document.addEventListener('click', recordInstallClick);
+  document.addEventListener('auxclick', recordInstallClick);
+  applyChoice(readChoice());
+  settings.hidden = false;
+})();

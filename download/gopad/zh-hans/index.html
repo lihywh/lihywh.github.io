@@ -22,9 +22,11 @@
 <link rel="stylesheet" href="/download/more-apps.css">
 <script src="/download/more-apps.js" defer></script>
   <script src="/download/app-home.js" defer></script>
+  <link rel="stylesheet" href="/download/site-analytics.css">
+  <script src="/download/site-analytics.js" defer></script>
 </head>
 <body>
-  <main class="app-home">
+  <main class="app-home" data-analytics-app="com.amao.gopad">
 
     <nav class="app-languages" aria-label="页面语言"><a lang="en" hreflang="en" href="/download/gopad/?lang=en">English</a><span lang="zh-Hans" aria-current="true">简体中文</span><a lang="zh-Hant" hreflang="zh-Hant" href="/download/gopad/zh-hant/">繁體中文</a></nav>
     <header class="app-hero">
@@ -138,5 +140,15 @@
 </section>
 <!-- app-catalog:end -->
   </main>
+  <footer class="analytics-settings" data-analytics-settings hidden>
+    <details>
+      <summary>网站统计设置</summary>
+      <p>是否允许 Google Analytics 统计访问和安装入口点击？ <a href="/privacy/#zh-hans">网站统计隐私说明</a></p>
+      <div class="analytics-choices">
+        <button type="button" data-analytics-choice="allow" aria-pressed="false">允许统计</button>
+        <button type="button" data-analytics-choice="decline" aria-pressed="false">拒绝统计</button>
+      </div>
+    </details>
+  </footer>
 </body>
 </html>

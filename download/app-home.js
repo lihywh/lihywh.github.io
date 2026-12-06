@@ -8,6 +8,7 @@ if (languageMenu && !new URLSearchParams(location.search).has('lang')) {
     const target = new URL(alternate.href);
     target.search = location.search;
     target.hash = location.hash;
+    languageMenu.dataset.redirecting = '';
     location.replace(target.href);
   }
 }

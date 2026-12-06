@@ -186,6 +186,9 @@ def render(config, page, links, language_urls=None, channel=None):
     template = Template((ROOT / '_app-home/index.html').read_text(encoding='utf-8'))
     return template.substitute(
         **labels, lang=lang, name=escape(config['name']), description=escape(config['description']),
+        analytics_app='' if preview else f' data-analytics-app="{escape(config["package_id"])}"',
+        analytics_assets='' if preview else '\n' + CATALOG['ANALYTICS_ASSETS'],
+        analytics_settings='' if preview else '\n' + CATALOG['render_analytics_settings'](lang),
         icon=escape(icon), official_url=official_url, privacy_url=escape(links['privacy_url']),
         preview_url=escape(SITE + src), preview_width=width, preview_height=height,
         preview_alt=escape(image['alt']), preview_notice=notice,

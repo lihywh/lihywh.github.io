@@ -22,9 +22,11 @@
 <link rel="stylesheet" href="/download/more-apps.css">
 <script src="/download/more-apps.js" defer></script>
   <script src="/download/app-home.js" defer></script>
+  <link rel="stylesheet" href="/download/site-analytics.css">
+  <script src="/download/site-analytics.js" defer></script>
 </head>
 <body>
-  <main class="app-home">
+  <main class="app-home" data-analytics-app="com.amao.junqi">
 
     <nav class="app-languages" aria-label="頁面語言"><a lang="en" hreflang="en" href="/download/junqi/?lang=en">English</a><a lang="zh-Hans" hreflang="zh-Hans" href="/download/junqi/zh-hans/">简体中文</a><span lang="zh-Hant" aria-current="true">繁體中文</span></nav>
     <header class="app-hero">
@@ -138,5 +140,15 @@
 </section>
 <!-- app-catalog:end -->
   </main>
+  <footer class="analytics-settings" data-analytics-settings hidden>
+    <details>
+      <summary>網站統計設定</summary>
+      <p>是否允許 Google Analytics 統計瀏覽和安裝入口點擊？ <a href="/privacy/#zh-hant">網站統計隱私說明</a></p>
+      <div class="analytics-choices">
+        <button type="button" data-analytics-choice="allow" aria-pressed="false">允許統計</button>
+        <button type="button" data-analytics-choice="decline" aria-pressed="false">拒絕統計</button>
+      </div>
+    </details>
+  </footer>
 </body>
 </html>

@@ -22,9 +22,11 @@
 <link rel="stylesheet" href="/download/more-apps.css">
 <script src="/download/more-apps.js" defer></script>
   <script src="/download/app-home.js" defer></script>
+  <link rel="stylesheet" href="/download/site-analytics.css">
+  <script src="/download/site-analytics.js" defer></script>
 </head>
 <body>
-  <main class="app-home">
+  <main class="app-home" data-analytics-app="cycling.rideledger.app">
 
     <nav class="app-languages" aria-label="Page language"><a lang="zh-Hans" hreflang="zh-Hans" href="/download/rideledger/?lang=zh-Hans">简体中文</a><span lang="en" aria-current="true">English</span><a lang="zh-Hant" hreflang="zh-Hant" href="/download/rideledger/zh-hant/">繁體中文</a></nav>
     <header class="app-hero">
@@ -145,5 +147,15 @@
 </section>
 <!-- app-catalog:end -->
   </main>
+  <footer class="analytics-settings" data-analytics-settings hidden>
+    <details>
+      <summary>Website analytics settings</summary>
+      <p>Allow Google Analytics to count visits and install-link clicks? <a href="/privacy/#en">Analytics privacy notice</a></p>
+      <div class="analytics-choices">
+        <button type="button" data-analytics-choice="allow" aria-pressed="false">Allow analytics</button>
+        <button type="button" data-analytics-choice="decline" aria-pressed="false">Decline analytics</button>
+      </div>
+    </details>
+  </footer>
 </body>
 </html>

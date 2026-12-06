@@ -8,6 +8,10 @@ The [site homepage](https://lihywh.github.io/) uses that same list for the publi
 
 After adding or removing an app or updating its description or download channels, run `python3 scripts/render-app-home.py` and `python3 scripts/update-app-catalog.py`, then commit the affected pages. Both commands support `--check`.
 
+## 官网访问统计
+
+统一首页和正式 App 页共用独立 GA4 网站数据流，由 `download/site-analytics.js` 配置。访客可在页面底部允许、拒绝或撤回统计。统计开启后，报表记录页面访问，以及 `apk_click`、`google_play_click` 和 `galaxy_store_click`。事件参数 `app_package` 标识目标 App。点击次数与实际下载、商店安装分别统计。 [网站统计隐私说明](https://lihywh.github.io/privacy/)
+
 ## App 首页模板
 
 [在线预览](https://lihywh.github.io/download/app-home-preview/)使用斗兽棋同桌的已公开 APK、正式隐私政策和实际界面。模板渲染为静态 HTML，聊天客户端可直接读取分享卡片，关闭 JavaScript 仍可浏览、下载安装、查看隐私政策和手动复制官网地址。

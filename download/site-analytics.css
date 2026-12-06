@@ -1,0 +1,33 @@
+.analytics-settings {
+  box-sizing: border-box;
+  width: min(calc(100% - 2rem), 69rem);
+  margin: 1rem auto;
+  padding: .7rem 1rem;
+  border: 1px solid #bfd0c8;
+  border-radius: .75rem;
+  background: #fff;
+  color: #172f2a;
+  font: .875rem/1.5 system-ui, sans-serif;
+}
+
+.analytics-settings[data-pending] { position: sticky; bottom: .75rem; z-index: 5; }
+.analytics-settings summary { font-weight: 650; cursor: pointer; }
+.analytics-settings p { margin: .6rem 0; }
+.analytics-settings a { color: #22594b; text-underline-offset: .14em; }
+.analytics-choices { display: flex; flex-wrap: wrap; gap: .5rem; }
+
+.analytics-choices button {
+  min-height: 2.75rem;
+  padding: .4rem .75rem;
+  border: 1px solid #72998a;
+  border-radius: .5rem;
+  color: #22594b;
+  background: #fff;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.analytics-choices button:hover { background: #ecf5f0; }
+.analytics-choices button[aria-pressed="true"] { color: #fff; background: #22594b; }
+.analytics-settings :focus-visible { outline: 3px solid #22594b; outline-offset: 3px; }
