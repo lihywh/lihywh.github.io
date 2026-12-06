@@ -4,7 +4,9 @@
 
 List publicly downloadable apps in `download/apps.json`. Each listed path needs an `index.html` with a primary install action and an `icon.png`. The catalogue displays every other listed app, with apps in the same group first.
 
-After adding or removing an app, run `python3 scripts/render-app-home.py` and `python3 scripts/update-app-catalog.py`, then commit the affected pages. Both commands support `--check`.
+The [site homepage](https://lihywh.github.io/) uses that same list for the public app directory. Names come from the catalogue, icons from each app folder, and descriptions from each app's `app-home.json`. An app outside the catalogue does not appear on the homepage. The generator checks that every listed app has a public install channel.
+
+After adding or removing an app, or updating its description, run `python3 scripts/render-app-home.py` and `python3 scripts/update-app-catalog.py`, then commit the affected pages. Both commands support `--check`.
 
 ## App 首页模板
 

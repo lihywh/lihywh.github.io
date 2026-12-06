@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Regenerate the static More apps section on every registered download page."""
+"""Regenerate the public app directory and More apps on registered download pages."""
 
 import argparse
 from html import escape
 import json
 from pathlib import Path
 import re
+from string import Template
 
 ROOT = Path(__file__).resolve().parents[1]
 START = '<!-- app-catalog:start -->'
@@ -59,6 +60,62 @@ def update_html(html, section):
         raise ValueError('Expected one main element to insert catalogue')
     return html.replace('</main>', section + '\n</main>')
 
+def directory_card(app):
+    page = app['page']
+    config = json.loads(site_file(page + 'app-home.json').read_text(encoding='utf-8'))
+    has_install = config.get('apk') or any(store.get('status', 'public') == 'public' for store in config.get('stores', []))
+    if config.get('preview') or not has_install:
+        raise ValueError(f'Catalogue entry has no public install action: {page}')
+    localized = config.get('translations', {}).get('zh-Hans', {})
+    description = localized.get('description') or config['description']
+    lang = 'zh-Hans' if localized.get('description') else config['lang']
+    return '\n'.join([
+        '        <li>',
+        f'          <a class="app-link" href="{escape(page)}">',
+        f'            <img src="{escape(page)}icon.png" width="52" height="52" alt="" loading="lazy">',
+        '            <div>',
+        f'              <h3>{escape(app["hans"])}</h3>',
+        f'              <p lang="{escape(lang)}">{escape(description)}</p>',
+        '            </div>',
+        '            <span class="app-arrow" aria-hidden="true">→</span>',
+        '          </a>',
+        '        </li>',
+    ])
+
+def render_directory(apps):
+    labels = {'game': '游戏', 'utility': '工具'}
+    groups = {key: [] for key in labels}
+    for app in apps:
+        if app['group'] not in groups:
+            raise ValueError(f'Unknown app group: {app["group"]}')
+        groups[app['group']].append(app)
+
+    sections = []
+    navigation = []
+    shelf = []
+    for group, label in labels.items():
+        members = groups[group]
+        if not members:
+            continue
+        navigation.append(f'          <a href="#{group}">{label} <span aria-hidden="true">↓</span></a>')
+        shelf.extend(f'        <img src="{escape(app["page"])}icon.png" width="80" height="80" alt="">'
+                     for app in members[:3])
+        sections.append('\n'.join([
+            f'    <section class="app-group" id="{group}" aria-labelledby="{group}-title">',
+            f'      <h2 id="{group}-title">{label}</h2>',
+            '      <ul class="app-grid">',
+            *(directory_card(app) for app in members),
+            '      </ul>',
+            '    </section>',
+        ]))
+
+    template = Template(site_file('_app-home/directory.html').read_text(encoding='utf-8'))
+    return template.substitute(
+        navigation='\n'.join(['        <nav class="category-links" aria-label="应用分类">', *navigation, '        </nav>']) if navigation else '',
+        shelf='\n'.join(['      <div class="icon-shelf" aria-hidden="true">', *shelf, '      </div>']) if shelf else '',
+        sections='\n\n'.join(sections) if sections else '    <p>暂无可公开安装的应用。</p>',
+    )
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true', help='report pages that need regeneration')
@@ -79,12 +136,19 @@ def main():
         after = update_html(before, render_catalog(apps, app))
         if after != before:
             changes.append((path, after))
+    homepage = site_file('index.html')
+    if homepage != ROOT / 'index.html':
+        raise ValueError('The directory homepage must be a regular site file')
+    existing = homepage.read_text(encoding='utf-8') if homepage.exists() else ''
+    directory = render_directory(apps)
+    if directory != existing:
+        changes.append((homepage, directory))
     if options.check and changes:
         parser.exit(1, '\n'.join(f'Needs regeneration: {path.relative_to(ROOT)}' for path, _ in changes) + '\n')
     for path, content in changes:
         path.write_text(content, encoding='utf-8')
-    print(f'{len(apps)} download pages, {len(changes)} to regenerate' if options.check
-          else f'{len(apps)} download pages, {len(changes)} updated')
+    action = 'to regenerate' if options.check else 'updated'
+    print(f'Homepage and {len(apps)} download pages, {len(changes)} {action}')
 
 if __name__ == '__main__':
     main()
