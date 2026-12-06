@@ -8,7 +8,31 @@ from pathlib import Path
 import re
 from string import Template
 
+from app_channels import install_channels
+
 ROOT = Path(__file__).resolve().parents[1]
+SITE = 'https://lihywh.github.io'
+LANGUAGES = {'en': 'English', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文'}
+DIRECTORY_URLS = {'zh-Hans': '/', 'en': '/en/', 'zh-Hant': '/zh-hant/'}
+NAME_FIELDS = {'zh-Hans': 'hans', 'en': 'en', 'zh-Hant': 'hant'}
+DIRECTORY_TEXT = {
+    'zh-Hans': {
+        'heading': '应用目录', 'description': '浏览 amao 的游戏和实用工具，查看官网和公开下载渠道。',
+        'language': '页面语言', 'categories': '应用分类', 'game': '游戏', 'utility': '工具',
+        'empty': '暂无可公开安装的应用。', 'apk': '下载 APK', 'downloads': '{name}的下载渠道',
+    },
+    'en': {
+        'heading': 'App directory', 'description': 'Explore games and tools by amao, visit their official sites, and find public downloads.',
+        'language': 'Page language', 'categories': 'App categories', 'game': 'Games', 'utility': 'Tools',
+        'empty': 'No apps are currently available for public install.', 'apk': 'Download APK',
+        'downloads': 'Download options for {name}',
+    },
+    'zh-Hant': {
+        'heading': '應用程式目錄', 'description': '瀏覽 amao 的遊戲與實用工具，查看官網和公開下載管道。',
+        'language': '頁面語言', 'categories': '應用程式分類', 'game': '遊戲', 'utility': '工具',
+        'empty': '目前沒有可公開安裝的應用程式。', 'apk': '下載 APK', 'downloads': '{name}的下載管道',
+    },
+}
 START = '<!-- app-catalog:start -->'
 END = '<!-- app-catalog:end -->'
 ASSETS = (
@@ -25,6 +49,19 @@ def site_file(path):
 def local_label(app):
     english, simplified, traditional = (escape(app[key], quote=True) for key in ('en', 'hans', 'hant'))
     return f'data-catalog-hans="{simplified}" data-catalog-hant="{traditional}">{english}'
+
+def render_language_nav(lang, urls, label, css_class):
+    default = next(iter(urls))
+    detect = ' data-detect-language' if lang == default else ''
+    choices = []
+    for locale, url in urls.items():
+        name = LANGUAGES[locale]
+        if locale == lang:
+            choices.append(f'<span lang="{locale}" aria-current="true">{name}</span>')
+        else:
+            explicit = '?lang=' + locale if locale == default else ''
+            choices.append(f'<a lang="{locale}" hreflang="{locale}" href="{escape(url + explicit)}">{name}</a>')
+    return f'<nav class="{css_class}" aria-label="{escape(label)}"{detect}>{"".join(choices)}</nav>'
 
 def render_catalog(apps, current, channel=None):
     others = [app for app in apps if app['page'] != current['page'] and (not channel or app.get(channel) is True)]
@@ -60,31 +97,46 @@ def update_html(html, section):
         raise ValueError('Expected one main element to insert catalogue')
     return html.replace('</main>', section + '\n</main>')
 
-def directory_card(app):
+def directory_card(app, lang, labels):
     page = app['page']
-    config = json.loads(site_file(page + 'app-home.json').read_text(encoding='utf-8'))
-    has_install = config.get('apk') or any(store.get('status', 'public') == 'public' for store in config.get('stores', []))
-    if config.get('preview') or not has_install:
-        raise ValueError(f'Catalogue entry has no public install action: {page}')
-    localized = config.get('translations', {}).get('zh-Hans', {})
+    config = app['config']
+    apk, stores = app['channels']
+    translations = config.get('translations', {})
+    localized = translations.get(lang, {})
     description = localized.get('description') or config['description']
-    lang = 'zh-Hans' if localized.get('description') else config['lang']
+    description_lang = lang if localized.get('description') else config['lang']
+    official = page
+    if lang in translations:
+        official += f'{lang.lower()}/'
+    elif lang == config['lang'] and translations:
+        official += f'?lang={lang}'
+    name = app[NAME_FIELDS[lang]]
+    channels = [(store['name'], store['url']) for store in stores]
+    if apk:
+        channels.insert(0, (labels['apk'], apk['url']))
+    downloads = []
+    for index, (label, url) in enumerate(channels):
+        primary = ' primary' if index == 0 else ''
+        downloads.append(f'            <a class="app-download{primary}" href="{escape(url)}">{escape(label)}</a>')
     return '\n'.join([
-        '        <li>',
-        f'          <a class="app-link" href="{escape(page)}">',
+        '        <li class="app-card">',
+        f'          <a class="app-link" href="{escape(official)}">',
         f'            <img src="{escape(page)}icon.png" width="52" height="52" alt="" loading="lazy">',
         '            <div>',
-        f'              <h3>{escape(app["hans"])}</h3>',
-        f'              <p lang="{escape(lang)}">{escape(description)}</p>',
+        f'              <h3>{escape(name)}</h3>',
+        f'              <p lang="{escape(description_lang)}">{escape(description)}</p>',
         '            </div>',
         '            <span class="app-arrow" aria-hidden="true">→</span>',
         '          </a>',
+        f'          <div class="app-downloads" role="group" aria-label="{escape(labels["downloads"].format(name=name))}">',
+        *downloads,
+        '          </div>',
         '        </li>',
     ])
 
-def render_directory(apps):
-    labels = {'game': '游戏', 'utility': '工具'}
-    groups = {key: [] for key in labels}
+def render_directory(apps, lang):
+    labels = DIRECTORY_TEXT[lang]
+    groups = {'game': [], 'utility': []}
     for app in apps:
         if app['group'] not in groups:
             raise ValueError(f'Unknown app group: {app["group"]}')
@@ -93,10 +145,10 @@ def render_directory(apps):
     sections = []
     navigation = []
     shelf = []
-    for group, label in labels.items():
-        members = groups[group]
+    for group, members in groups.items():
         if not members:
             continue
+        label = labels[group]
         navigation.append(f'          <a href="#{group}">{label} <span aria-hidden="true">↓</span></a>')
         shelf.extend(f'        <img src="{escape(app["page"])}icon.png" width="80" height="80" alt="">'
                      for app in members[:3])
@@ -104,16 +156,23 @@ def render_directory(apps):
             f'    <section class="app-group" id="{group}" aria-labelledby="{group}-title">',
             f'      <h2 id="{group}-title">{label}</h2>',
             '      <ul class="app-grid">',
-            *(directory_card(app) for app in members),
+            *(directory_card(app, lang, labels) for app in members),
             '      </ul>',
             '    </section>',
         ]))
 
     template = Template(site_file('_app-home/directory.html').read_text(encoding='utf-8'))
+    alternates = [f'  <link rel="alternate" hreflang="{locale}" href="{SITE}{url}">'
+                  for locale, url in DIRECTORY_URLS.items()]
+    alternates.append(f'  <link rel="alternate" hreflang="x-default" href="{SITE}/">')
+    categories = f'        <nav class="category-links" aria-label="{escape(labels["categories"])}">'
     return template.substitute(
-        navigation='\n'.join(['        <nav class="category-links" aria-label="应用分类">', *navigation, '        </nav>']) if navigation else '',
+        lang=lang, heading=escape(labels['heading']), description=escape(labels['description']),
+        canonical=SITE + DIRECTORY_URLS[lang], alternates='\n'.join(alternates),
+        languages='        ' + render_language_nav(lang, DIRECTORY_URLS, labels['language'], 'directory-languages'),
+        navigation='\n'.join([categories, *navigation, '        </nav>']) if navigation else '',
         shelf='\n'.join(['      <div class="icon-shelf" aria-hidden="true">', *shelf, '      </div>']) if shelf else '',
-        sections='\n\n'.join(sections) if sections else '    <p>暂无可公开安装的应用。</p>',
+        sections='\n\n'.join(sections) if sections else f'    <p>{escape(labels["empty"])}</p>',
     )
 
 def main():
@@ -125,30 +184,38 @@ def main():
     if len(paths) != len(set(paths)):
         raise ValueError('Duplicate download page in catalogue')
     changes = []
+    directory_apps = []
     for app in apps:
         page = app['page']
         if not re.fullmatch(r'/(?:[a-z0-9-]+/)+', page):
             raise ValueError(f'Invalid download page: {page}')
         if not site_file(page + 'icon.png').is_file():
             raise ValueError(f'Missing app icon: {page}')
+        config = json.loads(site_file(page + 'app-home.json').read_text(encoding='utf-8'))
+        apk, stores = install_channels(config)
+        if config.get('preview') or not (apk or stores):
+            raise ValueError(f'Catalogue entry has no public install action: {page}')
+        directory_apps.append({**app, 'config': config, 'channels': (apk, stores)})
         path = site_file(page + 'index.html')
         before = path.read_text(encoding='utf-8')
         after = update_html(before, render_catalog(apps, app))
         if after != before:
             changes.append((path, after))
-    homepage = site_file('index.html')
-    if homepage != ROOT / 'index.html':
-        raise ValueError('The directory homepage must be a regular site file')
-    existing = homepage.read_text(encoding='utf-8') if homepage.exists() else ''
-    directory = render_directory(apps)
-    if directory != existing:
-        changes.append((homepage, directory))
+    for lang, url in DIRECTORY_URLS.items():
+        homepage = ROOT / url.lstrip('/') / 'index.html'
+        if homepage.resolve() != homepage:
+            raise ValueError(f'The directory homepage must be a regular site file: {homepage}')
+        existing = homepage.read_text(encoding='utf-8') if homepage.exists() else ''
+        directory = render_directory(directory_apps, lang)
+        if directory != existing:
+            changes.append((homepage, directory))
     if options.check and changes:
         parser.exit(1, '\n'.join(f'Needs regeneration: {path.relative_to(ROOT)}' for path, _ in changes) + '\n')
     for path, content in changes:
+        path.parent.mkdir(exist_ok=True)
         path.write_text(content, encoding='utf-8')
     action = 'to regenerate' if options.check else 'updated'
-    print(f'Homepage and {len(apps)} download pages, {len(changes)} {action}')
+    print(f'{len(DIRECTORY_URLS)} directory locales and {len(apps)} download pages, {len(changes)} {action}')
 
 if __name__ == '__main__':
     main()

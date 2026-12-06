@@ -5,13 +5,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>应用目录 · amao</title>
-  <meta name="description" content="浏览 amao 已公开的游戏和工具，从各应用官网了解功能与下载安装方式。">
+  <meta name="description" content="浏览 amao 的游戏和实用工具，查看官网和公开下载渠道。">
   <link rel="canonical" href="https://lihywh.github.io/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://lihywh.github.io/">
+  <link rel="alternate" hreflang="en" href="https://lihywh.github.io/en/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://lihywh.github.io/zh-hant/">
+  <link rel="alternate" hreflang="x-default" href="https://lihywh.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="应用目录 · amao">
-  <meta property="og:description" content="浏览 amao 已公开的游戏和实用工具。">
+  <meta property="og:description" content="浏览 amao 的游戏和实用工具，查看官网和公开下载渠道。">
   <meta property="og:url" content="https://lihywh.github.io/">
   <link rel="stylesheet" href="/download/directory.css">
+  <script src="/download/app-home.js" defer></script>
 </head>
 <body>
   <main class="directory">
@@ -23,6 +28,7 @@
           <a href="#game">游戏 <span aria-hidden="true">↓</span></a>
           <a href="#utility">工具 <span aria-hidden="true">↓</span></a>
         </nav>
+        <nav class="directory-languages" aria-label="页面语言" data-detect-language><span lang="zh-Hans" aria-current="true">简体中文</span><a lang="en" hreflang="en" href="/en/">English</a><a lang="zh-Hant" hreflang="zh-Hant" href="/zh-hant/">繁體中文</a></nav>
       </div>
       <div class="icon-shelf" aria-hidden="true">
         <img src="/download/gomoku/icon.png" width="80" height="80" alt="">
@@ -36,8 +42,8 @@
     <section class="app-group" id="game" aria-labelledby="game-title">
       <h2 id="game-title">游戏</h2>
       <ul class="app-grid">
-        <li>
-          <a class="app-link" href="/download/gomoku/">
+        <li class="app-card">
+          <a class="app-link" href="/download/gomoku/zh-hans/">
             <img src="/download/gomoku/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>五子连珠</h3>
@@ -45,9 +51,13 @@
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="app-downloads" role="group" aria-label="五子连珠的下载渠道">
+            <a class="app-download primary" href="https://play.google.com/store/apps/details?id=com.amao.gomoku">Google Play</a>
+            <a class="app-download" href="https://galaxystore.samsung.com/detail/com.amao.gomoku">Samsung Galaxy Store</a>
+          </div>
         </li>
-        <li>
-          <a class="app-link" href="/download/reversi/">
+        <li class="app-card">
+          <a class="app-link" href="/download/reversi/zh-hans/">
             <img src="/download/reversi/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>黑白棋</h3>
@@ -55,9 +65,13 @@
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="app-downloads" role="group" aria-label="黑白棋的下载渠道">
+            <a class="app-download primary" href="https://play.google.com/store/apps/details?id=com.amao.reversi">Google Play</a>
+            <a class="app-download" href="https://galaxystore.samsung.com/detail/com.amao.reversi">Samsung Galaxy Store</a>
+          </div>
         </li>
-        <li>
-          <a class="app-link" href="/download/gopad/">
+        <li class="app-card">
+          <a class="app-link" href="/download/gopad/zh-hans/">
             <img src="/download/gopad/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>GoPad 围棋</h3>
@@ -65,9 +79,13 @@
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="app-downloads" role="group" aria-label="GoPad 围棋的下载渠道">
+            <a class="app-download primary" href="https://play.google.com/store/apps/details?id=com.amao.gopad">Google Play</a>
+            <a class="app-download" href="https://galaxystore.samsung.com/detail/com.amao.gopad">Samsung Galaxy Store</a>
+          </div>
         </li>
-        <li>
-          <a class="app-link" href="/download/junqi/">
+        <li class="app-card">
+          <a class="app-link" href="/download/junqi/zh-hans/">
             <img src="/download/junqi/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>军棋同桌</h3>
@@ -75,9 +93,13 @@
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="app-downloads" role="group" aria-label="军棋同桌的下载渠道">
+            <a class="app-download primary" href="https://play.google.com/store/apps/details?id=com.amao.junqi">Google Play</a>
+            <a class="app-download" href="https://galaxystore.samsung.com/detail/com.amao.junqi">Samsung Galaxy Store</a>
+          </div>
         </li>
-        <li>
-          <a class="app-link" href="/download/jungletable/">
+        <li class="app-card">
+          <a class="app-link" href="/download/jungletable/zh-hans/">
             <img src="/download/jungletable/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>斗兽棋同桌</h3>
@@ -85,9 +107,12 @@
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="app-downloads" role="group" aria-label="斗兽棋同桌的下载渠道">
+            <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/jungletable-android-1.0.4/JungleTable-1.0.4.apk">下载 APK</a>
+          </div>
         </li>
-        <li>
-          <a class="app-link" href="/tea-banqi/">
+        <li class="app-card">
+          <a class="app-link" href="/tea-banqi/zh-hans/">
             <img src="/tea-banqi/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>茶馆暗棋</h3>
@@ -95,9 +120,12 @@
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="app-downloads" role="group" aria-label="茶馆暗棋的下载渠道">
+            <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/teabanqi-android-1.0.3/TeaHouseDarkChess-1.0.3.apk">下载 APK</a>
+          </div>
         </li>
-        <li>
-          <a class="app-link" href="/download/paperplanes/">
+        <li class="app-card">
+          <a class="app-link" href="/download/paperplanes/?lang=zh-Hans">
             <img src="/download/paperplanes/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>纸上猜飞机</h3>
@@ -105,9 +133,12 @@
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="app-downloads" role="group" aria-label="纸上猜飞机的下载渠道">
+            <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/paperplanes-android-1.0.2/PaperPlanes-1.0.2.apk">下载 APK</a>
+          </div>
         </li>
-        <li>
-          <a class="app-link" href="/download/picpuzzle/">
+        <li class="app-card">
+          <a class="app-link" href="/download/picpuzzle/zh-hans/">
             <img src="/download/picpuzzle/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>趣味拼图</h3>
@@ -115,6 +146,10 @@
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="app-downloads" role="group" aria-label="趣味拼图的下载渠道">
+            <a class="app-download primary" href="https://play.google.com/store/apps/details?id=com.amao.pipuzzle">Google Play</a>
+            <a class="app-download" href="https://galaxystore.samsung.com/detail/com.amao.pipuzzle">Samsung Galaxy Store</a>
+          </div>
         </li>
       </ul>
     </section>
@@ -122,8 +157,8 @@
     <section class="app-group" id="utility" aria-labelledby="utility-title">
       <h2 id="utility-title">工具</h2>
       <ul class="app-grid">
-        <li>
-          <a class="app-link" href="/paperfold-studio/">
+        <li class="app-card">
+          <a class="app-link" href="/paperfold-studio/zh-hans/">
             <img src="/paperfold-studio/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>折纸手帖</h3>
@@ -131,9 +166,13 @@
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="app-downloads" role="group" aria-label="折纸手帖的下载渠道">
+            <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/paperfold-studio-android-1.2.0/PaperFold-Studio-1.2.0.apk">下载 APK</a>
+            <a class="app-download" href="https://galaxystore.samsung.com/detail/com.amao.origami">Samsung Galaxy Store</a>
+          </div>
         </li>
-        <li>
-          <a class="app-link" href="/download/returnpocket/">
+        <li class="app-card">
+          <a class="app-link" href="/download/returnpocket/zh-hans/">
             <img src="/download/returnpocket/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>ReturnPocket</h3>
@@ -141,9 +180,12 @@
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="app-downloads" role="group" aria-label="ReturnPocket的下载渠道">
+            <a class="app-download primary" href="https://play.google.com/store/apps/details?id=com.amao.returnpocket">Google Play</a>
+          </div>
         </li>
-        <li>
-          <a class="app-link" href="/download/amaodash/">
+        <li class="app-card">
+          <a class="app-link" href="/download/amaodash/zh-hans/">
             <img src="/download/amaodash/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>Amao Dash</h3>
@@ -151,9 +193,12 @@
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="app-downloads" role="group" aria-label="Amao Dash的下载渠道">
+            <a class="app-download primary" href="https://play.google.com/store/apps/details?id=com.amao.dash">Google Play</a>
+          </div>
         </li>
-        <li>
-          <a class="app-link" href="/download/apkmanager/">
+        <li class="app-card">
+          <a class="app-link" href="/download/apkmanager/zh-hans/">
             <img src="/download/apkmanager/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>APK 批量管理器</h3>
@@ -161,6 +206,9 @@
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="app-downloads" role="group" aria-label="APK 批量管理器的下载渠道">
+            <a class="app-download primary" href="https://play.google.com/store/apps/details?id=aMao.apkManager">Google Play</a>
+          </div>
         </li>
       </ul>
     </section>

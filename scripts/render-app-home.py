@@ -8,14 +8,16 @@ from pathlib import Path
 import re
 import runpy
 from string import Template
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import urlsplit
+
+from app_channels import https_link, install_channels
 
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://lihywh.github.io'
 CATALOG = runpy.run_path(str(ROOT / 'scripts/update-app-catalog.py'))
 PAGE = re.compile(r'/(?:[a-z0-9-]+/)+')
-LANGUAGES = {'en': 'English', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文'}
+LANGUAGES = CATALOG['LANGUAGES']
 STRINGS = {
     'home_label': ('App homepage', '应用官网', '應用程式官網'),
     'install_label': ('Install', '下载安装', '下載安裝'),
@@ -54,14 +56,6 @@ def local_file(url):
     return url
 
 
-def https_link(url):
-    parts = urlsplit(url)
-    if (parts.scheme != 'https' or not parts.hostname or parts.username or parts.password
-            or any(ord(char) <= 32 or char == '\\' for char in url)):
-        raise ValueError(f'Expected a public HTTPS URL: {url}')
-    return url
-
-
 def site_links(config, page):
     catalog_page = config.get('catalog_page', page)
     if not PAGE.fullmatch(catalog_page):
@@ -80,54 +74,24 @@ def site_links(config, page):
 
 def install_html(config, labels):
     links = []
-    for store in config.get('stores', []):
-        url = https_link(store['url'])
-        parts = urlsplit(url)
-        if parts.hostname == 'play.google.com' and (
-            parts.path != '/store/apps/details' or parse_qs(parts.query).get('id') != [config['package_id']]
-        ):
-            raise ValueError('Google Play URL must match package_id')
-        if parts.hostname == 'galaxystore.samsung.com' and parts.path.rstrip('/') != f'/detail/{config["package_id"]}':
-            raise ValueError('Galaxy Store URL must match package_id')
-        status = store.get('status', 'public')
-        if status == 'pending':
-            continue
-        if status != 'public':
-            raise ValueError(f'Unknown store status: {status}')
-        primary = ' primary' if not links else ''
-        label = f"{labels['install_label']} <small>{escape(store['name'])}</small>" if primary else escape(store['name'])
-        links.append(f'<a class="install-link{primary}" href="{escape(url)}">{label}</a>')
-
-    apk = config.get('apk')
+    apk, stores = install_channels(config)
     details = ''
     if apk:
-        repo, asset = apk['repo'], apk['asset']
-        tag = apk.get('tag')
-        if not re.fullmatch(r'[a-zA-Z0-9-]+/[a-zA-Z0-9][a-zA-Z0-9._-]*', repo):
-            raise ValueError('Expected apk.repo in owner/repo format')
-        if not re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9._-]*\.apk', asset):
-            raise ValueError('Expected a GitHub Release APK asset name')
-        if tag is not None and not re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9._-]*', tag):
-            raise ValueError('Invalid GitHub Release tag')
-        if repo.lower() == 'lihywh/lihywh.github.io' and tag is None:
-            raise ValueError('Use an explicit tag in the shared site release repository')
-        releases = f'https://github.com/{repo}/releases'
-        url = f'{releases}/download/{tag}/{asset}' if tag else f'{releases}/latest/download/{asset}'
-        notes = f'{releases}/tag/{tag}' if tag else f'{releases}/latest'
-        primary = ' primary' if not links else ''
-        label = f"{labels['install_label']} <small>Android APK</small>" if primary else labels['download_apk']
-        links.append(f'<a class="install-link{primary}" href="{url}">{label}</a>')
+        links.append(f'<a class="install-link primary" href="{escape(apk["url"])}">{labels["download_apk"]}</a>')
         checksum = ''
-        if tag:
-            sha, size = apk['sha256'], apk['size_bytes']
-            if not re.fullmatch(r'[a-fA-F0-9]{64}', sha) or type(size) is not int or size <= 0:
-                raise ValueError('Expected APK size in bytes and a SHA-256 digest')
-            size_mib = size / (1024 * 1024)
+        if apk.get('tag'):
+            size_mib = apk['size_bytes'] / (1024 * 1024)
             details = f'<p class="install-meta">{escape(apk["version"])} · Android {escape(apk["min_android"])} · {size_mib:.1f} MiB</p>\n'
-            checksum = f'<p>SHA-256 <code>{sha.lower()}</code></p>\n'
+            checksum = f'<p>SHA-256 <code>{apk["sha256"].lower()}</code></p>\n'
         details += (f'<details class="install-help"><summary>{labels["install_help"]}</summary>\n'
                     f'<p>{labels["apk_instructions"]}</p>\n{checksum}'
-                    f'<a href="{notes}">{labels["release_label"]}</a></details>')
+                    f'<a href="{escape(apk["notes"])}">{labels["release_label"]}</a></details>')
+
+    for store in stores:
+        primary = ' primary' if not links else ''
+        name = escape(store['name'])
+        label = f"{labels['install_label']} <small>{name}</small>" if primary else name
+        links.append(f'<a class="install-link{primary}" href="{escape(store["url"])}">{label}</a>')
 
     note = config.get('availability_note', '')
     if not links and not note.strip():
@@ -217,21 +181,8 @@ def render(config, page, links, language_urls=None, channel=None):
                   f'<a href="{official_url}">{labels["official_label"]}</a></p>')
     catalog_entry = listed or {'page': config.get('catalog_page', page), 'group': config['group']}
     catalog = CATALOG['render_catalog'](apps, catalog_entry, channel)
-    language_nav = ''
-    if language_urls:
-        current = language_urls[lang]
-        default = next(iter(language_urls.values()))
-        browser_default = ' data-detect-language' if current == default else ''
-        choices = []
-        for locale, url in language_urls.items():
-            name = LANGUAGES[locale]
-            if locale == lang:
-                choices.append(f'<span lang="{locale}" aria-current="true">{name}</span>')
-            else:
-                explicit = '?lang=' + locale if url == default else ''
-                choices.append(f'<a lang="{locale}" hreflang="{locale}" href="{url}{explicit}">{name}</a>')
-        language_nav = (f'    <nav class="app-languages" aria-label="{labels["languages_label"]}"{browser_default}>'
-                        + ''.join(choices) + '</nav>')
+    language_nav = ('    ' + CATALOG['render_language_nav'](lang, language_urls, labels['languages_label'], 'app-languages')
+                    if language_urls else '')
     template = Template((ROOT / '_app-home/index.html').read_text(encoding='utf-8'))
     return template.substitute(
         **labels, lang=lang, name=escape(config['name']), description=escape(config['description']),
