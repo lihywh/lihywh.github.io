@@ -33,8 +33,9 @@ $language_nav
         <h1>$name</h1>
         <p class="app-description">$description</p>
         <section class="install" aria-label="$install_label">
-          $install_actions
+$install_actions
         </section>
+$resources
         <details class="share-panel" data-app-name="$name" data-copy-ok="$copied" data-copy-error="$select_address" data-share-error="$use_copy">
           <summary>$share_label</summary>
           <div class="share-content">
@@ -49,18 +50,16 @@ $language_nav
         </details>
       </div>
       <figure class="app-art">
-        <img src="$preview_path" alt="$preview_alt" width="$preview_width" height="$preview_height" fetchpriority="high">
+        <img src="$art_path" alt="$art_alt" width="$art_width" height="$art_height" fetchpriority="high">
       </figure>
     </header>
 
-    <section class="screenshots" aria-labelledby="screens-title">
-      <h2 id="screens-title">$screens_label</h2>
-      <ul>$screenshots</ul>
-    </section>
+$screenshots
+$video
 
     <section class="app-privacy" aria-labelledby="privacy-title">
       <h2 id="privacy-title">$privacy_section</h2>
-      $privacy_hint
+$privacy_hint
       <a href="$privacy_url">$privacy_label <span aria-hidden="true">↗</span></a>
     </section>
 

@@ -25,16 +25,17 @@ def local_label(app):
     english, simplified, traditional = (escape(app[key], quote=True) for key in ('en', 'hans', 'hant'))
     return f'data-catalog-hans="{simplified}" data-catalog-hant="{traditional}">{english}'
 
-def render_catalog(apps, current):
-    others = [app for app in apps if app['page'] != current['page']]
+def render_catalog(apps, current, channel=None):
+    others = [app for app in apps if app['page'] != current['page'] and (not channel or app.get(channel) is True)]
     others.sort(key=lambda app: app['group'] != current['group'])
     title = local_label({'en': 'More apps', 'hans': '更多应用', 'hant': '更多應用程式'})
     lines = [START, '<section class="app-catalog" aria-labelledby="app-catalog-title">',
              f'  <h2 id="app-catalog-title" {title}</h2>', '  <ul>']
     for app in others:
         page = escape(app['page'], quote=True)
+        link = page + f'{channel}/' if channel else page
         lines.extend([
-            f'    <li><a href="{page}">',
+            f'    <li><a href="{link}">',
             f'      <img src="{page}icon.png" width="28" height="28" alt="" loading="lazy">',
             f'      <span {local_label(app)}</span>',
             '      <span class="catalog-arrow" aria-hidden="true">›</span>',

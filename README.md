@@ -25,6 +25,8 @@ python3 scripts/render-app-home.py --check
 
 多语言应用可在 `translations` 下按语言覆盖名称、介绍、截图、分享图说明和隐私指引。静态语言页共用同一官网分享地址、政策和安装渠道。浏览器可按中文偏好进入对应语言，用户也可在页面手动切换。
 
+已有三星专页的应用使用同一配置的 `galaxy` 对象生成原 `/galaxy/` 地址。专页只展示 Galaxy Store 的已核验入口，推荐目录只展示 `apps.json` 中标有 `galaxy: true` 的其他应用。待上架时用 `availability_note` 显示真实状态，保留专页地址。`resources` 可保留网页版、指南、支持和素材入口，`video` 可引用各语言已发布的演示。
+
 ### App 内分享与隐私授权
 
 用 `python3 scripts/render-app-home.py --links download/<app>/app-home.json` 读取两个地址并写入该 App 的构建配置或资源。Android 将 `official_url` 传给共享库的 `ShareSite`，再由 `SystemShare` 打开系统分享面板。原有战绩、二维码、邀请和附件沿用各自的载荷，以同一官网地址作为安装入口。Web 模板使用同一 `official_url`，提供系统分享、复制链接及可选中的地址。

@@ -1,0 +1,108 @@
+{
+  "lang": "en",
+  "package_id": "com.amao.reversi",
+  "group": "game",
+  "icon": "/download/reversi/icon.png",
+  "preview_image": {
+    "path": "/download/reversi/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "Reversi"
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.reversi",
+      "status": "public"
+    },
+    {
+      "name": "Samsung Galaxy Store",
+      "url": "https://galaxystore.samsung.com/detail/com.amao.reversi",
+      "status": "public"
+    }
+  ],
+  "privacy_policy": "https://lihywh.github.io/Reversi-privacy-policy/",
+  "galaxy": {
+    "stores": [
+      {
+        "name": "Samsung Galaxy Store",
+        "url": "https://galaxystore.samsung.com/detail/com.amao.reversi",
+        "status": "public"
+      }
+    ]
+  },
+  "name": "Reversi",
+  "description": "Flip discs and take the corners. Learn Reversi with a tutorial, then play on a classic 8×8 board.",
+  "screenshots": [
+    {
+      "path": "/download/reversi/screens/en/01.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Start a game"
+    },
+    {
+      "path": "/download/reversi/screens/en/02.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Play on a 4×4 board"
+    },
+    {
+      "path": "/download/reversi/screens/en/03.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Learn to play"
+    }
+  ],
+  "translations": {
+    "zh-Hans": {
+      "name": "黑白棋",
+      "description": "翻转棋子、争夺角落，从教程入门，在经典 8×8 棋盘上对弈。",
+      "screenshots": [
+        {
+          "path": "/download/reversi/screens/zh-hans/01.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "开始对局"
+        },
+        {
+          "path": "/download/reversi/screens/zh-hans/02.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "在 4×4 棋盘对弈"
+        },
+        {
+          "path": "/download/reversi/screens/zh-hans/03.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "玩法教程"
+        }
+      ],
+      "preview_alt": "黑白棋"
+    },
+    "zh-Hant": {
+      "name": "黑白棋",
+      "description": "翻轉棋子、爭取角落，從教學入門，在經典 8×8 棋盤上對弈。",
+      "screenshots": [
+        {
+          "path": "/download/reversi/screens/zh-hant/01.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "開始對局"
+        },
+        {
+          "path": "/download/reversi/screens/zh-hant/02.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "在 4×4 棋盤對弈"
+        },
+        {
+          "path": "/download/reversi/screens/zh-hant/03.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "玩法教學"
+        }
+      ],
+      "preview_alt": "黑白棋"
+    }
+  }
+}

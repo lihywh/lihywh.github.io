@@ -1,0 +1,132 @@
+{
+  "lang": "en",
+  "package_id": "com.amao.gopad",
+  "group": "game",
+  "icon": "/download/gopad/icon.png",
+  "preview_image": {
+    "path": "/download/gopad/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "GoPad"
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.gopad",
+      "status": "public"
+    },
+    {
+      "name": "Samsung Galaxy Store",
+      "url": "https://galaxystore.samsung.com/detail/com.amao.gopad",
+      "status": "public"
+    }
+  ],
+  "privacy_policy": "https://lihywh.github.io/GoGame-privacy-policy/privacy-policy.html",
+  "galaxy": {
+    "stores": [
+      {
+        "name": "Samsung Galaxy Store",
+        "url": "https://galaxystore.samsung.com/detail/com.amao.gopad",
+        "status": "public"
+      }
+    ],
+    "resources": [
+      {
+        "label": "Replay a Go game on Android",
+        "url": "/download/gopad/galaxy/replay-a-go-game/"
+      }
+    ]
+  },
+  "name": "GoPad",
+  "description": "Play Go on Android, study positions, and replay your finished games move by move.",
+  "screenshots": [
+    {
+      "path": "/download/gopad/screens/en/01.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Play a local game"
+    },
+    {
+      "path": "/download/gopad/screens/en/02.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Review the score"
+    },
+    {
+      "path": "/download/gopad/screens/en/03.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Replay move by move"
+    }
+  ],
+  "resources": [
+    {
+      "label": "Replay a Go game on Android",
+      "url": "/download/gopad/galaxy/replay-a-go-game/"
+    }
+  ],
+  "translations": {
+    "zh-Hans": {
+      "name": "GoPad 围棋",
+      "description": "在 Android 上下围棋、练习局面，并逐手复盘已结束的对局。",
+      "screenshots": [
+        {
+          "path": "/download/gopad/screens/zh-hans/01.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "本地对局"
+        },
+        {
+          "path": "/download/gopad/screens/zh-hans/02.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "查看比分与结果"
+        },
+        {
+          "path": "/download/gopad/screens/zh-hans/03.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "逐手复盘"
+        }
+      ],
+      "resources": [
+        {
+          "label": "围棋复盘指南",
+          "url": "/download/gopad/galaxy/replay-a-go-game/"
+        }
+      ],
+      "preview_alt": "GoPad 围棋"
+    },
+    "zh-Hant": {
+      "name": "GoPad 圍棋",
+      "description": "在 Android 上下圍棋、練習局面，並逐手復盤已結束的對局。",
+      "screenshots": [
+        {
+          "path": "/download/gopad/screens/zh-hans/01.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "本地對局"
+        },
+        {
+          "path": "/download/gopad/screens/zh-hans/02.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "檢視比分與結果"
+        },
+        {
+          "path": "/download/gopad/screens/zh-hans/03.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "逐手覆盤"
+        }
+      ],
+      "resources": [
+        {
+          "label": "圍棋覆盤指南",
+          "url": "/download/gopad/galaxy/replay-a-go-game/"
+        }
+      ],
+      "preview_alt": "GoPad 圍棋"
+    }
+  }
+}

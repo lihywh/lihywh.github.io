@@ -1,0 +1,108 @@
+{
+  "lang": "en",
+  "package_id": "com.amao.pipuzzle",
+  "group": "game",
+  "icon": "/download/picpuzzle/icon.png",
+  "preview_image": {
+    "path": "/download/picpuzzle/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "PicPuzzle"
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.pipuzzle",
+      "status": "public"
+    },
+    {
+      "name": "Samsung Galaxy Store",
+      "url": "https://galaxystore.samsung.com/detail/com.amao.pipuzzle",
+      "status": "public"
+    }
+  ],
+  "privacy_policy": "https://lihywh.github.io/PicPuzzle-privacy-policy/privacy-policy.html",
+  "galaxy": {
+    "stores": [
+      {
+        "name": "Samsung Galaxy Store",
+        "url": "https://galaxystore.samsung.com/detail/com.amao.pipuzzle",
+        "status": "public"
+      }
+    ]
+  },
+  "name": "PicPuzzle",
+  "description": "Slide photo tiles back into place. Choose a built-in picture or one from your device and try a daily puzzle.",
+  "screenshots": [
+    {
+      "path": "/download/picpuzzle/screens/en/01.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Choose a photo"
+    },
+    {
+      "path": "/download/picpuzzle/screens/en/02.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Solve a slide puzzle"
+    },
+    {
+      "path": "/download/picpuzzle/screens/en/03.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Try the daily puzzle"
+    }
+  ],
+  "translations": {
+    "zh-Hans": {
+      "name": "趣味拼图",
+      "description": "移动拼图方块还原照片。可以选用内置图片、设备里的照片，或试试每日拼图。",
+      "screenshots": [
+        {
+          "path": "/download/picpuzzle/screens/en/01.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "选择图片"
+        },
+        {
+          "path": "/download/picpuzzle/screens/en/02.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "移动方块"
+        },
+        {
+          "path": "/download/picpuzzle/screens/en/03.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "挑战每日拼图"
+        }
+      ],
+      "preview_alt": "趣味拼图"
+    },
+    "zh-Hant": {
+      "name": "趣味拼圖",
+      "description": "移動拼圖方塊還原照片。可以選用內建圖片、裝置裡的照片，或試試每日拼圖。",
+      "screenshots": [
+        {
+          "path": "/download/picpuzzle/screens/en/01.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "選擇圖片"
+        },
+        {
+          "path": "/download/picpuzzle/screens/en/02.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "移動方塊"
+        },
+        {
+          "path": "/download/picpuzzle/screens/en/03.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "挑戰每日拼圖"
+        }
+      ],
+      "preview_alt": "趣味拼圖"
+    }
+  }
+}

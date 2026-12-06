@@ -1,0 +1,99 @@
+{
+  "lang": "en",
+  "package_id": "com.amao.dash",
+  "group": "utility",
+  "icon": "/download/amaodash/icon.png",
+  "preview_image": {
+    "path": "/download/amaodash/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "Amao Dash"
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.dash",
+      "status": "public"
+    },
+    {
+      "name": "Samsung Galaxy Store",
+      "url": "https://galaxystore.samsung.com/detail/com.amao.dash",
+      "status": "pending"
+    }
+  ],
+  "privacy_policy": "/amao-dash/privacy-policy.html",
+  "name": "Amao Dash",
+  "description": "Review AdMob reports on Android. Check estimated earnings and performance for your account and apps.",
+  "screenshots": [
+    {
+      "path": "/download/amaodash/screens/en/01.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Review the dashboard"
+    },
+    {
+      "path": "/download/amaodash/screens/en/02.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Compare apps"
+    },
+    {
+      "path": "/download/amaodash/screens/en/03.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Manage reporting preferences"
+    }
+  ],
+  "translations": {
+    "zh-Hans": {
+      "name": "Amao Dash",
+      "description": "在 Android 手机上查看 AdMob 报表，了解账号和各应用的预估收入与广告表现。",
+      "screenshots": [
+        {
+          "path": "/download/amaodash/screens/zh-hans/01.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "查看报表首页"
+        },
+        {
+          "path": "/download/amaodash/screens/zh-hans/02.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "比较各应用表现"
+        },
+        {
+          "path": "/download/amaodash/screens/zh-hans/03.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "查看语言设置"
+        }
+      ],
+      "preview_alt": "Amao Dash"
+    },
+    "zh-Hant": {
+      "name": "Amao Dash",
+      "description": "在 Android 手機上查看 AdMob 報表，了解帳戶和各應用程式的預估收益與廣告表現。",
+      "screenshots": [
+        {
+          "path": "/download/amaodash/screens/zh-hans/01.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "檢視報表首頁"
+        },
+        {
+          "path": "/download/amaodash/screens/zh-hans/02.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "比較各應用表現"
+        },
+        {
+          "path": "/download/amaodash/screens/zh-hans/03.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "檢視語言設定"
+        }
+      ],
+      "preview_alt": "Amao Dash"
+    }
+  }
+}

@@ -40,6 +40,7 @@ STRINGS = {
     'preview_label': ('Template preview', '模板预览', '範本預覽'),
     'official_label': ('Official app page', '应用正式官网', '應用程式正式官網'),
     'languages_label': ('Page language', '页面语言', '頁面語言'),
+    'resources_label': ('App resources', '应用资源', '應用程式資源'),
 }
 
 
@@ -144,7 +145,37 @@ def image_info(image):
     return local_file(image['path']), width, height
 
 
-def render(config, page, links, language_urls=None):
+def resource_url(url):
+    if PAGE.fullmatch(url):
+        local_file(url + 'index.html')
+        return url
+    if url.startswith('/'):
+        return local_file(url)
+    if url == '#demo' or re.fullmatch(r'mailto:[A-Za-z0-9_.+@-]+', url):
+        return url
+    return https_link(url)
+
+
+def render_resources(config, labels):
+    links = ''.join(f'<li><a href="{escape(resource_url(item["url"]))}">{escape(item["label"])}</a></li>'
+                    for item in config.get('resources', []))
+    return (f'<nav class="app-resources" aria-label="{labels["resources_label"]}"><ul>{links}</ul></nav>'
+            if links else '')
+
+
+def render_video(config):
+    video = config.get('video')
+    if not video:
+        return ''
+    path, width, height = image_info(video)
+    poster = escape(local_file(video['poster']))
+    return (f'<section class="app-demo" id="demo" aria-labelledby="demo-title">'
+            f'<h2 id="demo-title">{escape(video["title"])}</h2>'
+            f'<video controls playsinline preload="none" poster="{poster}" src="{escape(path)}" '
+            f'width="{width}" height="{height}" aria-labelledby="demo-title"></video></section>')
+
+
+def render(config, page, links, language_urls=None, channel=None):
     lang = config['lang']
     index = tuple(LANGUAGES).index(lang)
     labels = {key: escape(values[index]) for key, values in STRINGS.items()}
@@ -152,7 +183,7 @@ def render(config, page, links, language_urls=None):
     apps = json.loads((ROOT / 'download/apps.json').read_text(encoding='utf-8'))
     listed = next((app for app in apps if app['page'] == page), None)
     preview = config.get('preview', False)
-    if listed and (preview or not downloadable):
+    if listed and not channel and (preview or not downloadable):
         raise ValueError('Only publicly installable app pages belong in download/apps.json')
 
     icon = local_file(config['icon'])
@@ -160,16 +191,23 @@ def render(config, page, links, language_urls=None):
         raise ValueError('A listed page must use the same icon.png as the catalogue')
     image = config['preview_image']
     src, width, height = image_info(image)
+    art = config.get('hero_image', image)
+    art_path, art_width, art_height = image_info(art)
     screens = []
-    for shot in config['screenshots']:
+    for shot in config.get('screenshots', []):
         path, shot_width, shot_height = image_info(shot)
         caption = escape(shot['caption'])
         screens.append(
             f'<li><a href="{escape(path)}"><img src="{escape(path)}" width="{shot_width}" height="{shot_height}" '
             f'alt="" loading="lazy"><span>{caption}</span></a></li>'
         )
-    if not screens:
+    if not screens and downloadable:
         raise ValueError('Add at least one app screenshot')
+    screenshots = ''
+    if screens:
+        screenshots = ('    <section class="screenshots" aria-labelledby="screens-title">\n'
+                       f'      <h2 id="screens-title">{labels["screens_label"]}</h2>\n'
+                       '      <ul>\n        ' + '\n        '.join(screens) + '\n      </ul>\n    </section>')
 
     hint = config.get('privacy_hint')
     official_url = escape(links['official_url'])
@@ -178,18 +216,19 @@ def render(config, page, links, language_urls=None):
         notice = (f'    <p class="preview-notice">{labels["preview_label"]} · '
                   f'<a href="{official_url}">{labels["official_label"]}</a></p>')
     catalog_entry = listed or {'page': config.get('catalog_page', page), 'group': config['group']}
-    catalog = CATALOG['render_catalog'](apps, catalog_entry)
+    catalog = CATALOG['render_catalog'](apps, catalog_entry, channel)
     language_nav = ''
     if language_urls:
         current = language_urls[lang]
-        browser_default = ' data-detect-language' if current == page else ''
+        default = next(iter(language_urls.values()))
+        browser_default = ' data-detect-language' if current == default else ''
         choices = []
         for locale, url in language_urls.items():
             name = LANGUAGES[locale]
             if locale == lang:
                 choices.append(f'<span lang="{locale}" aria-current="true">{name}</span>')
             else:
-                explicit = '?lang=' + locale if url == page else ''
+                explicit = '?lang=' + locale if url == default else ''
                 choices.append(f'<a lang="{locale}" hreflang="{locale}" href="{url}{explicit}">{name}</a>')
         language_nav = (f'    <nav class="app-languages" aria-label="{labels["languages_label"]}"{browser_default}>'
                         + ''.join(choices) + '</nav>')
@@ -197,32 +236,51 @@ def render(config, page, links, language_urls=None):
     return template.substitute(
         **labels, lang=lang, name=escape(config['name']), description=escape(config['description']),
         icon=escape(icon), official_url=official_url, privacy_url=escape(links['privacy_url']),
-        preview_path=escape(src), preview_url=escape(SITE + src), preview_width=width, preview_height=height,
-        preview_alt=escape(image['alt']), preview_notice=notice, install_actions=installs,
-        privacy_hint=f'<p>{escape(hint)}</p>' if hint else '', screenshots='\n      ' + '\n      '.join(screens) + '\n    ',
+        preview_url=escape(SITE + src), preview_width=width, preview_height=height,
+        preview_alt=escape(image['alt']), preview_notice=notice,
+        install_actions='          ' + installs.strip() if installs else '',
+        art_path=escape(art_path), art_width=art_width, art_height=art_height, art_alt=escape(art['alt']),
+        privacy_hint=f'      <p>{escape(hint)}</p>' if hint else '', screenshots=screenshots,
+        resources=render_resources(config, labels), video=render_video(config),
         language_nav=language_nav, catalog=catalog,
         robots='  <meta name="robots" content="noindex, follow">' if preview else '',
     )
 
 
-def render_pages(config, page, links):
+def render_languages(config, page, links, official_path, channel=None):
     translations = config.get('translations', {})
     if not translations:
-        return {page: render(config, page, links)}
-    urls = {config['lang']: page}
+        return {official_path: render(config, page, links, channel=channel)}
+    urls = {config['lang']: official_path}
     for locale in translations:
         if locale not in LANGUAGES or locale in urls:
             raise ValueError(f'Invalid translation language: {locale}')
-        urls[locale] = page + locale.lower() + '/'
-    pages = {page: render(config, page, links, urls)}
+        urls[locale] = official_path + locale.lower() + '/'
+    pages = {official_path: render(config, page, links, urls, channel)}
     for locale, values in translations.items():
         localized = {**config, 'lang': locale}
-        for key in ('name', 'description', 'screenshots', 'privacy_hint', 'availability_note'):
+        for key in ('name', 'description', 'screenshots', 'privacy_hint', 'availability_note', 'resources', 'video'):
             if key in values:
                 localized[key] = values[key]
         if 'preview_alt' in values:
             localized['preview_image'] = {**config['preview_image'], 'alt': values['preview_alt']}
-        pages[urls[locale]] = render(localized, page, links, urls)
+        pages[urls[locale]] = render(localized, page, links, urls, channel)
+    return pages
+
+
+def render_pages(config, page, links):
+    pages = render_languages(config, page, links, page)
+    if galaxy := config.get('galaxy'):
+        unknown = galaxy.keys() - {'stores', 'resources', 'availability_note'}
+        if unknown:
+            raise ValueError(f'Unsupported Galaxy fields: {", ".join(sorted(unknown))}')
+        if any(urlsplit(item['url']).hostname != 'galaxystore.samsung.com' for item in galaxy.get('stores', [])):
+            raise ValueError('Galaxy channel pages only accept Samsung Galaxy Store links')
+        channel_page = page + 'galaxy/'
+        channel_config = {**config, 'stores': [], 'apk': None, 'resources': [], 'video': None,
+                          'translations': {}, 'availability_note': '', **galaxy}
+        channel_links = {**links, 'official_url': SITE + channel_page}
+        pages.update(render_languages(channel_config, page, channel_links, channel_page, 'galaxy'))
     return pages
 
 

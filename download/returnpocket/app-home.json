@@ -1,0 +1,109 @@
+{
+  "lang": "en",
+  "package_id": "com.amao.returnpocket",
+  "group": "utility",
+  "icon": "/download/returnpocket/icon.png",
+  "preview_image": {
+    "path": "/download/returnpocket/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "ReturnPocket"
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.returnpocket",
+      "status": "public"
+    },
+    {
+      "name": "Samsung Galaxy Store",
+      "url": "https://galaxystore.samsung.com/detail/com.amao.returnpocket",
+      "status": "pending"
+    }
+  ],
+  "privacy_policy": "/returnpocket/privacy-policy.html",
+  "galaxy": {
+    "stores": [
+      {
+        "name": "Samsung Galaxy Store",
+        "url": "https://galaxystore.samsung.com/detail/com.amao.returnpocket",
+        "status": "pending"
+      }
+    ],
+    "availability_note": "The Samsung Galaxy Store release is pending."
+  },
+  "name": "ReturnPocket",
+  "description": "Keep track of return deadlines, refunds and warranties, and save receipts with the purchases they belong to.",
+  "screenshots": [
+    {
+      "path": "/download/returnpocket/screens/en/01.jpg",
+      "width": 810,
+      "height": 1620,
+      "caption": "See upcoming deadlines"
+    },
+    {
+      "path": "/download/returnpocket/screens/en/02.jpg",
+      "width": 810,
+      "height": 1620,
+      "caption": "Review a purchase"
+    },
+    {
+      "path": "/download/returnpocket/screens/en/03.jpg",
+      "width": 810,
+      "height": 1620,
+      "caption": "Keep a receipt with the purchase"
+    }
+  ],
+  "translations": {
+    "zh-Hans": {
+      "name": "ReturnPocket",
+      "description": "记录退货期限、退款和保修，把收据保存在相应的购买记录中。",
+      "screenshots": [
+        {
+          "path": "/download/returnpocket/screens/en/01.jpg",
+          "width": 810,
+          "height": 1620,
+          "caption": "查看临近期限"
+        },
+        {
+          "path": "/download/returnpocket/screens/en/02.jpg",
+          "width": 810,
+          "height": 1620,
+          "caption": "查看购买记录"
+        },
+        {
+          "path": "/download/returnpocket/screens/en/03.jpg",
+          "width": 810,
+          "height": 1620,
+          "caption": "保存相关收据"
+        }
+      ],
+      "preview_alt": "ReturnPocket"
+    },
+    "zh-Hant": {
+      "name": "ReturnPocket",
+      "description": "記錄退貨期限、退款和保固，把收據保存在相對應的購買記錄中。",
+      "screenshots": [
+        {
+          "path": "/download/returnpocket/screens/en/01.jpg",
+          "width": 810,
+          "height": 1620,
+          "caption": "檢視臨近期限"
+        },
+        {
+          "path": "/download/returnpocket/screens/en/02.jpg",
+          "width": 810,
+          "height": 1620,
+          "caption": "檢視購買記錄"
+        },
+        {
+          "path": "/download/returnpocket/screens/en/03.jpg",
+          "width": 810,
+          "height": 1620,
+          "caption": "儲存相關收據"
+        }
+      ],
+      "preview_alt": "ReturnPocket"
+    }
+  }
+}

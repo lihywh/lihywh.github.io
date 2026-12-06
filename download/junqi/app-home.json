@@ -1,0 +1,108 @@
+{
+  "lang": "en",
+  "package_id": "com.amao.junqi",
+  "group": "game",
+  "icon": "/download/junqi/icon.png",
+  "preview_image": {
+    "path": "/download/junqi/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "Junqi Table"
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.junqi",
+      "status": "public"
+    },
+    {
+      "name": "Samsung Galaxy Store",
+      "url": "https://galaxystore.samsung.com/detail/com.amao.junqi",
+      "status": "public"
+    }
+  ],
+  "privacy_policy": "https://lihywh.github.io/junqi-privacy-policy/",
+  "galaxy": {
+    "stores": [
+      {
+        "name": "Samsung Galaxy Store",
+        "url": "https://galaxystore.samsung.com/detail/com.amao.junqi",
+        "status": "public"
+      }
+    ]
+  },
+  "name": "Junqi Table",
+  "description": "Play Junqi with a friend on one phone or start a nearby match. Use the guide to learn the pieces and rules.",
+  "screenshots": [
+    {
+      "path": "/download/junqi/screens/en/01.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Choose a game mode"
+    },
+    {
+      "path": "/download/junqi/screens/en/02.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Play a match"
+    },
+    {
+      "path": "/download/junqi/screens/en/03.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Read the rules"
+    }
+  ],
+  "translations": {
+    "zh-Hans": {
+      "name": "军棋同桌",
+      "description": "和朋友同机下军棋，或发起附近对战。可先用指南熟悉棋子和规则。",
+      "screenshots": [
+        {
+          "path": "/download/junqi/screens/zh-hans/01.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "选择对战模式"
+        },
+        {
+          "path": "/download/junqi/screens/zh-hans/02.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "开始对弈"
+        },
+        {
+          "path": "/download/junqi/screens/zh-hans/03.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "查看规则"
+        }
+      ],
+      "preview_alt": "军棋同桌"
+    },
+    "zh-Hant": {
+      "name": "軍棋同桌",
+      "description": "和朋友同機下軍棋，或發起附近對戰。可先用指南熟悉棋子和規則。",
+      "screenshots": [
+        {
+          "path": "/download/junqi/screens/zh-hans/01.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "選擇對戰模式"
+        },
+        {
+          "path": "/download/junqi/screens/zh-hans/02.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "開始對弈"
+        },
+        {
+          "path": "/download/junqi/screens/zh-hans/03.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "檢視規則"
+        }
+      ],
+      "preview_alt": "軍棋同桌"
+    }
+  }
+}

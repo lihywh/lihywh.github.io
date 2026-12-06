@@ -1,0 +1,219 @@
+{
+  "lang": "en",
+  "package_id": "com.amao.origami",
+  "group": "utility",
+  "icon": "/paperfold-studio/icon.png",
+  "preview_image": {
+    "path": "/paperfold-studio/preview.jpg",
+    "width": 1200,
+    "height": 630,
+    "alt": "PaperFold Studio"
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.origami",
+      "status": "pending"
+    },
+    {
+      "name": "Samsung Galaxy Store",
+      "url": "https://galaxystore.samsung.com/detail/com.amao.origami",
+      "status": "public"
+    }
+  ],
+  "privacy_policy": "/paperfold-studio/privacy.html",
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "paperfold-studio-android-1.2.0",
+    "asset": "PaperFold-Studio-1.2.0.apk",
+    "version": "1.2.0",
+    "min_android": "8.0+",
+    "size_bytes": 2189051,
+    "sha256": "1cc4b115ec982e4e015a63a121339f89823b9582894c7b6c99a6df8140208aae"
+  },
+  "galaxy": {
+    "stores": [
+      {
+        "name": "Samsung Galaxy Store",
+        "url": "https://galaxystore.samsung.com/detail/com.amao.origami",
+        "status": "public"
+      }
+    ]
+  },
+  "name": "PaperFold Studio",
+  "description": "Learn 20 origami models in interactive 3D. Drag, rotate and replay each step, including a guided look inside a bookmark pocket.",
+  "screenshots": [
+    {
+      "path": "/paperfold-studio/screens/en/01.jpg",
+      "width": 780,
+      "height": 1688,
+      "caption": "Choose a lesson"
+    },
+    {
+      "path": "/paperfold-studio/screens/en/02.jpg",
+      "width": 780,
+      "height": 1688,
+      "caption": "Fold a rabbit"
+    },
+    {
+      "path": "/paperfold-studio/screens/en/03.jpg",
+      "width": 780,
+      "height": 1688,
+      "caption": "See inside a bookmark pocket"
+    }
+  ],
+  "resources": [
+    {
+      "label": "Open web app",
+      "url": "/paperfold-studio/app/"
+    },
+    {
+      "label": "Watch demo",
+      "url": "#demo"
+    },
+    {
+      "label": "Chinese demo (MP4)",
+      "url": "/paperfold-studio/PaperFold-Studio-zh.mp4"
+    },
+    {
+      "label": "Press kit (ZIP)",
+      "url": "/paperfold-studio/PaperFold-Studio-1.2.0-press-kit.zip"
+    },
+    {
+      "label": "Checksum file",
+      "url": "/paperfold-studio/sha256.txt"
+    },
+    {
+      "label": "Contact developer",
+      "url": "mailto:lihywh@gmail.com"
+    }
+  ],
+  "video": {
+    "path": "/paperfold-studio/PaperFold-Studio-en.mp4",
+    "poster": "/paperfold-studio/poster-en.jpg",
+    "title": "Inside the bookmark pocket",
+    "width": 1280,
+    "height": 720
+  },
+  "availability_note": "On iPhone or iPad, use Safari’s Share menu to add the web app to the Home Screen. Lessons can work offline after their first full load in a supported browser.",
+  "translations": {
+    "zh-Hans": {
+      "name": "折纸手帖",
+      "description": "用互动 3D 学习 20 个折纸模型。每步都可以拖动、旋转和重播，还能查看书角口袋内部的夹层。",
+      "screenshots": [
+        {
+          "path": "/paperfold-studio/screens/zh-hans/01.jpg",
+          "width": 780,
+          "height": 1688,
+          "caption": "选择课程"
+        },
+        {
+          "path": "/paperfold-studio/screens/zh-hans/02.jpg",
+          "width": 780,
+          "height": 1688,
+          "caption": "折一只兔子"
+        },
+        {
+          "path": "/paperfold-studio/screens/zh-hans/03.jpg",
+          "width": 780,
+          "height": 1688,
+          "caption": "查看书角口袋的夹层"
+        }
+      ],
+      "resources": [
+        {
+          "label": "打开网页版",
+          "url": "/paperfold-studio/app/"
+        },
+        {
+          "label": "观看演示",
+          "url": "#demo"
+        },
+        {
+          "label": "英文演示（MP4）",
+          "url": "/paperfold-studio/PaperFold-Studio-en.mp4"
+        },
+        {
+          "label": "发布素材包（ZIP）",
+          "url": "/paperfold-studio/PaperFold-Studio-1.2.0-press-kit.zip"
+        },
+        {
+          "label": "下载校验文件",
+          "url": "/paperfold-studio/sha256.txt"
+        },
+        {
+          "label": "联系开发者",
+          "url": "mailto:lihywh@gmail.com"
+        }
+      ],
+      "video": {
+        "path": "/paperfold-studio/PaperFold-Studio-zh.mp4",
+        "poster": "/paperfold-studio/poster-zh.jpg",
+        "title": "书角口袋剖视演示",
+        "width": 1280,
+        "height": 720
+      },
+      "availability_note": "iPhone 和 iPad 用户可以在 Safari 中将网页版添加到主屏幕。在支持的浏览器中首次完整加载后，可离线打开课程。",
+      "preview_alt": "折纸手帖"
+    },
+    "zh-Hant": {
+      "name": "摺紙手帖",
+      "description": "用互動 3D 學習 20 個摺紙模型。每步都可以拖動、旋轉和重播，還能查看書角口袋內部的夾層。",
+      "screenshots": [
+        {
+          "path": "/paperfold-studio/screens/zh-hans/01.jpg",
+          "width": 780,
+          "height": 1688,
+          "caption": "選擇課程"
+        },
+        {
+          "path": "/paperfold-studio/screens/zh-hans/02.jpg",
+          "width": 780,
+          "height": 1688,
+          "caption": "折一隻兔子"
+        },
+        {
+          "path": "/paperfold-studio/screens/zh-hans/03.jpg",
+          "width": 780,
+          "height": 1688,
+          "caption": "檢視書角口袋的夾層"
+        }
+      ],
+      "resources": [
+        {
+          "label": "開啟網頁版",
+          "url": "/paperfold-studio/app/"
+        },
+        {
+          "label": "觀看演示",
+          "url": "#demo"
+        },
+        {
+          "label": "英文演示（MP4）",
+          "url": "/paperfold-studio/PaperFold-Studio-en.mp4"
+        },
+        {
+          "label": "釋出素材包（ZIP）",
+          "url": "/paperfold-studio/PaperFold-Studio-1.2.0-press-kit.zip"
+        },
+        {
+          "label": "下載校驗檔案",
+          "url": "/paperfold-studio/sha256.txt"
+        },
+        {
+          "label": "聯絡開發者",
+          "url": "mailto:lihywh@gmail.com"
+        }
+      ],
+      "video": {
+        "path": "/paperfold-studio/PaperFold-Studio-zh.mp4",
+        "poster": "/paperfold-studio/poster-zh.jpg",
+        "title": "書角口袋剖視演示",
+        "width": 1280,
+        "height": 720
+      },
+      "availability_note": "iPhone 和 iPad 使用者可以在 Safari 中將網頁版加入主畫面。在支援的瀏覽器中首次完整載入後，可離線開啟課程。",
+      "preview_alt": "摺紙手帖"
+    }
+  }
+}

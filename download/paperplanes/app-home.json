@@ -1,0 +1,144 @@
+{
+  "lang": "zh-Hans",
+  "package_id": "com.amao.paperplanes",
+  "group": "game",
+  "icon": "/download/paperplanes/icon.png",
+  "preview_image": {
+    "path": "/download/paperplanes/preview.jpg",
+    "width": 1200,
+    "height": 630,
+    "alt": "纸上猜飞机"
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.paperplanes",
+      "status": "pending"
+    },
+    {
+      "name": "Samsung Galaxy Store",
+      "url": "https://galaxystore.samsung.com/detail/com.amao.paperplanes",
+      "status": "pending"
+    }
+  ],
+  "privacy_policy": "/download/paperplanes/privacy.html",
+  "hero_image": {
+    "path": "/download/paperplanes/folded_plane.jpg",
+    "width": 1152,
+    "height": 768,
+    "alt": "Paper Planes"
+  },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "paperplanes-android-1.0.2",
+    "asset": "PaperPlanes-1.0.2.apk",
+    "version": "1.0.2",
+    "min_android": "8.0+",
+    "size_bytes": 8712013,
+    "sha256": "ef61b991514e90e929d302fd2c47a2a9a92bf8dcacb82f236c92f40214fc0356"
+  },
+  "translations": {
+    "en": {
+      "name": "Paper Planes",
+      "description": "Hide three paper planes and take turns guessing their nose coordinates. Practise offline or play over Wi-Fi, a hotspot or Bluetooth.",
+      "screenshots": [
+        {
+          "path": "/download/paperplanes/screens/en/01.jpg",
+          "width": 810,
+          "height": 1800,
+          "caption": "Place your planes"
+        },
+        {
+          "path": "/download/paperplanes/screens/en/02.jpg",
+          "width": 810,
+          "height": 1800,
+          "caption": "Guess the coordinates"
+        },
+        {
+          "path": "/download/paperplanes/screens/en/03.jpg",
+          "width": 810,
+          "height": 1800,
+          "caption": "Review the result"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Support",
+          "url": "/download/paperplanes/support.html"
+        },
+        {
+          "label": "Checksum file",
+          "url": "/download/paperplanes/SHA256SUMS.txt"
+        }
+      ],
+      "preview_alt": "Paper Planes"
+    },
+    "zh-Hant": {
+      "name": "紙上猜飛機",
+      "description": "藏好三架紙飛機，和朋友輪流猜機頭。支援離線練習，也可以用 Wi-Fi、熱點或藍牙對戰。",
+      "screenshots": [
+        {
+          "path": "/download/paperplanes/screens/zh-hans/01.jpg",
+          "width": 810,
+          "height": 1800,
+          "caption": "選擇玩法"
+        },
+        {
+          "path": "/download/paperplanes/screens/zh-hans/02.jpg",
+          "width": 810,
+          "height": 1800,
+          "caption": "擺放飛機"
+        },
+        {
+          "path": "/download/paperplanes/screens/zh-hans/03.jpg",
+          "width": 810,
+          "height": 1800,
+          "caption": "猜測機頭座標"
+        }
+      ],
+      "resources": [
+        {
+          "label": "幫助與支援",
+          "url": "/download/paperplanes/support.html"
+        },
+        {
+          "label": "下載校驗檔案",
+          "url": "/download/paperplanes/SHA256SUMS.txt"
+        }
+      ],
+      "preview_alt": "紙上猜飛機"
+    }
+  },
+  "name": "纸上猜飞机",
+  "description": "藏好三架纸飞机，和朋友轮流猜机头。支持离线练习，也可以用 Wi-Fi、热点或蓝牙对战。",
+  "screenshots": [
+    {
+      "path": "/download/paperplanes/screens/zh-hans/01.jpg",
+      "width": 810,
+      "height": 1800,
+      "caption": "选择玩法"
+    },
+    {
+      "path": "/download/paperplanes/screens/zh-hans/02.jpg",
+      "width": 810,
+      "height": 1800,
+      "caption": "摆放飞机"
+    },
+    {
+      "path": "/download/paperplanes/screens/zh-hans/03.jpg",
+      "width": 810,
+      "height": 1800,
+      "caption": "猜测机头坐标"
+    }
+  ],
+  "resources": [
+    {
+      "label": "帮助与支持",
+      "url": "/download/paperplanes/support.html"
+    },
+    {
+      "label": "下载校验文件",
+      "url": "/download/paperplanes/SHA256SUMS.txt"
+    }
+  ]
+}

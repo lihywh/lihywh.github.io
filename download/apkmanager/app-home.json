@@ -1,0 +1,138 @@
+{
+  "lang": "en",
+  "package_id": "aMao.apkManager",
+  "group": "utility",
+  "icon": "/download/apkmanager/icon.png",
+  "preview_image": {
+    "path": "/download/apkmanager/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "Apk Manager"
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=aMao.apkManager",
+      "status": "public"
+    },
+    {
+      "name": "Samsung Galaxy Store",
+      "url": "https://galaxystore.samsung.com/detail/aMao.apkManager",
+      "status": "pending"
+    }
+  ],
+  "privacy_policy": "/apk-manager/privacy.html",
+  "name": "Apk Manager",
+  "description": "Find Android packages in your downloads, check a batch before installation and back up installed apps.",
+  "screenshots": [
+    {
+      "path": "/download/apkmanager/flow-1.webp",
+      "width": 540,
+      "height": 960,
+      "caption": "Scan an authorized folder"
+    },
+    {
+      "path": "/download/apkmanager/flow-2.webp",
+      "width": 540,
+      "height": 960,
+      "caption": "Review the installation batch"
+    },
+    {
+      "path": "/download/apkmanager/flow-3.webp",
+      "width": 540,
+      "height": 960,
+      "caption": "Check individual results"
+    },
+    {
+      "path": "/download/apkmanager/flow-4.webp",
+      "width": 540,
+      "height": 960,
+      "caption": "Keep versioned backups"
+    }
+  ],
+  "video": {
+    "path": "/download/apkmanager/overview.mp4",
+    "poster": "/download/apkmanager/poster.webp",
+    "title": "See how Apk Manager works",
+    "width": 1280,
+    "height": 720
+  },
+  "translations": {
+    "zh-Hans": {
+      "name": "APK 批量管理器",
+      "description": "扫描已授权的文件夹，批量检查和安装 APK，并备份已安装应用。",
+      "screenshots": [
+        {
+          "path": "/download/apkmanager/flow-1.webp",
+          "width": 540,
+          "height": 960,
+          "caption": "扫描已授权的文件夹"
+        },
+        {
+          "path": "/download/apkmanager/flow-2.webp",
+          "width": 540,
+          "height": 960,
+          "caption": "查看批量安装预检"
+        },
+        {
+          "path": "/download/apkmanager/flow-3.webp",
+          "width": 540,
+          "height": 960,
+          "caption": "逐项查看安装结果"
+        },
+        {
+          "path": "/download/apkmanager/flow-4.webp",
+          "width": 540,
+          "height": 960,
+          "caption": "按版本备份安装包"
+        }
+      ],
+      "video": {
+        "path": "/download/apkmanager/overview.mp4",
+        "poster": "/download/apkmanager/poster.webp",
+        "title": "查看操作演示",
+        "width": 1280,
+        "height": 720
+      },
+      "preview_alt": "APK 批量管理器"
+    },
+    "zh-Hant": {
+      "name": "APK 批次管理器",
+      "description": "掃描已授權的資料夾，批次檢查和安裝 APK，並備份已安裝的應用程式。",
+      "screenshots": [
+        {
+          "path": "/download/apkmanager/flow-1.webp",
+          "width": 540,
+          "height": 960,
+          "caption": "掃描已授權的資料夾"
+        },
+        {
+          "path": "/download/apkmanager/flow-2.webp",
+          "width": 540,
+          "height": 960,
+          "caption": "檢視批次安裝預檢"
+        },
+        {
+          "path": "/download/apkmanager/flow-3.webp",
+          "width": 540,
+          "height": 960,
+          "caption": "逐項檢視安裝結果"
+        },
+        {
+          "path": "/download/apkmanager/flow-4.webp",
+          "width": 540,
+          "height": 960,
+          "caption": "按版本備份安裝包"
+        }
+      ],
+      "video": {
+        "path": "/download/apkmanager/overview.mp4",
+        "poster": "/download/apkmanager/poster.webp",
+        "title": "檢視操作演示",
+        "width": 1280,
+        "height": 720
+      },
+      "preview_alt": "APK 批次管理器"
+    }
+  }
+}

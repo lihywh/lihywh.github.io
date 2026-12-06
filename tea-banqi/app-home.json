@@ -1,0 +1,147 @@
+{
+  "lang": "zh-Hant",
+  "package_id": "com.amao.teabanqi",
+  "group": "game",
+  "icon": "/tea-banqi/icon.png",
+  "preview_image": {
+    "path": "/tea-banqi/preview.jpg",
+    "width": 1200,
+    "height": 630,
+    "alt": "茶館暗棋"
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.teabanqi",
+      "status": "pending"
+    },
+    {
+      "name": "Samsung Galaxy Store",
+      "url": "https://galaxystore.samsung.com/detail/com.amao.teabanqi",
+      "status": "pending"
+    }
+  ],
+  "privacy_policy": "/tea-banqi/privacy.html",
+  "hero_image": {
+    "path": "/tea-banqi/hero.jpg",
+    "width": 850,
+    "height": 567,
+    "alt": "Tea House Dark Chess"
+  },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "teabanqi-android-1.0.3",
+    "asset": "TeaHouseDarkChess-1.0.3.apk",
+    "version": "1.0.3",
+    "min_android": "8.0+",
+    "size_bytes": 8398741,
+    "sha256": "5b6056057ef6acadb112f0f8607adabd8b2c8fa9f7e619bafc7386963a316c7a"
+  },
+  "translations": {
+    "en": {
+      "name": "Tea House Dark Chess",
+      "description": "Flip a piece to start a game of dark chess. Play against the computer, share a screen or play with a nearby friend.",
+      "screenshots": [
+        {
+          "path": "/tea-banqi/screens/en/01.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "Choose a game mode"
+        },
+        {
+          "path": "/tea-banqi/screens/en/02.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "Flip pieces on the board"
+        },
+        {
+          "path": "/tea-banqi/screens/en/03.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "Check the rules"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Checksum file",
+          "url": "/tea-banqi/SHA256SUMS"
+        },
+        {
+          "label": "Contact developer",
+          "url": "mailto:lihywh@gmail.com"
+        }
+      ],
+      "availability_note": "Free, no account needed. For a nearby game, join the same Wi-Fi or hotspot, or use Bluetooth. One player hosts and the other joins. Confirm the same six-digit code before playing.",
+      "preview_alt": "Tea House Dark Chess"
+    },
+    "zh-Hans": {
+      "name": "茶馆暗棋",
+      "description": "翻一枚棋决定先手阵营。可离线练习、同机双人，或和附近的朋友对弈。",
+      "screenshots": [
+        {
+          "path": "/tea-banqi/screens/en/01.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "选择对战模式"
+        },
+        {
+          "path": "/tea-banqi/screens/en/02.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "翻棋对弈"
+        },
+        {
+          "path": "/tea-banqi/screens/en/03.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "查看规则"
+        }
+      ],
+      "resources": [
+        {
+          "label": "下载校验文件",
+          "url": "/tea-banqi/SHA256SUMS"
+        },
+        {
+          "label": "联系开发者",
+          "url": "mailto:lihywh@gmail.com"
+        }
+      ],
+      "availability_note": "免费，无需账号。附近对战时加入同一 Wi-Fi 或热点，也可使用蓝牙。一方建房，另一方查找，双方核对六位数字后开始。",
+      "preview_alt": "茶馆暗棋"
+    }
+  },
+  "name": "茶館暗棋",
+  "description": "翻一枚棋決定先手陣營。可離線練習、同機雙人，或和附近的朋友對弈。",
+  "screenshots": [
+    {
+      "path": "/tea-banqi/screens/en/01.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "選擇對戰模式"
+    },
+    {
+      "path": "/tea-banqi/screens/en/02.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "翻棋對弈"
+    },
+    {
+      "path": "/tea-banqi/screens/en/03.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "檢視規則"
+    }
+  ],
+  "resources": [
+    {
+      "label": "下載校驗檔案",
+      "url": "/tea-banqi/SHA256SUMS"
+    },
+    {
+      "label": "聯絡開發者",
+      "url": "mailto:lihywh@gmail.com"
+    }
+  ],
+  "availability_note": "免費，無需帳號。附近對戰時加入同一 Wi-Fi 或熱點，也可使用藍牙。一方建房，另一方查找，雙方核對六位數字後開始。"
+}

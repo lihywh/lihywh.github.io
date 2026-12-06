@@ -1,0 +1,45 @@
+{
+  "lang": "zh-Hans",
+  "package_id": "cycling.rideledger.app",
+  "group": "utility",
+  "icon": "/download/rideledger/icon.png",
+  "preview_image": {
+    "path": "/download/rideledger/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "踏程 RideLedger"
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=cycling.rideledger.app",
+      "status": "pending"
+    },
+    {
+      "name": "Samsung Galaxy Store",
+      "url": "https://galaxystore.samsung.com/detail/cycling.rideledger.app",
+      "status": "pending"
+    }
+  ],
+  "privacy_policy": "/download/rideledger/privacy/",
+  "translations": {
+    "en": {
+      "name": "RideLedger",
+      "description": "Record outdoor rides and training data from compatible indoor bikes. Your rides stay on your phone.",
+      "screenshots": [],
+      "availability_note": "The Android release is being verified. Public installation is not available yet.",
+      "preview_alt": "RideLedger"
+    },
+    "zh-Hant": {
+      "name": "踏程 RideLedger",
+      "description": "在戶外記錄騎乘軌跡，在室內讀取相容單車的訓練資料。把每次騎乘保存在自己的手機上。",
+      "screenshots": [],
+      "availability_note": "Android 版本正在驗證，尚未開放公開安裝。",
+      "preview_alt": "踏程 RideLedger"
+    }
+  },
+  "name": "踏程 RideLedger",
+  "description": "在户外记录骑行轨迹，在室内读取兼容单车的训练数据。把每次骑行保存在自己的手机上。",
+  "screenshots": [],
+  "availability_note": "Android 版本正在验证，尚未开放公开安装。"
+}

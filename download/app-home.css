@@ -93,6 +93,9 @@ summary { width: fit-content; padding: .62rem .2rem; color: var(--accent); curso
 
 .share-actions button:hover { background: var(--canvas); }
 .share-content [role="status"]:empty { margin: 0; }
+.app-resources ul { display: flex; flex-wrap: wrap; gap: .35rem 1rem; padding: 0; margin: .75rem 0 0; list-style: none; }
+.app-demo { margin-block: clamp(1.9rem, 5vw, 3.9rem); }
+.app-demo video { display: block; width: 100%; height: auto; border-radius: .85rem; background: var(--ink); }
 
 .screenshots { margin-block: clamp(1.9rem, 5vw, 3.9rem); }
 .screenshots ul {
