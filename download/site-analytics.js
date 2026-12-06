@@ -23,6 +23,8 @@
       window.dataLayer = window.dataLayer || [];
       window.gtag = function () { window.dataLayer.push(arguments); };
       window.gtag('consent', 'default', { ...noAds, analytics_storage: 'denied' });
+      // Suppress the tag's initialization view before sending our own page_view.
+      window.gtag('set', 'send_page_view', false);
     }
     window.gtag('consent', 'update', { ...noAds, analytics_storage: 'granted' });
     if (!tagLoaded) {
