@@ -1,3 +1,13 @@
+const languageMenu = document.querySelector('[data-detect-language]');
+if (languageMenu && !new URLSearchParams(location.search).has('lang')) {
+  const language = navigator.language;
+  if (/^zh(?:-|$)/i.test(language)) {
+    const locale = /^zh-(?:hant|tw|hk|mo)(?:-|$)/i.test(language) ? 'zh-Hant' : 'zh-Hans';
+    const alternate = languageMenu.querySelector(`a[hreflang="${locale}"]`);
+    if (alternate) location.replace(alternate.href);
+  }
+}
+
 const sharePanel = document.querySelector('.share-panel');
 
 if (sharePanel) {

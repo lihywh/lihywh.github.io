@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://lihywh.github.io'
 CATALOG = runpy.run_path(str(ROOT / 'scripts/update-app-catalog.py'))
 PAGE = re.compile(r'/(?:[a-z0-9-]+/)+')
+LANGUAGES = {'en': 'English', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文'}
 STRINGS = {
     'home_label': ('App homepage', '应用官网', '應用程式官網'),
     'install_label': ('Install', '下载安装', '下載安裝'),
@@ -38,6 +39,7 @@ STRINGS = {
     'privacy_label': ('Privacy policy', '隐私政策', '隱私權政策'),
     'preview_label': ('Template preview', '模板预览', '範本預覽'),
     'official_label': ('Official app page', '应用正式官网', '應用程式正式官網'),
+    'languages_label': ('Page language', '页面语言', '頁面語言'),
 }
 
 
@@ -84,6 +86,13 @@ def install_html(config, labels):
             parts.path != '/store/apps/details' or parse_qs(parts.query).get('id') != [config['package_id']]
         ):
             raise ValueError('Google Play URL must match package_id')
+        if parts.hostname == 'galaxystore.samsung.com' and parts.path.rstrip('/') != f'/detail/{config["package_id"]}':
+            raise ValueError('Galaxy Store URL must match package_id')
+        status = store.get('status', 'public')
+        if status == 'pending':
+            continue
+        if status != 'public':
+            raise ValueError(f'Unknown store status: {status}')
         primary = ' primary' if not links else ''
         label = f"{labels['install_label']} <small>{escape(store['name'])}</small>" if primary else escape(store['name'])
         links.append(f'<a class="install-link{primary}" href="{escape(url)}">{label}</a>')
@@ -135,9 +144,9 @@ def image_info(image):
     return local_file(image['path']), width, height
 
 
-def render(config, page, links):
+def render(config, page, links, language_urls=None):
     lang = config['lang']
-    index = ('en', 'zh-Hans', 'zh-Hant').index(lang)
+    index = tuple(LANGUAGES).index(lang)
     labels = {key: escape(values[index]) for key, values in STRINGS.items()}
     installs, downloadable = install_html(config, labels)
     apps = json.loads((ROOT / 'download/apps.json').read_text(encoding='utf-8'))
@@ -166,10 +175,24 @@ def render(config, page, links):
     official_url = escape(links['official_url'])
     notice = ''
     if preview:
-        notice = (f'<p class="preview-notice">{labels["preview_label"]} · '
+        notice = (f'    <p class="preview-notice">{labels["preview_label"]} · '
                   f'<a href="{official_url}">{labels["official_label"]}</a></p>')
     catalog_entry = listed or {'page': config.get('catalog_page', page), 'group': config['group']}
     catalog = CATALOG['render_catalog'](apps, catalog_entry)
+    language_nav = ''
+    if language_urls:
+        current = language_urls[lang]
+        browser_default = ' data-detect-language' if current == page else ''
+        choices = []
+        for locale, url in language_urls.items():
+            name = LANGUAGES[locale]
+            if locale == lang:
+                choices.append(f'<span lang="{locale}" aria-current="true">{name}</span>')
+            else:
+                explicit = '?lang=' + locale if url == page else ''
+                choices.append(f'<a lang="{locale}" hreflang="{locale}" href="{url}{explicit}">{name}</a>')
+        language_nav = (f'    <nav class="app-languages" aria-label="{labels["languages_label"]}"{browser_default}>'
+                        + ''.join(choices) + '</nav>')
     template = Template((ROOT / '_app-home/index.html').read_text(encoding='utf-8'))
     return template.substitute(
         **labels, lang=lang, name=escape(config['name']), description=escape(config['description']),
@@ -177,8 +200,30 @@ def render(config, page, links):
         preview_path=escape(src), preview_url=escape(SITE + src), preview_width=width, preview_height=height,
         preview_alt=escape(image['alt']), preview_notice=notice, install_actions=installs,
         privacy_hint=f'<p>{escape(hint)}</p>' if hint else '', screenshots='\n      ' + '\n      '.join(screens) + '\n    ',
-        catalog=catalog, robots='<meta name="robots" content="noindex, follow">' if preview else '',
+        language_nav=language_nav, catalog=catalog,
+        robots='  <meta name="robots" content="noindex, follow">' if preview else '',
     )
+
+
+def render_pages(config, page, links):
+    translations = config.get('translations', {})
+    if not translations:
+        return {page: render(config, page, links)}
+    urls = {config['lang']: page}
+    for locale in translations:
+        if locale not in LANGUAGES or locale in urls:
+            raise ValueError(f'Invalid translation language: {locale}')
+        urls[locale] = page + locale.lower() + '/'
+    pages = {page: render(config, page, links, urls)}
+    for locale, values in translations.items():
+        localized = {**config, 'lang': locale}
+        for key in ('name', 'description', 'screenshots', 'privacy_hint', 'availability_note'):
+            if key in values:
+                localized[key] = values[key]
+        if 'preview_alt' in values:
+            localized['preview_image'] = {**config['preview_image'], 'alt': values['preview_alt']}
+        pages[urls[locale]] = render(localized, page, links, urls)
+    return pages
 
 
 def main():
@@ -202,18 +247,19 @@ def main():
             if args.links:
                 print(json.dumps(links, ensure_ascii=False, indent=2))
                 continue
-            output = manifest.with_name('index.html')
-            if output.resolve() != output:
-                raise ValueError(f'Output is a symlink: {output}')
-            content = render(config, page, links)
-            existing = output.read_text(encoding='utf-8') if output.exists() else ''
-            if existing == content:
-                print(f'Up to date: {page}')
-            elif args.check:
-                raise ValueError(f'Regenerate {page}index.html')
-            else:
-                output.write_text(content, encoding='utf-8')
-                print(f'Generated: {page}')
+            for url, content in render_pages(config, page, links).items():
+                output = ROOT / url.lstrip('/') / 'index.html'
+                if output.resolve() != output:
+                    raise ValueError(f'Output is a symlink: {output}')
+                existing = output.read_text(encoding='utf-8') if output.exists() else ''
+                if existing == content:
+                    print(f'Up to date: {url}')
+                elif args.check:
+                    raise ValueError(f'Regenerate {url}index.html')
+                else:
+                    output.parent.mkdir(exist_ok=True)
+                    output.write_text(content, encoding='utf-8')
+                    print(f'Generated: {url}')
         except (KeyError, ValueError, OSError) as error:
             parser.exit(1, f'{manifest}: {error}\n')
 
