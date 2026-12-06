@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>找不到这个页面 · amao</title>
+  <link rel="stylesheet" href="/download/directory.css">
+  <style>
+    .not-found { display: block; }
+    .not-found h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+    .not-found-guidance { max-width: 38rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="directory">
+    <section class="masthead not-found" aria-labelledby="not-found-title">
+      <p class="wordmark">amao · 404</p>
+      <h1 id="not-found-title">找不到这个页面</h1>
+      <p class="not-found-guidance" id="not-found-guidance">链接可能已变更。回到应用首页，可以找到各 App 的官网和下载入口。</p>
+      <a class="app-download primary" id="app-directory-link" href="/?lang=zh-Hans">返回应用首页</a>
+    </section>
+  </main>
+  <script>
+    const pathLocale = location.pathname.toLowerCase().split('/')
+      .find(part => ['en', 'zh-hans', 'zh-hant'].includes(part));
+    const browserLanguage = navigator.language;
+    const browserLocale = /^(?:yue|zh-(?:hant|tw|hk|mo))(?:-|$)/i.test(browserLanguage) ? 'zh-hant'
+      : /^zh(?:-|$)/i.test(browserLanguage) ? 'zh-hans' : 'en';
+    const translations = {
+      en: {
+        language: 'en', title: 'Page not found',
+        guidance: 'The link may have changed. Visit the app directory to find official app pages and downloads.',
+        link: 'Back to the app directory', href: '/en/',
+      },
+      'zh-hant': {
+        language: 'zh-Hant', title: '找不到這個頁面',
+        guidance: '連結可能已變更。回到應用程式首頁，可以找到各 App 的官網與下載入口。',
+        link: '返回應用程式首頁', href: '/zh-hant/',
+      },
+    };
+    const copy = translations[pathLocale || browserLocale];
+    if (copy) {
+      document.documentElement.lang = copy.language;
+      document.title = `${copy.title} · amao`;
+      document.getElementById('not-found-title').textContent = copy.title;
+      document.getElementById('not-found-guidance').textContent = copy.guidance;
+      const homeLink = document.getElementById('app-directory-link');
+      homeLink.textContent = copy.link;
+      homeLink.href = copy.href;
+    }
+  </script>
+</body>
+</html>
