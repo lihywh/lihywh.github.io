@@ -52,7 +52,7 @@
           "caption": "Review your route and workout stats (demo ride)"
         }
       ],
-      "availability_note": "Android 8.0 or later. The first Google Play release is under review. Public installation is pending.",
+      "availability_note": "The first Google Play release is under review.",
       "preview_alt": "RideLedger icon and an introduction to outdoor rides and indoor training",
       "privacy_hint": "Recording outdoor routes requires location permission. Connecting equipment or a heart rate strap requires Bluetooth permission. You can manage offline diagnostics in Settings and choose whether to export or share your records.",
       "resources": [
@@ -91,7 +91,7 @@
           "caption": "回看運動路線及統計（示範行程）"
         }
       ],
-      "availability_note": "支援 Android 8.0 以上版本。Google Play 首發審核中，公開安裝入口尚待開放。",
+      "availability_note": "Google Play 首發審核中。",
       "preview_alt": "踏程 RideLedger 圖示及戶外騎乘、室內訓練介紹",
       "privacy_hint": "記錄戶外路線需要位置權限，連接器材或心率帶需要相應的藍牙權限。你可在設定中管理離線診斷，自行決定是否匯出或分享記錄。",
       "resources": [
@@ -130,12 +130,21 @@
       "caption": "回看运动轨迹与统计（演示行程）"
     }
   ],
-  "availability_note": "支持 Android 8.0 及以上。Google Play 首发审核中，公开安装入口待开放。",
+  "availability_note": "Google Play 首发审核中。",
   "privacy_hint": "记录户外轨迹时需要位置权限，连接器械或心率带时需要相应的蓝牙权限。你可以在设置中管理离线诊断，自行决定是否导出或分享记录。",
   "resources": [
     {
       "label": "联系支持",
       "url": "mailto:lihywh@gmail.com"
     }
-  ]
+  ],
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "rideledger-android-0.2.67",
+    "asset": "RideLedger-0.2.67.apk",
+    "version": "0.2.67",
+    "min_android": "8.0+",
+    "size_bytes": 3053597,
+    "sha256": "9eaa0842b2b21bbfc2b0020d5fdda5fe5a9c838dbadec38de5b3601bc990ea96"
+  }
 }

@@ -88,5 +88,12 @@
     "hans": "APK 批量管理器",
     "hant": "APK 批次管理器",
     "group": "utility"
+  },
+  {
+    "page": "/download/rideledger/",
+    "en": "RideLedger",
+    "hans": "踏程 RideLedger",
+    "hant": "踏程 RideLedger",
+    "group": "utility"
   }
 ]
