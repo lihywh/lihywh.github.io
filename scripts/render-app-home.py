@@ -44,6 +44,7 @@ STRINGS = {
     'privacy_label': ('Privacy policy', '隐私政策', '隱私權政策'),
     'preview_label': ('Template preview', '模板预览', '範本預覽'),
     'official_label': ('Official app page', '应用正式官网', '應用程式正式官網'),
+    'all_downloads_label': ('All download options', '查看官网的下载方式', '查看官網的下載方式'),
     'languages_label': ('Page language', '页面语言', '頁面語言'),
     'resources_label': ('App resources', '应用资源', '應用程式資源'),
 }
@@ -150,8 +151,11 @@ def render(config, page, links, language_urls=None, channel=None):
     apps = json.loads((ROOT / 'download/apps.json').read_text(encoding='utf-8'))
     listed = next((app for app in apps if app['page'] == page), None)
     preview = config.get('preview', False)
-    if listed and not channel and (preview or not downloadable):
-        raise ValueError('Only publicly installable app pages belong in download/apps.json')
+    if listed and not channel and (preview or not config.get('apk')):
+        raise ValueError(f'Homepage apps require a public GitHub Release APK: {page}')
+    if general_url := links.get('general_url'):
+        installs += (f'\n          <p class="install-note"><a href="{escape(general_url)}">'
+                     f'{labels["all_downloads_label"]}</a></p>')
 
     icon = local_file(config['icon'])
     if listed and icon != page + 'icon.png':
@@ -237,6 +241,8 @@ def render_pages(config, page, links):
         channel_config = {**config, 'stores': [], 'apk': None, 'resources': [], 'video': None,
                           'translations': {}, 'availability_note': '', **galaxy}
         channel_links = {**links, 'official_url': SITE + channel_page}
+        if config.get('apk'):
+            channel_links['general_url'] = links['official_url']
         pages.update(render_languages(channel_config, page, channel_links, channel_page, 'galaxy'))
     return pages
 

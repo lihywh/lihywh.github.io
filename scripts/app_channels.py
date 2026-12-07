@@ -23,7 +23,7 @@ def install_channels(config):
             raise ValueError('Google Play URL must match package_id')
         if parts.hostname == 'galaxystore.samsung.com' and parts.path.rstrip('/') != f'/detail/{config["package_id"]}':
             raise ValueError('Galaxy Store URL must match package_id')
-        status = store.get('status', 'public')
+        status = store.get('status', 'pending')
         if status == 'public':
             stores.append(store)
         elif status != 'pending':

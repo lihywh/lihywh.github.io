@@ -21,7 +21,7 @@ After adding or removing an app or updating its description or download channels
 ### 新建或迁移应用页
 
 1. 复制 [`app-home.json`](download/app-home-preview/app-home.json) 到 `/download/<app>/`，或迁入已有官网目录以保留已发出的链接。移除 `preview` 和 `catalog_page`，填写名称、介绍、包名、图标、应用截图、分享图和真实隐私政策地址。目录页以同目录 `icon.png` 为应用图标。分享图建议 1200 × 630，截图填写实际像素和可理解的说明。`lang` 支持 `en`、`zh-Hans`、`zh-Hant`，页面文案与截图选用对应语言。
-2. `stores` 按展示顺序配置商店。Google Play 用 `https://play.google.com/store/apps/details?id=<包名>`，三星 Galaxy Store 用 `https://galaxystore.samsung.com/detail/<包名>`。待核对时设置 `"status": "pending"`，页面隐藏该入口。确认授权地区与设备能公开安装后改为 `"public"` 并重新生成。如果商店和直装都待开放，用 `availability_note` 告知当前状态，测试链接仅发给获准的测试用户。
+2. `stores` 按展示顺序配置商店。Google Play 用 `https://play.google.com/store/apps/details?id=<包名>`，三星 Galaxy Store 用 `https://galaxystore.samsung.com/detail/<包名>`。缺少 `status` 或为 `"pending"` 时隐藏入口。确认授权地区与设备能公开安装后改为 `"public"` 并重新生成。如果商店和直装都待开放，用 `availability_note` 告知当前状态，测试链接仅发给获准的测试用户。
 3. 获准公开直装时，`apk` 填 GitHub Release 的 `repo`、`tag`、`asset`，以及随该签名包核对的 `version`、`min_android`、`size_bytes`、`sha256`。页面自动生成下载和发行说明链接。站点仓库同时发布多个应用，必须使用对应版本的标签。独立应用发行仓库可省略 `tag` 并使用固定资产名，模板会指向最新正式 Release，文件校验值以该次 Release 为准。统一首页和各 App 官网优先显示「下载 APK」，公开商店入口随后展示。无直装渠道时删除 `apk`，以首个公开商店为主入口。
 4. 仅将已核验公开 GitHub Release APK 的应用加入 `download/apps.json`。首页优先展示 APK，并同时展示已确认公开可安装的 Google Play 和三星 Galaxy Store 入口。官网暂时只有商店渠道时保留原地址，公开 APK 就绪后再加入首页。运行下面的命令并提交配置、素材、生成页及目录变更。应用有渠道子页时保留该次分享的渠道页地址，可用 `catalog_page` 指定同一 App 的目录地址并在「更多应用」中排除它。模板预览不加入目录。
 
@@ -34,7 +34,7 @@ python3 scripts/update-app-catalog.py --check
 
 多语言应用可在 `translations` 下按语言覆盖名称、介绍、截图、分享图说明和隐私指引。静态语言页共用同一官网分享地址、政策和安装渠道。浏览器可按中文偏好进入对应语言，用户也可在页面手动切换。
 
-已有三星专页的应用使用同一配置的 `galaxy` 对象生成原 `/galaxy/` 地址。专页只展示 Galaxy Store 的已核验入口，推荐目录只展示 `apps.json` 中标有 `galaxy: true` 的其他应用。待上架时用 `availability_note` 显示真实状态，保留专页地址。`resources` 可保留网页版、指南、支持和素材入口，`video` 可引用各语言已发布的演示。
+已有三星专页的应用使用同一配置的 `galaxy` 对象生成原 `/galaxy/` 地址。专页展示已核验的 Galaxy Store 安装按钮。应用有公开 APK 时，专页也提供前往通用官网查看下载方式的链接。推荐目录只展示 `apps.json` 中标有 `galaxy: true` 的其他应用。待上架时用 `availability_note` 显示真实状态，保留专页地址。`resources` 可保留网页版、指南、支持和素材入口，`video` 可引用各语言已发布的演示。
 
 ### App 内分享与隐私授权
 
