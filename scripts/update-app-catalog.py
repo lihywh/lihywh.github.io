@@ -136,9 +136,8 @@ def directory_card(app, lang, labels):
     elif lang == config['lang'] and translations:
         official += f'?lang={lang}'
     name = app[NAME_FIELDS[lang]]
-    channels = [(store['name'], store['url']) for store in stores]
-    if apk:
-        channels.insert(0, (labels['apk'], apk['url']))
+    channels = [(labels['apk'], apk['url'])]
+    channels.extend((store['name'], store['url']) for store in stores)
     downloads = []
     for index, (label, url) in enumerate(channels):
         primary = ' primary' if index == 0 else ''
@@ -219,8 +218,8 @@ def main():
             raise ValueError(f'Missing app icon: {page}')
         config = json.loads(site_file(page + 'app-home.json').read_text(encoding='utf-8'))
         apk, stores = install_channels(config)
-        if config.get('preview') or not (apk or stores):
-            raise ValueError(f'Catalogue entry has no public install action: {page}')
+        if config.get('preview') or not apk:
+            raise ValueError(f'Homepage apps require a public GitHub Release APK: {page}')
         directory_apps.append({**app, 'config': config, 'channels': (apk, stores)})
         path = site_file(page + 'index.html')
         before = path.read_text(encoding='utf-8')

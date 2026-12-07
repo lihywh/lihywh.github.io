@@ -9,6 +9,15 @@
     "height": 630,
     "alt": "PicPuzzle"
   },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "picpuzzle-android-2.4-v9",
+    "asset": "PicPuzzle-2.4-9.apk",
+    "version": "2.4",
+    "min_android": "10+",
+    "size_bytes": 11181005,
+    "sha256": "bda42bdcfc038220a0e1d50ed6babf8a182de8f8fe59044c837450db6bb27df2"
+  },
   "stores": [
     {
       "name": "Google Play",

@@ -24,9 +24,12 @@ STRINGS = {
     'download_apk': ('Download APK', '下载 APK', '下載 APK'),
     'install_help': ('APK installation and release details', 'APK 安装与版本信息', 'APK 安裝與版本資訊'),
     'apk_instructions': (
-        'On Android, open the downloaded APK. If prompted, allow this browser to install apps and return to the installer.',
-        '在 Android 上打开下载的 APK。若系统提示，请允许当前浏览器安装未知应用，再返回安装界面。',
-        '在 Android 上開啟已下載的 APK。若系統提示，請允許目前的瀏覽器安裝未知的應用程式，再返回安裝畫面。',
+        'On Android, open the downloaded APK. If prompted, allow this browser to install apps and return to the installer. '
+        'To update an existing installation, use the same download source so the signing certificate matches.',
+        '在 Android 上打开下载的 APK。若系统提示，请允许当前浏览器安装未知应用，再返回安装界面。'
+        '已安装的应用请通过原下载渠道更新，以保持签名一致。',
+        '在 Android 上開啟已下載的 APK。若系統提示，請允許目前的瀏覽器安裝未知的應用程式，再返回安裝畫面。'
+        '已安裝的應用程式請透過原下載管道更新，以維持簽章一致。',
     ),
     'release_label': ('Release details', '查看发行说明', '查看發行說明'),
     'share_label': ('Share app', '分享 App', '分享 App'),

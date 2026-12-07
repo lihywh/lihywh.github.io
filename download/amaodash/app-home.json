@@ -9,6 +9,15 @@
     "height": 630,
     "alt": "Amao Dash"
   },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "amaodash-android-1.0.3-v4",
+    "asset": "AmaoDash-1.0.3-4.apk",
+    "version": "1.0.3",
+    "min_android": "8.0+",
+    "size_bytes": 4504391,
+    "sha256": "d22775d3de4cee70c4064b917978cec9a8dfda39b6c45c90dbbe677e445ca60a"
+  },
   "stores": [
     {
       "name": "Google Play",

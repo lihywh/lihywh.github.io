@@ -9,6 +9,15 @@
     "height": 630,
     "alt": "Junqi Table"
   },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "junqi-android-1.0.7-v9",
+    "asset": "JunqiTable-1.0.7-9.apk",
+    "version": "1.0.7",
+    "min_android": "8.0+",
+    "size_bytes": 18608313,
+    "sha256": "22d3c9bba05435b5ed6d8f779a08151ead9bd79c9b1e6b56379d7d40b55434db"
+  },
   "stores": [
     {
       "name": "Google Play",

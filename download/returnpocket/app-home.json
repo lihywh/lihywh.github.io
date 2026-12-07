@@ -9,6 +9,15 @@
     "height": 630,
     "alt": "ReturnPocket"
   },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "returnpocket-android-1.0.2-v3",
+    "asset": "ReturnPocket-1.0.2-3.apk",
+    "version": "1.0.2",
+    "min_android": "8.0+",
+    "size_bytes": 1867823,
+    "sha256": "c8cbcdc0bd01822d8e397ac5b1710c2104788f820275dab5312a1c8d9eea026b"
+  },
   "stores": [
     {
       "name": "Google Play",

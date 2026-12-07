@@ -9,6 +9,15 @@
     "height": 630,
     "alt": "Reversi"
   },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "reversi-android-1.0.8-v11",
+    "asset": "Reversi-1.0.8-11.apk",
+    "version": "1.0.8",
+    "min_android": "6.0+",
+    "size_bytes": 5183321,
+    "sha256": "ea9a7de81b685c8bbdf99390cc6d51016216d0e981e03d0e20de5d51747c5049"
+  },
   "stores": [
     {
       "name": "Google Play",

@@ -9,6 +9,15 @@
     "height": 630,
     "alt": "Apk Manager"
   },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "apkmanager-android-4.6-v34",
+    "asset": "ApkManager-4.6-34.apk",
+    "version": "4.6",
+    "min_android": "4.4+",
+    "size_bytes": 206847,
+    "sha256": "088f72fbf8045621d6cc7fc6afc9b7e7e8191240294ff290d2c82cb5696fb5bb"
+  },
   "stores": [
     {
       "name": "Google Play",

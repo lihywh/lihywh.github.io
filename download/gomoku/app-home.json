@@ -9,6 +9,15 @@
     "height": 630,
     "alt": "Gomoku"
   },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "gomoku-android-1.9.10-v22",
+    "asset": "Gomoku-1.9.10-22.apk",
+    "version": "1.9.10",
+    "min_android": "8.0+",
+    "size_bytes": 4858378,
+    "sha256": "65aab7728b33afecfb34620d03cb0b2f11752809a2c6e22677010b3c01d11115"
+  },
   "stores": [
     {
       "name": "Google Play",
