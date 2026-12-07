@@ -1,15 +1,35 @@
 (() => {
-  const measurementId = 'G-R1W5GKRBRT';
   const settings = document.querySelector('[data-analytics-settings]');
-  if (!/^G-[A-Z0-9]+$/.test(measurementId) || !settings || location.hostname !== 'lihywh.github.io'
+  if (!settings || location.hostname !== 'lihywh.github.io'
       || document.querySelector('[data-detect-language][data-redirecting]')) return;
 
+  const productionId = 'G-R1W5GKRBRT';
+  const testId = 'G-SSJB2NWSM2';
+  const testKey = 'amao-website-analytics-test';
+  const testCookiePrefix = 'amao_qa';
+  const testParameter = new URLSearchParams(location.search).get('ga_test');
+
+  function testMode() {
+    try {
+      if (testParameter === '0') sessionStorage.removeItem(testKey);
+      else if (testParameter !== null) sessionStorage.setItem(testKey, '1');
+      return sessionStorage.getItem(testKey) === '1';
+    } catch {
+      return testParameter !== null && testParameter !== '0';
+    }
+  }
+
+  const testing = testMode();
+  // The page used to exit QA is also part of the QA workflow.
+  if (testParameter === '0') return;
+  const measurementId = testing ? testId : productionId;
   const preferenceKey = 'amao-website-analytics-v1';
   const disableKey = `ga-disable-${measurementId}`;
   const options = settings.querySelector('details');
   const buttons = [...settings.querySelectorAll('[data-analytics-choice]')];
   const app = document.querySelector('main[data-analytics-app]');
   const context = { page_location: location.origin + location.pathname, page_title: document.title };
+  if (testing) context.analytics_traffic = 'test';
   if (app) context.app_package = app.dataset.analyticsApp;
   if (document.referrer) context.page_referrer = new URL(document.referrer).origin;
   const noAds = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
@@ -25,6 +45,7 @@
       window.gtag('consent', 'default', { ...noAds, analytics_storage: 'denied' });
       // Suppress the tag's initialization view before sending our own page_view.
       window.gtag('set', 'send_page_view', false);
+      if (testing) window.gtag('set', 'cookie_prefix', testCookiePrefix);
     }
     window.gtag('consent', 'update', { ...noAds, analytics_storage: 'granted' });
     if (!tagLoaded) {
@@ -59,7 +80,9 @@
       window[disableKey] = true;
       if (tagLoaded) window.gtag('consent', 'update', { ...noAds, analytics_storage: 'denied' });
       if (choice === 'decline') {
-        for (const name of ['_ga', `_ga_${measurementId.slice(2)}`]) {
+        const testCookies = document.cookie.split(';').map(cookie => cookie.trim().split('=')[0])
+          .filter(name => name.startsWith(`${testCookiePrefix}_`));
+        for (const name of ['_ga', `_ga_${productionId.slice(2)}`, `_ga_${testId.slice(2)}`, ...testCookies]) {
           const expired = `${name}=; Max-Age=0; path=/; Secure; SameSite=Lax`;
           document.cookie = expired;
           document.cookie = `${expired}; Domain=${location.hostname}`;
@@ -86,6 +109,11 @@
   });
   window.addEventListener('pageshow', event => {
     if (event.persisted) {
+      if (testMode() !== testing) {
+        window[disableKey] = true;
+        location.reload();
+        return;
+      }
       counted = false;
       applyChoice(readChoice());
     }

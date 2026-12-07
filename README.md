@@ -12,6 +12,8 @@ After adding or removing an app or updating its description or download channels
 
 统一首页和正式 App 页共用独立 GA4 网站数据流，由 `download/site-analytics.js` 配置。访客可在页面底部允许、拒绝或撤回统计。统计开启后，报表记录页面访问，以及 `apk_click`、`google_play_click` 和 `galaxy_store_click`。事件参数 `app_package` 标识目标 App。点击次数与实际下载、商店安装分别统计。 [网站统计隐私说明](https://lihywh.github.io/privacy/)
 
+官网验收从带 `ga_test=1` 的地址开始，例如 `/?lang=zh-Hans&ga_test=1`。同一页签内继续使用验收模式，执行统计验收时允许统计，并在「官网验收」媒体资源确认带 `analytics_traffic=test` 的访问和按钮点击。新页签重新带上 `ga_test=1`。带 `ga_test=0` 的地址会清除本页签的验收状态，该页也跳过统计，之后的普通访问恢复正式统计。正式与验收分别使用各自的 GA4 媒体资源。
+
 ## App 首页模板
 
 [在线预览](https://lihywh.github.io/download/app-home-preview/)使用斗兽棋同桌的已公开 APK、正式隐私政策和实际界面。模板渲染为静态 HTML，聊天客户端可直接读取分享卡片，关闭 JavaScript 仍可浏览、下载安装、查看隐私政策和手动复制官网地址。
