@@ -10,9 +10,13 @@ After adding or removing an app or updating its description or download channels
 
 ## 官网访问统计
 
-统一首页和正式 App 页共用独立 GA4 网站数据流，由 `download/site-analytics.js` 配置。访客可在页面底部允许、拒绝或撤回统计。统计开启后，报表记录页面访问，以及 `apk_click`、`google_play_click` 和 `galaxy_store_click`。事件参数 `app_package` 标识目标 App。点击次数与实际下载、商店安装分别统计。 [网站统计隐私说明](https://lihywh.github.io/privacy/)
+统一首页和正式 App 页默认汇总页面打开次数。每次执行网页脚本至多计一次，按北京时间和固定页面标识累加。首页各语言合计，App 按包名合计其各语言和渠道页。不开启 Google Analytics 也可计数。浏览器拦截脚本或请求时可能漏计，结果不能用于推算独立访客。仅保存按日、按页面的计数。每个新统计日会清理超出 365 天窗口的数据。
 
-官网验收从带 `ga_test=1` 的地址开始，例如 `/?lang=zh-Hans&ga_test=1`。同一页签内继续使用验收模式，执行统计验收时允许统计，并在「官网验收」媒体资源确认带 `analytics_traffic=test` 的访问和按钮点击。新页签重新带上 `ga_test=1`。带 `ga_test=0` 的地址会清除本页签的验收状态，该页也跳过统计，之后的普通访问恢复正式统计。正式与验收分别使用各自的 GA4 媒体资源。
+基础计数由 `_website-counts/Code.gs` 对应的「lihywh.github.io · 基础页面统计」Apps Script 处理。站长在项目编辑器运行 `reportToday` 或 `reportLast30Days` 查看执行日志。更新允许计数的包名、部署代码和验收规则时，在 Apps Script 的「管理部署」为现有端点发布新版本，保持原端点地址。
+
+GA4 使用独立网站数据流，由 `download/site-analytics.js` 配置。访客可在页面底部允许、拒绝或撤回 Google Analytics 同意。开启后记录页面访问，以及 `apk_click`、`google_play_click` 和 `galaxy_store_click`。事件参数 `app_package` 标识目标 App。按钮点击与实际下载、商店安装分别统计。[网站统计隐私说明](https://lihywh.github.io/privacy/)
+
+官网验收从带 `ga_test=1` 的地址开始，例如 `/?lang=zh-Hans&ga_test=1`。同一页签内继续使用验收模式，新页签重新带上参数。基础计数回查 `reportToday` 的验收次数。测试 GA4 时另允许 Google Analytics，并在「官网验收」媒体资源确认带 `analytics_traffic=test` 的访问和按钮点击。带 `ga_test=0` 的地址会清除本页签的验收状态且跳过该页统计，之后的普通访问恢复正式计数。
 
 ## App 首页模板
 

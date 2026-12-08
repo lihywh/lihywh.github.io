@@ -25,6 +25,7 @@
   const measurementId = testing ? testId : productionId;
   const preferenceKey = 'amao-website-analytics-v1';
   const disableKey = `ga-disable-${measurementId}`;
+  const countEndpoint = 'https://script.google.com/macros/s/AKfycbyKCjzvRsrl3XYV4NnDcW6a5qs8cTGX_7ehRpHprzWmBtsa5GdbeBVNZ_9X3nsJBjDb/exec';
   const options = settings.querySelector('details');
   const buttons = [...settings.querySelectorAll('[data-analytics-choice]')];
   const app = document.querySelector('main[data-analytics-app]');
@@ -36,6 +37,14 @@
   let choice;
   let tagLoaded = false;
   let counted = false;
+
+  function recordPageOpen() {
+    const page = app?.dataset.analyticsApp || 'home';
+    fetch(countEndpoint, {
+      method: 'POST', body: `${testing ? 'test' : 'site'}:${page}`,
+      credentials: 'omit', referrerPolicy: 'no-referrer', mode: 'no-cors', keepalive: true,
+    }).catch(() => {});
+  }
 
   function enableAnalytics() {
     window[disableKey] = false;
@@ -132,6 +141,11 @@
   }
   document.addEventListener('click', recordInstallClick);
   document.addEventListener('auxclick', recordInstallClick);
+  if (document.prerendering) {
+    document.addEventListener('prerenderingchange', recordPageOpen, { once: true });
+  } else {
+    recordPageOpen();
+  }
   applyChoice(readChoice());
   settings.hidden = false;
 })();

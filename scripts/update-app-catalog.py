@@ -34,14 +34,14 @@ DIRECTORY_TEXT = {
     },
 }
 ANALYTICS_ASSETS = ('  <link rel="stylesheet" href="/download/site-analytics.css">\n'
-                    '  <script src="/download/site-analytics.js?v=2" defer></script>')
+                    '  <script src="/download/site-analytics.js?v=3" defer></script>')
 ANALYTICS_TEXT = {
-    'en': ('Website analytics settings', 'Allow Google Analytics to count visits and install-link clicks?',
-           'Analytics privacy notice', 'Allow analytics', 'Decline analytics'),
-    'zh-Hans': ('网站统计设置', '是否允许 Google Analytics 统计访问和安装入口点击？',
-                '网站统计隐私说明', '允许统计', '拒绝统计'),
-    'zh-Hant': ('網站統計設定', '是否允許 Google Analytics 統計瀏覽和安裝入口點擊？',
-                '網站統計隱私說明', '允許統計', '拒絕統計'),
+    'en': ('Google Analytics settings', 'Allow Google Analytics to count visits and install-link clicks? Basic page-open totals are counted separately.',
+           'Analytics privacy notice', 'Allow Google Analytics', 'Decline Google Analytics'),
+    'zh-Hans': ('Google Analytics 设置', '是否允许 Google Analytics 统计访问和安装入口点击？页面打开总次数另行汇总。',
+                '网站统计隐私说明', '允许 Google Analytics', '拒绝 Google Analytics'),
+    'zh-Hant': ('Google Analytics 設定', '是否允許 Google Analytics 統計瀏覽和安裝入口點擊？網頁開啟總次數另行彙整。',
+                '網站統計隱私說明', '允許 Google Analytics', '拒絕 Google Analytics'),
 }
 START = '<!-- app-catalog:start -->'
 END = '<!-- app-catalog:end -->'
