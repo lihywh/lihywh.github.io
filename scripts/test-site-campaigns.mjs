@@ -1,0 +1,111 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { test } from 'node:test';
+import { runInNewContext } from 'node:vm';
+
+const script = await readFile(new URL('../download/site-analytics.js', import.meta.url), 'utf8');
+
+function loadPage({
+  search = '?utm_source=x&utm_medium=organic_social&utm_campaign=gopad-jp-review',
+  packageId = 'com.amao.gopad', preference, existingReferrer,
+} = {}) {
+  const clickHandlers = {};
+  const choices = {};
+  const fetches = [];
+  const preferenceStore = new Map(preference ? [['amao-website-analytics-v1', preference]] : []);
+  const sessionStore = new Map();
+  const direct = { href: 'https://play.google.com/store/apps/details?id=' + packageId };
+  if (existingReferrer) direct.href += '&referrer=' + encodeURIComponent(existingReferrer);
+  const apk = { href: 'https://github.com/lihywh/lihywh.github.io/releases/download/v1/app.apk' };
+  const app = { dataset: { analyticsApp: packageId }, querySelectorAll: () => [direct, apk] };
+  for (const link of [direct, apk]) link.closest = () => app;
+  const buttons = ['allow', 'decline'].map(value => ({
+    dataset: { analyticsChoice: value }, setAttribute() {},
+    addEventListener(_, handle) { choices[value] = handle; },
+  }));
+  const element = {
+    querySelector: () => ({ querySelector: () => ({ focus() {} }) }),
+    querySelectorAll: () => buttons, toggleAttribute() {},
+  };
+  const document = {
+    querySelector(selector) {
+      if (selector === 'main[data-analytics-app]') return app;
+      if (selector === '[data-analytics-settings]') return element;
+      return null;
+    },
+    title: 'Pilot app', referrer: '', cookie: '',
+    createElement: () => ({}), head: { append() {} },
+    addEventListener(event, handler) { clickHandlers[event] = handler; },
+  };
+  const location = new URL('https://lihywh.github.io/download/example/' + search);
+  const window = { addEventListener() {} };
+  runInNewContext(script, {
+    URL, URLSearchParams, window, document, location,
+    fetch(url, options) { fetches.push({ url, ...options }); return Promise.resolve(); },
+    localStorage: {
+      getItem: key => preferenceStore.get(key), setItem: (key, value) => preferenceStore.set(key, value),
+    },
+    sessionStorage: {
+      getItem: key => sessionStore.get(key), setItem: (key, value) => sessionStore.set(key, value),
+      removeItem: key => sessionStore.delete(key),
+    },
+  });
+  return {
+    direct, apk, choices, fetches,
+    commands: () => (window.dataLayer ?? []).map(args => Array.from(args)),
+    click: link => clickHandlers.click({ type: 'click', target: { closest: () => link } }),
+  };
+}
+
+function referrer(link) {
+  return new URLSearchParams(new URL(link.href).searchParams.get('referrer') ?? '');
+}
+
+test('campaign stays out of consent-free counts and follows an accepted Play link', () => {
+  const page = loadPage();
+  assert.equal(page.fetches[0].body, 'site:com.amao.gopad');
+  assert.equal(page.commands().length, 0);
+  assert.equal(referrer(page.direct).size, 0);
+
+  page.choices.allow();
+  assert.equal(referrer(page.direct).get('utm_campaign'), 'gopad-jp-review');
+  assert.equal(referrer(page.direct).get('utm_source'), 'x');
+  assert.equal(referrer(page.apk).size, 0);
+  page.click(page.direct);
+  page.click(page.apk);
+  assert.equal(page.commands().find(([kind]) => kind === 'config')[2].campaign_source, 'x');
+  for (const name of ['page_view', 'google_play_click', 'apk_click']) {
+    const event = page.commands().find(([kind, value]) => kind === 'event' && value === name);
+    assert.equal(event[2].app_campaign, 'gopad-jp-review');
+    assert.equal(event[2].app_campaign_source, 'x');
+    assert.equal(new URL(event[2].page_location).search, '');
+  }
+
+  page.choices.decline();
+  assert.equal(referrer(page.direct).size, 0);
+  const count = page.commands().length;
+  page.click(page.direct);
+  assert.equal(page.commands().length, count);
+});
+
+test('QA isolates both events and the Play referrer', () => {
+  const page = loadPage({
+    packageId: 'aMao.apkManager', preference: 'allow',
+    search: '?ga_test=1&utm_source=youtube&utm_medium=organic_social&utm_campaign=apkmanager-tw-backup',
+  });
+  assert.equal(page.fetches[0].body, 'test:aMao.apkManager');
+  assert.equal(page.commands().find(([kind]) => kind === 'config')[1], 'G-SSJB2NWSM2');
+  assert.equal(referrer(page.direct).get('analytics_traffic'), 'test');
+  assert.equal(page.commands().find(([kind]) => kind === 'event')[2].analytics_traffic, 'test');
+});
+
+test('other packages, arbitrary query values, and an existing Play referrer stay untouched', () => {
+  const mismatch = loadPage({ packageId: 'com.amao.reversi', preference: 'allow' });
+  assert.equal(referrer(mismatch.direct).size, 0);
+  const unknown = loadPage({ search: '?utm_source=user@example.test&utm_medium=organic_social&utm_campaign=gopad-jp-review',
+    preference: 'allow' });
+  assert.equal(referrer(unknown.direct).size, 0);
+  assert.equal(unknown.commands().find(([kind]) => kind === 'event')[2].app_campaign, undefined);
+  const existing = loadPage({ preference: 'allow', existingReferrer: 'utm_source=original' });
+  assert.equal(referrer(existing.direct).get('utm_source'), 'original');
+});

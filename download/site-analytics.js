@@ -30,6 +30,34 @@
   const buttons = [...settings.querySelectorAll('[data-analytics-choice]')];
   const app = document.querySelector('main[data-analytics-app]');
   const context = { page_location: location.origin + location.pathname, page_title: document.title };
+  const campaigns = {
+    'gopad-jp-review': { app: 'com.amao.gopad', sources: ['x', 'youtube'] },
+    'apkmanager-tw-backup': { app: 'aMao.apkManager', sources: ['youtube'] },
+  };
+  const query = new URLSearchParams(location.search);
+  const campaignId = query.get('utm_campaign');
+  const source = query.get('utm_source');
+  const campaign = Object.hasOwn(campaigns, campaignId) ? campaigns[campaignId] : null;
+  const campaignActive = campaign?.app === app?.dataset.analyticsApp
+    && campaign?.sources.includes(source) && query.get('utm_medium') === 'organic_social';
+  const campaignSettings = campaignActive ? {
+    campaign_source: source, campaign_medium: 'organic_social', campaign_name: campaignId,
+    campaign_id: campaignId,
+  } : {};
+  const campaignFields = campaignActive ? { app_campaign: campaignId, app_campaign_source: source } : {};
+  const playLinks = [];
+  if (campaignActive) {
+    const params = new URLSearchParams({ utm_source: source, utm_medium: 'organic_social', utm_campaign: campaignId });
+    if (testing) params.set('analytics_traffic', 'test');
+    for (const link of app.querySelectorAll('.install-actions a.install-link')) {
+      const target = new URL(link.href);
+      if (target.origin !== 'https://play.google.com' || target.pathname !== '/store/apps/details'
+          || target.searchParams.get('id') !== campaign.app || target.searchParams.has('referrer')) continue;
+      const original = link.href;
+      target.searchParams.set('referrer', params.toString());
+      playLinks.push({ link, original, attributed: target.href });
+    }
+  }
   if (testing) context.analytics_traffic = 'test';
   if (app) context.app_package = app.dataset.analyticsApp;
   if (document.referrer) context.page_referrer = new URL(document.referrer).origin;
@@ -66,6 +94,7 @@
         allow_ad_personalization_signals: false,
         cookie_expires: 90 * 24 * 60 * 60,
         ...context,
+        ...campaignSettings,
       });
       const tag = document.createElement('script');
       tag.async = true;
@@ -74,12 +103,15 @@
     }
     if (!counted) {
       counted = true;
-      window.gtag('event', 'page_view', context);
+      window.gtag('event', 'page_view', { ...context, ...campaignFields });
     }
   }
 
   function applyChoice(value) {
     choice = value;
+    for (const { link, original, attributed } of playLinks) {
+      link.href = choice === 'allow' ? attributed : original;
+    }
     settings.toggleAttribute('data-pending', !choice);
     options.open = !choice;
     for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.analyticsChoice === choice));
@@ -137,7 +169,8 @@
     const name = url.hostname === 'github.com' && url.pathname.endsWith('.apk') ? 'apk_click' : events[url.hostname];
     const appPackage = link.closest('[data-analytics-app]')?.dataset.analyticsApp;
     if (!name || !appPackage) return;
-    window.gtag('event', name, { ...context, app_package: appPackage });
+    const attribution = campaignActive && appPackage === campaign.app ? campaignFields : {};
+    window.gtag('event', name, { ...context, ...attribution, app_package: appPackage });
   }
   document.addEventListener('click', recordInstallClick);
   document.addEventListener('auxclick', recordInstallClick);
