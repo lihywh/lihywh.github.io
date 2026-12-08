@@ -16,6 +16,10 @@ After adding or removing an app or updating its description or download channels
 
 GA4 使用独立网站数据流，由 `download/site-analytics.js` 配置。访客可在页面底部允许、拒绝或撤回 Google Analytics 同意。开启后记录页面访问，以及 `apk_click`、`google_play_click` 和 `galaxy_store_click`。事件参数 `app_package` 标识目标 App。按钮点击与实际下载、商店安装分别统计。[网站统计隐私说明](https://lihywh.github.io/privacy/)
 
+GoPad 日本和 APK 批量管理器台湾活动使用固定的 `utm_source`、`utm_medium=organic_social` 和 `utm_campaign`。允许统计后，GA4 会收到活动参数，对应 App 的 Google Play 按钮会附带同一活动的 Install Referrer。默认页面计数仍只发送计数类别及应用包名。拒绝或撤回同意后按钮恢复原地址。`ga_test=1` 会使用验收资源并在 Install Referrer 中标记测试。
+
+用 `node --test scripts/test-site-campaigns.mjs` 验证活动来源、同意与撤回、跨 App 隔离和验收标记。线上验收从活动网址附加 `ga_test=1` 开始，在验收媒体资源核对页面及按钮事件。GA4 中按事件报表拆分活动时，使用事件范围的 `app_campaign` 与 `app_campaign_source`。商店后台的首开和 7 天设备留存按平台报告口径读取。
+
 官网验收从带 `ga_test=1` 的地址开始，例如 `/?lang=zh-Hans&ga_test=1`。同一页签内继续使用验收模式，新页签重新带上参数。基础计数回查 `reportToday` 的验收次数。测试 GA4 时另允许 Google Analytics，并在「官网验收」媒体资源确认带 `analytics_traffic=test` 的访问和按钮点击。带 `ga_test=0` 的地址会清除本页签的验收状态且跳过该页统计，之后的普通访问恢复正式计数。
 
 ## App 首页模板
@@ -37,6 +41,8 @@ python3 scripts/update-app-catalog.py --check
 ```
 
 多语言应用可在 `translations` 下按语言覆盖名称、介绍、截图、分享图说明和隐私指引。静态语言页共用同一官网分享地址、政策和安装渠道。浏览器可按中文偏好进入对应语言，用户也可在页面手动切换。
+
+各语言正式页面使用自己的 canonical，并通过 `hreflang` 互相指向。`x-default` 指向应用主页面。完整运行 `scripts/render-app-home.py` 会同步生成 `sitemap.xml`，收录目录首页、公开应用的语言页面和指定教程。模板预览及渠道专页另有入口。上线后核对公开 XML 和 `robots.txt`，再在 Search Console 提交站点地图并保留回执。
 
 已有三星专页的应用使用同一配置的 `galaxy` 对象生成原 `/galaxy/` 地址。专页展示已核验的 Galaxy Store 安装按钮。应用有公开 APK 时，专页也提供前往通用官网查看下载方式的链接。推荐目录只展示 `apps.json` 中标有 `galaxy: true` 的其他应用。待上架时用 `availability_note` 显示真实状态，保留专页地址。`resources` 可保留网页版、指南、支持和素材入口，`video` 可引用各语言已发布的演示。
 

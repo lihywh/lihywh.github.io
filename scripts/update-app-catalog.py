@@ -34,7 +34,7 @@ DIRECTORY_TEXT = {
     },
 }
 ANALYTICS_ASSETS = ('  <link rel="stylesheet" href="/download/site-analytics.css">\n'
-                    '  <script src="/download/site-analytics.js?v=3" defer></script>')
+                    '  <script src="/download/site-analytics.js?v=4" defer></script>')
 ANALYTICS_TEXT = {
     'en': ('Google Analytics settings', 'Allow Google Analytics to count visits and install-link clicks? Basic page-open totals are counted separately.',
            'Analytics privacy notice', 'Allow Google Analytics', 'Decline Google Analytics'),

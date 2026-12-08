@@ -9,6 +9,7 @@ import re
 import runpy
 from string import Template
 from urllib.parse import urlsplit
+from xml.sax.saxutils import escape as xml_escape
 
 from app_channels import https_link, install_channels
 
@@ -190,6 +191,14 @@ def render(config, page, links, language_urls=None, channel=None):
     catalog = CATALOG['render_catalog'](apps, catalog_entry, channel)
     language_nav = ('    ' + CATALOG['render_language_nav'](lang, language_urls, labels['languages_label'], 'app-languages')
                     if language_urls else '')
+    canonical_url = SITE + language_urls[lang] if language_urls and not preview else links['official_url']
+    alternates = ''
+    if language_urls and not preview:
+        default_path = next(iter(language_urls.values()))
+        alternates = '\n' + '\n'.join(
+            f'  <link rel="alternate" hreflang="{locale}" href="{escape(SITE + path)}">'
+            for locale, path in (*language_urls.items(), ('x-default', default_path))
+        )
     template = Template((ROOT / '_app-home/index.html').read_text(encoding='utf-8'))
     return template.substitute(
         **labels, lang=lang, name=escape(config['name']), description=escape(config['description']),
@@ -197,6 +206,7 @@ def render(config, page, links, language_urls=None, channel=None):
         analytics_assets='' if preview else '\n' + CATALOG['ANALYTICS_ASSETS'],
         analytics_settings='' if preview else '\n' + CATALOG['render_analytics_settings'](lang),
         icon=escape(icon), official_url=official_url, privacy_url=escape(links['privacy_url']),
+        canonical_url=escape(canonical_url), alternates=alternates,
         preview_url=escape(SITE + src), preview_width=width, preview_height=height,
         preview_alt=escape(image['alt']), preview_notice=notice,
         install_actions='          ' + installs.strip() if installs else '',
@@ -247,6 +257,26 @@ def render_pages(config, page, links):
     return pages
 
 
+def write_generated(output, content, check):
+    if output.resolve() != output:
+        raise ValueError(f'Output is a symlink: {output}')
+    relative = output.relative_to(ROOT)
+    if output.is_file() and output.read_text(encoding='utf-8') == content:
+        print(f'Up to date: /{relative}')
+    elif check:
+        raise ValueError(f'Regenerate /{relative}')
+    else:
+        output.parent.mkdir(exist_ok=True)
+        output.write_text(content, encoding='utf-8')
+        print(f'Generated: /{relative}')
+
+
+def sitemap(paths):
+    rows = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    rows.extend(f'  <url><loc>{xml_escape(SITE + path)}</loc></url>' for path in sorted(paths))
+    return '\n'.join([*rows, '</urlset>', ''])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('manifest', nargs='*', type=Path, help='App configuration files. Defaults to all download/ and top-level app folders.')
@@ -257,6 +287,8 @@ def main():
     manifests = args.manifest or sorted({*ROOT.glob('*/app-home.json'), *(ROOT / 'download').rglob('app-home.json')})
     if args.links and len(manifests) != 1:
         parser.error('--links needs exactly one app-home.json')
+    catalogue_paths = {item['page'] for item in json.loads((ROOT / 'download/apps.json').read_text(encoding='utf-8'))}
+    sitemap_paths = {*CATALOG['DIRECTORY_URLS'].values(), '/download/gopad/galaxy/replay-a-go-game/'}
     for manifest in manifests:
         try:
             manifest = manifest.absolute()
@@ -270,19 +302,21 @@ def main():
                 continue
             for url, content in render_pages(config, page, links).items():
                 output = ROOT / url.lstrip('/') / 'index.html'
-                if output.resolve() != output:
-                    raise ValueError(f'Output is a symlink: {output}')
-                existing = output.read_text(encoding='utf-8') if output.exists() else ''
-                if existing == content:
-                    print(f'Up to date: {url}')
-                elif args.check:
-                    raise ValueError(f'Regenerate {url}index.html')
-                else:
-                    output.parent.mkdir(exist_ok=True)
-                    output.write_text(content, encoding='utf-8')
-                    print(f'Generated: {url}')
+                write_generated(output, content, args.check)
+                if page in catalogue_paths and not config.get('preview') and not url.startswith(page + 'galaxy/'):
+                    sitemap_paths.add(url)
         except (KeyError, ValueError, OSError) as error:
             parser.exit(1, f'{manifest}: {error}\n')
+    if not args.manifest and not args.links:
+        try:
+            for path in sitemap_paths:
+                if not CATALOG['site_file'](path + 'index.html').is_file():
+                    raise ValueError(f'Missing sitemap page: {path}')
+            if not catalogue_paths.issubset(sitemap_paths):
+                raise ValueError('Sitemap is missing catalogued apps')
+            write_generated(ROOT / 'sitemap.xml', sitemap(sitemap_paths), args.check)
+        except (ValueError, OSError) as error:
+            parser.exit(1, f'{error}\n')
 
 
 if __name__ == '__main__':
