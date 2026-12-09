@@ -99,6 +99,15 @@ test('QA isolates both events and the Play referrer', () => {
   assert.equal(page.commands().find(([kind]) => kind === 'event')[2].analytics_traffic, 'test');
 });
 
+test('GoPad Japanese guide visits keep their website referral attribution', () => {
+  const search = '?utm_source=website&utm_medium=referral&utm_campaign=gopad-jp-review';
+  const page = loadPage({ search, preference: 'allow' });
+  assert.equal(referrer(page.direct).get('utm_source'), 'website');
+  assert.equal(referrer(page.direct).get('utm_medium'), 'referral');
+  const invalid = loadPage({ search: search.replace('referral', 'organic_social'), preference: 'allow' });
+  assert.equal(referrer(invalid.direct).size, 0);
+});
+
 test('other packages, arbitrary query values, and an existing Play referrer stay untouched', () => {
   const mismatch = loadPage({ packageId: 'com.amao.reversi', preference: 'allow' });
   assert.equal(referrer(mismatch.direct).size, 0);

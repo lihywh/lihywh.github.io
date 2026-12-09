@@ -288,7 +288,12 @@ def main():
     if args.links and len(manifests) != 1:
         parser.error('--links needs exactly one app-home.json')
     catalogue_paths = {item['page'] for item in json.loads((ROOT / 'download/apps.json').read_text(encoding='utf-8'))}
-    sitemap_paths = {*CATALOG['DIRECTORY_URLS'].values(), '/download/gopad/galaxy/replay-a-go-game/'}
+    sitemap_paths = {
+        *CATALOG['DIRECTORY_URLS'].values(),
+        '/download/apkmanager/zh-hant/backup-apk/',
+        '/download/gopad/galaxy/replay-a-go-game/',
+        '/download/gopad/replay-ja/',
+    }
     for manifest in manifests:
         try:
             manifest = manifest.absolute()

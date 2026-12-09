@@ -16,7 +16,7 @@ After adding or removing an app or updating its description or download channels
 
 GA4 使用独立网站数据流，由 `download/site-analytics.js` 配置。访客可在页面底部允许、拒绝或撤回 Google Analytics 同意。开启后记录页面访问，以及 `apk_click`、`google_play_click` 和 `galaxy_store_click`。事件参数 `app_package` 标识目标 App。按钮点击与实际下载、商店安装分别统计。[网站统计隐私说明](https://lihywh.github.io/privacy/)
 
-GoPad 日本和 APK 批量管理器台湾活动使用固定的 `utm_source`、`utm_medium=organic_social` 和 `utm_campaign`。允许统计后，GA4 会收到活动参数，对应 App 的 Google Play 按钮会附带同一活动的 Install Referrer。默认页面计数仍只发送计数类别及应用包名。拒绝或撤回同意后按钮恢复原地址。`ga_test=1` 会使用验收资源并在 Install Referrer 中标记测试。
+GoPad 日本和 APK 批量管理器台湾活动使用固定的 `utm_source`、`utm_medium` 和 `utm_campaign`。X 和 YouTube 使用 `organic_social`，官网日语和繁中教程导向下载页时使用 `website / referral`。允许统计后，GA4 会收到活动参数，对应 App 的 Google Play 按钮会附带同一活动的 Install Referrer。默认页面计数仍只发送计数类别及应用包名。拒绝或撤回同意后按钮恢复原地址。`ga_test=1` 会使用验收资源并在 Install Referrer 中标记测试。
 
 用 `node --test scripts/test-site-campaigns.mjs` 验证活动来源、同意与撤回、跨 App 隔离和验收标记。线上验收从活动网址附加 `ga_test=1` 开始，在验收媒体资源核对页面及按钮事件。GA4 中按事件报表拆分活动时，使用事件范围的 `app_campaign` 与 `app_campaign_source`。商店后台的首开和 7 天设备留存按平台报告口径读取。
 

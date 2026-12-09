@@ -108,6 +108,12 @@
     "zh-Hant": {
       "name": "APK 批次管理器",
       "description": "掃描已授權的資料夾，批次檢查和安裝 APK，並備份已安裝的應用程式。",
+      "resources": [
+        {
+          "label": "換 Android 手機前怎麼備份 APK",
+          "url": "/download/apkmanager/zh-hant/backup-apk/"
+        }
+      ],
       "screenshots": [
         {
           "path": "/download/apkmanager/flow-1.webp",

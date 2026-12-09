@@ -31,23 +31,30 @@
   const app = document.querySelector('main[data-analytics-app]');
   const context = { page_location: location.origin + location.pathname, page_title: document.title };
   const campaigns = {
-    'gopad-jp-review': { app: 'com.amao.gopad', sources: ['x', 'youtube'] },
-    'apkmanager-tw-backup': { app: 'aMao.apkManager', sources: ['youtube'] },
+    'gopad-jp-review': {
+      app: 'com.amao.gopad',
+      sources: { x: 'organic_social', youtube: 'organic_social', website: 'referral' },
+    },
+    'apkmanager-tw-backup': {
+      app: 'aMao.apkManager',
+      sources: { youtube: 'organic_social', website: 'referral' },
+    },
   };
   const query = new URLSearchParams(location.search);
   const campaignId = query.get('utm_campaign');
   const source = query.get('utm_source');
+  const medium = query.get('utm_medium');
   const campaign = Object.hasOwn(campaigns, campaignId) ? campaigns[campaignId] : null;
-  const campaignActive = campaign?.app === app?.dataset.analyticsApp
-    && campaign?.sources.includes(source) && query.get('utm_medium') === 'organic_social';
+  const campaignActive = campaign && campaign.app === app?.dataset.analyticsApp
+    && Object.hasOwn(campaign.sources, source) && campaign.sources[source] === medium;
   const campaignSettings = campaignActive ? {
-    campaign_source: source, campaign_medium: 'organic_social', campaign_name: campaignId,
+    campaign_source: source, campaign_medium: medium, campaign_name: campaignId,
     campaign_id: campaignId,
   } : {};
   const campaignFields = campaignActive ? { app_campaign: campaignId, app_campaign_source: source } : {};
   const playLinks = [];
   if (campaignActive) {
-    const params = new URLSearchParams({ utm_source: source, utm_medium: 'organic_social', utm_campaign: campaignId });
+    const params = new URLSearchParams({ utm_source: source, utm_medium: medium, utm_campaign: campaignId });
     if (testing) params.set('analytics_traffic', 'test');
     for (const link of app.querySelectorAll('.install-actions a.install-link')) {
       const target = new URL(link.href);

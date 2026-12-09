@@ -72,6 +72,10 @@
     {
       "label": "Replay a Go game on Android",
       "url": "/download/gopad/galaxy/replay-a-go-game/"
+    },
+    {
+      "label": "日本語の囲碁復盤ガイド",
+      "url": "/download/gopad/replay-ja/"
     }
   ],
   "translations": {
