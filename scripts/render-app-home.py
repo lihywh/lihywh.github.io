@@ -199,9 +199,15 @@ def render(config, page, links, language_urls=None, channel=None):
             f'  <link rel="alternate" hreflang="{locale}" href="{escape(SITE + path)}">'
             for locale, path in (*language_urls.items(), ('x-default', default_path))
         )
+    # A primary official homepage override must not leak to translations or channel pages.
+    page_title = f'{escape(config["name"])} · {labels["home_label"]}'
+    if not channel and not preview and canonical_url == SITE + page:
+        if title := config.get('official_home_title'):
+            page_title = escape(title)
     template = Template((ROOT / '_app-home/index.html').read_text(encoding='utf-8'))
     return template.substitute(
         **labels, lang=lang, name=escape(config['name']), description=escape(config['description']),
+        page_title=page_title,
         analytics_app='' if preview else f' data-analytics-app="{escape(config["package_id"])}"',
         analytics_assets='' if preview else '\n' + CATALOG['ANALYTICS_ASSETS'],
         analytics_settings='' if preview else '\n' + CATALOG['render_analytics_settings'](lang),
