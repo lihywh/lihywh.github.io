@@ -27,7 +27,7 @@
     {
       "name": "Samsung Galaxy Store",
       "url": "https://galaxystore.samsung.com/detail/com.amao.returnpocket",
-      "status": "pending"
+      "status": "public"
     }
   ],
   "privacy_policy": "/returnpocket/privacy-policy.html",
@@ -36,10 +36,9 @@
       {
         "name": "Samsung Galaxy Store",
         "url": "https://galaxystore.samsung.com/detail/com.amao.returnpocket",
-        "status": "pending"
+        "status": "public"
       }
-    ],
-    "availability_note": "The Samsung Galaxy Store release is pending."
+    ]
   },
   "name": "ReturnPocket",
   "description": "Keep track of return deadlines, refunds and warranties, and save receipts with the purchases they belong to.",
