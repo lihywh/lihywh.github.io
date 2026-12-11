@@ -108,6 +108,20 @@ test('GoPad Japanese guide visits keep their website referral attribution', () =
   assert.equal(referrer(invalid.direct).size, 0);
 });
 
+test('the English Bluetooth showcase is attributed separately from the Taiwan pilot', () => {
+  const search = '?utm_source=reddit&utm_medium=organic_social&utm_campaign=apkmanager-en-bluetooth';
+  const page = loadPage({ search, packageId: 'aMao.apkManager' });
+  assert.equal(referrer(page.direct).size, 0);
+  page.choices.allow();
+  page.click(page.direct);
+  assert.equal(referrer(page.direct).get('utm_campaign'), 'apkmanager-en-bluetooth');
+  const click = page.commands().find(([kind, event]) => kind === 'event' && event === 'google_play_click');
+  assert.equal(click[2].app_campaign_source, 'reddit');
+  const taiwan = loadPage({ search: search.replace('apkmanager-en-bluetooth', 'apkmanager-tw-backup'),
+    packageId: 'aMao.apkManager', preference: 'allow' });
+  assert.equal(referrer(taiwan.direct).size, 0);
+});
+
 test('other packages, arbitrary query values, and an existing Play referrer stay untouched', () => {
   const mismatch = loadPage({ packageId: 'com.amao.reversi', preference: 'allow' });
   assert.equal(referrer(mismatch.direct).size, 0);

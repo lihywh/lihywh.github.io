@@ -39,6 +39,10 @@
       app: 'aMao.apkManager',
       sources: { youtube: 'organic_social', website: 'referral' },
     },
+    'apkmanager-en-bluetooth': {
+      app: 'aMao.apkManager',
+      sources: { reddit: 'organic_social' },
+    },
   };
   const query = new URLSearchParams(location.search);
   const campaignId = query.get('utm_campaign');
