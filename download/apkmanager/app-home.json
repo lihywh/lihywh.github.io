@@ -35,25 +35,25 @@
   "description": "Find Android packages in your downloads, check a batch before installation and back up installed apps.",
   "screenshots": [
     {
-      "path": "/download/apkmanager/flow-1.webp",
+      "path": "/download/apkmanager/flow-en-1.png",
       "width": 540,
       "height": 960,
-      "caption": "Scan an authorized folder"
+      "caption": "Scan an authorized folder (screens translated from Chinese for this guide)"
     },
     {
-      "path": "/download/apkmanager/flow-2.webp",
+      "path": "/download/apkmanager/flow-en-2.png",
       "width": 540,
       "height": 960,
       "caption": "Review the installation batch"
     },
     {
-      "path": "/download/apkmanager/flow-3.webp",
+      "path": "/download/apkmanager/flow-en-3.png",
       "width": 540,
       "height": 960,
       "caption": "Check individual results"
     },
     {
-      "path": "/download/apkmanager/flow-4.webp",
+      "path": "/download/apkmanager/flow-en-4.png",
       "width": 540,
       "height": 960,
       "caption": "Keep versioned backups"
