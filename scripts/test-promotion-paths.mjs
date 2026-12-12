@@ -34,6 +34,14 @@ function visit(address,choice='allow'){
   return {links,installs,pkg,hits,buttons,click:l=>handlers.click({type:'click',target:{closest:()=>l}}),
     event:n=>(window.dataLayer||[]).filter(e=>e[0]==='event'&&e[1]===n).map(e=>e[2])};
 }
+test('guides cannot inflate the anonymous homepage count',()=>{
+  for (const page of ['/','/en/','/zh-hant/']) {
+    assert.deepEqual(visit(page,null).hits,['site:home']);
+  }
+  for (const page of [guide, '/guides/apkmanager/', '/download/apkmanager/zh-hant/backup-apk/']) {
+    for (const consent of ['allow','decline',null]) assert.deepEqual(visit(page,consent).hits,[]);
+  }
+});
 for (const qa of [true,false]) test('13 distinct YouTube targets, one hub, QA='+qa,()=>{
   const hub=visit(guide+(qa?'&ga_test=1':''));
   const cards=hub.links.filter(l=>l.tag.includes('class="card"'));

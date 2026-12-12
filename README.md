@@ -18,7 +18,11 @@ GA4 使用独立网站数据流，由 `download/site-analytics.js` 配置。访�
 
 GoPad 日本和 APK 批量管理器台湾活动使用固定的 `utm_source`、`utm_medium` 和 `utm_campaign`。X 和 YouTube 使用 `organic_social`，官网日语和繁中教程导向下载页时使用 `website / referral`。允许统计后，GA4 会收到活动参数，对应 App 的 Google Play 按钮会附带同一活动的 Install Referrer。默认页面计数仍只发送计数类别及应用包名。拒绝或撤回同意后按钮恢复原地址。`ga_test=1` 会使用验收资源并在 Install Referrer 中标记测试。
 
-用 `node --test scripts/test-site-campaigns.mjs` 验证活动来源、同意与撤回、跨 App 隔离和验收标记。线上验收从活动网址附加 `ga_test=1` 开始，在验收媒体资源核对页面及按钮事件。GA4 中按事件报表拆分活动时，使用事件范围的 `app_campaign` 与 `app_campaign_source`。商店后台的首开和 7 天设备留存按平台报告口径读取。
+推广文章的来源、活动码、入口和允许到达的 App 在 `download/promotions.json` 中逐篇登记。运行 `python3 -B scripts/sync-promotions.py` 生成脚本，再加 `--check` 校验。只放公开渠道码，不放草稿、测试账号或访客编号。原帖的安装入口在真实发布后核对。允许统计后，入口、指南、下载页和商店按钮分别记录 `promo_arrival`、`guide_open`、`promo_landing` 和各渠道点击，合集只计一次入口。入口和指南本身不属于统一首页，不进入匿名首页计数。拒绝或撤回不影响安装。
+
+站长报表与测试版安装回执的部署说明和代码在私有运营仓库 `scripts/promotion-report/`。切勿把站长查询逻辑部署到公开收集端。验收流量同时使用测试媒体资源、外层和内层的 `qa_` 渠道及活动码、内层 `analytics_traffic=test`。
+
+用 `node --test scripts/test-*.mjs` 验证活动来源、同意与撤回、跨 App 隔离和验收标记。线上验收从活动网址附加 `ga_test=1` 开始，在验收媒体资源核对页面及按钮事件。GA4 中按事件报表拆分活动时，使用事件范围的 `app_campaign` 与 `app_campaign_source`。商店后台的首开和 7 天设备留存按平台报告口径读取。
 
 官网验收从带 `ga_test=1` 的地址开始，例如 `/?lang=zh-Hans&ga_test=1`。同一页签内继续使用验收模式，新页签重新带上参数。基础计数回查 `reportToday` 的验收次数。测试 GA4 时另允许 Google Analytics，并在「官网验收」媒体资源确认带 `analytics_traffic=test` 的访问和按钮点击。带 `ga_test=0` 的地址会清除本页签的验收状态且跳过该页统计，之后的普通访问恢复正式计数。
 

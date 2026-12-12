@@ -361,6 +361,8 @@
   let counted = false;
 
   function recordPageOpen() {
+    // The anonymous counter has no guide category. Never charge those views to home.
+    if (!app && !['/', '/en/', '/zh-hant/'].includes(location.pathname)) return;
     const page = app?.dataset.analyticsApp || 'home';
     fetch(countEndpoint, {
       method: 'POST', body: `${testing ? 'test' : 'site'}:${page}`,
