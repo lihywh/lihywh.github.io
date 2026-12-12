@@ -92,9 +92,9 @@
   },
   {
     "page": "/download/rideledger/",
-    "en": "RideLedger",
-    "hans": "踏程 RideLedger",
-    "hant": "踏程 RideLedger",
+    "en": "Workout Trace",
+    "hans": "踏程",
+    "hant": "踏程",
     "group": "utility"
   }
 ]

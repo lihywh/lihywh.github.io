@@ -7,7 +7,7 @@
     "path": "/download/rideledger/preview.png",
     "width": 1200,
     "height": 630,
-    "alt": "踏程 RideLedger 图标及户外骑行、室内训练介绍"
+    "alt": "踏程与风岛邮路 3D 场景"
   },
   "stores": [
     {
@@ -24,37 +24,37 @@
   "privacy_policy": "/download/rideledger/privacy/",
   "translations": {
     "en": {
-      "name": "RideLedger",
-      "description": "Record GPS routes for rides and other outdoor activities. Connect compatible Bluetooth equipment and heart rate straps, then review your routes, splits and trends. Records stay on your device by default.",
+      "name": "Workout Trace",
+      "description": "Record outdoor activities with GPS and connect Bluetooth equipment indoors. Choose the dashboard or one of 10 offline 3D routes. Review tracks, goals and splits after training.",
       "screenshots": [
         {
           "path": "/download/rideledger/screens/en/ride.png",
-          "width": 1080,
-          "height": 1920,
-          "caption": "Choose an outdoor mode and start conditions"
+          "width": 778,
+          "height": 1600,
+          "caption": "Choose when to start tracking outdoors"
         },
         {
           "path": "/download/rideledger/screens/en/indoor.png",
-          "width": 1080,
-          "height": 1920,
-          "caption": "Set up an indoor workout with compatible equipment"
+          "width": 778,
+          "height": 1600,
+          "caption": "Switch between 3D and the dashboard"
         },
         {
-          "path": "/download/rideledger/screens/en/devices.png",
-          "width": 1080,
-          "height": 1920,
-          "caption": "Find Bluetooth equipment and heart rate straps (demo devices)"
+          "path": "/download/rideledger/screens/en/gallery.png",
+          "width": 825,
+          "height": 1600,
+          "caption": "Choose an offline 3D route"
         },
         {
           "path": "/download/rideledger/screens/en/route.png",
-          "width": 1080,
-          "height": 1920,
-          "caption": "Review your route and workout stats (demo ride)"
+          "width": 778,
+          "height": 1600,
+          "caption": "Review a route and metrics (sample workout)"
         }
       ],
-      "availability_note": "Google Play is available in the United States, Canada, the United Kingdom, Australia, New Zealand, and Taiwan.",
-      "preview_alt": "RideLedger icon and an introduction to outdoor rides and indoor training",
-      "privacy_hint": "Recording outdoor routes requires location permission. Connecting equipment or a heart rate strap requires Bluetooth permission. You can manage offline diagnostics in Settings and choose whether to export or share your records.",
+      "availability_note": "Download version 0.3.0 here. Google Play is available in the US, Canada, the UK, Australia, New Zealand and Taiwan. The store version may vary.",
+      "preview_alt": "Workout Trace and the Wind Island 3D route",
+      "privacy_hint": "Outdoor tracking requires location access. Equipment connections require Bluetooth access. 3D requires a compatible Android System WebView and graphics hardware. Simulations are not saved. Workout records stay on your device by default.",
       "resources": [
         {
           "label": "Contact support",
@@ -63,37 +63,37 @@
       ]
     },
     "zh-Hant": {
-      "name": "踏程 RideLedger",
-      "description": "用 GPS 記錄戶外騎乘及其他戶外運動，連接相容的藍牙器材與心率帶。運動後可回看路線、分段和數據趨勢，記錄預設儲存在裝置上。",
+      "name": "踏程",
+      "description": "以 GPS 記錄戶外活動，連接藍牙器材進行室內訓練。選用一般儀表或 10 條離線 3D 路線，運動後回顧軌跡、目標與分段。",
       "screenshots": [
         {
           "path": "/download/rideledger/screens/zh-hant/ride.png",
-          "width": 1080,
-          "height": 1920,
-          "caption": "選擇戶外模式和開始條件"
+          "width": 778,
+          "height": 1600,
+          "caption": "選擇戶外運動的開始條件"
         },
         {
           "path": "/download/rideledger/screens/zh-hant/indoor.png",
-          "width": 1080,
-          "height": 1920,
-          "caption": "使用相容器材記錄室內訓練"
+          "width": 778,
+          "height": 1600,
+          "caption": "室內訓練隨時可切回儀表"
         },
         {
-          "path": "/download/rideledger/screens/zh-hant/devices.png",
-          "width": 1080,
-          "height": 1920,
-          "caption": "尋找相容的藍牙器材與心率帶（示範裝置）"
+          "path": "/download/rideledger/screens/zh-hant/gallery.png",
+          "width": 825,
+          "height": 1600,
+          "caption": "挑選一條離線 3D 路線"
         },
         {
           "path": "/download/rideledger/screens/zh-hant/route.png",
-          "width": 1080,
-          "height": 1920,
-          "caption": "回看運動路線及統計（示範行程）"
+          "width": 778,
+          "height": 1600,
+          "caption": "回顧路線與統計（示範記錄）"
         }
       ],
-      "availability_note": "Google Play 已在美國、加拿大、英國、澳洲、紐西蘭和台灣上架。",
-      "preview_alt": "踏程 RideLedger 圖示及戶外騎乘、室內訓練介紹",
-      "privacy_hint": "記錄戶外路線需要位置權限，連接器材或心率帶需要相應的藍牙權限。你可在設定中管理離線診斷，自行決定是否匯出或分享記錄。",
+      "availability_note": "官網 APK 已更新至 0.3.0。Google Play 在美國、加拿大、英國、澳洲、紐西蘭及台灣提供，商店版本以當地頁面為準。",
+      "preview_alt": "踏程與風島郵路 3D 場景",
+      "privacy_hint": "記錄戶外軌跡需要位置權限。連接器材需要藍牙權限。3D 需要裝置支援系統 WebView 和圖形加速。模擬體驗不會儲存，運動記錄預設留在本機。",
       "resources": [
         {
           "label": "聯絡支援",
@@ -102,36 +102,36 @@
       ]
     }
   },
-  "name": "踏程 RideLedger",
-  "description": "用 GPS 记录户外骑行和其他户外运动，连接兼容的蓝牙器械和心率带。运动后回看轨迹、分段和数据趋势，记录默认保存在本机。",
+  "name": "踏程",
+  "description": "用 GPS 记录户外运动，连接蓝牙器械在室内训练。选择普通仪表或 10 条离线 3D 路线，运动后回看轨迹、目标与分段。",
   "screenshots": [
     {
       "path": "/download/rideledger/screens/zh-hans/ride.png",
-      "width": 1080,
-      "height": 1920,
-      "caption": "选择户外模式和开始条件"
+      "width": 778,
+      "height": 1600,
+      "caption": "为户外运动选择开始条件"
     },
     {
       "path": "/download/rideledger/screens/zh-hans/indoor.png",
-      "width": 1080,
-      "height": 1920,
-      "caption": "使用兼容器械记录室内训练"
+      "width": 778,
+      "height": 1600,
+      "caption": "室内训练可以随时切回仪表"
     },
     {
-      "path": "/download/rideledger/screens/zh-hans/devices.png",
-      "width": 1080,
-      "height": 1920,
-      "caption": "发现兼容的蓝牙器械和心率带（演示设备）"
+      "path": "/download/rideledger/screens/zh-hans/gallery.png",
+      "width": 825,
+      "height": 1600,
+      "caption": "挑选一条离线 3D 路线"
     },
     {
       "path": "/download/rideledger/screens/zh-hans/route.png",
-      "width": 1080,
-      "height": 1920,
-      "caption": "回看运动轨迹与统计（演示行程）"
+      "width": 778,
+      "height": 1600,
+      "caption": "回看路线和统计（演示记录）"
     }
   ],
-  "availability_note": "Google Play 已在美国、加拿大、英国、澳大利亚、新西兰和台湾上架。",
-  "privacy_hint": "记录户外轨迹时需要位置权限，连接器械或心率带时需要相应的蓝牙权限。你可以在设置中管理离线诊断，自行决定是否导出或分享记录。",
+  "availability_note": "官网 APK 已更新到 0.3.0。Google Play 在美国、加拿大、英国、澳大利亚、新西兰和台湾提供，商店版本以当地页面为准。",
+  "privacy_hint": "记录户外轨迹需要位置权限。连接器械需要相应的蓝牙权限。3D 需要设备支持系统 WebView 和图形加速。模拟体验不保存，运动记录默认留在本机。",
   "resources": [
     {
       "label": "联系支持",
@@ -140,11 +140,11 @@
   ],
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "rideledger-android-0.2.67",
-    "asset": "RideLedger-0.2.67.apk",
-    "version": "0.2.67",
+    "tag": "rideledger-android-0.3.0",
+    "asset": "WorkoutTrace-0.3.0.apk",
+    "version": "0.3.0",
     "min_android": "8.0+",
-    "size_bytes": 3053597,
-    "sha256": "9eaa0842b2b21bbfc2b0020d5fdda5fe5a9c838dbadec38de5b3601bc990ea96"
+    "size_bytes": 6065729,
+    "sha256": "7d9b61a4ff9d3293b438e13fbd329a1e2beebe67ecce38cc28283d5b7a268d85"
   }
 }
