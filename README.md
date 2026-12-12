@@ -68,3 +68,17 @@ App 的隐私授权组件、设置页、官网和商店资料共用 `privacy_url
 公开活动在 `download/promotions.json` 登记，仅包含已核准的文章码、平台、媒介、入口和目标应用。新增来源后运行 `python3 -B scripts/sync-promotions.py`，再执行带 `--check` 的同一命令和 `node --test scripts/test-*.mjs`。合并时一同发布生成的脚本。不要把私有草稿、个人标识和测试记录放进登记文件。
 
 获准统计后，单款入口与合集入口产生 `promo_arrival`，指南产生 `guide_open`，目标下载页产生 `promo_landing`。保留外部来源。入口和到达分别计算，不能相加。单独访问指南时使用站内文章码。Play 链接带顶层 UTM 和编码后的 referrer，测试来源及文章码以 qa_ 开头，验收事件走独立 GA4 属性。旧版无参数外链仍可使用，无法回推文章归属。
+
+## 双域名部署
+
+GitHub Pages 保留历史网址和折纸网页版。Cloudflare Pages 使用相同的 main 和下列构建命令，框架选 None，输出目录填 `dist`。每次使用空的输出目录。准备验收期间，Cloudflare 侧返回禁止索引响应头，只在 `https://amaoapps.com` 上接受带 `ga_test=1` 的验收统计。pages.dev 不发送统计。生产发布前保留原站的安装路径、活动参数和广告验证文件。
+
+```sh
+python3 -B scripts/build-pages.py && python3 -B scripts/check-pages.py dist
+```
+
+运行 `node --test scripts/test-*.mjs` 检查两个导出模式、渠道和授权统计。绑定域名后，用 `python3 -B scripts/check-pages.py dist --remote` 从公网核对部署内容。另验根域与 www 转发、隐私正文、商店详情、扫码分享和实际 APK。下载按钮指向 GitHub Releases，仓库名保持不变。外部托管的政策沿用配置中的绝对地址。折纸网页版留在原站以保留浏览器进度。
+
+`python3 -B scripts/render-app-home.py --links --target brand download/gopad/app-home.json` 可查看候选网址。省略 `--target` 时使用已确认的默认域名。`--target legacy` 生成旧链接。
+
+正式切换时，在 main 的生产构建中给 build-pages.py 和 check-pages.py 同时传 `--live`，预览分支保持默认。核对 HTTPS、网站统计、站长查询和新站点地图后，再将 `scripts/site_origins.py` 的 SITE 切到 BRAND，重新生成首页和各语言页面，同步手写指南、robots.txt 与分享网址。继续为已发行版本保留旧站和 app-ads.txt。回滚时恢复上一次成功构建和原来的默认网址。

@@ -1,0 +1,162 @@
+#!/usr/bin/env python3
+"""Check a Pages export and optionally compare anonymous, non-JavaScript live responses."""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+import hashlib
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+from urllib.request import Request, urlopen
+from xml.etree import ElementTree
+
+from app_channels import install_channels
+from site_origins import BRAND, LEGACY, WEB_APP
+
+
+def require(value, note):
+    if not value:
+        raise ValueError(note)
+
+
+class Page(HTMLParser):
+    def __init__(self, html):
+        super().__init__()
+        self.nodes = []
+        self.feed(html)
+        self.close()
+
+    def handle_starttag(self, name, attrs):
+        self.nodes.append((name, dict(attrs)))
+
+    def values(self, name, attr, **filters):
+        return [row.get(attr) for tag, row in self.nodes if tag == name and
+                all(row.get(k) == v for k, v in filters.items())]
+
+    def links(self, kind):
+        return [row['href'] for tag, row in self.nodes
+                if tag == 'a' and kind in row.get('class', '').split()]
+
+
+def local_path(out, path):
+    return out / (path.lstrip('/') + ('index.html' if path.endswith('/') else ''))
+
+
+def check(out, live):
+    def read(path):
+        return local_path(out, path).read_text()
+
+    def load(path):
+        return json.loads(read(path))
+
+    for path in out.rglob('*'):
+        require(not path.is_symlink() and path.suffix not in ('.gs', '.py', '.mjs', '.md') and
+                path.name not in ('scripts', '_website-counts', '_app-home', '.git'), f'Private asset: {path}')
+    headers = read('/_headers')
+    require('X-Robots-Tag: noindex' in headers and ('https://:project.pages.dev/*' in headers) == live,
+            'Indexing policy mismatch')
+    require((BRAND + '/sitemap.xml' in read('/robots.txt')) == live, 'Sitemap policy mismatch')
+    js = read('/download/site-analytics.js')
+    require(f"const siteOrigin = '{BRAND}';" in js and
+            f"const qaOnly = {str(not live).lower()};" in js, 'Analytics guard mismatch')
+    require('google.com,' in read('/app-ads.txt'), 'Missing ad seller')
+    catalog = load('/download/apps.json')
+    manifests = {a['page']: load(a['page'] + 'app-home.json') for a in catalog}
+    require(len(manifests) == len(catalog) == len({m['package_id'] for m in manifests.values()}),
+            'Duplicate catalog item')
+    policies = {m['privacy_policy'] for m in manifests.values() if m['privacy_policy'].startswith(LEGACY + '/')}
+    redirects = read('/_redirects').splitlines()
+    for address in policies:
+        require(f'{urlsplit(address).path} {address} 302' in redirects, 'Missing policy redirect: ' + address)
+    require(f'{WEB_APP}* {LEGACY}{WEB_APP}:splat 302' in redirects, 'Progress origin not preserved')
+    urls = [loc.text for loc in ElementTree.fromstring(read('/sitemap.xml')).findall("./{*}url/{*}loc")]
+    require(urls and len(urls) == len(set(urls)), 'Empty or duplicate sitemap')
+    targets = {'/app-ads.txt', '/robots.txt', '/sitemap.xml', '/privacy/', '/download/apps.json',
+               '/download/promotions.json', '/download/site-analytics.js'}
+    for absolute in urls:
+        require(absolute.startswith(BRAND + '/'), 'Wrong sitemap origin: ' + absolute)
+        path = urlsplit(absolute).path
+        targets.add(path)
+        doc = Page(read(path))
+        require(doc.values('link', 'href', rel='canonical') == [absolute], 'Wrong canonical: ' + path)
+    for file in out.rglob('*.html'):
+        path = '/' + file.relative_to(out).as_posix().removesuffix('index.html')
+        doc = Page(file.read_text())
+        if path != '/404.html':
+            targets.add(path)
+        for tag, row in doc.nodes:
+            for attr in ('href', 'src', 'poster', 'content'):
+                if attr == 'content' and row.get('property') not in ('og:url', 'og:image'):
+                    continue
+                ref = row.get(attr, '')
+                if not ref or ref.startswith(('#','mailto:', 'data:','tel:')):
+                    continue
+                target = urljoin(BRAND + path, ref)
+                if target.startswith(LEGACY + '/'):
+                    require(target in policies or target == LEGACY + WEB_APP, f'Stale link: {path} -> {target}')
+                if target.startswith(BRAND + '/'):
+                    dest = urlsplit(target).path
+                    require(local_path(out, dest).is_file(), f'Broken link: {path} -> {target}')
+                    if row.get('property') == 'og:image':
+                        targets.add(dest)
+    all_channels = []
+    for path, meta in manifests.items():
+        apk, stores = install_channels(meta)
+        require(apk, 'Missing APK: ' + path)
+        expected = [apk['url']] + [s['url'] for s in stores]
+        all_channels.extend(expected)
+        targets.add(path + 'app-home.json')
+        targets.add(path + 'icon.png')
+        for suffix in ['', *(lang.lower() + '/' for lang in meta.get('translations', {}))]:
+            address = path + suffix
+            require(BRAND + address in urls, 'Missing locale: ' + address)
+            doc = Page(read(address))
+            require(doc.links('install-link') == expected, 'Wrong install links: ' + address)
+            require(doc.values('input', 'value', id='app-address') == [BRAND + path], 'Wrong share: ' + address)
+            require(doc.values('meta', 'content', property='og:url') == [BRAND + path], 'Wrong card: ' + address)
+            require(urljoin(BRAND, meta['privacy_policy']) in doc.values('a','href'), 'Wrong policy: ' + address)
+            others = {h for h in doc.values('a', 'href') if h in manifests}
+            require(others == set(manifests) - {path}, 'Incomplete or self-referencing catalog: ' + address)
+        if 'galaxy' in meta:
+            address = path + 'galaxy/'
+            require(Page(read(address)).values('input', 'value', id='app-address') == [BRAND+address],
+                    'Wrong Galaxy share: ' + address)
+    for path in ['/', '/en/', '/zh-hant/']:
+        require(sorted(Page(read(path)).links('app-download')) == sorted(all_channels),
+                'Directory channels do not match: ' + path)
+    print(f'{len(urls)} sitemap URLs, {len(catalog)} apps, {len(all_channels)} install links per locale, '
+          f'{len(policies)} external policies, {len(targets)} deployment checks')
+    return sorted(targets)
+
+
+def remote(out, paths, live):
+    def verify(path):
+        try:
+            with urlopen(Request(BRAND+path, headers={'Cache-Control':'no-cache'}),timeout=25) as response:
+                dest = response.url
+                require(dest == BRAND+path or (path.endswith('.html') and dest == BRAND+path[:-5]), dest)
+                require(response.status == 200, 'HTTP %s' % response.status)
+                if path == '/':
+                    require(('noindex' in response.headers.get('X-Robots-Tag','')) != live, 'Indexing header')
+                if path == '/app-ads.txt':
+                    require(response.headers.get_content_type() == 'text/plain', 'Seller file MIME')
+                received = response.read()
+                expected = local_path(out, path).read_bytes()
+                require(received == expected, 'Unexpected response sha256=' + hashlib.sha256(received).hexdigest())
+        except Exception as error:
+            return path + ': ' + str(error)
+    with ThreadPoolExecutor(5) as pool:
+        errors = list(filter(None, pool.map(verify, paths)))
+    require(not errors, f'{len(errors)} failures\n' + '\n'.join(errors))
+    print('Remote responses match the local export.')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('out', type=Path)
+    parser.add_argument('--live', action='store_true')
+    parser.add_argument('--remote', action='store_true', help='GET the deployed custom domain without JavaScript')
+    args = parser.parse_args()
+    paths = check(args.out, args.live)
+    if args.remote:
+        remote(args.out, paths, args.live)

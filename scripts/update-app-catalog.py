@@ -8,10 +8,10 @@ from pathlib import Path
 import re
 from string import Template
 
+from site_origins import SITE
 from app_channels import install_channels
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = 'https://lihywh.github.io'
 LANGUAGES = {'en': 'English', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文'}
 DIRECTORY_URLS = {'zh-Hans': '/', 'en': '/en/', 'zh-Hant': '/zh-hant/'}
 NAME_FIELDS = {'zh-Hans': 'hans', 'en': 'en', 'zh-Hant': 'hant'}

@@ -11,11 +11,11 @@ from string import Template
 from urllib.parse import urlsplit
 from xml.sax.saxutils import escape as xml_escape
 
+from site_origins import BRAND, LEGACY, SITE, app_links
 from app_channels import https_link, install_channels
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = 'https://lihywh.github.io'
 CATALOG = runpy.run_path(str(ROOT / 'scripts/update-app-catalog.py'))
 PAGE = re.compile(r'/(?:[a-z0-9-]+/)+')
 LANGUAGES = CATALOG['LANGUAGES']
@@ -287,7 +287,10 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--check', action='store_true', help='Check that generated pages match their configuration.')
     mode.add_argument('--links', action='store_true', help='Print the canonical share URL and privacy policy URL for one app.')
+    parser.add_argument('--target', choices=('legacy', 'brand'), help='Override origin for --links only')
     args = parser.parse_args()
+    if args.target and not args.links:
+        parser.error('--target requires --links')
     manifests = args.manifest or sorted({*ROOT.glob('*/app-home.json'), *(ROOT / 'download').rglob('app-home.json')})
     if args.links and len(manifests) != 1:
         parser.error('--links needs exactly one app-home.json')
@@ -309,7 +312,8 @@ def main():
             config = json.loads(manifest.read_text(encoding='utf-8'))
             links = site_links(config, page)
             if args.links:
-                print(json.dumps(links, ensure_ascii=False, indent=2))
+                origin = {'legacy': LEGACY, 'brand': BRAND}.get(args.target, SITE)
+                print(json.dumps(app_links(links, config, origin), ensure_ascii=False, indent=2))
                 continue
             for url, content in render_pages(config, page, links).items():
                 output = ROOT / url.lstrip('/') / 'index.html'

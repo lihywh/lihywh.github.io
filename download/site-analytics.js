@@ -1,6 +1,8 @@
 (() => {
   const settings = document.querySelector('[data-analytics-settings]');
-  if (!settings || location.hostname !== 'lihywh.github.io'
+  const siteOrigin = 'https://lihywh.github.io';
+  const qaOnly = false;
+  if (!settings || location.origin !== siteOrigin
       || document.querySelector('[data-detect-language][data-redirecting]')) return;
 
   const productionId = 'G-R1W5GKRBRT';
@@ -21,7 +23,7 @@
 
   const testing = testMode();
   // The page used to exit QA is also part of the QA workflow.
-  if (testParameter === '0') return;
+  if (testParameter === '0' || (qaOnly && !testing)) return;
   const measurementId = testing ? testId : productionId;
   const preferenceKey = 'amao-website-analytics-v1';
   const disableKey = `ga-disable-${measurementId}`;
