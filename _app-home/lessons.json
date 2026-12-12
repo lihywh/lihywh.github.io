@@ -24,7 +24,15 @@
         "打开同机双人对局。轮到黑棋时，找一排已有一端被堵住的四颗白子。",
         "顺着另一端的空位看两条斜线。如果一条线上已经连着四颗黑子，会发生什么？",
         "把黑子落在这个交点。沿斜线数出五颗黑子，再看白棋的两端是否都被堵住了。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/gomoku-zh-hans.mp4",
+        "poster": "/download/learn/gomoku-zh-hans.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/gomoku-zh-hans.vtt"
+      }
     },
     "zh-Hant": {
       "title": "一手擋住白棋，順勢連五",
@@ -32,7 +40,15 @@
         "開啟同機雙人對局。輪到黑棋時，找出排成一直線、已有一端被封住的四顆白子。",
         "從另一端的空位沿兩條斜線看過去。如果其中一條已連著四顆黑子，會發生什麼事？",
         "把黑子下在這個交點。沿斜線數出五顆黑子，再看看白棋的兩端是否都被封住了。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/gomoku-zh-hant.mp4",
+        "poster": "/download/learn/gomoku-zh-hant.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/gomoku-zh-hant.vtt"
+      }
     }
   },
   "reversi": {
@@ -116,7 +132,15 @@
         "对局结束并确认结果后，进入本局复盘。逐手前进，找到一块棋被提走的那一步。",
         "退回一步，沿着相连的棋子数上下左右的空点。斜角不算，共用的空点只算一次。",
         "如果只剩一个空点，先猜对手会下在哪里，再前进一步核对。回到更早一手，试着找出路。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/gopad-zh-hans.mp4",
+        "poster": "/download/learn/gopad-zh-hans.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/gopad-zh-hans.vtt"
+      }
     },
     "zh-Hant": {
       "title": "覆盤時找出最後一口氣",
@@ -124,7 +148,15 @@
         "對局結束並確認結果後，進入本局覆盤。逐手前進，找到一塊棋被提走的那一手。",
         "退回一手，沿著相連的棋子數上下左右的空點。斜角不算，共用的空點只算一次。",
         "如果只剩一個空點，先猜對手會下在哪裡，再前進一手核對。回到更早一手，試著找出路。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/gopad-zh-hant.mp4",
+        "poster": "/download/learn/gopad-zh-hant.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/gopad-zh-hant.vtt"
+      }
     }
   },
   "junqi": {
@@ -134,7 +166,15 @@
         "In the guided exercise, select the highlighted engineer and look at the legal destinations.",
         "Choose an empty camp. An opponent cannot capture a piece while it stays inside.",
         "Before moving out, trace the exits. Check the piece guide for the railway route that gets your engineer back into play."
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/junqi-en.mp4",
+        "poster": "/download/learn/junqi-en.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/junqi-en.vtt"
+      }
     },
     "zh-Hans": {
       "title": "让工兵先进行营，再上铁路",
@@ -142,7 +182,15 @@
         "进入教学练习，选中高亮的工兵，看看哪些位置可以走。",
         "点选空行营。工兵留在行营里时，对方不能吃掉它。",
         "下一回合先找通向铁路的出口，对照棋子图鉴里的工兵走法，再决定是否离开行营。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/junqi-zh-hans.mp4",
+        "poster": "/download/learn/junqi-zh-hans.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/junqi-zh-hans.vtt"
+      }
     },
     "zh-Hant": {
       "title": "讓工兵先進行營，再上鐵路",
@@ -150,7 +198,15 @@
         "進入教學練習，選取標示的工兵，看看哪些位置可以走。",
         "點選空行營。工兵留在行營裡時，對方不能吃掉它。",
         "下一回合先找通往鐵路的出口，對照棋子圖鑑裡的工兵走法，再決定是否離開行營。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/junqi-zh-hant.mp4",
+        "poster": "/download/learn/junqi-zh-hant.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/junqi-zh-hant.vtt"
+      }
     }
   },
   "jungletable": {
@@ -160,7 +216,15 @@
         "Pick a tiger or lion facing a river. Trace a straight line to the opposite bank.",
         "Check every water square on that line. Even a rat on your own side blocks the jump.",
         "If the path is clear, check the landing square too. Try moving one square along the bank and compare the two routes."
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/jungletable-en.mp4",
+        "poster": "/download/learn/jungletable-en.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/jungletable-en.vtt"
+      }
     },
     "zh-Hans": {
       "title": "老虎能跳过这条河吗？",
@@ -168,7 +232,15 @@
         "选中河边的虎或狮，沿直线找到对岸的落脚点。",
         "逐格检查这条线上的水域。只要有一只鼠挡路，哪怕是己方的鼠也不能跳。",
         "河道畅通后，还要看对岸的格子能不能落脚。试着沿河移动一格，再比较两条路线。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/jungletable-zh-hans.mp4",
+        "poster": "/download/learn/jungletable-zh-hans.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/jungletable-zh-hans.vtt"
+      }
     },
     "zh-Hant": {
       "title": "老虎能跳過這條河嗎？",
@@ -176,7 +248,15 @@
         "選取河邊的虎或獅，沿直線找到對岸的落腳點。",
         "逐格檢查這條線上的水域。只要有一隻鼠擋路，就算是己方的鼠也不能跳。",
         "河道暢通後，還要看對岸的格子能不能落腳。試著沿河移動一格，再比較兩條路線。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/jungletable-zh-hant.mp4",
+        "poster": "/download/learn/jungletable-zh-hant.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/jungletable-zh-hant.vtt"
+      }
     }
   },
   "tea-banqi": {
@@ -186,7 +266,15 @@
         "Start at your cannon and look along a row or column for a revealed opponent.",
         "Count the pieces in between. A face-down piece counts as a screen. Empty squares do not count.",
         "With exactly one screen, try the capture. With two screens, look for a different line."
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/tea-banqi-en.mp4",
+        "poster": "/download/learn/tea-banqi-en.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/tea-banqi-en.vtt"
+      }
     },
     "zh-Hans": {
       "title": "炮能隔着暗子吃棋吗？",
@@ -194,7 +282,15 @@
         "从自己的炮出发，沿横线或竖线找一枚已经翻开的对方棋子。",
         "数一数中间的棋子。盖着的暗子也能当炮架，空格不计。",
         "中间恰好有一枚棋子时可以试着吃掉目标。如果隔着两枚，就要换条线。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/tea-banqi-zh-hans.mp4",
+        "poster": "/download/learn/tea-banqi-zh-hans.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/tea-banqi-zh-hans.vtt"
+      }
     },
     "zh-Hant": {
       "title": "炮能隔著暗子吃棋嗎？",
@@ -202,7 +298,15 @@
         "從自己的炮出發，沿橫線或直線找一枚已經翻開的對方棋子。",
         "數一數中間的棋子。蓋著的暗子也能當炮架，空格不計。",
         "中間恰好有一枚棋子時可以試著吃掉目標。如果隔著兩枚，就得換條線。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/tea-banqi-zh-hant.mp4",
+        "poster": "/download/learn/tea-banqi-zh-hant.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/tea-banqi-zh-hant.vtt"
+      }
     }
   },
   "paperplanes": {
@@ -212,7 +316,15 @@
         "Keep your layouts hidden. A cross on your sheet marks a body hit and a dot marks empty space.",
         "Imagine two ways a plane could cover the cross. Throw out any shape that covers a dot.",
         "Try a square where only one shape has a wing. A miss rules that shape out. Check the remaining nose positions next."
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/paperplanes-en.mp4",
+        "poster": "/download/learn/paperplanes-en.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/paperplanes-en.vtt"
+      }
     },
     "zh-Hans": {
       "title": "用一次猜空排除一种摆法",
@@ -220,7 +332,15 @@
         "两人分别摆好飞机，别让对方看到布局。猜测表上的叉代表机身，圆点代表空格。",
         "围绕一个叉，想象飞机朝向不同的两种摆法。只要有一格压到圆点，就排除这种摆法。",
         "找一个只有其中一种摆法才有机翼的格子。猜空就能排除它，再检查剩下的机头位置。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/paperplanes-zh-hans.mp4",
+        "poster": "/download/learn/paperplanes-zh-hans.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/paperplanes-zh-hans.vtt"
+      }
     },
     "zh-Hant": {
       "title": "用一次猜空排除一種擺法",
@@ -228,7 +348,15 @@
         "兩人分別擺好飛機，別讓對方看到配置。猜測表上的叉代表機身，圓點代表空格。",
         "圍繞一個叉，想像飛機朝向不同的兩種擺法。只要有一格壓到圓點，就排除這種擺法。",
         "找一個只有其中一種擺法才有機翼的格子。猜空就能排除它，再檢查剩下的機頭位置。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/paperplanes-zh-hant.mp4",
+        "poster": "/download/learn/paperplanes-zh-hant.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/paperplanes-zh-hant.vtt"
+      }
     }
   },
   "picpuzzle": {
@@ -238,7 +366,15 @@
         "Imagine the rows as 1 2 3, then 4 □ 6, then 7 5 8. The empty square is in the middle.",
         "Slide 5 up into the gap. Now the empty square is between 7 and 8.",
         "Slide 8 left to finish. Try the same move on a photo by matching two details on the bottom edge."
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/picpuzzle-en.mp4",
+        "poster": "/download/learn/picpuzzle-en.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/picpuzzle-en.vtt"
+      }
     },
     "zh-Hans": {
       "title": "两步复原 3×3 拼图",
@@ -246,7 +382,15 @@
         "想象三行拼块依次是「1 2 3」「4 □ 6」「7 5 8」。空格在正中间，8 还不能斜着移过去。",
         "先把 5 向上移一格。现在空格落在最下面一行，就在 7 和 8 之间。",
         "再把 8 向左移一格，拼图就完成了。换成照片时，试着对齐底边的两处图案。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/picpuzzle-zh-hans.mp4",
+        "poster": "/download/learn/picpuzzle-zh-hans.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/picpuzzle-zh-hans.vtt"
+      }
     },
     "zh-Hant": {
       "title": "兩步完成 3×3 拼圖",
@@ -254,7 +398,15 @@
         "想像三排拼塊依序是「1 2 3」「4 □ 6」「7 5 8」。空格在正中央，8 還不能斜著移過去。",
         "先把 5 往上移一格。現在空格落在最下面一排，就在 7 和 8 之間。",
         "再把 8 往左移一格，拼圖就完成了。換成照片時，試著對齊底邊的兩處圖案。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/picpuzzle-zh-hant.mp4",
+        "poster": "/download/learn/picpuzzle-zh-hant.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/picpuzzle-zh-hant.vtt"
+      }
     }
   },
   "paperfold-studio": {
@@ -272,7 +424,8 @@
         "file": "/paperfold-studio/PaperFold-Studio-en.mp4",
         "width": 1280,
         "height": 720,
-        "prompt": "Pause at the cutaway and point to the gap where the tip will go."
+        "prompt": "Pause at the cutaway and point to the gap where the tip will go.",
+        "captions": "/download/learn/paperfold-studio-en.vtt"
       }
     },
     "zh-Hans": {
@@ -289,7 +442,8 @@
         "file": "/paperfold-studio/PaperFold-Studio-zh.mp4",
         "width": 1280,
         "height": 720,
-        "prompt": "看到剖视图时暂停，先找出右侧纸尖要穿过的缝隙。"
+        "prompt": "看到剖视图时暂停，先找出右侧纸尖要穿过的缝隙。",
+        "captions": "/download/learn/paperfold-studio-zh-hans.vtt"
       }
     },
     "zh-Hant": {
@@ -298,7 +452,15 @@
         "打開書角課程，跟著摺到右側紙尖要塞進口袋的步驟，先停下來。",
         "切到剖視圖，看清紙尖要穿過哪兩層。再轉到側面，確認哪一層留在外面。",
         "用手指撐開口袋，送入紙尖後壓平摺痕。把書籤套上書頁一角，看看紙尖會不會勾住書頁。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/paperfold-studio-zh-hant.mp4",
+        "poster": "/download/learn/paperfold-studio-zh-hant.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/paperfold-studio-zh-hant.vtt"
+      }
     }
   },
   "returnpocket": {
@@ -308,7 +470,15 @@
         "Add a purchase with the date and price from the receipt. Attach the receipt to the same record.",
         "Enter the seller’s return deadline. Check whether the parcel must be sent or received by that day.",
         "Mark the item returned when you hand it back. Keep proof of dispatch and compare the refund with the receipt when it arrives."
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/returnpocket-en.mp4",
+        "poster": "/download/learn/returnpocket-en.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/returnpocket-en.vtt"
+      }
     },
     "zh-Hans": {
       "title": "从记下退货期限到核对退款",
@@ -316,7 +486,15 @@
         "新建一条购买记录，填入小票上的日期和金额，把小票附在这条记录里。",
         "填入商家给出的退货截止日。先看清要求是在当天前寄出，还是必须送达。",
         "交回商品后标记为已退货，留好寄件凭证。退款到账时，打开原记录对照金额。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/returnpocket-zh-hans.mp4",
+        "poster": "/download/learn/returnpocket-zh-hans.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/returnpocket-zh-hans.vtt"
+      }
     },
     "zh-Hant": {
       "title": "從記下退貨期限到核對退款",
@@ -324,33 +502,65 @@
         "新增一筆購買紀錄，填入收據上的日期和金額，把收據附在這筆紀錄裡。",
         "填入商家提供的退貨截止日。先看清楚期限是以寄出日還是送達日為準。",
         "交回商品後標記為已退貨，保留寄件憑證。收到退款時，開啟原紀錄核對金額。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/returnpocket-zh-hant.mp4",
+        "poster": "/download/learn/returnpocket-zh-hant.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/returnpocket-zh-hant.vtt"
+      }
     }
   },
   "amaodash": {
     "en": {
       "title": "Which app changed your AdMob earnings?",
       "steps": [
-        "In demo mode, open the apps view and select estimated earnings. Use the same date range for every app.",
+        "In demo mode, choose a period on the dashboard and open Apps. The amount under each app name is its estimated earnings. The figure on the right counts impressions.",
         "Compare two complete days. If one app rises from $8 to $12 and another falls from $10 to $6, the total stays at $18.",
         "Compare the changes per app. Check the two largest swings first, even when the total looks steady."
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/amaodash-en.mp4",
+        "poster": "/download/learn/amaodash-en.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/amaodash-en.vtt"
+      }
     },
     "zh-Hans": {
       "title": "总收入没变，哪款应用的收入变了？",
       "steps": [
-        "进入演示模式，打开应用列表，选择预估收入。所有应用都用相同的日期范围。",
+        "在演示模式的报表主页选择时间范围，再打开应用列表。应用名下方的金额是预估收入，右侧数字是展示次数。",
         "比较两个完整日。假设一款应用从 8 美元升到 12 美元，另一款从 10 美元降到 6 美元，每天的总收入都是 18 美元。",
         "逐款比较差额。先查看变化最大的两款，就能看到总额里相互抵消的涨跌。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/amaodash-zh-hans.mp4",
+        "poster": "/download/learn/amaodash-zh-hans.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/amaodash-zh-hans.vtt"
+      }
     },
     "zh-Hant": {
       "title": "總收益沒變，哪款應用程式的收益變了？",
       "steps": [
-        "進入示範模式，開啟應用程式清單，選取預估收益。所有應用程式都用相同的日期範圍。",
+        "在示範模式的報表主頁選擇時間範圍，再開啟應用程式清單。名稱下方的金額是預估收益，右側數字是曝光次數。",
         "比較兩個完整日。假設一款從 8 美元升到 12 美元，另一款從 10 美元降到 6 美元，每天的總收益都是 18 美元。",
         "逐一比較差額。先查看變化最大的兩款，就能看到總額裡相互抵銷的漲跌。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/amaodash-zh-hant.mp4",
+        "poster": "/download/learn/amaodash-zh-hant.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/amaodash-zh-hant.vtt"
+      }
     }
   },
   "apkmanager": {
@@ -360,7 +570,15 @@
         "Choose an installed app, make a backup and export it to a folder you can find again.",
         "Copy the backup to the new phone. Keep all the files together if the app uses split APKs.",
         "Open the backup and compare its package name, version and signing certificate with the original. Transfer chats and game progress separately in the original app."
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/apkmanager-en.mp4",
+        "poster": "/download/learn/apkmanager-en.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/apkmanager-en.vtt"
+      }
     },
     "zh-Hans": {
       "title": "换手机前，先核对 APK 备份",
@@ -368,7 +586,15 @@
         "在已安装应用里选中要保留的应用，完成备份，再导出到一个容易找到的文件夹。",
         "把备份复制到新手机。如果同一应用有多个拆分包，要一起保留。",
         "打开备份，对照原应用核对包名、版本和签名证书。聊天记录和游戏进度需要在原应用里另行迁移。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/apkmanager-zh-hans.mp4",
+        "poster": "/download/learn/apkmanager-zh-hans.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/apkmanager-zh-hans.vtt"
+      }
     },
     "zh-Hant": {
       "title": "換手機前，先核對 APK 備份",
@@ -376,7 +602,15 @@
         "從已安裝的應用程式中選取要保留的項目，完成備份，再匯出到容易找到的資料夾。",
         "將備份複製到新手機。如果同一個應用程式有多個拆分檔案，要一併保留。",
         "開啟備份，對照原本的應用程式核對套件名稱、版本及簽章憑證。聊天記錄和遊戲進度需在原本的應用程式中另外移轉。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/apkmanager-zh-hant.mp4",
+        "poster": "/download/learn/apkmanager-zh-hant.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/apkmanager-zh-hant.vtt"
+      }
     }
   },
   "rideledger": {
@@ -386,7 +620,15 @@
         "Open indoor workout setup. If equipment reads 0/1, the required equipment source is still missing.",
         "In the device list, connect the compatible FTMS trainer. A heart rate monitor alone cannot supply the equipment data.",
         "Return to setup. Wait for 1/1 and check that the readings change when you pedal before you start recording."
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/rideledger-en.mp4",
+        "poster": "/download/learn/rideledger-en.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/rideledger-en.vtt"
+      }
     },
     "zh-Hans": {
       "title": "室内训练开始前，检查器械是否就绪",
@@ -394,7 +636,15 @@
         "打开室内训练设置。如果器械数据显示 0/1，说明还缺少一路必需的器械数据。",
         "从设备列表连接兼容的 FTMS 骑行台。单独连上心率带，器械数据这一项仍然不会就绪。",
         "回到训练页，确认计数变为 1/1。轻踩踏板，看到读数跟着变化后再开始记录。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/rideledger-zh-hans.mp4",
+        "poster": "/download/learn/rideledger-zh-hans.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/rideledger-zh-hans.vtt"
+      }
     },
     "zh-Hant": {
       "title": "室內訓練開始前，檢查器材是否就緒",
@@ -402,7 +652,15 @@
         "開啟室內訓練設定。如果器材資料顯示 0/1，表示還缺少一個必要的器材資料來源。",
         "從裝置清單連接相容的 FTMS 訓練台。只連上心率帶，器材資料這一項仍然不會就緒。",
         "回到訓練頁面，確認計數變為 1/1。輕踩踏板，看到讀數跟著變化後再開始記錄。"
-      ]
+      ],
+      "illustration": {
+        "file": "/download/learn/rideledger-zh-hant.mp4",
+        "poster": "/download/learn/rideledger-zh-hant.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/rideledger-zh-hant.vtt"
+      }
     }
   }
 }

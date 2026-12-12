@@ -118,7 +118,8 @@ def check(out, live):
             doc = Page(read(address))
             require(doc.links('install-link') == expected, 'Wrong install links: ' + address)
             require(doc.values('input', 'value', id='app-address') == [BRAND + path], 'Wrong share: ' + address)
-            require(doc.values('meta', 'content', property='og:url') == [BRAND + path], 'Wrong card: ' + address)
+            # Keep the app share target stable. Cards for localized URLs identify their own page.
+            require(doc.values('meta', 'content', property='og:url') == [BRAND + address], 'Wrong card: ' + address)
             require(urljoin(BRAND, meta['privacy_policy']) in doc.values('a','href'), 'Wrong policy: ' + address)
             lang = doc.values('html', 'lang')[0]
             wanted = set()

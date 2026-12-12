@@ -68,10 +68,22 @@
       "description": "记录退货期限、退款和保修，把收据保存在相应的购买记录中。",
       "screenshots": [
         {
-          "path": "/download/returnpocket/screens/zh-hans/01.png",
+          "path": "/download/returnpocket/screens/zh-hans/v1.0.2-home.png",
           "width": 1080,
-          "height": 2160,
-          "caption": "在设置中管理提醒和备份（1.0.0 示例）"
+          "height": 2400,
+          "caption": "从待办队列添加购买记录"
+        },
+        {
+          "path": "/download/returnpocket/screens/zh-hans/v1.0.2-new.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "填写购买日期、金额和币种"
+        },
+        {
+          "path": "/download/returnpocket/screens/zh-hans/v1.0.2-deadline.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "选择加 14 天，核对退货截止日期"
         }
       ],
       "preview_alt": "ReturnPocket"

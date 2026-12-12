@@ -14,6 +14,7 @@ from xml.sax.saxutils import escape as xml_escape
 from site_origins import BRAND, LEGACY, SITE, app_links
 from app_channels import https_link, install_channels
 from lessons import TEXT, LESSONS, card_image, matches, render_lesson
+import tutorials
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -179,9 +180,8 @@ def render(config, page, links, language_urls=None, channel=None):
         if lesson.get('youtube') and not channel:
             lesson_assets += '\n  <script src="/download/lessons.js" defer></script>'
         feature = render_lesson(lesson, lang, channel)
-        if local_video and (lesson.get('youtube') or not matches(local_video['path'], lang)
-                            or not matches(local_video['poster'], lang)):
-            local_video = None
+        # A reviewed lesson replaces the legacy product reel on listed pages.
+        local_video = None
     else:
         art = config.get('hero_image', image)
         path, w, h = image_info(art)
@@ -226,10 +226,8 @@ def render(config, page, links, language_urls=None, channel=None):
             f'  <link rel="alternate" hreflang="{locale}" href="{escape(SITE + path)}">'
             for locale, path in (*language_urls.items(), ('x-default', default_path))
         )
-    guide = '/guides/' + slug + '/'
-    if lang == 'en' and listed and not channel and (ROOT / guide[1:] / 'index.html').is_file():
-        config = {**config, 'resources': [*config.get('resources', []),
-                                          {'label': 'Read the guide', 'url': guide}]}
+    if listed and not channel:
+        config = {**config, 'resources': tutorials.resources(slug, lang, config.get('resources', []))}
     template = Template((ROOT / '_app-home/index.html').read_text(encoding='utf-8'))
     return template.substitute(
         **labels, lang=lang, name=escape(config['name']), description=escape(config['description']),
@@ -298,7 +296,7 @@ def write_generated(output, content, check):
     elif check:
         raise ValueError(f'Regenerate /{relative}')
     else:
-        output.parent.mkdir(exist_ok=True)
+        output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(content, encoding='utf-8')
         print(f'Generated: /{relative}')
 
@@ -322,7 +320,8 @@ def main():
     manifests = args.manifest or sorted({*ROOT.glob('*/app-home.json'), *(ROOT / 'download').rglob('app-home.json')})
     if args.links and len(manifests) != 1:
         parser.error('--links needs exactly one app-home.json')
-    catalogue_paths = {item['page'] for item in json.loads((ROOT / 'download/apps.json').read_text(encoding='utf-8'))}
+    apps = json.loads((ROOT / 'download/apps.json').read_text(encoding='utf-8'))
+    catalogue_paths = {item['page'] for item in apps}
     sitemap_paths = {
         *('/' + guide.parent.relative_to(ROOT).as_posix() + '/'
           for guide in (ROOT / 'guides').rglob('index.html')),
@@ -343,6 +342,10 @@ def main():
                 origin = {'legacy': LEGACY, 'brand': BRAND}.get(args.target, SITE)
                 print(json.dumps(app_links(links, config, origin), ensure_ascii=False, indent=2))
                 continue
+            if page in catalogue_paths:
+                for url, content in tutorials.generate(page, config, CATALOG):
+                    write_generated(ROOT / url.lstrip('/') / 'index.html', content, args.check)
+                    sitemap_paths.add(url)
             for url, content in render_pages(config, page, links).items():
                 output = ROOT / url.lstrip('/') / 'index.html'
                 write_generated(output, content, args.check)
@@ -352,6 +355,9 @@ def main():
             parser.exit(1, f'{manifest}: {error}\n')
     if not args.manifest and not args.links:
         try:
+            for url, content in tutorials.collections(apps, CATALOG):
+                write_generated(ROOT / url.lstrip('/') / 'index.html', content, args.check)
+                sitemap_paths.add(url)
             for path in sitemap_paths:
                 if not CATALOG['site_file'](path + 'index.html').is_file():
                     raise ValueError(f'Missing sitemap page: {path}')

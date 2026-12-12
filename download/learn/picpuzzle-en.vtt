@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Find the gap
+The center is empty. Tile 8 sits on a diagonal, so it cannot slide in yet.
+
+00:00:06.000 --> 00:00:12.000
+Slide 5 up
+Move the tile below the gap into the center. The empty space moves down.
+
+00:00:12.000 --> 00:00:18.000
+Slide 8 left
+The gap is now beside 8. Slide it left to finish with the gap at bottom right.

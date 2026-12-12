@@ -11,6 +11,7 @@ from string import Template
 
 from site_origins import SITE
 from app_channels import install_channels
+from lessons import matches
 
 ROOT = Path(__file__).resolve().parents[1]
 LANGUAGES = {'en': 'English', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文'}
@@ -171,6 +172,9 @@ def directory_card(app, lang, labels):
     ])
 
 def render_directory(apps, lang):
+    cover = '/download/learn/directory-' + lang.lower() + '.jpg'
+    if not matches(cover, lang):
+        raise ValueError('Wrong directory cover language: ' + cover)
     labels = DIRECTORY_TEXT[lang]
     groups = {'game': [], 'utility': []}
     for app in apps:
@@ -204,7 +208,11 @@ def render_directory(apps, lang):
     if lang == 'en':
         navigation.append('          <a href="/guides/">Guides</a>')
     categories = f'        <nav class="category-links" aria-label="{escape(labels["categories"])}">'
+    guide, label = {'en': ('/guides/', 'Guides'), 'zh-Hans': ('/guides/zh-hans/', '图文教程'),
+                    'zh-Hant': ('/guides/zh-hant/', '圖文教學')}[lang]
+    navigation.append(f'          <a href="{guide}">{label}</a>')
     return template.substitute(
+        share_image=SITE + cover,
         lang=lang, heading=escape(labels['heading']), description=escape(labels['description']),
         canonical=SITE + DIRECTORY_URLS[lang], alternates='\n'.join(alternates),
         analytics_assets=ANALYTICS_ASSETS, analytics_settings=render_analytics_settings(lang),

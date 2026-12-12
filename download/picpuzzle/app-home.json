@@ -42,7 +42,20 @@
   },
   "name": "PicPuzzle",
   "description": "Slide photo tiles back into place. Choose a built-in picture or one from your device and try a daily puzzle.",
-  "screenshots": [],
+  "screenshots": [
+    {
+      "path": "/download/picpuzzle/screens/en/v2.4-home.png",
+      "width": 1080,
+      "height": 2400,
+      "caption": "Pick a landscape, a pet or the daily challenge"
+    },
+    {
+      "path": "/download/picpuzzle/screens/en/v2.4-settings.png",
+      "width": 1080,
+      "height": 2400,
+      "caption": "Find the sound switch and check your hint balance"
+    }
+  ],
   "translations": {
     "zh-Hans": {
       "name": "趣味拼图",
@@ -76,6 +89,5 @@
       "preview_alt": "趣味拼圖",
       "screenshots_pending": true
     }
-  },
-  "screenshots_pending": true
+  }
 }

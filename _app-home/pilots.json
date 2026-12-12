@@ -1,0 +1,50 @@
+{
+  "gopad": {
+    "ja": {
+      "name": "GoPad",
+      "title": "白石を取るにはどこに打つ？",
+      "description": "D4 の白石を囲む三つの黒石に注目。最後の呼吸点を見つけ、棋譜を一手戻して確かめます。",
+      "screenshots": [
+        {
+          "path": "/download/gopad/screens/ja/v0.2.8-game.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "4手目までの盤面。黒の手番と左下の石を確認する。"
+        }
+      ],
+      "illustration": {
+        "file": "/download/learn/gopad-ja.mp4",
+        "poster": "/download/learn/gopad-ja.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/gopad-ja.vtt"
+      },
+      "steps": [
+        "D4の白石に注目。左と右と下には黒石があります。斜めの空点は数えません。",
+        "白石の真上にあるD5だけが空いています。黒はどこに打てば白石を取れるでしょうか。",
+        "黒がD5に打つと白石が取れます。棋譜を一手戻し、空点をもう一度数えましょう。"
+      ]
+    }
+  },
+  "gomoku": {
+    "vi": {
+      "name": "Cờ Caro",
+      "title": "Một nước vừa chặn Trắng vừa thắng ván cờ",
+      "description": "Trắng đã xếp bốn quân liền nhau. Hãy tìm giao điểm giúp Đen chặn hàng ngang và hoàn thành đường chéo năm quân.",
+      "illustration": {
+        "file": "/download/learn/gomoku-vi.mp4",
+        "poster": "/download/learn/gomoku-vi.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/gomoku-vi.vtt"
+      },
+      "steps": [
+        "Đầu bên trái đã bị chặn. Hãy tìm ô trống ở đầu bên phải.",
+        "Từ ô trống, đếm ngược lên phía trái. Có bốn quân đen liền nhau.",
+        "Đặt quân đen ở giao điểm để chặn Trắng và tạo thành hàng chéo năm quân."
+      ]
+    }
+  }
+}

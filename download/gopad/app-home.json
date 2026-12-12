@@ -113,15 +113,27 @@
     "zh-Hant": {
       "name": "GoPad 圍棋",
       "description": "在 Android 上下圍棋、練習局面，並逐手復盤已結束的對局。",
-      "screenshots": [],
+      "screenshots": [
+        {
+          "path": "/download/gopad/screens/zh-hant/v0.2.8-home.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "開啟新局，查看棋盤座標"
+        },
+        {
+          "path": "/download/gopad/screens/zh-hant/v0.2.8-game.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "前四手的落點與輪到哪一方下棋"
+        }
+      ],
       "resources": [
         {
           "label": "覆盤影片與圖文教學（英文）",
           "url": "/download/gopad/galaxy/replay-a-go-game/"
         }
       ],
-      "preview_alt": "GoPad 圍棋",
-      "screenshots_pending": true
+      "preview_alt": "GoPad 圍棋"
     }
   }
 }

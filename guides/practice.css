@@ -1,0 +1,27 @@
+.practice { max-width: 1260px; line-height: 1.75; overflow-wrap: anywhere; }
+.practice nav { display: flex; flex-wrap: wrap; gap: .75rem; }
+.practice h1 { max-width: 25em; font: 700 clamp(1.9rem,4.3vw,3.3rem)/1.25 system-ui,sans-serif; }
+.practice .intro { max-width: 41em; line-height: 1.7; }
+.practice h2, .practice strong { line-height: 1.38; }
+.practice strong { font-size: 1.23rem; }
+.watch, .exercise { display:grid; grid-template-columns:minmax(0,1.8fr) minmax(0,1fr); gap:2rem 5%; }
+.watch { align-items:center; }
+.watch video { width:100%; height:auto; display:block; border-radius:16px; background:#15332e; }
+.watch small { display:block; margin:.4rem 0 0; color:#4a5b52; }
+.exercise { border-top:1px solid #c9d7cf; margin-top:2rem; padding-top:2rem; }
+.exercise section:only-child { grid-column:1/-1; max-width:46em; }
+.exercise figure { grid-row:auto; }
+.exercise figure img { width:auto; height:auto; max-height:460px; object-fit:contain; }
+.exercise ol { padding-inline-start:1.5rem; }
+.exercise li { padding-inline-start:.5rem; margin-bottom:.8rem; }
+.exercise li::marker { color:#006753; font-weight:750; }
+.exercise aside { margin-top:1.75rem; padding:1.25rem; border-radius:16px; background:#e4efe9; }
+.exercise h3 { line-height:1.45; margin:0; font-size:1.12rem; }
+.exercise details { margin-top:.5rem; }
+.exercise summary { color:#006753; cursor:pointer; padding:.4em 0; font-weight:600; }
+.exercise a.cta + p { margin-top:.75rem; }
+@media(max-width:760px) {
+  .watch, .exercise { grid-template-columns:minmax(0,1fr); gap:1.25rem; }
+  .exercise figure { grid-column:1; margin:0; }
+  .practice { font-size:17px; }
+}

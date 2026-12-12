@@ -121,3 +121,101 @@ test('Offline, unsupported language or malformed id leaves native playback enabl
     assert.ok(!video.hidden);
   }
 });
+
+const pilots = load('/_app-home/pilots.json');
+const listed = new Set([...read('/sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>new URL(m[1]).pathname));
+const guideAddress = (slug,lang) => slug === 'apkmanager' && lang === 'zh-Hant'
+  ? '/download/apkmanager/zh-hant/backup-apk/' : '/guides/'+slug+'/'+(lang==='en'?'':lang.toLowerCase()+'/');
+
+function localMovie(html, movie, lang) {
+  const videos = [...html.matchAll(/<video controls playsinline preload="none" poster="([^"]+)" src="([^"]+)"[^>]*>(.*?)<\/video>/gs)];
+  assert.equal(videos.length,1,movie.file);
+  const [,poster,source,track] = videos[0];
+  assert.equal(source, movie.file);
+  assert.equal(poster, movie.poster);
+  assert.ok(track.includes('src="'+movie.captions+'" srclang="'+lang+'"'),source);
+  for (const file of [poster,source,movie.captions]) validateMedia(file,lang);
+  assert.match(read(movie.captions),/^WEBVTT\s+\d.*-->/);
+  if (!movie.id) {
+    assert.equal(visuals[source].youtube,undefined);
+    assert.doesNotMatch(html,/data-youtube=|youtube\.com|youtube-nocookie|<iframe|autoplay/i);
+    assert.equal((read(movie.captions).match(/ --> /g)||[]).length,3);
+  }
+}
+
+test('Each general download page has a playable same-language lesson and an independent guide',()=>{
+  const videos=new Set();
+  for (const {page} of apps) {
+    const slug=page.split('/').at(-2), manifest=load(page+'app-home.json');
+    for(const [lang,lesson] of Object.entries(lessons[slug])) {
+      const url=page+(manifest.lang===lang?'':lang.toLowerCase()+'/');
+      const html=read(url+'index.html');
+      assert.equal(new URL(html.match(/property="og:url" content="([^"]+)"/)[1]).pathname,url);
+      const movie=lesson.youtube || lesson.illustration;
+      assert.ok(!videos.has(movie.file)); videos.add(movie.file);
+      localMovie(html,movie,lang);
+      const path=guideAddress(slug,lang);
+      assert.ok(html.includes('href="'+path+'"'),path);
+      assert.ok(listed.has(path),path);
+      const article=read(path+'index.html');
+      assert.ok(article.includes('<html lang="'+lang+'"'),path);
+      if(lang!=='en') {
+        localMovie(article,movie,lang);
+        assert.match(article,/<summary>.+<\/summary>/);
+        if(slug!=='apkmanager'||lang!=='zh-Hant') {
+          const target = url+(lang===manifest.lang?'?lang='+lang:'');
+          assert.ok(article.includes('href="'+target+'"'),target);
+        }
+      }
+    }
+    for(const [lang,clip] of Object.entries(pilots[slug]||{})) {
+      const path=guideAddress(slug,lang);
+      assert.ok(read(page+'index.html').includes('href="'+path+'"'));
+      assert.ok(listed.has(path));
+      const article=read(path+'index.html');
+      assert.ok(article.includes('<html lang="'+lang+'"'));
+      assert.doesNotMatch(article,/site-analytics|googletag/);
+      localMovie(article,clip.illustration,lang);
+      for(const shot of clip.screenshots||[]) validateMedia(shot.path,lang);
+    }
+  }
+  assert.equal(videos.size,apps.length*3);
+});
+
+test('Guides have reciprocal locale links and catalog covers match the requested language',()=>{
+  for (const [lang,path] of Object.entries({'zh-Hans':'/','zh-Hant':'/zh-hant/',en:'/en/'})) {
+    const html=read(path+'index.html');
+    const hub=lang==='en'?'/guides/':'/guides/'+lang.toLowerCase()+'/';
+    assert.ok(html.includes('href="'+hub+'"'));
+    const body=read(hub+'index.html');
+    for (const {page} of apps) assert.ok(body.includes('href="'+guideAddress(page.split('/').at(-2),lang)+'"'));
+    validateMedia(new URL(html.match(/property="og:image" content="([^"]+)"/)[1]).pathname,lang);
+  }
+  const titles=new Set();
+  for(const path of listed){
+    const html=read(path+'index.html');
+    const title=html.match(/<title>([^<]+)<\/title>/)[1];
+    assert.ok(!titles.has(title),title);
+    titles.add(title);
+    const lang=html.match(/<html lang="([^"]+)"/)[1];
+    for(const [,locale,ref] of html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)){
+      if(locale==='x-default') continue;
+      const dest=new URL(ref);
+      assert.ok(listed.has(dest.pathname),ref);
+      const other=read(dest.pathname+'index.html');
+      assert.ok(other.includes('<html lang="'+locale+'"'),ref);
+      assert.ok(other.includes('hreflang="'+lang+'" href="'+dest.origin+path+'"'),path+' from '+ref);
+    }
+  }
+});
+
+test('All indexed illustrations, screenshots, video posters and cards have matching review records',()=>{
+  for(const path of listed) {
+    const html=read(path+'index.html');
+    const lang=html.match(/<html lang="([^"]+)"/)[1];
+    for(const [,ref] of html.matchAll(/(?:<img [^>]*?src="|poster="|property="og:image" content=")([^"]+)"/g)){
+      const file=new URL(ref,'https://lihywh.github.io'+path).pathname;
+      if(!file.endsWith('/icon.png')) validateMedia(file,lang);
+    }
+  }
+});
