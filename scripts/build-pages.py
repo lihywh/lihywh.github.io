@@ -96,7 +96,9 @@ def build(out, live):
     redirects.extend([f'{WEB_APP.rstrip("/")} {LEGACY}{WEB_APP} 302',
                       f'{WEB_APP}* {LEGACY}{WEB_APP}:splat 302'])
     (out/'_redirects').write_text('\n'.join(redirects) + '\n')
-    rules = ['/*', '  X-Content-Type-Options: nosniff', '  Referrer-Policy: strict-origin-when-cross-origin']
+    # Serve the exact release, including public support addresses, without injected beacons.
+    rules = ['/*', '  Cache-Control: public, max-age=0, must-revalidate, no-transform',
+             '  X-Content-Type-Options: nosniff', '  Referrer-Policy: strict-origin-when-cross-origin']
     if live:
         rules.append('https://:project.pages.dev/*')
     rules.extend(['  X-Robots-Tag: noindex', '/app-ads.txt', '  Content-Type: text/plain; charset=utf-8'])

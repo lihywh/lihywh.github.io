@@ -3,9 +3,12 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
+from http.client import IncompleteRead
 from html.parser import HTMLParser
 import json
 from pathlib import Path
+import time
+from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
@@ -53,6 +56,8 @@ def check(out, live):
         require(not path.is_symlink() and path.suffix not in ('.gs', '.py', '.mjs', '.md') and
                 path.name not in ('scripts', '_website-counts', '_app-home', '.git'), f'Private asset: {path}')
     headers = read('/_headers')
+    require('Cache-Control: public, max-age=0, must-revalidate, no-transform' in headers,
+            'Keep contact addresses readable and prevent added tracking scripts')
     require('X-Robots-Tag: noindex' in headers and ('https://:project.pages.dev/*' in headers) == live,
             'Indexing policy mismatch')
     require((BRAND + '/sitemap.xml' in read('/robots.txt')) == live, 'Sitemap policy mismatch')
@@ -129,22 +134,33 @@ def check(out, live):
     return sorted(targets)
 
 
-def remote(out, paths, live):
+def remote(out, paths, live, preview=False):
+    host = 'https://amaoapps.pages.dev' if preview else BRAND
+    headers = {'Cache-Control': 'no-cache', 'User-Agent': f'AmaoWebsiteCheck/1.0 (+{BRAND}/)'}
+
     def verify(path):
-        try:
-            with urlopen(Request(BRAND+path, headers={'Cache-Control':'no-cache'}),timeout=25) as response:
-                dest = response.url
-                require(dest == BRAND+path or (path.endswith('.html') and dest == BRAND+path[:-5]), dest)
-                require(response.status == 200, 'HTTP %s' % response.status)
-                if path == '/':
-                    require(('noindex' in response.headers.get('X-Robots-Tag','')) != live, 'Indexing header')
-                if path == '/app-ads.txt':
-                    require(response.headers.get_content_type() == 'text/plain', 'Seller file MIME')
-                received = response.read()
-                expected = local_path(out, path).read_bytes()
-                require(received == expected, 'Unexpected response sha256=' + hashlib.sha256(received).hexdigest())
-        except Exception as error:
-            return path + ': ' + str(error)
+        for attempt in range(3):
+            try:
+                with urlopen(Request(host+path, headers=headers), timeout=25) as response:
+                    dest = response.url
+                    require(dest == host+path or (path.endswith('.html') and dest == host+path[:-5]), dest)
+                    require(response.status == 200, 'HTTP %s' % response.status)
+                    if path == '/':
+                        noindex = 'noindex' in response.headers.get('X-Robots-Tag', '')
+                        require(noindex == (preview or not live), 'Indexing header')
+                        require('no-transform' in response.headers.get('Cache-Control',''), 'Transform policy')
+                    if path == '/app-ads.txt':
+                        require(response.headers.get_content_type() == 'text/plain', 'Seller file MIME')
+                    received = response.read()
+                    expected = local_path(out, path).read_bytes()
+                    require(received == expected, 'Unexpected response sha256=' + hashlib.sha256(received).hexdigest())
+                return None
+            except (HTTPError, ValueError) as error:
+                return path + ': ' + str(error)
+            except (URLError, OSError, IncompleteRead) as error:
+                if attempt == 2:
+                    return path + ': ' + str(error)
+                time.sleep(1 + attempt)
     with ThreadPoolExecutor(5) as pool:
         errors = list(filter(None, pool.map(verify, paths)))
     require(not errors, f'{len(errors)} failures\n' + '\n'.join(errors))
@@ -155,8 +171,10 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('out', type=Path)
     parser.add_argument('--live', action='store_true')
-    parser.add_argument('--remote', action='store_true', help='GET the deployed custom domain without JavaScript')
+    target = parser.add_mutually_exclusive_group()
+    target.add_argument('--remote', action='store_true', help='Check the deployed custom domain')
+    target.add_argument('--preview', action='store_true', help='Check the project pages.dev site')
     args = parser.parse_args()
     paths = check(args.out, args.live)
-    if args.remote:
-        remote(args.out, paths, args.live)
+    if args.remote or args.preview:
+        remote(args.out, paths, args.live, args.preview)
