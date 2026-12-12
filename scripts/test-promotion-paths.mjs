@@ -51,7 +51,16 @@ for (const qa of [true,false]) test('13 distinct YouTube targets, one hub, QA='+
     const article=visit(card.href);
     assert.equal(article.event('guide_open')[0].app_campaign,'android_guides');
     assert.equal(article.event('promo_arrival').length,0);
-    const target=visit(article.links.find(l=>l.tag.includes('class="cta"')).href);
+    const cta=article.links.find(l=>l.tag.includes('class="cta"'));
+    article.click(cta);
+    const target=visit(cta.href);
+    const action=article.event('guide_click')[0];
+    assert.equal(action.guide_id,article.event('guide_open')[0].guide_id);
+    assert.match(action.guide_id,/^guide-[0-9]{4}$/);
+    assert.equal(action.app_campaign,'android_guides');
+    assert.equal(action.app_package,target.pkg);
+    article.buttons.decline();article.click(cta);
+    assert.equal(article.event('guide_click').length,1);
     pkgs.add(target.pkg);assert.ok(target.pkg);
     assert.equal(target.hits[0],(qa?'test:':'site:')+target.pkg);
     assert.equal(target.event('promo_landing').length,1);

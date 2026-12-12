@@ -18,7 +18,7 @@ GA4 使用独立网站数据流，由 `download/site-analytics.js` 配置。访�
 
 GoPad 日本和 APK 批量管理器台湾活动使用固定的 `utm_source`、`utm_medium` 和 `utm_campaign`。X 和 YouTube 使用 `organic_social`，官网日语和繁中教程导向下载页时使用 `website / referral`。允许统计后，GA4 会收到活动参数，对应 App 的 Google Play 按钮会附带同一活动的 Install Referrer。默认页面计数仍只发送计数类别及应用包名。拒绝或撤回同意后按钮恢复原地址。`ga_test=1` 会使用验收资源并在 Install Referrer 中标记测试。
 
-推广文章的来源、活动码、入口和允许到达的 App 在 `download/promotions.json` 中逐篇登记。运行 `python3 -B scripts/sync-promotions.py` 生成脚本，再加 `--check` 校验。只放公开渠道码，不放草稿、测试账号或访客编号。原帖的安装入口在真实发布后核对。允许统计后，入口、指南、下载页和商店按钮分别记录 `promo_arrival`、`guide_open`、`promo_landing` 和各渠道点击，合集只计一次入口。入口和指南本身不属于统一首页，不进入匿名首页计数。拒绝或撤回不影响安装。
+推广文章的来源、活动码、入口和允许到达的 App 在 `download/promotions.json` 中逐篇登记。运行 `python3 -B scripts/sync-promotions.py` 生成脚本，再加 `--check` 校验。只放公开渠道码，不放草稿、测试账号或访客编号。原帖的安装入口在真实发布后核对。允许统计后，入口、指南、下载页和商店按钮分别记录 `promo_arrival`、`guide_open`、`promo_landing` 和各渠道点击，合集只计一次入口。指南内下载按钮触发 `guide_click`，`guide_id` 记录所在指南，保留外部主来源。入口和指南本身不属于统一首页，不进入匿名首页计数。拒绝或撤回不影响安装。
 
 站长报表与测试版安装回执的部署说明和代码在私有运营仓库 `scripts/promotion-report/`。切勿把站长查询逻辑部署到公开收集端。验收流量同时使用测试媒体资源、外层和内层的 `qa_` 渠道及活动码、内层 `analytics_traffic=test`。
 

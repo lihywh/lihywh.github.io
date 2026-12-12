@@ -352,6 +352,7 @@
       trackedLinks.push({ link, original, attributed: target.href });
     }
   }
+  if (ownGuide) context.guide_id = ownGuide;
   if (testing) context.analytics_traffic = 'test';
   if (app) context.app_package = app.dataset.analyticsApp;
   if (document.referrer) context.page_referrer = new URL(document.referrer).origin;
@@ -467,6 +468,13 @@
 
   function recordInstallClick(event) {
     if (choice !== 'allow' || event.defaultPrevented || (event.type === 'auxclick' && event.button !== 1)) return;
+    if (ownGuide && campaignActive) {
+      const anchor = event.target.closest('a[href]');
+      if (forwards.some(item => item.link === anchor)) {
+        window.gtag('event', 'guide_click', { ...context, ...campaignFields, app_package: guide?.app || campaign.app });
+        return;
+      }
+    }
     const link = event.target.closest('.app-downloads a.app-download, .install-actions a.install-link, main a[data-store]');
     if (!link) return;
     const url = new URL(link.href);
