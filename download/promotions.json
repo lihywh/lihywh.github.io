@@ -1,0 +1,134 @@
+{
+  "apkmanager-en-bluetooth": {
+    "source": "reddit",
+    "medium": "organic_social",
+    "entry": "/download/apkmanager/",
+    "targets": [
+      "apkmanager"
+    ]
+  },
+  "android_guides": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/guides/",
+    "targets": [
+      "gomoku",
+      "reversi",
+      "gopad",
+      "junqi",
+      "jungletable",
+      "tea-banqi",
+      "paperplanes",
+      "picpuzzle",
+      "paperfold-studio",
+      "returnpocket",
+      "amaodash",
+      "apkmanager",
+      "rideledger"
+    ]
+  },
+  "guide-0001": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/gomoku/",
+    "targets": [
+      "gomoku"
+    ]
+  },
+  "guide-0003": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/reversi/",
+    "targets": [
+      "reversi"
+    ]
+  },
+  "guide-0005": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/gopad/",
+    "targets": [
+      "gopad"
+    ]
+  },
+  "guide-0007": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/junqi/",
+    "targets": [
+      "junqi"
+    ]
+  },
+  "guide-0009": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/jungletable/",
+    "targets": [
+      "jungletable"
+    ]
+  },
+  "guide-0011": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/tea-banqi/",
+    "targets": [
+      "tea-banqi"
+    ]
+  },
+  "guide-0013": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/paperplanes/",
+    "targets": [
+      "paperplanes"
+    ]
+  },
+  "guide-0015": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/picpuzzle/",
+    "targets": [
+      "picpuzzle"
+    ]
+  },
+  "guide-0017": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/returnpocket/",
+    "targets": [
+      "returnpocket"
+    ]
+  },
+  "guide-0019": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/amaodash/",
+    "targets": [
+      "amaodash"
+    ]
+  },
+  "guide-0021": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/rideledger/",
+    "targets": [
+      "rideledger"
+    ]
+  },
+  "guide-0023": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/paperfold-studio/",
+    "targets": [
+      "paperfold-studio"
+    ]
+  },
+  "guide-0025": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/apkmanager/",
+    "targets": [
+      "apkmanager"
+    ]
+  }
+}

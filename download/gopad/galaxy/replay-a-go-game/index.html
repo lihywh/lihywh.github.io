@@ -14,10 +14,12 @@
   <meta property="og:url" content="https://lihywh.github.io/download/gopad/galaxy/replay-a-go-game/">
   <meta property="og:image" content="https://lihywh.github.io/download/gopad/preview.png">
   <meta property="og:image:alt" content="GoPad for Android">
+  <link rel="stylesheet" href="/download/site-analytics.css">
+  <script src="/download/site-analytics.js?v=5" defer></script>
 </head>
 <body>
   <header><a class="brand" href="../../"><img src="../../icon.png" width="38" height="38" alt="">GoPad</a></header>
-  <main>
+  <main data-guide-code="gopad-replay-en">
     <article>
       <h1>How to replay a Go game on Android</h1>
       <p class="intro">Which reply surprised you? After a game of Go, it helps to stop just before that move and look at the board again. Here’s how to do that with a game you played in GoPad on your Android phone or tablet.</p>
@@ -69,58 +71,16 @@
       </div>
     </footer>
   </main>
-<script>
-(() => {
-  const incoming = new URLSearchParams(location.search);
-  const channels = {
-    aga_ejournal: ['referral', 'aga_20261201'],
-    reddit: ['social', 'replay_guide'],
-    ogs: ['community', 'replay_guide'],
-    go_club: ['outreach', 'replay_guide'],
-    youtube: ['video', 'replay_guide']
-  };
-  let host = '';
-  try { host = new URL(document.referrer).hostname; } catch (_) {}
-  const matches = domain => host === domain || host.endsWith('.' + domain);
-  const tagged = incoming.get('utm_source');
-  let source = 'unknown', medium = 'unknown', campaign = 'replay_guide';
-  const explicit = Object.prototype.hasOwnProperty.call(channels, tagged);
-  if (explicit) {
-    source = tagged;
-    [medium, campaign] = channels[tagged];
-  } else if (matches('usgo.org') ||
-      host === 'aga-news-archive-viewer.azurewebsites.net') {
-    source = 'aga_referral';
-    medium = 'referral';
-    campaign = 'aga_unverified_article';
-  } else if (matches('reddit.com') || matches('redd.it')) {
-    source = 'reddit_referral';
-    medium = 'referral';
-  } else if (matches('online-go.com')) {
-    source = 'ogs_referral';
-    medium = 'referral';
-  } else if (matches('youtube.com') || matches('youtu.be')) {
-    source = 'youtube_referral';
-    medium = 'referral';
-  }
-  // Use only non-personal, predefined promotion slugs in shared links.
-  const rawContent = incoming.get('utm_content') || '';
-  const content = explicit && /^[a-zA-Z0-9_-]{1,48}$/.test(rawContent)
-    ? rawContent : 'unspecified';
-  document.querySelectorAll('a[data-store="google_play"]').forEach(link => {
-    const tracking = new URLSearchParams({
-      utm_source: source,
-      utm_medium: medium,
-      utm_campaign: campaign,
-      utm_content: content,
-      placement: 'guide_' + link.dataset.placement
-    });
-    const url = new URL(link.href);
-    tracking.forEach((value, key) => url.searchParams.set(key, value));
-    url.searchParams.set('referrer', tracking.toString());
-    link.href = url.toString();
-  });
-})();
-</script>
+
+  <footer class="analytics-settings" data-analytics-settings hidden>
+    <details>
+      <summary>Google Analytics settings</summary>
+      <p>Allow Google Analytics to count visits and install-link clicks? Basic page-open totals are counted separately. <a href="/privacy/#en">Analytics privacy notice</a></p>
+      <div class="analytics-choices">
+        <button type="button" data-analytics-choice="allow" aria-pressed="false">Allow Google Analytics</button>
+        <button type="button" data-analytics-choice="decline" aria-pressed="false">Decline Google Analytics</button>
+      </div>
+    </details>
+  </footer>
 </body>
 </html>
