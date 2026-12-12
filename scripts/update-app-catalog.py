@@ -189,6 +189,8 @@ def render_directory(apps, lang):
     alternates = [f'  <link rel="alternate" hreflang="{locale}" href="{SITE}{url}">'
                   for locale, url in DIRECTORY_URLS.items()]
     alternates.append(f'  <link rel="alternate" hreflang="x-default" href="{SITE}/">')
+    if lang == 'en':
+        navigation.append('          <a href="/guides/">Guides</a>')
     categories = f'        <nav class="category-links" aria-label="{escape(labels["categories"])}">'
     return template.substitute(
         lang=lang, heading=escape(labels['heading']), description=escape(labels['description']),

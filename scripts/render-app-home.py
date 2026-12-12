@@ -199,6 +199,10 @@ def render(config, page, links, language_urls=None, channel=None):
             f'  <link rel="alternate" hreflang="{locale}" href="{escape(SITE + path)}">'
             for locale, path in (*language_urls.items(), ('x-default', default_path))
         )
+    guide = '/guides/' + page.rstrip('/').split('/')[-1] + '/'
+    if lang == 'en' and listed and not channel and (ROOT / guide[1:] / 'index.html').is_file():
+        config = {**config, 'resources': [*config.get('resources', []),
+                                          {'label': 'Read the guide', 'url': guide}]}
     template = Template((ROOT / '_app-home/index.html').read_text(encoding='utf-8'))
     return template.substitute(
         **labels, lang=lang, name=escape(config['name']), description=escape(config['description']),
@@ -289,6 +293,8 @@ def main():
         parser.error('--links needs exactly one app-home.json')
     catalogue_paths = {item['page'] for item in json.loads((ROOT / 'download/apps.json').read_text(encoding='utf-8'))}
     sitemap_paths = {
+        *('/' + guide.parent.relative_to(ROOT).as_posix() + '/'
+          for guide in (ROOT / 'guides').rglob('index.html')),
         *CATALOG['DIRECTORY_URLS'].values(),
         '/download/apkmanager/zh-hant/backup-apk/',
         '/download/gopad/galaxy/replay-a-go-game/',
