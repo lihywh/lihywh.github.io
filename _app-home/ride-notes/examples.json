@@ -1,0 +1,85 @@
+{
+  "ai-review": {
+    "image": "route",
+    "csv": "ride,metric,source,active_ms,value\nA,outdoor_distance_m,summary,1800000,12000\nB,outdoor_distance_m,summary,1728000,12000",
+    "bars": [
+      [
+        "A",
+        "30:00",
+        100
+      ],
+      [
+        "B",
+        "28:48",
+        96
+      ]
+    ]
+  },
+  "lap-times": {
+    "image": "route",
+    "csv": "metric,active_ms,value\nlap,480000,1\nlap,936000,2\nlap,1440000,3\nlap_count,1560000,3",
+    "bars": [
+      [
+        "01",
+        "8:00",
+        33.333
+      ],
+      [
+        "02",
+        "15:36",
+        65
+      ],
+      [
+        "03",
+        "24:00",
+        100
+      ]
+    ]
+  },
+  "power-coverage": {
+    "image": "indoor",
+    "csv": "metric,source,active_ms,value\npower_meter_work_kj,summary,1200000,108\npower_coverage_s,summary,1200000,600",
+    "bars": [
+      [
+        "A",
+        "1,200 s",
+        100
+      ],
+      [
+        "B",
+        "600 s",
+        50
+      ]
+    ]
+  },
+  "indoor-distance": {
+    "image": "gallery",
+    "csv": "metric,source,value\nindoor_distance_m,summary,8400\nscene_distance_m,summary,10200",
+    "bars": [
+      [
+        "A",
+        "8.4 km",
+        82.35294117647058
+      ],
+      [
+        "B",
+        "10.2 km",
+        100
+      ]
+    ]
+  },
+  "private-export": {
+    "image": "route",
+    "csv": "metric,source,active_ms,value\noutdoor_distance_m,summary,2700000,15000",
+    "bars": [
+      [
+        "15",
+        "km"
+      ],
+      [
+        "45",
+        "min"
+      ]
+    ]
+  }
+}

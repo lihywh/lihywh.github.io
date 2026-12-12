@@ -1,0 +1,155 @@
+{
+  "labels": {
+    "name": "Workout Trace",
+    "series": "After the ride",
+    "back": "Back to Workout Trace",
+    "nav": "All five guides",
+    "next": "Up next",
+    "android": "Get Workout Trace for Android",
+    "example": "Worked example · Fictional data",
+    "data": "Download sample CSV",
+    "check": "Check your answer",
+    "copy": "Copy question and sample",
+    "copied": "Question and sample copied",
+    "failed": "Select the question and sample above to copy them manually",
+    "save": "Try your own numbers",
+    "ask": "Ask your AI assistant",
+    "note": "These are fictional excerpts. This page cannot open your files.",
+    "more": "More in this series",
+    "guide": "Indoor trainer setup",
+    "author": "The Workout Trace team",
+    "privacy": "Privacy",
+    "version": "For the Android 0.3.0 website build",
+    "panel": "Workouts stay on your device by default. You can export offline. If you use an online AI service, it receives what you send.",
+    "try": "Try the sample",
+    "caption": "App screen shown for context. The figures are separate from this exercise.",
+    "show": "View sample data",
+    "route": "Example outdoor activity",
+    "indoor": "Indoor equipment setup",
+    "gallery": "Offline 3D route selection",
+    "ai": "You choose an external AI tool. Workout Trace does not send it your file.",
+    "export": "Open History and choose a saved workout. Under Export and share, tap Save CSV data. Start a new local spreadsheet and copy only the rows and columns in this exercise."
+  },
+  "articles": {
+    "ai-review": {
+      "short": "Compare two rides with AI",
+      "title": "Two 12 km rides. How much time did you save?",
+      "intro": "The first commute averaged 24 km/h. The second averaged 25. What did that extra kilometre per hour buy you? Two rows from Workout Trace can answer the question without giving away your route.",
+      "question": "Both rides covered 12 km. Did your time fall by the same percentage as your speed rose?",
+      "summary": "You saved 72 seconds. Your average speed rose by about 4.17%.",
+      "why": "Active time went from 1,800 to 1,728 seconds, a 4% drop. Divide 12 km by 0.50 h and 0.48 h to get 24 and 25 km/h. Each percentage uses a different baseline. Neither row tells you about traffic lights, wind or changes in fitness.",
+      "steps": [
+        [
+          "Save a file for each ride",
+          "Open History and choose a saved outdoor ride. Under Export and share, tap Save CSV data. Pick a local folder in the Android file picker. Repeat for the second ride."
+        ],
+        [
+          "Pick one row per file",
+          "In a spreadsheet, filter source to summary and metric to outdoor_distance_m. The value is in metres. The active_ms field gives the whole activity time in milliseconds. Several summary rows repeat that time. Use it once. Replace dates and IDs with A and B."
+        ],
+        [
+          "Give the assistant a question you can check",
+          "Copy the question and sample below into an AI tool of your choice. Check the conversion from milliseconds before you trust the answer. You can do this exercise without attaching a file."
+        ]
+      ],
+      "prompt": "Use only the two outdoor ride summaries below. Convert metres to kilometres and active_ms to hours, minutes and seconds. Show each average speed, the time saved in seconds and the percentage changes in time and speed relative to A. Show the arithmetic. What can these two rows alone never explain?",
+      "use": "Copy just the columns shown into a new local sheet. Replace the example with your two rows. If the distances differ, compare average speeds. The difference in total time does not tell you how much time you saved on the same trip."
+    },
+    "lap-times": {
+      "short": "Read lap markers",
+      "title": "Which lap was quickest? Subtract before you rank",
+      "intro": "Your first three markers read 8 minutes, 15 minutes 36 seconds and 24 minutes. Did the second lap really take over fifteen minutes? Each marker records the active time since the start.",
+      "question": "You followed the same loop three times. Which lap took the least time? Where do the last two minutes belong?",
+      "summary": "Lap two took 7 minutes 36 seconds. Another 2 minutes passed after the last marker.",
+      "why": "Lap one took 480 seconds. Lap two took 936 − 480 = 456 seconds. Lap three took 1,440 − 936 = 504 seconds. The 1,560-second workout ended 120 seconds after the last marker. Keep that part separate. Shorter times only imply faster laps if the lengths match.",
+      "steps": [
+        [
+          "Pick a landmark",
+          "Choose a familiar loop. In a workout that supports laps, tap Laps as you finish each circuit when it is safe to do so. Use the same landmark each time."
+        ],
+        [
+          "Keep the lap number and the clock apart",
+          "Save your workout and export its CSV. Find the lap rows in their original order. The value column is the lap number. Divide active_ms by 1,000 and subtract the previous reading. Start from zero for the first lap."
+        ],
+        [
+          "Account for the end of the ride",
+          "The active_ms field on the lap_count summary row gives total active time. Subtract the time of the last marker. A lap count alone cannot tell you how long each lap took."
+        ]
+      ],
+      "prompt": "These laps cover the same distance. In file order, subtract adjacent active_ms readings on the lap rows, starting from zero. Use active_ms on the lap_count row for the total. Show minutes and seconds for each lap and any time left over. Check the sum and flag missing markers.",
+      "use": "Keep only lap and lap_count rows. To check consistency across equal laps, ask for the difference between the shortest and longest times."
+    },
+    "power-coverage": {
+      "short": "Check power coverage",
+      "title": "A 20-minute ride with only 10 minutes of power",
+      "intro": "Your meter recorded 108 kilojoules of positive mechanical work. Divide by 20 minutes or by 10? Those choices give answers a factor of two apart. Look at the time the meter actually covered.",
+      "question": "The workout lasted 1,200 seconds (A). The meter covered 600 seconds (B). Can you report average power for the whole ride?",
+      "summary": "Coverage was 50%. Positive power averaged 180 W over the covered time.",
+      "why": "108 kilojoules equals 108,000 joules. Divide by 600 seconds to get 180 W. Dividing by 1,200 gives 90 W, but that assumes zero output for the missing time. The file does not establish that, or even which half of the ride went unrecorded.",
+      "steps": [
+        [
+          "Check the source",
+          "Find power_meter_work_kj and power_coverage_s in the summary rows. They hold positive work from the power meter and the seconds used to calculate it. Calories reported by a trainer and estimates from an e-bike describe different quantities."
+        ],
+        [
+          "Count workout time once",
+          "Divide active_ms from one summary row by 1,000. Divide covered seconds by that result to get the coverage fraction."
+        ],
+        [
+          "Find out what the totals leave open",
+          "If you have individual power samples, check the gaps between readings from the same source. The summary alone cannot tell you whether the meter disconnected or joined the session late."
+        ]
+      ],
+      "prompt": "Check whether the two rows show the same activity time. Calculate power coverage and mean positive power for the covered intervals. Show the units. Do not fill missing intervals with zeros. If work is missing or covered time is zero, say the calculation is unavailable.",
+      "use": "Keep just these two rows. If your trainer did not provide the fields, identify the data source first. Some setups cannot answer this question."
+    },
+    "indoor-distance": {
+      "short": "Sort out indoor distances",
+      "title": "The screen says 10.2 km. Why does the ride say 8.4?",
+      "intro": "You are following a winding road in a 3D scene while your trainer sends readings to your phone. At the end you have two distances. Each answers a different question.",
+      "question": "The workout shows 8.4 km (A). The scene shows 10.2 km (B). Which belongs in your weekly distance total?",
+      "summary": "Log 8.4 km for the workout. Keep 10.2 km as progress through the scene.",
+      "why": "Adding the two would turn a single ride into 18.6 km. The workout distance may come from equipment, speed readings or an estimate. The difference alone says nothing about calibration. Neither distance is a GPS track.",
+      "steps": [
+        [
+          "Choose a recorded workout",
+          "Select indoor equipment and a 3D route. A simulation lets you try the scenery without saving a ride. To review a workout later, start recording and save it when you finish."
+        ],
+        [
+          "Read the source next to the distance",
+          "For a weekly comparison, try to use the same equipment and the same distance source. If all you have is a timer, compare active time."
+        ],
+        [
+          "Give each distance a column",
+          "The indoor_distance_m row contains workout distance. The scene_distance_m row contains distance through the scene. Both use metres. Leave missing fields empty and use the second column when you want to revisit a route goal."
+        ]
+      ],
+      "prompt": "Convert indoor_distance_m and scene_distance_m to kilometres. Write one sentence for the training log and one about progress in the scene. Keep the distances separate. Do not infer a GPS track. If workout distance is missing, mark it unknown.",
+      "use": "Keep a note of the distance source shown in the app. It will help you choose comparable rides after you change equipment."
+    },
+    "private-export": {
+      "short": "Choose what to share",
+      "title": "How much of your route does an AI need to calculate speed?",
+      "intro": "A ride that starts at home can leave a clue about your address in the first few points. To answer one simple question about a 45-minute ride, all you need is distance and active time.",
+      "question": "Can you calculate average speed from this single row? Can you identify the fastest street?",
+      "summary": "Average speed was 20 km/h. The fastest street is unknown.",
+      "why": "15,000 metres is 15 km and 2,700,000 milliseconds is 0.75 hours. Divide 15 by 0.75. Without a track there is no way to place the result on a street.",
+      "steps": [
+        [
+          "Choose the file for the question",
+          "Open a saved ride and use Save CSV data under Export and share. A GPX file contains coordinates and times for a mapping tool. Save GPX route only appears for rides with track points. A support ZIP contains technical information you do not need here."
+        ],
+        [
+          "Start with a blank sheet",
+          "From the outdoor_distance_m summary row, paste only the four values shown below into a new sheet. Hidden columns can still be exported. Leave out ride_id, utc_time, latitude, longitude, accuracy_m and unrelated heart rate or equipment samples."
+        ],
+        [
+          "Read what you are about to send",
+          "Open the small file as plain text. Check for coordinates, dates and additional rows. You can paste a single line to ask a question. Before using an online service, check how it handles your input."
+        ]
+      ],
+      "prompt": "Using only the following row, show the conversion for distance, active time and average speed. List the route questions that require additional data. Do not guess the location or identify a person.",
+      "use": "Sharing fewer fields cannot guarantee anonymity. Keep the originals where you choose. A spreadsheet on your own device can do this calculation offline."
+    }
+  }
+}

@@ -25,7 +25,7 @@
   "translations": {
     "en": {
       "name": "Workout Trace",
-      "description": "Record outdoor activities with GPS and connect Bluetooth equipment indoors. Choose the dashboard or one of 10 offline 3D routes. Review tracks, goals and splits after training.",
+      "description": "Record outdoor workouts with GPS, connect indoor equipment over Bluetooth and explore 10 offline 3D routes. Export CSV offline and choose what to share with your own AI assistant.",
       "screenshots": [
         {
           "path": "/download/rideledger/screens/en/ride.png",
@@ -57,6 +57,10 @@
       "privacy_hint": "Outdoor tracking requires location access. Equipment connections require Bluetooth access. 3D requires a compatible Android System WebView and graphics hardware. Simulations are not saved. Workout records stay on your device by default.",
       "resources": [
         {
+          "label": "After the ride · 5 ways to review your CSV with AI",
+          "url": "/guides/rideledger/ai-review/"
+        },
+        {
           "label": "Contact support",
           "url": "mailto:lihywh@gmail.com"
         }
@@ -64,7 +68,7 @@
     },
     "zh-Hant": {
       "name": "踏程",
-      "description": "以 GPS 記錄戶外活動，連接藍牙器材進行室內訓練。選用一般儀表或 10 條離線 3D 路線，運動後回顧軌跡、目標與分段。",
+      "description": "用 GPS 記錄戶外活動，連接藍牙器材進行室內訓練，體驗 10 條離線 3D 路線。運動後可離線匯出 CSV，挑選需要的資料，用自己慣用的 AI 回顧。",
       "screenshots": [
         {
           "path": "/download/rideledger/screens/zh-hant/ride.png",
@@ -96,6 +100,10 @@
       "privacy_hint": "記錄戶外軌跡需要位置權限。連接器材需要藍牙權限。3D 需要裝置支援系統 WebView 和圖形加速。模擬體驗不會儲存，運動記錄預設留在本機。",
       "resources": [
         {
+          "label": "騎完之後 · 5 篇 AI 回顧指南",
+          "url": "/guides/rideledger/ai-review/zh-hant/"
+        },
+        {
           "label": "聯絡支援",
           "url": "mailto:lihywh@gmail.com"
         }
@@ -103,7 +111,7 @@
     }
   },
   "name": "踏程",
-  "description": "用 GPS 记录户外运动，连接蓝牙器械在室内训练。选择普通仪表或 10 条离线 3D 路线，运动后回看轨迹、目标与分段。",
+  "description": "用 GPS 记录户外运动，连接蓝牙器械在室内训练，体验 10 条离线 3D 路线。运动后可离线导出 CSV，挑选需要的数据，用自己选的 AI 复盘。",
   "screenshots": [
     {
       "path": "/download/rideledger/screens/zh-hans/ride.png",
@@ -133,6 +141,10 @@
   "availability_note": "官网 APK 已更新到 0.3.0。Google Play 在美国、加拿大、英国、澳大利亚、新西兰和台湾提供，商店版本以当地页面为准。",
   "privacy_hint": "记录户外轨迹需要位置权限。连接器械需要相应的蓝牙权限。3D 需要设备支持系统 WebView 和图形加速。模拟体验不保存，运动记录默认留在本机。",
   "resources": [
+    {
+      "label": "骑完之后 · 5 篇 AI 复盘指南",
+      "url": "/guides/rideledger/ai-review/zh-hans/"
+    },
     {
       "label": "联系支持",
       "url": "mailto:lihywh@gmail.com"

@@ -15,6 +15,7 @@ from site_origins import BRAND, LEGACY, SITE, app_links
 from app_channels import https_link, install_channels
 from lessons import TEXT, LESSONS, card_image, matches, render_lesson
 import tutorials
+import ride_notes
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -322,6 +323,9 @@ def main():
         parser.error('--links needs exactly one app-home.json')
     apps = json.loads((ROOT / 'download/apps.json').read_text(encoding='utf-8'))
     catalogue_paths = {item['page'] for item in apps}
+    if not args.links and not args.manifest:
+        for path, content in ride_notes.generate(CATALOG):
+            write_generated(path, content, args.check)
     sitemap_paths = {
         *('/' + guide.parent.relative_to(ROOT).as_posix() + '/'
           for guide in (ROOT / 'guides').rglob('index.html')),

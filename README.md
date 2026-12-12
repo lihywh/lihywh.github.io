@@ -98,3 +98,9 @@ python3 -B scripts/build-pages.py && python3 -B scripts/check-pages.py dist
 `python3 -B scripts/render-app-home.py --links --target brand download/gopad/app-home.json` 可查看候选网址。省略 `--target` 时使用已确认的默认域名。`--target legacy` 生成旧链接。
 
 正式切换时，在 main 的生产构建中给 build-pages.py 和 check-pages.py 同时传 `--live`，预览分支保持默认。核对 HTTPS、网站统计、站长查询和新站点地图后，再将 `scripts/site_origins.py` 的 SITE 切到 BRAND，重新生成首页和各语言页面，同步手写指南、robots.txt 与分享网址。继续为已发行版本保留旧站和 app-ads.txt。回滚时恢复上一次成功构建和原来的默认网址。
+
+## 踏程「骑完之后」
+
+三语文章在 `_app-home/ride-notes/`。各语种使用相同的篇目顺序和模拟数据，来源是 `examples.json`。只放为题目特制的示例，真实轨迹、用户导出文件和诊断包都不能入库。增改题目时核对官网公开版的导出字段、计量单位和按键名，重算答案并核对三种语言的截图。
+
+运行完整的 `python3 -B scripts/render-app-home.py` 写入各篇及站点地图，随后执行 `python3 -B scripts/update-app-catalog.py`。两个命令都支持 `--check`。运行 `node --test scripts/test-ride-notes.mjs` 核对示例、三语入口、复制和下载。
