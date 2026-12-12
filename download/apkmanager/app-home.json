@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "apkmanager-android-4.7-v35",
-    "asset": "ApkManager-4.7-35.apk",
-    "version": "4.7",
+    "tag": "apkmanager-android-4.8-v36",
+    "asset": "ApkManager-4.8-36.apk",
+    "version": "4.8",
     "min_android": "4.4+",
-    "size_bytes": 202697,
-    "sha256": "4b2464b01fbddaf0a81aeaec9cd3bfaf7ee6b49122e6c7506261352537c58169"
+    "size_bytes": 317385,
+    "sha256": "afa5672511ad88d50ed68bf2b9f2b2ae9feaac78cb1c7e3e1a43f6b23892706f"
   },
   "stores": [
     {
@@ -32,13 +32,13 @@
   ],
   "privacy_policy": "/apk-manager/privacy.html",
   "name": "Apk Manager",
-  "description": "Find Android packages in your downloads, check a batch before installation and back up installed apps.",
+  "description": "Find Android packages in your downloads, check a batch before installation and back up installed apps. The interface follows your device language and supports English, Simplified Chinese and Traditional Chinese.",
   "screenshots": [
     {
       "path": "/download/apkmanager/flow-en-48-1.png",
       "width": 540,
       "height": 960,
-      "caption": "4.8 preview · Scan an authorized folder"
+      "caption": "Scan an authorized folder"
     },
     {
       "path": "/download/apkmanager/flow-en-48-2.png",
@@ -69,7 +69,7 @@
   "translations": {
     "zh-Hans": {
       "name": "APK 批量管理器",
-      "description": "扫描已授权的文件夹，批量检查和安装 APK，并备份已安装应用。",
+      "description": "扫描已授权的文件夹，批量检查和安装 APK，并备份已安装应用。界面跟随系统语言，支持简体中文、繁体中文和英文。",
       "screenshots": [
         {
           "path": "/download/apkmanager/flow-1.webp",
@@ -107,7 +107,7 @@
     },
     "zh-Hant": {
       "name": "APK 批次管理器",
-      "description": "掃描已授權的資料夾，批次檢查和安裝 APK，並備份已安裝的應用程式。",
+      "description": "掃描已授權的資料夾，批次檢查和安裝 APK，並備份已安裝的應用程式。介面隨系統語言切換，支援繁體中文、簡體中文與英文。",
       "resources": [
         {
           "label": "換 Android 手機前怎麼備份 APK",
