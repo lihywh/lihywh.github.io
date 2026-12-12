@@ -82,27 +82,9 @@
     "zh-Hant": {
       "name": "Amao Dash",
       "description": "在 Android 手機上查看 AdMob 報表，了解帳戶和各應用程式的預估收益與廣告表現。",
-      "screenshots": [
-        {
-          "path": "/download/amaodash/screens/zh-hans/01.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "檢視報表首頁"
-        },
-        {
-          "path": "/download/amaodash/screens/zh-hans/02.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "比較各應用表現"
-        },
-        {
-          "path": "/download/amaodash/screens/zh-hans/03.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "檢視語言設定"
-        }
-      ],
-      "preview_alt": "Amao Dash"
+      "screenshots": [],
+      "preview_alt": "Amao Dash",
+      "screenshots_pending": true
     }
   }
 }

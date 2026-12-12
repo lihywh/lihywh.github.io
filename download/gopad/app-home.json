@@ -104,7 +104,7 @@
       ],
       "resources": [
         {
-          "label": "围棋复盘指南",
+          "label": "复盘视频与图文指南（英文）",
           "url": "/download/gopad/galaxy/replay-a-go-game/"
         }
       ],
@@ -113,33 +113,15 @@
     "zh-Hant": {
       "name": "GoPad 圍棋",
       "description": "在 Android 上下圍棋、練習局面，並逐手復盤已結束的對局。",
-      "screenshots": [
-        {
-          "path": "/download/gopad/screens/zh-hans/01.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "本地對局"
-        },
-        {
-          "path": "/download/gopad/screens/zh-hans/02.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "檢視比分與結果"
-        },
-        {
-          "path": "/download/gopad/screens/zh-hans/03.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "逐手覆盤"
-        }
-      ],
+      "screenshots": [],
       "resources": [
         {
-          "label": "圍棋覆盤指南",
+          "label": "覆盤影片與圖文教學（英文）",
           "url": "/download/gopad/galaxy/replay-a-go-game/"
         }
       ],
-      "preview_alt": "GoPad 圍棋"
+      "preview_alt": "GoPad 圍棋",
+      "screenshots_pending": true
     }
   }
 }

@@ -76,26 +76,7 @@
     "zh-Hant": {
       "name": "紙上猜飛機",
       "description": "藏好三架紙飛機，和朋友輪流猜機頭。支援離線練習，也可以用 Wi-Fi、熱點或藍牙對戰。",
-      "screenshots": [
-        {
-          "path": "/download/paperplanes/screens/zh-hans/01.jpg",
-          "width": 810,
-          "height": 1800,
-          "caption": "選擇玩法"
-        },
-        {
-          "path": "/download/paperplanes/screens/zh-hans/02.jpg",
-          "width": 810,
-          "height": 1800,
-          "caption": "擺放飛機"
-        },
-        {
-          "path": "/download/paperplanes/screens/zh-hans/03.jpg",
-          "width": 810,
-          "height": 1800,
-          "caption": "猜測機頭座標"
-        }
-      ],
+      "screenshots": [],
       "resources": [
         {
           "label": "幫助與支援",
@@ -106,7 +87,8 @@
           "url": "/download/paperplanes/SHA256SUMS.txt"
         }
       ],
-      "preview_alt": "紙上猜飛機"
+      "preview_alt": "紙上猜飛機",
+      "screenshots_pending": true
     }
   },
   "name": "纸上猜飞机",

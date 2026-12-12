@@ -93,22 +93,22 @@
       "description": "和朋友同機下軍棋，或發起附近對戰。可先用指南熟悉棋子和規則。",
       "screenshots": [
         {
-          "path": "/download/junqi/screens/zh-hans/01.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "選擇對戰模式"
+          "path": "/download/junqi/screens/zh-hant/01.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "選擇對戰模式與難度"
         },
         {
-          "path": "/download/junqi/screens/zh-hans/02.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "開始對弈"
+          "path": "/download/junqi/screens/zh-hant/02.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "開局前調整棋子配置"
         },
         {
-          "path": "/download/junqi/screens/zh-hans/03.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "檢視規則"
+          "path": "/download/junqi/screens/zh-hant/03.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "查看棋子圖鑑中的工兵走法"
         }
       ],
       "preview_alt": "軍棋同桌"

@@ -68,22 +68,10 @@
       "description": "记录退货期限、退款和保修，把收据保存在相应的购买记录中。",
       "screenshots": [
         {
-          "path": "/download/returnpocket/screens/en/01.jpg",
-          "width": 810,
-          "height": 1620,
-          "caption": "查看临近期限"
-        },
-        {
-          "path": "/download/returnpocket/screens/en/02.jpg",
-          "width": 810,
-          "height": 1620,
-          "caption": "查看购买记录"
-        },
-        {
-          "path": "/download/returnpocket/screens/en/03.jpg",
-          "width": 810,
-          "height": 1620,
-          "caption": "保存相关收据"
+          "path": "/download/returnpocket/screens/zh-hans/01.png",
+          "width": 1080,
+          "height": 2160,
+          "caption": "在设置中管理提醒和备份（1.0.0 示例）"
         }
       ],
       "preview_alt": "ReturnPocket"
@@ -91,27 +79,9 @@
     "zh-Hant": {
       "name": "ReturnPocket",
       "description": "記錄退貨期限、退款和保固，把收據保存在相對應的購買記錄中。",
-      "screenshots": [
-        {
-          "path": "/download/returnpocket/screens/en/01.jpg",
-          "width": 810,
-          "height": 1620,
-          "caption": "檢視臨近期限"
-        },
-        {
-          "path": "/download/returnpocket/screens/en/02.jpg",
-          "width": 810,
-          "height": 1620,
-          "caption": "檢視購買記錄"
-        },
-        {
-          "path": "/download/returnpocket/screens/en/03.jpg",
-          "width": 810,
-          "height": 1620,
-          "caption": "儲存相關收據"
-        }
-      ],
-      "preview_alt": "ReturnPocket"
+      "screenshots": [],
+      "preview_alt": "ReturnPocket",
+      "screenshots_pending": true
     }
   }
 }

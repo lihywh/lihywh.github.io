@@ -13,6 +13,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 from site_origins import BRAND, LEGACY, SITE, app_links
 from app_channels import https_link, install_channels
+from lessons import TEXT, LESSONS, card_image, matches, render_lesson
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -161,19 +162,45 @@ def render(config, page, links, language_urls=None, channel=None):
     icon = local_file(config['icon'])
     if listed and icon != page + 'icon.png':
         raise ValueError('A listed page must use the same icon.png as the catalogue')
-    image = config['preview_image']
+    slug = page.rstrip('/').split('/')[-1]
+    lesson = LESSONS[slug][lang] if listed else None
+    image = card_image(config, lesson) if listed else config['preview_image']
     src, width, height = image_info(image)
-    art = config.get('hero_image', image)
-    art_path, art_width, art_height = image_info(art)
+    page_title = f'{config["name"]} · {labels["home_label"]}'
+    search_description = config['description']
+    lesson_assets = ''
+    local_video = config.get('video')
+    if lesson:
+        page_title = f'{config["name"]} · {TEXT[lang][-1]} · {lesson["title"]}'
+        if channel:
+            page_title = f'{config["name"]} for Android | Galaxy Store'
+            search_description = 'For compatible Samsung devices. ' + search_description
+        lesson_assets = '\n  <link rel="stylesheet" href="/download/lessons.css">'
+        if lesson.get('youtube') and not channel:
+            lesson_assets += '\n  <script src="/download/lessons.js" defer></script>'
+        feature = render_lesson(lesson, lang, channel)
+        if local_video and (lesson.get('youtube') or not matches(local_video['path'], lang)
+                            or not matches(local_video['poster'], lang)):
+            local_video = None
+    else:
+        art = config.get('hero_image', image)
+        path, w, h = image_info(art)
+        feature = (f'<figure class="app-art">\n'
+                   f'        <img src="{escape(path)}" alt="{escape(art["alt"])}" width="{w}" height="{h}" fetchpriority="high">\n'
+                   '      </figure>')
     screens = []
     for shot in config.get('screenshots', []):
         path, shot_width, shot_height = image_info(shot)
+        if listed and not matches(path, lang):
+            raise ValueError(f"Wrong screenshot language for {lang}: {path}")
         caption = escape(shot['caption'])
         screens.append(
             f'<li><a href="{escape(path)}"><img src="{escape(path)}" width="{shot_width}" height="{shot_height}" '
-            f'alt="" loading="lazy"><span>{caption}</span></a></li>'
+            f'alt="{caption}" loading="lazy"><span aria-hidden="true">{caption}</span></a></li>'
         )
-    if not screens and downloadable:
+    if screens and config.get('screenshots_pending'):
+        raise ValueError('Clear screenshots_pending when adding reviewed screenshots')
+    if not screens and downloadable and not (lesson and config.get('screenshots_pending') is True):
         raise ValueError('Add at least one app screenshot')
     screenshots = ''
     if screens:
@@ -188,7 +215,7 @@ def render(config, page, links, language_urls=None, channel=None):
         notice = (f'    <p class="preview-notice">{labels["preview_label"]} · '
                   f'<a href="{official_url}">{labels["official_label"]}</a></p>')
     catalog_entry = listed or {'page': config.get('catalog_page', page), 'group': config['group']}
-    catalog = CATALOG['render_catalog'](apps, catalog_entry, channel)
+    catalog = CATALOG['render_catalog'](apps, catalog_entry, lang, channel)
     language_nav = ('    ' + CATALOG['render_language_nav'](lang, language_urls, labels['languages_label'], 'app-languages')
                     if language_urls else '')
     canonical_url = SITE + language_urls[lang] if language_urls and not preview else links['official_url']
@@ -199,7 +226,7 @@ def render(config, page, links, language_urls=None, channel=None):
             f'  <link rel="alternate" hreflang="{locale}" href="{escape(SITE + path)}">'
             for locale, path in (*language_urls.items(), ('x-default', default_path))
         )
-    guide = '/guides/' + page.rstrip('/').split('/')[-1] + '/'
+    guide = '/guides/' + slug + '/'
     if lang == 'en' and listed and not channel and (ROOT / guide[1:] / 'index.html').is_file():
         config = {**config, 'resources': [*config.get('resources', []),
                                           {'label': 'Read the guide', 'url': guide}]}
@@ -214,9 +241,10 @@ def render(config, page, links, language_urls=None, channel=None):
         preview_url=escape(SITE + src), preview_width=width, preview_height=height,
         preview_alt=escape(image['alt']), preview_notice=notice,
         install_actions='          ' + installs.strip() if installs else '',
-        art_path=escape(art_path), art_width=art_width, art_height=art_height, art_alt=escape(art['alt']),
+        feature=feature, lesson_assets=lesson_assets, page_title=escape(page_title),
+        search_description=escape(search_description),
         privacy_hint=f'      <p>{escape(hint)}</p>' if hint else '', screenshots=screenshots,
-        resources=render_resources(config, labels), video=render_video(config),
+        resources=render_resources(config, labels), video=render_video(config) if local_video else '',
         language_nav=language_nav, catalog=catalog,
         robots='  <meta name="robots" content="noindex, follow">' if preview else '',
     )
@@ -233,7 +261,7 @@ def render_languages(config, page, links, official_path, channel=None):
         urls[locale] = official_path + locale.lower() + '/'
     pages = {official_path: render(config, page, links, urls, channel)}
     for locale, values in translations.items():
-        localized = {**config, 'lang': locale}
+        localized = {**config, 'lang': locale, 'screenshots_pending': values.get('screenshots_pending', False)}
         for key in ('name', 'description', 'screenshots', 'privacy_hint', 'availability_note', 'resources', 'video'):
             if key in values:
                 localized[key] = values[key]

@@ -44,6 +44,17 @@ python3 scripts/render-app-home.py --check
 python3 scripts/update-app-catalog.py --check
 ```
 
+### 三语上手练习、截图和视频
+
+公开应用在 [lessons.json](_app-home/lessons.json) 中按官网末级目录名和精确语种维护标题、三步练习及可选影片。先从实际发行版、配套指南和片中局面核对操作。没有同语言视频时只展示练习。三星专页沿用渠道范围，通用应用页和独立指南可展示视频。
+
+1. 逐张看图中的界面、标题和示例文字。用 `shasum -a 256 文件名` 复核素材，按公开路径在 [visuals.json](_app-home/visuals.json) 记录语言和 SHA-256。无文字的素材可标 `neutral`，混排素材标 `mix` 并保留在原路径。改图需重新核对。暂缺截图时对应语言显式写 `"screenshots": []` 和 `"screenshots_pending": true`，登记补拍项。补齐后移除标记。分享图优先用同语素材，缺图时用应用图标。
+2. 配对公开 YouTube 视频时，核实频道、可见性、片名、对应版本、界面、字幕和讲解。使用自己保有发布权的原片及同语封面，按视频质检流程复核帧与音轨。为 MP4 的核验记录添加对应 `youtube` ID。在练习的 `youtube` 对象填同一 `id`、`file`、`poster`、封面宽高、时长秒数、暂停问题和可用的 WebVTT 字幕。不要把未列出或送审用视频变成公开内容。独立的 GoPad 英文复盘教程同时检查其 HTML 和指南入口。
+3. 站内播放器设为 `preload="none"`，播放由用户发起。点击切换时才创建 YouTube 隐私增强播放器。保留站内进度及外链。使用离线文件时只提供本机播放器和外链。新资源需按路径加入 Git，Cloudflare 导出仅读取已跟踪的文件。新增扩展名同时检查导出和 MIME 类型。
+4. 执行 `python3 -B scripts/render-app-home.py`、`python3 -B scripts/update-app-catalog.py`，再分别带 `--check` 复验。执行 `node --test scripts/test-*.mjs`。用 320 像素宽和桌面浏览器抽查本机视频、换源、同语导航、分享图及下载入口。视频步骤和应用界面都需人工确认。
+
+### 语言与渠道
+
 多语言应用可在 `translations` 下按语言覆盖名称、介绍、截图、分享图说明和隐私指引。静态语言页共用同一官网分享地址、政策和安装渠道。浏览器可按中文偏好进入对应语言，用户也可在页面手动切换。
 
 各语言正式页面使用自己的 canonical，并通过 `hreflang` 互相指向。`x-default` 指向应用主页面。完整运行 `scripts/render-app-home.py` 会同步生成 `sitemap.xml`，收录目录首页、公开应用的语言页面和指定教程。模板预览及渠道专页另有入口。上线后核对公开 XML 和 `robots.txt`，再在 Search Console 提交站点地图并保留回执。

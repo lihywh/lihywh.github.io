@@ -17,7 +17,7 @@ PUBLIC_DIRS = {
     'paperfold-studio', 'privacy', 'returnpocket', 'tea-banqi', 'zh-hant',
 }
 ROOT_FILES = {'index.html', '404.html', 'robots.txt', 'app-ads.txt', 'sitemap.xml'}
-EXTENSIONS = {'.html', '.js', '.css', '.png', '.jpg', '.webp', '.mp4', '.apk', '.zip', '.txt'}
+EXTENSIONS = {'.html', '.js', '.css', '.png', '.jpg', '.webp', '.vtt', '.mp4', '.apk', '.zip', '.txt'}
 MANIFESTS = {'app-home.json', 'apps.json', 'promotions.json', 'manifest.webmanifest', 'SHA256SUMS'}
 
 

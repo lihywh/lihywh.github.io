@@ -42,26 +42,7 @@
   },
   "name": "PicPuzzle",
   "description": "Slide photo tiles back into place. Choose a built-in picture or one from your device and try a daily puzzle.",
-  "screenshots": [
-    {
-      "path": "/download/picpuzzle/screens/en/01.jpg",
-      "width": 810,
-      "height": 1440,
-      "caption": "Choose a photo"
-    },
-    {
-      "path": "/download/picpuzzle/screens/en/02.jpg",
-      "width": 810,
-      "height": 1440,
-      "caption": "Solve a slide puzzle"
-    },
-    {
-      "path": "/download/picpuzzle/screens/en/03.jpg",
-      "width": 810,
-      "height": 1440,
-      "caption": "Try the daily puzzle"
-    }
-  ],
+  "screenshots": [],
   "translations": {
     "zh-Hans": {
       "name": "趣味拼图",
@@ -91,27 +72,10 @@
     "zh-Hant": {
       "name": "趣味拼圖",
       "description": "移動拼圖方塊還原照片。可以選用內建圖片、裝置裡的照片，或試試每日拼圖。",
-      "screenshots": [
-        {
-          "path": "/download/picpuzzle/screens/en/01.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "選擇圖片"
-        },
-        {
-          "path": "/download/picpuzzle/screens/en/02.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "移動方塊"
-        },
-        {
-          "path": "/download/picpuzzle/screens/en/03.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "挑戰每日拼圖"
-        }
-      ],
-      "preview_alt": "趣味拼圖"
+      "screenshots": [],
+      "preview_alt": "趣味拼圖",
+      "screenshots_pending": true
     }
-  }
+  },
+  "screenshots_pending": true
 }

@@ -107,6 +107,7 @@ summary { width: fit-content; padding: .62rem .2rem; color: var(--accent); curso
   list-style: none;
 }
 
+.screenshots li:only-child { max-width: 21rem; }
 .screenshots a { display: block; text-decoration: none; }
 .screenshots img {
   display: block;

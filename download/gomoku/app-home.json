@@ -68,22 +68,16 @@
       "description": "离线下五子棋，可以挑战电脑、和朋友同屏对弈，或完成每日挑战。",
       "screenshots": [
         {
-          "path": "/download/gomoku/screens/en/01.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "离线下棋"
+          "path": "/download/gomoku/screens/zh-hans/01.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "选择人机对战、双人对战或每日挑战"
         },
         {
-          "path": "/download/gomoku/screens/en/02.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "选择对手难度"
-        },
-        {
-          "path": "/download/gomoku/screens/en/03.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "同机双人对弈"
+          "path": "/download/gomoku/screens/zh-hans/02.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "在人机对战中查看棋局"
         }
       ],
       "preview_alt": "五子连珠"
@@ -93,22 +87,10 @@
       "description": "離線下五子棋，可以挑戰電腦、和朋友同機對弈，或完成每日挑戰。",
       "screenshots": [
         {
-          "path": "/download/gomoku/screens/en/01.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "離線下棋"
-        },
-        {
-          "path": "/download/gomoku/screens/en/02.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "選擇對手難度"
-        },
-        {
-          "path": "/download/gomoku/screens/en/03.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "同機雙人對弈"
+          "path": "/download/gomoku/screens/zh-hant/01.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "選擇人機對戰、雙人對戰或每日挑戰"
         }
       ],
       "preview_alt": "五子連珠"

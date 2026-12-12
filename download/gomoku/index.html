@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gomoku · App homepage</title>
+  <title>Gomoku · Android download · Block a threat and make five</title>
   <meta name="description" content="Play five in a row offline. Challenge the computer, share a board with a friend, or try a daily challenge.">
 
   <link rel="canonical" href="https://lihywh.github.io/download/gomoku/">
@@ -23,6 +23,8 @@
   <meta property="og:image:alt" content="Gomoku">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/download/app-home.css">
+  <link rel="stylesheet" href="/download/lessons.css">
+  <script src="/download/lessons.js" defer></script>
 <link rel="stylesheet" href="/download/more-apps.css">
 <script src="/download/more-apps.js" defer></script>
   <script src="/download/app-home.js" defer></script>
@@ -60,17 +62,32 @@
           </div>
         </details>
       </div>
-      <figure class="app-art">
-        <img src="/download/gomoku/preview.png" alt="Gomoku" width="1200" height="630" fetchpriority="high">
-      </figure>
+      <section class="lesson" id="demo" aria-labelledby="lesson-title">
+        <p class="lesson-label">Try it yourself</p>
+        <h2 id="lesson-title">Block a threat and make five</h2>
+        <p class="lesson-prompt">Pause at 0:04. Find the open end of White’s row before Black moves.</p>
+        <div class="lesson-player">
+          <video controls playsinline preload="none" poster="/download/lessons/gomoku-en.jpg" src="/download/lessons/gomoku-en.mp4" width="800" height="450" aria-labelledby="lesson-title"><track kind="captions" src="/download/lessons/gomoku-en.vtt" srclang="en"></video>
+          <div class="lesson-links">
+            <button type="button" data-youtube="aEFUhVmIUQg" data-local="Back to local video" hidden aria-describedby="player-note">Load YouTube player</button>
+            <a href="https://www.youtube.com/watch?v=aEFUhVmIUQg" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          </div>
+          <small id="player-note">0:20 · Only the YouTube options connect to YouTube.</small>
+        </div>
+        <ol>
+          <li>Start a two-player game. Look for four white stones in a row with one end already blocked.</li>
+          <li>Before playing Black, check the open end. Can a black stone there also extend a diagonal of four?</li>
+          <li>Play that intersection. Count the five black stones, then trace the white line to see why it can no longer grow.</li>
+        </ol>
+      </section>
     </header>
 
     <section class="screenshots" aria-labelledby="screens-title">
       <h2 id="screens-title">Screenshots</h2>
       <ul>
-        <li><a href="/download/gomoku/screens/en/01.jpg"><img src="/download/gomoku/screens/en/01.jpg" width="810" height="1440" alt="" loading="lazy"><span>Offline play</span></a></li>
-        <li><a href="/download/gomoku/screens/en/02.jpg"><img src="/download/gomoku/screens/en/02.jpg" width="810" height="1440" alt="" loading="lazy"><span>Choose a computer opponent</span></a></li>
-        <li><a href="/download/gomoku/screens/en/03.jpg"><img src="/download/gomoku/screens/en/03.jpg" width="810" height="1440" alt="" loading="lazy"><span>Two players on one device</span></a></li>
+        <li><a href="/download/gomoku/screens/en/01.jpg"><img src="/download/gomoku/screens/en/01.jpg" width="810" height="1440" alt="Offline play" loading="lazy"><span aria-hidden="true">Offline play</span></a></li>
+        <li><a href="/download/gomoku/screens/en/02.jpg"><img src="/download/gomoku/screens/en/02.jpg" width="810" height="1440" alt="Choose a computer opponent" loading="lazy"><span aria-hidden="true">Choose a computer opponent</span></a></li>
+        <li><a href="/download/gomoku/screens/en/03.jpg"><img src="/download/gomoku/screens/en/03.jpg" width="810" height="1440" alt="Two players on one device" loading="lazy"><span aria-hidden="true">Two players on one device</span></a></li>
       </ul>
     </section>
 
@@ -85,62 +102,62 @@
 <section class="app-catalog" aria-labelledby="app-catalog-title">
   <h2 id="app-catalog-title" data-catalog-hans="更多应用" data-catalog-hant="更多應用程式">More apps</h2>
   <ul>
-    <li><a href="/download/reversi/">
+    <li><a href="/download/reversi/?lang=en">
       <img src="/download/reversi/icon.png" width="28" height="28" alt="" loading="lazy">
       <span data-catalog-hans="黑白棋" data-catalog-hant="黑白棋">Reversi</span>
       <span class="catalog-arrow" aria-hidden="true">›</span>
     </a></li>
-    <li><a href="/download/gopad/">
+    <li><a href="/download/gopad/?lang=en">
       <img src="/download/gopad/icon.png" width="28" height="28" alt="" loading="lazy">
       <span data-catalog-hans="GoPad 围棋" data-catalog-hant="GoPad 圍棋">GoPad</span>
       <span class="catalog-arrow" aria-hidden="true">›</span>
     </a></li>
-    <li><a href="/download/junqi/">
+    <li><a href="/download/junqi/?lang=en">
       <img src="/download/junqi/icon.png" width="28" height="28" alt="" loading="lazy">
       <span data-catalog-hans="军棋同桌" data-catalog-hant="軍棋同桌">Junqi Table</span>
       <span class="catalog-arrow" aria-hidden="true">›</span>
     </a></li>
-    <li><a href="/download/jungletable/">
+    <li><a href="/download/jungletable/?lang=en">
       <img src="/download/jungletable/icon.png" width="28" height="28" alt="" loading="lazy">
       <span data-catalog-hans="斗兽棋同桌" data-catalog-hant="鬥獸棋同桌">Jungle Table</span>
       <span class="catalog-arrow" aria-hidden="true">›</span>
     </a></li>
-    <li><a href="/tea-banqi/">
+    <li><a href="/tea-banqi/en/">
       <img src="/tea-banqi/icon.png" width="28" height="28" alt="" loading="lazy">
       <span data-catalog-hans="茶馆暗棋" data-catalog-hant="茶館暗棋">Tea House Dark Chess</span>
       <span class="catalog-arrow" aria-hidden="true">›</span>
     </a></li>
-    <li><a href="/download/paperplanes/">
+    <li><a href="/download/paperplanes/en/">
       <img src="/download/paperplanes/icon.png" width="28" height="28" alt="" loading="lazy">
       <span data-catalog-hans="纸上猜飞机" data-catalog-hant="紙上猜飛機">Paper Planes</span>
       <span class="catalog-arrow" aria-hidden="true">›</span>
     </a></li>
-    <li><a href="/download/picpuzzle/">
+    <li><a href="/download/picpuzzle/?lang=en">
       <img src="/download/picpuzzle/icon.png" width="28" height="28" alt="" loading="lazy">
       <span data-catalog-hans="趣味拼图" data-catalog-hant="趣味拼圖">PicPuzzle</span>
       <span class="catalog-arrow" aria-hidden="true">›</span>
     </a></li>
-    <li><a href="/paperfold-studio/">
+    <li><a href="/paperfold-studio/?lang=en">
       <img src="/paperfold-studio/icon.png" width="28" height="28" alt="" loading="lazy">
       <span data-catalog-hans="折纸手帖" data-catalog-hant="摺紙手帖">PaperFold Studio</span>
       <span class="catalog-arrow" aria-hidden="true">›</span>
     </a></li>
-    <li><a href="/download/returnpocket/">
+    <li><a href="/download/returnpocket/?lang=en">
       <img src="/download/returnpocket/icon.png" width="28" height="28" alt="" loading="lazy">
       <span data-catalog-hans="ReturnPocket" data-catalog-hant="ReturnPocket">ReturnPocket</span>
       <span class="catalog-arrow" aria-hidden="true">›</span>
     </a></li>
-    <li><a href="/download/amaodash/">
+    <li><a href="/download/amaodash/?lang=en">
       <img src="/download/amaodash/icon.png" width="28" height="28" alt="" loading="lazy">
       <span data-catalog-hans="Amao Dash" data-catalog-hant="Amao Dash">Amao Dash</span>
       <span class="catalog-arrow" aria-hidden="true">›</span>
     </a></li>
-    <li><a href="/download/apkmanager/">
+    <li><a href="/download/apkmanager/?lang=en">
       <img src="/download/apkmanager/icon.png" width="28" height="28" alt="" loading="lazy">
       <span data-catalog-hans="APK 批量管理器" data-catalog-hant="APK 批次管理器">Apk Manager</span>
       <span class="catalog-arrow" aria-hidden="true">›</span>
     </a></li>
-    <li><a href="/download/rideledger/">
+    <li><a href="/download/rideledger/en/">
       <img src="/download/rideledger/icon.png" width="28" height="28" alt="" loading="lazy">
       <span data-catalog-hans="踏程" data-catalog-hant="踏程">Workout Trace</span>
       <span class="catalog-arrow" aria-hidden="true">›</span>

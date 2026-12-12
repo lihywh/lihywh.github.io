@@ -120,8 +120,23 @@ def check(out, live):
             require(doc.values('input', 'value', id='app-address') == [BRAND + path], 'Wrong share: ' + address)
             require(doc.values('meta', 'content', property='og:url') == [BRAND + path], 'Wrong card: ' + address)
             require(urljoin(BRAND, meta['privacy_policy']) in doc.values('a','href'), 'Wrong policy: ' + address)
-            others = {h for h in doc.values('a', 'href') if h in manifests}
-            require(others == set(manifests) - {path}, 'Incomplete or self-referencing catalog: ' + address)
+            lang = doc.values('html', 'lang')[0]
+            wanted = set()
+            for base, other in manifests.items():
+                if base == path:
+                    continue
+                if lang in other.get('translations', {}):
+                    wanted.add(base + lang.lower() + '/')
+                elif lang == other['lang'] and other.get('translations'):
+                    wanted.add(base + '?lang=' + lang)
+                else:
+                    wanted.add(base)
+            _, marker, catalog_html = read(address).partition('<section class="app-catalog"')
+            require(marker, 'Missing app catalog: ' + address)
+            more = Page(catalog_html.partition('</section>')[0])
+            others = more.values('a', 'href')
+            require(set(others) == wanted and len(others) == len(wanted),
+                    'Incomplete, wrong language or self-referencing catalog: ' + address)
         if 'galaxy' in meta:
             address = path + 'galaxy/'
             require(Page(read(address)).values('input', 'value', id='app-address') == [BRAND+address],

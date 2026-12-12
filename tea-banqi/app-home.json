@@ -79,22 +79,10 @@
       "description": "翻一枚棋决定先手阵营。可离线练习、同机双人，或和附近的朋友对弈。",
       "screenshots": [
         {
-          "path": "/tea-banqi/screens/en/01.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "选择对战模式"
-        },
-        {
-          "path": "/tea-banqi/screens/en/02.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "翻棋对弈"
-        },
-        {
-          "path": "/tea-banqi/screens/en/03.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "查看规则"
+          "path": "/tea-banqi/screens/zh-hans/01.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "选择人机练习、同屏双人或附近双人"
         }
       ],
       "resources": [
@@ -115,22 +103,10 @@
   "description": "翻一枚棋決定先手陣營。可離線練習、同機雙人，或和附近的朋友對弈。",
   "screenshots": [
     {
-      "path": "/tea-banqi/screens/en/01.jpg",
-      "width": 810,
-      "height": 1440,
-      "caption": "選擇對戰模式"
-    },
-    {
-      "path": "/tea-banqi/screens/en/02.jpg",
-      "width": 810,
-      "height": 1440,
-      "caption": "翻棋對弈"
-    },
-    {
-      "path": "/tea-banqi/screens/en/03.jpg",
-      "width": 810,
-      "height": 1440,
-      "caption": "檢視規則"
+      "path": "/tea-banqi/screens/zh-hant/01.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "選擇人機練習、同螢雙人或附近雙人"
     }
   ],
   "resources": [

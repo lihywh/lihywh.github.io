@@ -1,0 +1,530 @@
+{
+  "/download/amaodash/preview.png": {
+    "language": "en",
+    "sha256": "a08196e6e976ca04f12f4bec9edce71a6b697826d076b315bd320aed33055ee2"
+  },
+  "/download/amaodash/screens/en/01.jpg": {
+    "language": "en",
+    "sha256": "3c929ea32390f8ea4fe79d68f0236e20c8a1190e8d8432c268df05f2a0d72c12"
+  },
+  "/download/amaodash/screens/en/02.jpg": {
+    "language": "en",
+    "sha256": "17819295bd790c9fd17ceca6254e01e27d21f6bb3c4348248fa4f81ca0e8380c"
+  },
+  "/download/amaodash/screens/en/03.jpg": {
+    "language": "en",
+    "sha256": "343f04c41280261ebe9f5c6eb5ee08cc751ec1232db0f54535149c1cd479bb50"
+  },
+  "/download/amaodash/screens/zh-hans/01.jpg": {
+    "language": "zh-Hans",
+    "sha256": "22707fc151d14ed3d5dfb06c088e8027070547959a619109b35c061052112c86"
+  },
+  "/download/amaodash/screens/zh-hans/02.jpg": {
+    "language": "zh-Hans",
+    "sha256": "f9b51729cc2bcbb0eaa678dc32ddce11baa2a3b544855733449f476e4459bc16"
+  },
+  "/download/amaodash/screens/zh-hans/03.jpg": {
+    "language": "zh-Hans",
+    "sha256": "95c84242ce36d56a06a2349c5ca831145e03561426fa410fbdf7502c0f1aae40"
+  },
+  "/download/apkmanager/flow-1.webp": {
+    "language": "mix",
+    "sha256": "0410266f1ac10347cfc2c9d36d1ec48b0cda6e8d8a19cb6ed342661e6fad7580"
+  },
+  "/download/apkmanager/flow-2.webp": {
+    "language": "mix",
+    "sha256": "17409ab09c76a17cb81dc656a73ef74c7638a244830efbbc260c460fb2961f23"
+  },
+  "/download/apkmanager/flow-3.webp": {
+    "language": "mix",
+    "sha256": "67e89825f7274761debe0c040c27e48900f259f2aaeb63bd7b4d8350aa9df02e"
+  },
+  "/download/apkmanager/flow-4.webp": {
+    "language": "mix",
+    "sha256": "606e4aedff9c66620e295ba79db7d646c58025b98142994307fa61a0b2b4542a"
+  },
+  "/download/apkmanager/flow-en-48-1.png": {
+    "language": "en",
+    "sha256": "4ee19e8bf2fea45fe5d628f7bb15fe8e2f2226432237f06b9acf8b16953fd7bc"
+  },
+  "/download/apkmanager/flow-en-48-2.png": {
+    "language": "en",
+    "sha256": "63f09a2fdbf1170a5c8af7e415aff9e2b11169694a998884721f8c87c8a7020d"
+  },
+  "/download/apkmanager/flow-en-48-3.png": {
+    "language": "en",
+    "sha256": "343462c45241e6ca23dc1215b1bda9b7088225cb14aeca7b40e9b548f2f6b647"
+  },
+  "/download/apkmanager/flow-en-48-4.png": {
+    "language": "en",
+    "sha256": "8152ea6c3f690cd3cc8a7eaeb72d854dae41161712c856037542044d0a2182c5"
+  },
+  "/download/apkmanager/overview.mp4": {
+    "language": "mix",
+    "sha256": "ca49ddeaaaa67554fd2b2ec461d0e0af35d475d18755c643cc77e2a1dc0e5c65"
+  },
+  "/download/apkmanager/preview.png": {
+    "language": "en",
+    "sha256": "2210a27f10a9d19a797dd9494c847a2814101da8acd5f3dab6d05a377b21a510"
+  },
+  "/download/apkmanager/screens/zh-hans/01.png": {
+    "language": "zh-Hans",
+    "sha256": "ba95056ed014c5f9bd6c2f63bd8c78b4a0e205deea6bf15ae535b2ebae22cbbc"
+  },
+  "/download/apkmanager/screens/zh-hans/02.png": {
+    "language": "zh-Hans",
+    "sha256": "411c79a2d4d24c265823b17971aa83b108adb077bc4dfdfa7df07778cda112db"
+  },
+  "/download/apkmanager/screens/zh-hans/03.png": {
+    "language": "zh-Hans",
+    "sha256": "c1310cf449fd881c5633b6c1cdecf603936bddc47ba0f1207381482c0d083781"
+  },
+  "/download/gomoku/preview.png": {
+    "language": "en",
+    "sha256": "00dfaa63aaf3f6113f438c8b7d45ba674e7fbaf88023f718a3ebe87e44e3ae34"
+  },
+  "/download/gomoku/screens/en/01.jpg": {
+    "language": "en",
+    "sha256": "8ef350e55ece7303baa09ba14da448b77b53e146c0e615b863d7c4e4ba74fe20"
+  },
+  "/download/gomoku/screens/en/02.jpg": {
+    "language": "en",
+    "sha256": "c1298e4964e889426b05f3545e25d65637746f155cbe4ffb95b20e743c4df410"
+  },
+  "/download/gomoku/screens/en/03.jpg": {
+    "language": "en",
+    "sha256": "4a607549a600be0759afe5eafa051867c9048164884d55a71d5a3d2cffdb5b92"
+  },
+  "/download/gomoku/screens/zh-hans/01.png": {
+    "language": "zh-Hans",
+    "sha256": "3779b06b729b56d5b512e0771f90fde1e801c650598dd3d313393524c71a20f5"
+  },
+  "/download/gomoku/screens/zh-hans/02.png": {
+    "language": "zh-Hans",
+    "sha256": "e360257ee9a043de3ac7132e2398eba60fae424957b41a1678c8f6d7ef45270c"
+  },
+  "/download/gomoku/screens/zh-hant/01.png": {
+    "language": "zh-Hant",
+    "sha256": "dc51dfe89b439a456a08cb72c4eb1da8798868bfd02972ce5b3d0fff08e0bbc6"
+  },
+  "/download/gopad/preview.png": {
+    "language": "en",
+    "sha256": "0c5e4a248d87835538f8d3dcb5cec8b1e23f351ad2469517a452378f3ca5d6dd"
+  },
+  "/download/gopad/screens/en/01.jpg": {
+    "language": "en",
+    "sha256": "c9724f14fd890fe633b2960f6ad1505f2038f4ba72f2146e9b1fda682d5fd201"
+  },
+  "/download/gopad/screens/en/02.jpg": {
+    "language": "en",
+    "sha256": "2c6b02066af16a7a0699c3d3af405630d9db5b8771c816142b110fc58a3d2bbc"
+  },
+  "/download/gopad/screens/en/03.jpg": {
+    "language": "en",
+    "sha256": "7affe90dd406ac834e01e340816bbc1fee31f5e573b570b43c720d054a9dfaf0"
+  },
+  "/download/gopad/screens/zh-hans/01.jpg": {
+    "language": "zh-Hans",
+    "sha256": "fc48ea9777acf12a4a225f74a46b81b327a941d7e6d2502cded5538a308670be"
+  },
+  "/download/gopad/screens/zh-hans/02.jpg": {
+    "language": "zh-Hans",
+    "sha256": "9c7d8c261d1af7099fa83835b2a8f6f193585ad206f91c667c23009a7c089e93"
+  },
+  "/download/gopad/screens/zh-hans/03.jpg": {
+    "language": "zh-Hans",
+    "sha256": "2662603f7870d5bfd13806ce688a586d7cd0fe640202e125cab80652c2353f92"
+  },
+  "/download/jungletable/preview.png": {
+    "language": "mix",
+    "sha256": "c7758982248844878c7734e4df04aa4d04018931b09b6377b599b5a70f4435b9"
+  },
+  "/download/jungletable/screens/en/board.jpg": {
+    "language": "en",
+    "sha256": "e33d8333711c232d65f6e002fa4942a82d41b54ea6d22983b5040136187a0502"
+  },
+  "/download/jungletable/screens/en/home.jpg": {
+    "language": "en",
+    "sha256": "843b536b4c7bca6499ca8f3f08f20042dbf877be5bec7c15a159faf67b735df7"
+  },
+  "/download/jungletable/screens/en/nearby.jpg": {
+    "language": "en",
+    "sha256": "0cc3bc45f9048a97f3604e359b56497d65ef91704eeed7ccacc7c00ac6a7b708"
+  },
+  "/download/jungletable/screens/zh-hans/board.jpg": {
+    "language": "zh-Hans",
+    "sha256": "2ffc52852ff26545699104a2c5080d8deb5ebcc87ef3a07bafbd05bc65aa1c59"
+  },
+  "/download/jungletable/screens/zh-hans/home.jpg": {
+    "language": "zh-Hans",
+    "sha256": "39ec6fdde780d3fbe59abc93c4abd149a458a7853c3f2795efb60faa036edc90"
+  },
+  "/download/jungletable/screens/zh-hans/nearby.jpg": {
+    "language": "zh-Hans",
+    "sha256": "a5a9ae704f34b95e691639dff844b98339fffcc9f18fdd66306e300a162457a1"
+  },
+  "/download/jungletable/screens/zh-hant/board.jpg": {
+    "language": "zh-Hant",
+    "sha256": "534f07ea49dabf38a46fa89cbf19e4532dfdd1b780310860dd9fb57b24e08e6b"
+  },
+  "/download/jungletable/screens/zh-hant/home.jpg": {
+    "language": "zh-Hant",
+    "sha256": "769885cd90c1778c752fc2fa46e441d77cfad7152269579a6c11b7c723f7e86e"
+  },
+  "/download/jungletable/screens/zh-hant/nearby.jpg": {
+    "language": "zh-Hant",
+    "sha256": "59f5008173b31f1bdd1ae0f708ebe60ba9be4b9f41630be01bfac5f0f8e39d42"
+  },
+  "/download/junqi/preview.png": {
+    "language": "en",
+    "sha256": "9786614fcce717c122aff1518277f962700b6c4bb56b598e4b1e955d18b34cdd"
+  },
+  "/download/junqi/screens/en/01.jpg": {
+    "language": "en",
+    "sha256": "10a323b8d15e30f5fbdcc7e676c7a1354ce0d1613d2d02fac6b1f35c28842b8e"
+  },
+  "/download/junqi/screens/en/02.jpg": {
+    "language": "en",
+    "sha256": "ec1fb58645f206c87875aae0c4c29896f6273104e52dc4ab9ce89b45037d485a"
+  },
+  "/download/junqi/screens/en/03.jpg": {
+    "language": "en",
+    "sha256": "d413b4a2f84245b01fd848a1a874f6f90f5a7ccd8516b283335ee3f8f9cdd355"
+  },
+  "/download/junqi/screens/zh-hans/01.jpg": {
+    "language": "zh-Hans",
+    "sha256": "dda09ed30b173ebad090c6f29fd3cc41eb0b253413d1eddeb29c39ea0773746f"
+  },
+  "/download/junqi/screens/zh-hans/02.jpg": {
+    "language": "zh-Hans",
+    "sha256": "5c57c0376a18394d4d51a13df12fbfb2bfe84147f9f5fa632ffab708ca711d6d"
+  },
+  "/download/junqi/screens/zh-hans/03.jpg": {
+    "language": "zh-Hans",
+    "sha256": "7adb46b4bb7b28dcaa5cfc12aee06541505de601e34fd1e11ebbc5974e16cbbb"
+  },
+  "/download/junqi/screens/zh-hant/01.png": {
+    "language": "zh-Hant",
+    "sha256": "815ac979f12c47933add4c369fe34ad257ec3595663407f666dc9b57611fdecb"
+  },
+  "/download/junqi/screens/zh-hant/02.png": {
+    "language": "zh-Hant",
+    "sha256": "24cb57170e6e8afa7bd5165d8484e7a36bc2dde5137c07d352d00f0cb69f484b"
+  },
+  "/download/junqi/screens/zh-hant/03.png": {
+    "language": "zh-Hant",
+    "sha256": "0a9e4232d5f8099a2dbde78126a52757fcc313e11c9636328dd50444db3ccf43"
+  },
+  "/download/lessons/gomoku-en.jpg": {
+    "language": "en",
+    "sha256": "bc4e4a9fd29c52720355bf3c7499da3f9b6a36dc54edbfed4cfcdd2f36c6c172"
+  },
+  "/download/lessons/gomoku-en.mp4": {
+    "language": "en",
+    "sha256": "9f4cd11b3af332bda6bb8649327ad2dfe25e9a7e3b99bfc77e415673b37ecc40",
+    "youtube": "aEFUhVmIUQg"
+  },
+  "/download/lessons/gomoku-en.vtt": {
+    "language": "en",
+    "sha256": "8f9652b400d264a2e5a3893246a232b961e0717777c5155b70153a263c55514a"
+  },
+  "/download/lessons/gopad-en.jpg": {
+    "language": "en",
+    "sha256": "df055d3e4a08089327f55195e5256982ed4d2589a7bb5185fe81d36732a1509c"
+  },
+  "/download/lessons/gopad-en.mp4": {
+    "language": "en",
+    "sha256": "438f13bc71fa51d1b75e939470eda0e2c6727a63d0bccb471910a6044a271d80",
+    "youtube": "ftLINo0JvZM"
+  },
+  "/download/lessons/gopad-en.vtt": {
+    "language": "en",
+    "sha256": "da409a8355a3d2987b1944922ea4a36a69f48be8bbb034fbd1258876415fa305"
+  },
+  "/download/lessons/replay-en.jpg": {
+    "language": "en",
+    "sha256": "3597fb0a9eb617541cc3c1b9f2153a585a2c29d1068ede8ab304610b9156c91a"
+  },
+  "/download/lessons/replay-en.mp4": {
+    "language": "en",
+    "sha256": "adcf4237254c33529a4e2f48a59597bf6123c5c5f3f75e12cbab7d229c33be41",
+    "youtube": "9ePf3Pph-7Y"
+  },
+  "/download/lessons/replay-en.vtt": {
+    "language": "en",
+    "sha256": "bc1fda5a06a2f59d5ca0a305ef642e2ccd139216e96ddc21d66ebd5a4aba8d77"
+  },
+  "/download/lessons/reversi-en.jpg": {
+    "language": "en",
+    "sha256": "cfb70546c93b87c6b7adb28c54a5c0ac6c3d9000678a91f847d72daceb7146c2"
+  },
+  "/download/lessons/reversi-en.mp4": {
+    "language": "en",
+    "sha256": "d6cfdf273d82533d3bea24b6b950f87472fbcdbef0796a37605bc70831c825a2",
+    "youtube": "W7HIHxTRUBE"
+  },
+  "/download/lessons/reversi-en.vtt": {
+    "language": "en",
+    "sha256": "f01e1e1691f8578817983fcbfd1f00fe9ca890172b1d57292da23589e393c79b"
+  },
+  "/download/lessons/reversi-zh-hans.jpg": {
+    "language": "zh-Hans",
+    "sha256": "d03f7730a561a0b3b166985482680f3d17e7ea8adf0335891d25a9cc7031fec1"
+  },
+  "/download/lessons/reversi-zh-hans.mp4": {
+    "language": "zh-Hans",
+    "sha256": "73902dede527ce168da03b5a9eae1c0bcca2bf32ac778d9307b19acd77ff6699",
+    "youtube": "do49p26hpu8"
+  },
+  "/download/lessons/reversi-zh-hans.vtt": {
+    "language": "zh-Hans",
+    "sha256": "ac922341bdb712bb935aafd576aa7dbca6ffc974a24ea4e070793220c3659761"
+  },
+  "/download/lessons/reversi-zh-hant.jpg": {
+    "language": "zh-Hant",
+    "sha256": "13e31ca9271070975574a8151251885f210cd32972b41ee665e80c8a85314b55"
+  },
+  "/download/lessons/reversi-zh-hant.mp4": {
+    "language": "zh-Hant",
+    "sha256": "9a50369ac1a38afab29958253b08628aedf8166c4b1b298e6a9043bbc381187f",
+    "youtube": "gpJkx1YtgtM"
+  },
+  "/download/lessons/reversi-zh-hant.vtt": {
+    "language": "zh-Hant",
+    "sha256": "6c21c7c28f3863fe0419df094c8002e207578b8c5f4b509cb3a342d4a428e5bc"
+  },
+  "/download/paperplanes/folded_plane.jpg": {
+    "language": "neutral",
+    "sha256": "8454216e0617d2d396754170abba0abbafa7426190e28b69d23986c401b6a35c"
+  },
+  "/download/paperplanes/preview.jpg": {
+    "language": "neutral",
+    "sha256": "ec0c34c6b9fde85852836713af4ea5bf0e3f124204ed943ddbf096704fe3896a"
+  },
+  "/download/paperplanes/screens/en/01.jpg": {
+    "language": "en",
+    "sha256": "15c8ffb477e18e152c058ade1781c197aa90ce4039135e1e25ce7408ff9d7b39"
+  },
+  "/download/paperplanes/screens/en/02.jpg": {
+    "language": "en",
+    "sha256": "d00d579ecd513a7b55542b9c6bfa16aa4ad45272ec25a8f63f3f76fd49f73256"
+  },
+  "/download/paperplanes/screens/en/03.jpg": {
+    "language": "en",
+    "sha256": "03c1b3ad0338a28d6f6195e36c7f8d732a6093bf3b28e00127cb5b5ae5fd2aa8"
+  },
+  "/download/paperplanes/screens/zh-hans/01.jpg": {
+    "language": "zh-Hans",
+    "sha256": "360ba978570ff0ed3c756fd73dd34bb9f1b29b40acd5ef9ddc929c0891ee6d50"
+  },
+  "/download/paperplanes/screens/zh-hans/02.jpg": {
+    "language": "zh-Hans",
+    "sha256": "b6bda52e0085454fad73e65ccc5dd3908d6a9bcf313b25f4fa4c4ed561635d6f"
+  },
+  "/download/paperplanes/screens/zh-hans/03.jpg": {
+    "language": "zh-Hans",
+    "sha256": "2d985738e2742655d344facc9317f8b597f1b1bd1ccc5cdbb487feba2d8c41a4"
+  },
+  "/download/picpuzzle/preview.png": {
+    "language": "en",
+    "sha256": "f952feda03904cc3e60d43ca939b44768856f0e28086767bd0834d182fe7d461"
+  },
+  "/download/picpuzzle/screens/en/01.jpg": {
+    "language": "zh-Hans",
+    "sha256": "73d4e2de1af67795354b894d99957441d0d4eb2ef94e1b12742f06251dec7e0c"
+  },
+  "/download/picpuzzle/screens/en/02.jpg": {
+    "language": "zh-Hans",
+    "sha256": "db20e0ea7312e7eceb4912a02511dc9d18d551715ed7c4cb87e1966f7a15770c"
+  },
+  "/download/picpuzzle/screens/en/03.jpg": {
+    "language": "zh-Hans",
+    "sha256": "1599615bbd84c3f906fbcd5b3941a10e9e167d32e51a3404abddc332de287ce6"
+  },
+  "/download/returnpocket/preview.png": {
+    "language": "en",
+    "sha256": "2cb2c021b47cfc882ab2368fe844b8148af8b593c5b0ead4ad7e825a0b4102c6"
+  },
+  "/download/returnpocket/screens/en/01.jpg": {
+    "language": "en",
+    "sha256": "07cadc9d5c47589a0349397f1d9c3d5ee1b77d86700e2712bcd06cce3c5a3311"
+  },
+  "/download/returnpocket/screens/en/02.jpg": {
+    "language": "en",
+    "sha256": "cbf0006282e90602e65dbc643c95bf0bb34a0f806cc577c0a96b963abcaf24a5"
+  },
+  "/download/returnpocket/screens/en/03.jpg": {
+    "language": "en",
+    "sha256": "8a4101436330018437dd291e1d658d3e7640a8ca63791df4989e72f1de2dd448"
+  },
+  "/download/returnpocket/screens/zh-hans/01.png": {
+    "language": "zh-Hans",
+    "sha256": "03cf7098f10ad0e3f5dea525c8743f4f7318bc0560bfc82a19559a28fd17aa53"
+  },
+  "/download/reversi/preview.png": {
+    "language": "en",
+    "sha256": "9cbe67082f6d9d82e2a41f19533070dc0ec63b6b20023845a275610be6e8ea44"
+  },
+  "/download/reversi/screens/en/01.jpg": {
+    "language": "en",
+    "sha256": "d74609c688567c5bd3337e55f5c433255ef5d2d8e795e89c4eba08f31bd99b40"
+  },
+  "/download/reversi/screens/en/02.jpg": {
+    "language": "en",
+    "sha256": "70d23baabfd962a9d7d7a211738db72f8248975d2a5311d5a4fb8b96ce38a1b1"
+  },
+  "/download/reversi/screens/en/03.jpg": {
+    "language": "en",
+    "sha256": "3dc598be9aa9faed5186c18ba419aa9e19b3e4981059ce0d413838c8981aed9f"
+  },
+  "/download/reversi/screens/zh-hans/01.jpg": {
+    "language": "zh-Hans",
+    "sha256": "c40ec6ac5daa54222f449c1492e9f9b9f30afb70a11e958e26a1691ac5e597ea"
+  },
+  "/download/reversi/screens/zh-hans/02.jpg": {
+    "language": "zh-Hans",
+    "sha256": "35600463d8b3350bc6396e258503e5ad2bf5d35adba53d381467ac7943b7ea96"
+  },
+  "/download/reversi/screens/zh-hans/03.jpg": {
+    "language": "zh-Hans",
+    "sha256": "94c0d82888667958a30577e3d964145984e55d2f9cef5a65062c634f32f319d2"
+  },
+  "/download/reversi/screens/zh-hant/01.jpg": {
+    "language": "zh-Hant",
+    "sha256": "5fcd34b26671f970d046709ba0bf6724cf9087b9de2beaa1ed5d9ebfdcdaea4e"
+  },
+  "/download/reversi/screens/zh-hant/02.jpg": {
+    "language": "zh-Hant",
+    "sha256": "efc79a72813444fcf3d8d1adcdfd07523e771ef7d299fb4c688aa44406367037"
+  },
+  "/download/reversi/screens/zh-hant/03.jpg": {
+    "language": "zh-Hant",
+    "sha256": "a0d95215aa04aef0522f5f4cccfead549c33de3ecb98c67998e23efa04422d02"
+  },
+  "/download/rideledger/preview.png": {
+    "language": "mix",
+    "sha256": "2ab78761486900bdb53ea0f06aedbc70e494ddf6d8df37d9f05f1d6d1b0a297e"
+  },
+  "/download/rideledger/screens/en/gallery.png": {
+    "language": "en",
+    "sha256": "49cdc252ce35df48c505c97d897eeedca64f130f7666c95b3c6b886b856efd8d"
+  },
+  "/download/rideledger/screens/en/indoor.png": {
+    "language": "en",
+    "sha256": "ce4c379b3114897f870b677d7e72e8698e4e7cc7ebf6f4597175beecacfc1d8b"
+  },
+  "/download/rideledger/screens/en/ride.png": {
+    "language": "en",
+    "sha256": "a33bbcd7a4f2ac5a84f39828b9b9d0cfee23966bb52a0c52a866dfd938c3a779"
+  },
+  "/download/rideledger/screens/en/route.png": {
+    "language": "en",
+    "sha256": "45d27a9de3dff12ad132ab5318903360448cb3e55f1a0eb35560f2da17b7b3c1"
+  },
+  "/download/rideledger/screens/zh-hans/gallery.png": {
+    "language": "zh-Hans",
+    "sha256": "c62fd4a2bf4976a85b49423d10a77fb37257438c1f849b65bcb0b2bae8062b7a"
+  },
+  "/download/rideledger/screens/zh-hans/indoor.png": {
+    "language": "zh-Hans",
+    "sha256": "0169c1071227dafe94a6cfb1ba39343c22d7e89d8ec948178e5f55d8a711fa4c"
+  },
+  "/download/rideledger/screens/zh-hans/ride.png": {
+    "language": "zh-Hans",
+    "sha256": "4de9d46ae1ca0d6e58dd038b5ff4f3d3ebfd647c1e6a4942e15cae52dc8845d5"
+  },
+  "/download/rideledger/screens/zh-hans/route.png": {
+    "language": "zh-Hans",
+    "sha256": "ee85bb874c7b7bcf90b9af90e77695ec2b61ea9dcb6676ea189bedb3b3773dce"
+  },
+  "/download/rideledger/screens/zh-hant/gallery.png": {
+    "language": "zh-Hant",
+    "sha256": "57b6ec3e5f4892441fc35a83d2dcbaffa45dd6b38ced32c08f6e4fd672fdfa64"
+  },
+  "/download/rideledger/screens/zh-hant/indoor.png": {
+    "language": "zh-Hant",
+    "sha256": "fe275e41a90af916151998003992eb9e70a4fb663d585069e51033ffa48d8679"
+  },
+  "/download/rideledger/screens/zh-hant/ride.png": {
+    "language": "zh-Hant",
+    "sha256": "74296aae9a67467bde471b78247ba859f0ea5fd8825b32a10474cf01abeccd76"
+  },
+  "/download/rideledger/screens/zh-hant/route.png": {
+    "language": "zh-Hant",
+    "sha256": "09a6c4dcf0271ef7d7024cb1fbeff0a056880e35e76373c540acb1ecc45a1920"
+  },
+  "/paperfold-studio/PaperFold-Studio-en.mp4": {
+    "language": "en",
+    "sha256": "1b1b20d7e13654a548f43ef061fce0e217e13a4be44a7b5db2829f9744f27982",
+    "youtube": "kIQwQWw6XuI"
+  },
+  "/paperfold-studio/PaperFold-Studio-zh.mp4": {
+    "language": "zh-Hans",
+    "sha256": "ef0938d544616a7cab753dd06a40fc91135d3e34d2ebc35f6514e586ac37f66d",
+    "youtube": "2RK_Nv0xUHU"
+  },
+  "/paperfold-studio/poster-en.jpg": {
+    "language": "en",
+    "sha256": "1ef2281236bf7315cfe765357b3a39bd101f1f19bd728053f07a00746e5df4dd"
+  },
+  "/paperfold-studio/poster-zh.jpg": {
+    "language": "zh-Hans",
+    "sha256": "bee800208bbd39f648cbc1bc7e10975efd5fcdb03085666c191a18e94ef37d9a"
+  },
+  "/paperfold-studio/preview.jpg": {
+    "language": "en",
+    "sha256": "d254277c11c8526e7e33621fdea1eaa9fbb5e855e09dc3526d5991564237cc62"
+  },
+  "/paperfold-studio/screens/en/01.jpg": {
+    "language": "en",
+    "sha256": "6a5b4043fa692663f8e62ca6bf9b534762ea18d809b013c1c7fcfda51545ae8d"
+  },
+  "/paperfold-studio/screens/en/02.jpg": {
+    "language": "en",
+    "sha256": "9df53ae7b948dbdceb0f637bc916f57abb3aa22b22ea45a2a8dcb2f33eb45955"
+  },
+  "/paperfold-studio/screens/en/03.jpg": {
+    "language": "en",
+    "sha256": "e7c01e7643144d21fa58fa2ca64f25a04b617210c9b0b4a67ff98968375a302c"
+  },
+  "/paperfold-studio/screens/zh-hans/01.jpg": {
+    "language": "zh-Hans",
+    "sha256": "a3f496d97960919e37114cee62b98d28802150343a4895ee371830778718b5ce"
+  },
+  "/paperfold-studio/screens/zh-hans/02.jpg": {
+    "language": "zh-Hans",
+    "sha256": "f0a737c96bac6c2cf71fc78cde23e9c97a4e99b2209268a6d9c1a9603ac76323"
+  },
+  "/paperfold-studio/screens/zh-hans/03.jpg": {
+    "language": "zh-Hans",
+    "sha256": "5de6c5e10f37766626d1b7fb9044658cedd7e1b7adb0932eb880d2107669e489"
+  },
+  "/tea-banqi/hero.jpg": {
+    "language": "neutral",
+    "sha256": "af84a1831eeddd444e7ee654147007425d1b2b9f8547cec81c9c1d2f3099c92b"
+  },
+  "/tea-banqi/preview.jpg": {
+    "language": "mix",
+    "sha256": "7b009774448b155e3a8a584d6af632d73e75886b91c6045c392ac366caab3e6e"
+  },
+  "/tea-banqi/screens/en/01.jpg": {
+    "language": "en",
+    "sha256": "3b1a645859e012ef61ad86edcce0d5346183fb77a85e97277a19cbfaaf0fd02b"
+  },
+  "/tea-banqi/screens/en/02.jpg": {
+    "language": "en",
+    "sha256": "174546781fc4fbb19435b4e43597fd45ec149755376a636d2048dadde09e0cdc"
+  },
+  "/tea-banqi/screens/en/03.jpg": {
+    "language": "en",
+    "sha256": "e13cf15bff70d2690d604abff82c57c675446c9f6936dd26efbf4093bc9c8f84"
+  },
+  "/tea-banqi/screens/zh-hans/01.png": {
+    "language": "zh-Hans",
+    "sha256": "d540153ab392e97c2d76d4e33467a94e698b01ad0eb4ba7b9d580d3cf67ff95a"
+  },
+  "/tea-banqi/screens/zh-hant/01.png": {
+    "language": "zh-Hant",
+    "sha256": "a0a910f8a7c9a634f2643cf567cbef5fd747d9529c2b7fc85bc69c0345929ca4"
+  }
+}

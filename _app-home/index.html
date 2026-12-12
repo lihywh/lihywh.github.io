@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>$name · $home_label</title>
-  <meta name="description" content="$description">
+  <title>$page_title</title>
+  <meta name="description" content="$search_description">
 $robots
   <link rel="canonical" href="$canonical_url">$alternates
   <link rel="icon" href="$icon">
@@ -18,7 +18,7 @@ $robots
   <meta property="og:image:height" content="$preview_height">
   <meta property="og:image:alt" content="$preview_alt">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/download/app-home.css">
+  <link rel="stylesheet" href="/download/app-home.css">$lesson_assets
 <link rel="stylesheet" href="/download/more-apps.css">
 <script src="/download/more-apps.js" defer></script>
   <script src="/download/app-home.js" defer></script>$analytics_assets
@@ -49,9 +49,7 @@ $resources
           </div>
         </details>
       </div>
-      <figure class="app-art">
-        <img src="$art_path" alt="$art_alt" width="$art_width" height="$art_height" fetchpriority="high">
-      </figure>
+      $feature
     </header>
 
 $screenshots

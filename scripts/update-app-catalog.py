@@ -2,6 +2,7 @@
 """Regenerate the public app directory and More apps on registered download pages."""
 
 import argparse
+from functools import lru_cache
 from html import escape
 import json
 from pathlib import Path
@@ -56,9 +57,24 @@ def site_file(path):
         raise ValueError(f'Path is outside the site: {path}')
     return resolved
 
-def local_label(app):
-    english, simplified, traditional = (escape(app[key], quote=True) for key in ('en', 'hans', 'hant'))
-    return f'data-catalog-hans="{simplified}" data-catalog-hant="{traditional}">{english}'
+@lru_cache(maxsize=None)
+def manifest_for(page):
+    return json.loads(site_file(page + 'app-home.json').read_text(encoding='utf-8'))
+
+
+def localized_href(page, lang, config):
+    translations = config.get('translations', {})
+    if lang in translations:
+        return page + lang.lower() + '/'
+    if lang == config['lang'] and translations:
+        return page + '?lang=' + lang
+    return page
+
+
+def local_label(app, lang):
+    localized = escape(app[NAME_FIELDS[lang]])
+    simplified, traditional = escape(app['hans']), escape(app['hant'])
+    return f'data-catalog-hans="{simplified}" data-catalog-hant="{traditional}">{localized}'
 
 def render_language_nav(lang, urls, label, css_class):
     default = next(iter(urls))
@@ -88,19 +104,19 @@ def render_analytics_settings(lang):
         '  </footer>',
     ])
 
-def render_catalog(apps, current, channel=None):
+def render_catalog(apps, current, lang, channel=None):
     others = [app for app in apps if app['page'] != current['page'] and (not channel or app.get(channel) is True)]
     others.sort(key=lambda app: app['group'] != current['group'])
-    title = local_label({'en': 'More apps', 'hans': '更多应用', 'hant': '更多應用程式'})
+    title = local_label({'en': 'More apps', 'hans': '更多应用', 'hant': '更多應用程式'}, lang)
     lines = [START, '<section class="app-catalog" aria-labelledby="app-catalog-title">',
              f'  <h2 id="app-catalog-title" {title}</h2>', '  <ul>']
     for app in others:
         page = escape(app['page'], quote=True)
-        link = page + f'{channel}/' if channel else page
+        link = page + f'{channel}/' if channel else localized_href(page, lang, manifest_for(page))
         lines.extend([
             f'    <li><a href="{link}">',
             f'      <img src="{page}icon.png" width="28" height="28" alt="" loading="lazy">',
-            f'      <span {local_label(app)}</span>',
+            f'      <span {local_label(app, lang)}</span>',
             '      <span class="catalog-arrow" aria-hidden="true">›</span>',
             '    </a></li>',
         ])
@@ -130,11 +146,7 @@ def directory_card(app, lang, labels):
     localized = translations.get(lang, {})
     description = localized.get('description') or config['description']
     description_lang = lang if localized.get('description') else config['lang']
-    official = page
-    if lang in translations:
-        official += f'{lang.lower()}/'
-    elif lang == config['lang'] and translations:
-        official += f'?lang={lang}'
+    official = localized_href(page, lang, config)
     name = app[NAME_FIELDS[lang]]
     channels = [(labels['apk'], apk['url'])]
     channels.extend((store['name'], store['url']) for store in stores)
@@ -218,14 +230,14 @@ def main():
             raise ValueError(f'Invalid download page: {page}')
         if not site_file(page + 'icon.png').is_file():
             raise ValueError(f'Missing app icon: {page}')
-        config = json.loads(site_file(page + 'app-home.json').read_text(encoding='utf-8'))
+        config = manifest_for(page)
         apk, stores = install_channels(config)
         if config.get('preview') or not apk:
             raise ValueError(f'Homepage apps require a public GitHub Release APK: {page}')
         directory_apps.append({**app, 'config': config, 'channels': (apk, stores)})
         path = site_file(page + 'index.html')
         before = path.read_text(encoding='utf-8')
-        after = update_html(before, render_catalog(apps, app))
+        after = update_html(before, render_catalog(apps, app, config['lang']))
         if after != before:
             changes.append((path, after))
     for lang, url in DIRECTORY_URLS.items():

@@ -159,33 +159,14 @@
     "zh-Hant": {
       "name": "摺紙手帖",
       "description": "用互動 3D 學習 20 個摺紙模型。每步都可以拖動、旋轉和重播，還能查看書角口袋內部的夾層。",
-      "screenshots": [
-        {
-          "path": "/paperfold-studio/screens/zh-hans/01.jpg",
-          "width": 780,
-          "height": 1688,
-          "caption": "選擇課程"
-        },
-        {
-          "path": "/paperfold-studio/screens/zh-hans/02.jpg",
-          "width": 780,
-          "height": 1688,
-          "caption": "折一隻兔子"
-        },
-        {
-          "path": "/paperfold-studio/screens/zh-hans/03.jpg",
-          "width": 780,
-          "height": 1688,
-          "caption": "檢視書角口袋的夾層"
-        }
-      ],
+      "screenshots": [],
       "resources": [
         {
           "label": "開啟網頁版",
           "url": "/paperfold-studio/app/"
         },
         {
-          "label": "觀看演示",
+          "label": "書角練習",
           "url": "#demo"
         },
         {
@@ -213,7 +194,8 @@
         "height": 720
       },
       "availability_note": "iPhone 和 iPad 使用者可以在 Safari 中將網頁版加入主畫面。在支援的瀏覽器中首次完整載入後，可離線開啟課程。",
-      "preview_alt": "摺紙手帖"
+      "preview_alt": "摺紙手帖",
+      "screenshots_pending": true
     }
   }
 }
