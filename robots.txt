@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lihywh.github.io/sitemap.xml
+Sitemap: https://amaoapps.com/sitemap.xml

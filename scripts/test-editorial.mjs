@@ -33,7 +33,7 @@ function validate({book,app,story,lang,cfg,slug,article,product}) {
   assert.ok(product.match(/<title>([^<]+)<\/title>/)[1].includes(escape(story.title)), where);
   assert.ok(!product.match(/<title>([^<]+)<\/title>/)[1].includes(escape(lessons[slug][lang].title)),where);
   assert.ok(story.panels.length>=2 && story.panels.every(([k,s])=>product.includes(escape(k)) && product.includes(escape(s))),where);
-  assert.ok(product.includes('property="og:image" content="https://lihywh.github.io'+story.cover+'"'),where);
+  assert.ok(product.includes('property="og:image" content="https://amaoapps.com'+story.cover+'"'),where);
   const card=media[story.cover];
   assert.equal(card.language,lang,'cover '+where);
   assert.equal(card.version,book.version,where);

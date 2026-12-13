@@ -14,7 +14,7 @@ async function showCatalog() {
   const status = document.getElementById("catalog-status");
   const container = document.getElementById("apps");
   try {
-    const official = "https://lihywh.github.io";
+    const official = "https://amaoapps.com";
     let base = location.origin;
     let response;
     try {

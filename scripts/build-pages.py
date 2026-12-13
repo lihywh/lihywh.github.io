@@ -10,7 +10,7 @@ import sys
 from urllib.parse import urlsplit
 
 from site_brand import ICONS
-from site_origins import BRAND, LEGACY, WEB_APP
+from site_origins import BRAND, LEGACY, WEB_APP, production_build
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_DIRS = {
@@ -116,7 +116,7 @@ def build(out, live):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out', type=Path, default=ROOT/'dist')
-    parser.add_argument('--live', action='store_true', help='Enable indexing and production counts on the custom origin')
+    parser.add_argument('--live', action='store_true', default=production_build(), help='Enable indexing and production counts on the custom origin')
     args = parser.parse_args()
     if args.live and os.getenv('CF_PAGES') and os.getenv('CF_PAGES_BRANCH') != 'main':
         parser.error('Never enable live mode on a preview branch')

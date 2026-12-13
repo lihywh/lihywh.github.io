@@ -1,11 +1,17 @@
-"""Keep historical links valid while a second static deployment is verified."""
+"""Canonical site and the legacy storage origin shared by both deployments."""
+import os
 from urllib.parse import urlsplit
 
 LEGACY = 'https://lihywh.github.io'
 BRAND = 'https://amaoapps.com'
-# Change only after the live cutover. Both generators consume the same value.
-SITE = LEGACY
+SITE = BRAND
 WEB_APP = '/paperfold-studio/app/'
+
+
+def production_build():
+    """The same build command runs on production and PR preview branches."""
+    return (SITE == BRAND and os.getenv('CF_PAGES') == '1'
+            and os.getenv('CF_PAGES_BRANCH') == 'main')
 
 
 def app_links(links, config, origin):

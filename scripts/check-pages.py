@@ -15,7 +15,7 @@ from xml.etree import ElementTree
 
 from app_channels import install_channels
 from site_brand import ICONS
-from site_origins import BRAND, LEGACY, WEB_APP
+from site_origins import BRAND, LEGACY, WEB_APP, production_build
 
 
 def require(value, note):
@@ -199,7 +199,7 @@ def remote(out, paths, live, preview=False):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('out', type=Path)
-    parser.add_argument('--live', action='store_true')
+    parser.add_argument('--live', action='store_true', default=production_build())
     target = parser.add_mutually_exclusive_group()
     target.add_argument('--remote', action='store_true', help='Check the deployed custom domain')
     target.add_argument('--preview', action='store_true', help='Check the project pages.dev site')

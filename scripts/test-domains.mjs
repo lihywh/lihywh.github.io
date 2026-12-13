@@ -75,3 +75,46 @@ test('candidate and live builds isolate hosts, counters and consented events', t
     assert.ok(read(out,'paperfold-studio/index.html').includes('href="'+old+'/paperfold-studio/app/"'));
   }
 });
+
+test('official defaults, historical pages, and sitemap share a single canonical origin', () => {
+  const map = [...read(root,'sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1]));
+  assert.ok(map.length > 0);
+  assert.ok(map.some(u=>u.pathname==='/'));
+  assert.ok(read(root,'robots.txt').includes('Sitemap: '+brand+'/sitemap.xml'));
+  const paths = new Set(map.map(u=>u.pathname));
+  for (const {origin,pathname} of map) {
+    assert.equal(origin,brand);
+    const page = read(root,pathname.slice(1)+'index.html');
+    assert.ok(page.includes('rel="canonical" href="'+brand+pathname+'"'),pathname);
+    assert.doesNotMatch(page, /<meta[^>]+noindex/i,pathname);
+    for (const [,url] of page.matchAll(/<link rel="alternate" hreflang="[^"]+" href="([^"]+)"/g)) {
+      const u=new URL(url);
+      assert.equal(u.origin,brand);
+      assert.ok(paths.has(u.pathname),url);
+    }
+    for (const [,url] of page.matchAll(/<meta property="og:(?:url|image)" content="([^"]+)"/g)) {
+      assert.equal(new URL(url).origin,brand);
+    }
+  }
+  for (const {page} of JSON.parse(read(root,'download/apps.json'))) {
+    const path = page.slice(1)+'app-home.json';
+    const policy = JSON.parse(read(root,path)).privacy_policy;
+    const links = JSON.parse(python('scripts/render-app-home.py','--links',path));
+    assert.deepEqual(links,{official_url:brand+page,privacy_url:new URL(policy,brand).href});
+    assert.ok(read(root,page.slice(1)+'index.html').includes('value="'+brand+page+'"'));
+  }
+  // The installed offline web app and its persisted progress remain on GitHub Pages.
+  assert.ok(read(root,'paperfold-studio/index.html').includes('href="/paperfold-studio/app/"'));
+  assert.ok(read(root,'paperfold-studio/app/index.html').includes('app.js'));
+});
+
+test('only the production Pages branch selects live defaults for both build and verification', () => {
+  const probe = 'import sys;sys.path.insert(0,"scripts");import site_origins;print(site_origins.production_build())';
+  for (const [pages,branch,expected] of [['1','main','True'],['1','preview','False'],['1','','False'],['','main','False']]) {
+    const env={...process.env,CF_PAGES:pages,CF_PAGES_BRANCH:branch};
+    assert.equal(execFileSync('python3',['-B','-c',probe],{cwd:root,env,encoding:'utf8'}).trim(),expected);
+  }
+  const [base,header] = [read(root,'download/site-analytics.js'),read(root,'scripts/build-pages.py')];
+  assert.ok(base.includes("const siteOrigin = '"+old+"'"));
+  assert.ok(header.includes('https://:project.pages.dev/*'));
+});

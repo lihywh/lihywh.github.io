@@ -4,7 +4,7 @@
 
 List apps with a publicly downloadable GitHub Release APK in `download/apps.json`. Each listed path needs an `index.html` with a primary APK download and an `icon.png`. Confirmed Google Play and Samsung Galaxy Store links appear alongside the APK. The catalogue displays every other listed app, with apps in the same group first.
 
-The [site homepage](https://lihywh.github.io/) uses that same list for the public app directory in Simplified Chinese (`/`), Traditional Chinese (`/zh-hant/`), and English (`/en/`). Names come from the catalogue. Descriptions and public download channels come from each app's `app-home.json`, with icons from each app folder. Card headings link to the app's official site. An app outside the catalogue does not appear on the homepage. The generator checks that every listed app has a public install channel.
+The [site homepage](https://amaoapps.com/) uses that same list for the public app directory in Simplified Chinese (`/`), Traditional Chinese (`/zh-hant/`), and English (`/en/`). Names come from the catalogue. Descriptions and public download channels come from each app's `app-home.json`, with icons from each app folder. Card headings link to the app's official site. An app outside the catalogue does not appear on the homepage. The generator checks that every listed app has a public install channel.
 
 After adding or removing an app or updating its description or download channels, run `python3 scripts/render-app-home.py` and `python3 scripts/update-app-catalog.py`, then commit the affected pages. Both commands support `--check`.
 
@@ -117,17 +117,17 @@ App 的隐私授权组件、设置页、官网和商店资料共用 `privacy_url
 
 ## 双域名部署
 
-GitHub Pages 保留历史网址和折纸网页版。Cloudflare Pages 使用相同的 main 和下列构建命令，框架选 None，输出目录填 `dist`。每次使用空的输出目录。准备验收期间，Cloudflare 侧返回禁止索引响应头，只在 `https://amaoapps.com` 上接受带 `ga_test=1` 的验收统计。pages.dev 不发送统计。生产发布前保留原站的安装路径、活动参数和广告验证文件。
+GitHub Pages 保留历史网址和折纸网页版。Cloudflare Pages 使用相同的 main 和下列构建命令，框架选 None，输出目录填 `dist`。每次使用空的输出目录。正式域名为 `https://amaoapps.com`。构建和检查共用 `scripts/site_origins.py`。仅在 Cloudflare Pages 的 main 生产分支自动选择正式模式。分支预览保持禁止索引，pages.dev 始终禁止索引且不发统计。验收使用 `ga_test=1`。
 
 ```sh
 python3 -B scripts/build-pages.py && python3 -B scripts/check-pages.py dist
 ```
 
-运行 `node --test scripts/test-*.mjs` 检查两个导出模式、渠道和授权统计。绑定域名后，用 `python3 -B scripts/check-pages.py dist --remote` 从公网核对部署内容。另验根域与 www 转发、隐私正文、商店详情、扫码分享和实际 APK。下载按钮指向 GitHub Releases，仓库名保持不变。外部托管的政策沿用配置中的绝对地址。折纸网页版留在原站以保留浏览器进度。
+运行 `node --test scripts/test-*.mjs` 检查两个导出模式、渠道和授权统计。本地正式构建执行 `python3 -B scripts/build-pages.py --out dist --live`，用 `python3 -B scripts/check-pages.py dist --live --remote` 从公网核对主站，另用 `--live --preview` 验证项目预览域。另验根域与 www 转发、隐私正文、商店详情、扫码分享和实际 APK。下载按钮指向 GitHub Releases，仓库名保持不变。外部托管的政策沿用配置中的绝对地址。折纸网页版留在原站以保留浏览器进度。
 
-`python3 -B scripts/render-app-home.py --links --target brand download/gopad/app-home.json` 可查看候选网址。省略 `--target` 时使用已确认的默认域名。`--target legacy` 生成旧链接。
+`python3 -B scripts/render-app-home.py --links --target brand download/gopad/app-home.json` 可查看正式网址。省略 `--target` 时同样使用 `amaoapps.com`。`--target legacy` 生成旧链接。
 
-正式切换时，在 main 的生产构建中给 build-pages.py 和 check-pages.py 同时传 `--live`，预览分支保持默认。核对 HTTPS、网站统计、站长查询和新站点地图后，再将 `scripts/site_origins.py` 的 SITE 切到 BRAND，重新生成首页和各语言页面，同步手写指南、robots.txt 与分享网址。继续为已发行版本保留旧站和 app-ads.txt。回滚时恢复上一次成功构建和原来的默认网址。
+两站的 canonical、hreflang、分享地址、robots.txt 和站点地图使用同一正式域名。旧站继续直接提供原路径，保留查询参数、已发二维码、app-ads.txt、独立政策和折纸进度。两站的统计脚本各自核对实际主机。修改时重跑生成器和回归，实查新域无全站 noindex、预览域保持 noindex。回退前核对目标提交及其导出模式。旧版未启用正式域名时按原版验收。
 
 ## 踏程「骑完之后」
 
