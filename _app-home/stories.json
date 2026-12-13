@@ -979,7 +979,7 @@
     }
   },
   "apkmanager": {
-    "version": "4.8",
+    "version": "4.10",
     "accent": "#234555",
     "editions": {
       "zh-Hans": {
@@ -997,7 +997,7 @@
             "打开那份备份，选择预检并恢复。对照包名、版本和签名，任何一项不符合预期就先停下，向原发行方核实。"
           ]
         ],
-        "note": "备份只保存安装文件。聊天记录、游戏进度和账号数据要在原应用中单独迁移。",
+        "note": "官网版 4.10 在 Android 11 及以上支持「开启存储扫描」。授权一次即可查找手机共享存储和已挂载 SD 卡里的安装包。也可以只选文件夹。备份只保存安装文件。聊天记录、游戏进度和账号数据要在原应用中单独迁移。",
         "exercise": [
           "在备份库找到示例里的 1.0.3，点开详情，抄下包名。给自己的应用做一份同样的核对表。",
           "选预检并恢复，停在确认前，查看实际包含几个安装文件。拆分包不齐时回到旧设备重新导出。",
@@ -1023,7 +1023,7 @@
             "開啟那份備份，選擇預檢並還原。對照套件名稱、版本和簽章，任何一項不符合預期就先停下，向原發行方核實。"
           ]
         ],
-        "note": "備份只儲存安裝檔案。聊天記錄、遊戲進度和帳號資料要在原應用程式中單獨遷移。",
+        "note": "官網版 4.10 在 Android 11 以上支援「開啟儲存掃描」。授權一次即可搜尋手機共用儲存空間和已掛載 SD 卡裡的安裝檔。也可以只選資料夾。備份只儲存安裝檔案。聊天記錄、遊戲進度和帳號資料要在原應用程式中單獨遷移。",
         "exercise": [
           "在備份庫找到範例裡的 1.0.3，點開詳情，抄下套件名稱。給自己的應用做一份同樣的核對表。",
           "選預檢並還原，停在確認前，檢視實際包含幾個安裝檔案。拆分包不齊時回到舊裝置重新匯出。",
@@ -1049,7 +1049,7 @@
             "Open the backup and choose Review and restore. Compare the package, version and signature. If anything is unexpected, stop and check with the original publisher."
           ]
         ],
-        "note": "The backup contains installation files only. Use the original app to move chats, game progress and account data.",
+        "note": "In the direct download of version 4.10 on Android 11 or later, choose Enable storage scan to find packages in shared storage and on mounted SD cards with one permission. You can also select individual folders. The backup contains installation files only. Use the original app to move chats, game progress and account data.",
         "hero": "/download/apkmanager/screens/en/v4.8-library.png",
         "example": "/download/apkmanager/screens/en/v4.8-library.png",
         "cover": "/download/apkmanager/screens/en/cover.jpg",

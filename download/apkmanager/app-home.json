@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "apkmanager-android-4.8-v36",
-    "asset": "ApkManager-4.8-36.apk",
-    "version": "4.8",
+    "tag": "apkmanager-android-4.10-v39",
+    "asset": "ApkManager-4.10-39.apk",
+    "version": "4.10",
     "min_android": "4.4+",
-    "size_bytes": 317385,
-    "sha256": "afa5672511ad88d50ed68bf2b9f2b2ae9feaac78cb1c7e3e1a43f6b23892706f"
+    "size_bytes": 1244085,
+    "sha256": "f8cb7ab7efbd35c669b0f5609a3ad19441c44cb70aca437df937c159005c84f2"
   },
   "stores": [
     {
