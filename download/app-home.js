@@ -14,6 +14,12 @@ function browserLanguage() {
   return 'en';
 }
 
+function preferredLanguage(page, saved, supported) {
+  const requested = page.searchParams.get('lang');
+  return supported(requested) ? requested : supported(saved) ? saved : browserLanguage();
+}
+// End of shared entry policy.
+
 function setupLanguageMenu(menu) {
   const key = 'amao-website-language-v1';
   const current = menu.querySelector('[aria-current]');
@@ -26,8 +32,7 @@ function setupLanguageMenu(menu) {
 
   // Only unqualified entry pages detect language. Direct links override this visit only.
   if ('detectLanguage' in menu.dataset) {
-    const requested = page.searchParams.get('lang');
-    const preferred = supported(requested) ? requested : supported(saved) ? saved : browserLanguage();
+    const preferred = preferredLanguage(page, saved, supported);
     const alternate = links.get(preferred);
     if (alternate) {
       const target = new URL(alternate.href);

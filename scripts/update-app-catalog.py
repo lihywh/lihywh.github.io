@@ -226,6 +226,30 @@ def render_gallery(apps, lang):
     </section>"""
 
 
+def entry_script():
+    # Run before styles, gallery images and deferred analytics. Keep the deferred
+    # check for existing pages and deployments that disallow inline scripts.
+    source = site_file('download/app-home.js').read_text(encoding='utf-8')
+    policy, marker, _ = source.partition('// End of shared entry policy.')
+    if not marker or '</script' in policy.lower():
+        raise ValueError('Invalid shared language policy')
+    return """  <script id="home-language">
+(() => {
+""" + policy + """
+  const paths = """ + json.dumps(DIRECTORY_URLS) + """;
+  const page = new URL(location.href);
+  let saved;
+  try { saved = localStorage.getItem('amao-website-language-v1'); } catch {}
+  const lang = preferredLanguage(page, saved, code => Object.keys(paths).includes(code));
+  if (paths[lang] !== '/') {
+    page.pathname = paths[lang];
+    location.replace(page.href);
+  }
+})();
+  </script>
+"""
+
+
 def render_directory(apps, lang):
     cover = '/download/learn/directory-' + lang.lower() + '.jpg'
     if not matches(cover, lang):
@@ -263,6 +287,7 @@ def render_directory(apps, lang):
     listed = {app['page'].rstrip('/').split('/')[-1] for app in apps}
     featured = next((slug for slug in reading.SERIES if slug in listed), None)
     return template.substitute(
+        entry_script=entry_script() if lang == 'zh-Hans' else '',
         brand_head=site_brand.HEAD, brand_mark=site_brand.MARK, find=reading.finder(lang),
         share_image=SITE + cover, pilots=reading.pilot_nav(lang),
         spotlight=reading.spotlight(featured, lang) if featured else '',

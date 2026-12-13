@@ -4,6 +4,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script id="home-language">
+(() => {
+function browserLanguage() {
+  const preferences = navigator.languages?.length ? navigator.languages : [navigator.language];
+  for (const tag of preferences) {
+    try {
+      const { language, script, region } = new Intl.Locale(tag);
+      if (language === 'en') return 'en';
+      if (language === 'zh' || language === 'yue') {
+        if (script === 'Hans') return 'zh-Hans';
+        return script === 'Hant' || language === 'yue' || ['TW', 'HK', 'MO'].includes(region)
+          ? 'zh-Hant' : 'zh-Hans';
+      }
+    } catch { /* Skip malformed tags and try the next language. */ }
+  }
+  return 'en';
+}
+
+function preferredLanguage(page, saved, supported) {
+  const requested = page.searchParams.get('lang');
+  return supported(requested) ? requested : supported(saved) ? saved : browserLanguage();
+}
+
+  const paths = {"zh-Hans": "/", "en": "/en/", "zh-Hant": "/zh-hant/"};
+  const page = new URL(location.href);
+  let saved;
+  try { saved = localStorage.getItem('amao-website-language-v1'); } catch {}
+  const lang = preferredLanguage(page, saved, code => Object.keys(paths).includes(code));
+  if (paths[lang] !== '/') {
+    page.pathname = paths[lang];
+    location.replace(page.href);
+  }
+})();
+  </script>
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
