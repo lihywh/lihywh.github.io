@@ -139,5 +139,645 @@
     "targets": [
       "chesstable"
     ]
+  },
+  "am2612-p0002": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/download/gomoku/",
+    "targets": [
+      "gomoku"
+    ]
+  },
+  "am2612-p0004": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/download/reversi/",
+    "targets": [
+      "reversi"
+    ]
+  },
+  "am2612-p0006": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/download/gopad/",
+    "targets": [
+      "gopad"
+    ]
+  },
+  "am2612-p0008": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/download/junqi/",
+    "targets": [
+      "junqi"
+    ]
+  },
+  "am2612-p0010": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/download/jungletable/",
+    "targets": [
+      "jungletable"
+    ]
+  },
+  "am2612-p0012": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/tea-banqi/en/",
+    "targets": [
+      "tea-banqi"
+    ]
+  },
+  "am2612-p0014": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/download/paperplanes/en/",
+    "targets": [
+      "paperplanes"
+    ]
+  },
+  "am2612-p0016": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/download/picpuzzle/",
+    "targets": [
+      "picpuzzle"
+    ]
+  },
+  "am2612-p0018": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/download/returnpocket/",
+    "targets": [
+      "returnpocket"
+    ]
+  },
+  "am2612-p0020": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/download/amaodash/",
+    "targets": [
+      "amaodash"
+    ]
+  },
+  "am2612-p0022": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/download/rideledger/en/",
+    "targets": [
+      "rideledger"
+    ]
+  },
+  "am2612-p0024": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/paperfold-studio/",
+    "targets": [
+      "paperfold-studio"
+    ]
+  },
+  "am2612-p0026": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/download/apkmanager/",
+    "targets": [
+      "apkmanager"
+    ]
+  },
+  "am2612-p0030": {
+    "source": "medium",
+    "medium": "referral",
+    "entry": "/paperfold-studio/",
+    "targets": [
+      "paperfold-studio"
+    ]
+  },
+  "am2612-p0031": {
+    "source": "medium",
+    "medium": "referral",
+    "entry": "/download/apkmanager/",
+    "targets": [
+      "apkmanager"
+    ]
+  },
+  "am2612-p0032": {
+    "source": "medium",
+    "medium": "referral",
+    "entry": "/download/returnpocket/",
+    "targets": [
+      "returnpocket"
+    ]
+  },
+  "am2612-p0033": {
+    "source": "medium",
+    "medium": "referral",
+    "entry": "/download/amaodash/",
+    "targets": [
+      "amaodash"
+    ]
+  },
+  "am2612-p0034": {
+    "source": "medium",
+    "medium": "referral",
+    "entry": "/en/",
+    "targets": [
+      "gomoku",
+      "reversi",
+      "gopad",
+      "chesstable",
+      "junqi",
+      "jungletable",
+      "tea-banqi",
+      "paperplanes",
+      "picpuzzle"
+    ]
+  },
+  "am2612-p0035": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/paperfold-studio/",
+    "targets": [
+      "paperfold-studio"
+    ]
+  },
+  "am2612-p0037": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "entry": "/download/rideledger/en/",
+    "targets": [
+      "rideledger"
+    ]
+  },
+  "am2612-p0048": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/download/gomoku/",
+    "targets": [
+      "gomoku"
+    ]
+  },
+  "am2612-p0049": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/download/reversi/",
+    "targets": [
+      "reversi"
+    ]
+  },
+  "am2612-p0050": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/download/gopad/",
+    "targets": [
+      "gopad"
+    ]
+  },
+  "am2612-p0051": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/download/junqi/",
+    "targets": [
+      "junqi"
+    ]
+  },
+  "am2612-p0052": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/download/jungletable/",
+    "targets": [
+      "jungletable"
+    ]
+  },
+  "am2612-p0053": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/tea-banqi/en/",
+    "targets": [
+      "tea-banqi"
+    ]
+  },
+  "am2612-p0054": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/download/paperplanes/en/",
+    "targets": [
+      "paperplanes"
+    ]
+  },
+  "am2612-p0055": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/download/picpuzzle/",
+    "targets": [
+      "picpuzzle"
+    ]
+  },
+  "am2612-p0056": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/download/returnpocket/",
+    "targets": [
+      "returnpocket"
+    ]
+  },
+  "am2612-p0057": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/download/amaodash/",
+    "targets": [
+      "amaodash"
+    ]
+  },
+  "am2612-p0058": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/download/rideledger/en/",
+    "targets": [
+      "rideledger"
+    ]
+  },
+  "am2612-p0059": {
+    "source": "youtube",
+    "medium": "organic_social",
+    "entry": "/download/apkmanager/",
+    "targets": [
+      "apkmanager"
+    ]
+  },
+  "am2612-p0060": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "entry": "/download/gomoku/",
+    "targets": [
+      "gomoku"
+    ]
+  },
+  "am2612-p0061": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "entry": "/download/reversi/",
+    "targets": [
+      "reversi"
+    ]
+  },
+  "am2612-p0062": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "entry": "/download/gopad/",
+    "targets": [
+      "gopad"
+    ]
+  },
+  "am2612-p0063": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "entry": "/download/junqi/",
+    "targets": [
+      "junqi"
+    ]
+  },
+  "am2612-p0064": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "entry": "/download/jungletable/",
+    "targets": [
+      "jungletable"
+    ]
+  },
+  "am2612-p0065": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "entry": "/tea-banqi/en/",
+    "targets": [
+      "tea-banqi"
+    ]
+  },
+  "am2612-p0067": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "entry": "/download/picpuzzle/",
+    "targets": [
+      "picpuzzle"
+    ]
+  },
+  "am2612-p0068": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "entry": "/download/returnpocket/",
+    "targets": [
+      "returnpocket"
+    ]
+  },
+  "am2612-p0069": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "entry": "/download/amaodash/",
+    "targets": [
+      "amaodash"
+    ]
+  },
+  "am2612-p0070": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "entry": "/paperfold-studio/",
+    "targets": [
+      "paperfold-studio"
+    ]
+  },
+  "am2612-p0071": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "entry": "/download/apkmanager/",
+    "targets": [
+      "apkmanager"
+    ]
+  },
+  "am2612-p0072": {
+    "source": "reddit",
+    "medium": "organic_social",
+    "entry": "/download/gomoku/",
+    "targets": [
+      "gomoku"
+    ]
+  },
+  "am2612-p0073": {
+    "source": "reddit",
+    "medium": "organic_social",
+    "entry": "/download/reversi/",
+    "targets": [
+      "reversi"
+    ]
+  },
+  "am2612-p0074": {
+    "source": "x",
+    "medium": "organic_social",
+    "entry": "/download/reversi/",
+    "targets": [
+      "reversi"
+    ]
+  },
+  "am2612-p0075": {
+    "source": "reddit",
+    "medium": "organic_social",
+    "entry": "/download/gopad/",
+    "targets": [
+      "gopad"
+    ]
+  },
+  "am2612-p0076": {
+    "source": "reddit",
+    "medium": "organic_social",
+    "entry": "/download/junqi/",
+    "targets": [
+      "junqi"
+    ]
+  },
+  "am2612-p0077": {
+    "source": "reddit",
+    "medium": "organic_social",
+    "entry": "/download/jungletable/",
+    "targets": [
+      "jungletable"
+    ]
+  },
+  "am2612-p0078": {
+    "source": "reddit",
+    "medium": "organic_social",
+    "entry": "/tea-banqi/en/",
+    "targets": [
+      "tea-banqi"
+    ]
+  },
+  "am2612-p0079": {
+    "source": "reddit",
+    "medium": "organic_social",
+    "entry": "/download/paperplanes/en/",
+    "targets": [
+      "paperplanes"
+    ]
+  },
+  "am2612-p0080": {
+    "source": "reddit",
+    "medium": "organic_social",
+    "entry": "/download/picpuzzle/",
+    "targets": [
+      "picpuzzle"
+    ]
+  },
+  "am2612-p0081": {
+    "source": "reddit",
+    "medium": "organic_social",
+    "entry": "/download/returnpocket/",
+    "targets": [
+      "returnpocket"
+    ]
+  },
+  "am2612-p0082": {
+    "source": "reddit",
+    "medium": "organic_social",
+    "entry": "/download/amaodash/",
+    "targets": [
+      "amaodash"
+    ]
+  },
+  "am2612-p0083": {
+    "source": "reddit",
+    "medium": "organic_social",
+    "entry": "/download/rideledger/en/",
+    "targets": [
+      "rideledger"
+    ]
+  },
+  "am2612-p0084": {
+    "source": "reddit",
+    "medium": "organic_social",
+    "entry": "/paperfold-studio/",
+    "targets": [
+      "paperfold-studio"
+    ]
+  },
+  "am2612-p0085": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "entry": "/paperfold-studio/",
+    "targets": [
+      "paperfold-studio"
+    ]
+  },
+  "am2612-p0086": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "entry": "/download/gomoku/",
+    "targets": [
+      "gomoku"
+    ]
+  },
+  "am2612-p0087": {
+    "source": "x",
+    "medium": "organic_social",
+    "entry": "/download/gomoku/",
+    "targets": [
+      "gomoku"
+    ]
+  },
+  "am2612-p0089": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "entry": "/download/gopad/",
+    "targets": [
+      "gopad"
+    ]
+  },
+  "am2612-p0090": {
+    "source": "x",
+    "medium": "organic_social",
+    "entry": "/download/gopad/",
+    "targets": [
+      "gopad"
+    ]
+  },
+  "am2612-p0091": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "entry": "/download/junqi/",
+    "targets": [
+      "junqi"
+    ]
+  },
+  "am2612-p0092": {
+    "source": "x",
+    "medium": "organic_social",
+    "entry": "/download/junqi/",
+    "targets": [
+      "junqi"
+    ]
+  },
+  "am2612-p0093": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "entry": "/download/jungletable/",
+    "targets": [
+      "jungletable"
+    ]
+  },
+  "am2612-p0094": {
+    "source": "x",
+    "medium": "organic_social",
+    "entry": "/download/jungletable/",
+    "targets": [
+      "jungletable"
+    ]
+  },
+  "am2612-p0096": {
+    "source": "x",
+    "medium": "organic_social",
+    "entry": "/tea-banqi/en/",
+    "targets": [
+      "tea-banqi"
+    ]
+  },
+  "am2612-p0097": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "entry": "/download/paperplanes/en/",
+    "targets": [
+      "paperplanes"
+    ]
+  },
+  "am2612-p0098": {
+    "source": "x",
+    "medium": "organic_social",
+    "entry": "/download/paperplanes/en/",
+    "targets": [
+      "paperplanes"
+    ]
+  },
+  "am2612-p0099": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "entry": "/download/picpuzzle/",
+    "targets": [
+      "picpuzzle"
+    ]
+  },
+  "am2612-p0100": {
+    "source": "x",
+    "medium": "organic_social",
+    "entry": "/download/picpuzzle/",
+    "targets": [
+      "picpuzzle"
+    ]
+  },
+  "am2612-p0101": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "entry": "/download/returnpocket/",
+    "targets": [
+      "returnpocket"
+    ]
+  },
+  "am2612-p0102": {
+    "source": "x",
+    "medium": "organic_social",
+    "entry": "/download/returnpocket/",
+    "targets": [
+      "returnpocket"
+    ]
+  },
+  "am2612-p0103": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "entry": "/download/amaodash/",
+    "targets": [
+      "amaodash"
+    ]
+  },
+  "am2612-p0104": {
+    "source": "x",
+    "medium": "organic_social",
+    "entry": "/download/amaodash/",
+    "targets": [
+      "amaodash"
+    ]
+  },
+  "am2612-p0105": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "entry": "/download/rideledger/en/",
+    "targets": [
+      "rideledger"
+    ]
+  },
+  "am2612-p0106": {
+    "source": "x",
+    "medium": "organic_social",
+    "entry": "/download/rideledger/en/",
+    "targets": [
+      "rideledger"
+    ]
+  },
+  "am2612-p0107": {
+    "source": "x",
+    "medium": "organic_social",
+    "entry": "/paperfold-studio/",
+    "targets": [
+      "paperfold-studio"
+    ]
+  },
+  "am2612-p0108": {
+    "source": "facebook",
+    "medium": "organic_social",
+    "entry": "/download/apkmanager/",
+    "targets": [
+      "apkmanager"
+    ]
+  },
+  "am2612-p0109": {
+    "source": "x",
+    "medium": "organic_social",
+    "entry": "/download/apkmanager/",
+    "targets": [
+      "apkmanager"
+    ]
   }
 }
