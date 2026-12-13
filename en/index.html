@@ -4,6 +4,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
   <title>App directory · amao</title>
   <meta name="description" content="Explore Android games and tools by amao. Read a featured article, try a guide or download an app.">
   <link rel="canonical" href="https://lihywh.github.io/en/">
@@ -22,6 +27,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/download/directory.css">
   <link rel="stylesheet" href="/guides/reading.css">
+  <script src="/guides/find.js" defer></script>
   <script src="/download/app-home.js" defer></script>
   <link rel="stylesheet" href="/download/site-analytics.css">
   <script src="/download/site-analytics.js?v=5" defer></script>
@@ -30,15 +36,16 @@
   <main class="directory">
     <header class="masthead">
       <div>
-        <p class="wordmark">amao</p>
+        <p class="wordmark"><img src="/favicon.svg" width="36" height="36" alt="">amao</p>
         <h1>App directory</h1>
+        <search class="finder" hidden data-count="Matches: #" data-empty="No matches. Try an app name or a shorter keyword."><div class="finder-field"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input type="search" aria-label="Find an app by name or use" placeholder="Find an app by name or use" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" hidden>Clear</button></div><output aria-live="polite"></output></search>
         <nav class="category-links" aria-label="App categories">
           <a href="#game">Games <span aria-hidden="true">↓</span></a>
           <a href="#utility">Tools <span aria-hidden="true">↓</span></a>
           <a href="/guides/">Articles &amp; guides</a>
         </nav>
         <nav class="directory-languages" aria-label="Page language"><a lang="zh-Hans" hreflang="zh-Hans" href="/?lang=zh-Hans">简体中文</a><span lang="en" aria-current="true">English</span><a lang="zh-Hant" hreflang="zh-Hant" href="/zh-hant/">繁體中文</a></nav>
-        <nav class="read-pilots"><span>Guides in other languages</span><a lang="ja" hreflang="ja" href="/guides/gopad/ja/">GoPad · 日本語</a> <a lang="vi" hreflang="vi" href="/guides/gomoku/vi/">Cờ Caro · Tiếng Việt</a></nav>
+        <nav class="read-pilots"><span>Guides in other languages</span><a lang="ja" hreflang="ja" data-pilot="gopad" href="/guides/gopad/ja/">GoPad · 日本語</a> <a lang="vi" hreflang="vi" data-pilot="gomoku" href="/guides/gomoku/vi/">Cờ Caro · Tiếng Việt</a></nav>
       </div>
       <div class="icon-shelf" aria-hidden="true">
         <img src="/download/gomoku/icon.png" width="80" height="80" alt="">
@@ -57,7 +64,7 @@
           <a class="app-link" href="/download/gomoku/?lang=en">
             <img src="/download/gomoku/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>Gomoku</h3>
+              <h3 data-slug="gomoku" data-alias="gomoku 五子连珠 五子連珠 Gomoku Cờ Caro Tiếng Việt 越南语 越南語 越南文 Vietnamese Play Gomoku offline on Android. Take turns on one phone, face the computer or start from a daily challenge position and look for a winning line.">Gomoku</h3>
               <p lang="en">White has four in a row. Can you block and win on the very same move?</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -73,7 +80,7 @@
           <a class="app-link" href="/download/reversi/?lang=en">
             <img src="/download/reversi/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>Reversi</h3>
+              <h3 data-slug="reversi" data-alias="reversi 黑白棋 Reversi Learn Reversi on a compact 4×4 board, then practise corner play on a classic 8×8 board. Play locally with a friend or the computer on Android.">Reversi</h3>
               <p lang="en">Learn to flip on a 4×4 board, then fight for the corners on 8×8.</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -89,7 +96,7 @@
           <a class="app-link" href="/download/gopad/?lang=en">
             <img src="/download/gopad/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>GoPad</h3>
+              <h3 data-slug="gopad" data-alias="gopad GoPad 围棋 GoPad 圍棋 GoPad 日本語 日语 日文 日語 Japanese Play a short 9×9 Go game on Android. Confirm the score, replay the game one move at a time and learn to count liberties before a capture.">GoPad</h3>
               <p lang="en">Replay a finished game of Go, one move at a time, to see where a group got into trouble.</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -105,7 +112,7 @@
           <a class="app-link" href="/download/junqi/?lang=en">
             <img src="/download/junqi/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>Junqi Table</h3>
+              <h3 data-slug="junqi" data-alias="junqi 军棋同桌 軍棋同桌 Junqi Table Play Junqi against the computer or a nearby friend on Android. Study the Engineer in the piece guide, set your formation and play over Wi-Fi or Bluetooth.">Junqi Table</h3>
               <p lang="en">Arrange your Junqi pieces in secret on two nearby phones, or practise against the computer.</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -121,7 +128,7 @@
           <a class="app-link" href="/download/jungletable/?lang=en">
             <img src="/download/jungletable/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>Jungle Table</h3>
+              <h3 data-slug="jungletable" data-alias="jungletable 斗兽棋同桌 鬥獸棋同桌 Jungle Table Learn Jungle with interactive exercises. Compare two river jumps, play the computer, share one Android screen or join a nearby match.">Jungle Table</h3>
               <p lang="en">Practise Jungle Chess offline, then challenge a friend on one phone or two.</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -137,7 +144,7 @@
           <a class="app-link" href="/tea-banqi/en/">
             <img src="/tea-banqi/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>Tea House Dark Chess</h3>
+              <h3 data-slug="tea-banqi" data-alias="tea-banqi 茶馆暗棋 茶館暗棋 Tea House Dark Chess Play Banqi on Android. Flip for sides, learn to capture over a hidden piece and play a friend on one screen or two nearby phones.">Tea House Dark Chess</h3>
               <p lang="en">The first flip decides your side. Share a screen for a game of dark chess.</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -152,7 +159,7 @@
           <a class="app-link" href="/download/paperplanes/en/">
             <img src="/download/paperplanes/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>Paper Planes</h3>
+              <h3 data-slug="paperplanes" data-alias="paperplanes 纸上猜飞机 紙上猜飛機 Paper Planes Hide three planes on a 10×10 grid. Learn to locate a nose from hits and misses in solo practice, then challenge a nearby friend.">Paper Planes</h3>
               <p lang="en">Rule out a wing with one hit and one miss. Practise solo, then hunt for a friend’s planes.</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -168,7 +175,7 @@
           <a class="app-link" href="/download/picpuzzle/?lang=en">
             <img src="/download/picpuzzle/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>PicPuzzle</h3>
+              <h3 data-slug="picpuzzle" data-alias="picpuzzle 趣味拼图 趣味拼圖 PicPuzzle Turn a device photo into a 3×3, 4×4 or 5×5 sliding puzzle on Android. Follow a river scene from the photo picker to the final two moves.">PicPuzzle</h3>
               <p lang="en">Turn a favourite photo into a sliding puzzle and piece it back together.</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -190,7 +197,7 @@
           <a class="app-link" href="/paperfold-studio/?lang=en">
             <img src="/paperfold-studio/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>PaperFold Studio</h3>
+              <h3 data-slug="paperfold-studio" data-alias="paperfold-studio 折纸手帖 摺紙手帖 PaperFold Studio Fold a corner bookmark with a 3D paper model. Pause the animation, rotate the fold and use the cutaway to see inside the pocket.">PaperFold Studio</h3>
               <p lang="en">Lost track of a fold? Rotate the 3D model and replay that step.</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -205,7 +212,7 @@
           <a class="app-link" href="/download/returnpocket/?lang=en">
             <img src="/download/returnpocket/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>ReturnPocket</h3>
+              <h3 data-slug="returnpocket" data-alias="returnpocket ReturnPocket Track return deadlines, expected refunds and warranties on Android. Search by item or shop to find the receipt copy saved on your device.">ReturnPocket</h3>
               <p lang="en">Can you still return that jacket? Keep the deadline, receipt and refund status together.</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -221,7 +228,7 @@
           <a class="app-link" href="/download/amaodash/?lang=en">
             <img src="/download/amaodash/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>Amao Dash</h3>
+              <h3 data-slug="amaodash" data-alias="amaodash Amao Dash Check estimated AdMob earnings and impressions by app on Android. Explore sample data first or grant read-only access to your publisher reports.">Amao Dash</h3>
               <p lang="en">Break down your AdMob earnings estimate by app, right on your phone.</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -236,7 +243,7 @@
           <a class="app-link" href="/download/apkmanager/?lang=en">
             <img src="/download/apkmanager/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>Apk Manager</h3>
+              <h3 data-slug="apkmanager" data-alias="apkmanager APK 批量管理器 APK 批次管理器 Apk Manager Back up Android installers, export APK files and run a preflight check before restoring. Verify versions, signatures and split files. Move app data separately.">Apk Manager</h3>
               <p lang="en">Back up installers, check package signatures and move personal data separately.</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -251,7 +258,7 @@
           <a class="app-link" href="/download/rideledger/en/">
             <img src="/download/rideledger/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>Workout Trace</h3>
+              <h3 data-slug="rideledger" data-alias="rideledger 踏程 Workout Trace Record outdoor rides on Android with GPS. Ride 10 offline 3D routes with compatible Bluetooth equipment, inspect speed changes and export a CSV.">Workout Trace</h3>
               <p lang="en">Try Wind Island without a trainer, or take your phone outside and record your own GPS ride.</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>

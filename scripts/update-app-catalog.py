@@ -13,6 +13,7 @@ from site_origins import SITE
 from app_channels import install_channels
 from lessons import matches
 import reading
+import site_brand
 
 ROOT = Path(__file__).resolve().parents[1]
 LANGUAGES = {'en': 'English', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文'}
@@ -163,7 +164,7 @@ def directory_card(app, lang, labels):
         f'          <a class="app-link" href="{escape(official)}">',
         f'            <img src="{escape(page)}icon.png" width="52" height="52" alt="" loading="lazy">',
         '            <div>',
-        f'              <h3>{escape(name)}</h3>',
+        f'              <h3 data-slug="{slug}" data-alias="{reading.aliases(app, lang)}">{escape(name)}</h3>',
         f'              <p lang="{escape(lang)}">{escape(description)}</p>',
         '            </div>',
         '            <span class="app-arrow" aria-hidden="true">→</span>',
@@ -214,6 +215,7 @@ def render_directory(apps, lang):
     listed = {app['page'].rstrip('/').split('/')[-1] for app in apps}
     featured = next((slug for slug in reading.SERIES if slug in listed), None)
     return template.substitute(
+        brand_head=site_brand.HEAD, brand_mark=site_brand.MARK, find=reading.finder(lang),
         share_image=SITE + cover, pilots=reading.pilot_nav(lang),
         spotlight=reading.spotlight(featured, lang) if featured else '',
         lang=lang, heading=escape(labels['heading']), description=escape(labels['description']),

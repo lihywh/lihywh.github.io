@@ -14,6 +14,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
 from app_channels import install_channels
+from site_brand import ICONS
 from site_origins import BRAND, LEGACY, WEB_APP
 
 
@@ -78,6 +79,9 @@ def check(out, live):
     require(urls and len(urls) == len(set(urls)), 'Empty or duplicate sitemap')
     targets = {'/app-ads.txt', '/robots.txt', '/sitemap.xml', '/privacy/', '/download/apps.json',
                '/download/promotions.json', '/download/site-analytics.js'}
+    targets.update(ICONS)
+    for asset in ICONS:
+        require(local_path(out, asset).is_file(), 'Missing site asset: ' + asset)
     for absolute in urls:
         require(absolute.startswith(BRAND + '/'), 'Wrong sitemap origin: ' + absolute)
         path = urlsplit(absolute).path
@@ -87,6 +91,12 @@ def check(out, live):
     for file in out.rglob('*.html'):
         path = '/' + file.relative_to(out).as_posix().removesuffix('index.html')
         doc = Page(file.read_text())
+        icons = doc.values('link', 'href', rel='icon')
+        require(icons, 'Missing tab icon: ' + path)
+        if '/favicon.svg' in icons:
+            require(icons == ['/favicon.ico', '/icon-192.png', '/favicon.svg'] and
+                    doc.values('link', 'href', rel='apple-touch-icon') == ['/apple-touch-icon.png'],
+                    'Incomplete site icons: ' + path)
         if path != '/404.html':
             targets.add(path)
         for tag, row in doc.nodes:
@@ -167,6 +177,9 @@ def remote(out, paths, live, preview=False):
                         require('no-transform' in response.headers.get('Cache-Control',''), 'Transform policy')
                     if path == '/app-ads.txt':
                         require(response.headers.get_content_type() == 'text/plain', 'Seller file MIME')
+                    if path in ICONS:
+                        require(response.headers.get_content_type() in ICONS[path],
+                                'Site asset MIME: ' + response.headers.get_content_type())
                     received = response.read()
                     expected = local_path(out, path).read_bytes()
                     require(received == expected, 'Unexpected response sha256=' + hashlib.sha256(received).hexdigest())

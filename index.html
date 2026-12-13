@@ -4,6 +4,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
   <title>应用目录 · amao</title>
   <meta name="description" content="挑选一款游戏或实用工具，先读一篇文章、试一道练习，或直接下载 Android 应用。">
   <link rel="canonical" href="https://lihywh.github.io/">
@@ -22,6 +27,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/download/directory.css">
   <link rel="stylesheet" href="/guides/reading.css">
+  <script src="/guides/find.js" defer></script>
   <script src="/download/app-home.js" defer></script>
   <link rel="stylesheet" href="/download/site-analytics.css">
   <script src="/download/site-analytics.js?v=5" defer></script>
@@ -30,15 +36,16 @@
   <main class="directory">
     <header class="masthead">
       <div>
-        <p class="wordmark">amao</p>
+        <p class="wordmark"><img src="/favicon.svg" width="36" height="36" alt="">amao</p>
         <h1>应用目录</h1>
+        <search class="finder" hidden data-count="找到 # 项" data-empty="没有匹配项。试试应用名称或更短的关键词。"><div class="finder-field"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input type="search" aria-label="按名称或用途找应用" placeholder="按名称或用途找应用" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" hidden>清除</button></div><output aria-live="polite"></output></search>
         <nav class="category-links" aria-label="应用分类">
           <a href="#game">游戏 <span aria-hidden="true">↓</span></a>
           <a href="#utility">工具 <span aria-hidden="true">↓</span></a>
           <a href="/guides/zh-hans/">文章与教程</a>
         </nav>
         <nav class="directory-languages" aria-label="页面语言" data-detect-language><span lang="zh-Hans" aria-current="true">简体中文</span><a lang="en" hreflang="en" href="/en/">English</a><a lang="zh-Hant" hreflang="zh-Hant" href="/zh-hant/">繁體中文</a></nav>
-        <nav class="read-pilots"><span>其他语言的教程</span><a lang="ja" hreflang="ja" href="/guides/gopad/ja/">GoPad · 日本語</a> <a lang="vi" hreflang="vi" href="/guides/gomoku/vi/">Cờ Caro · Tiếng Việt</a></nav>
+        <nav class="read-pilots"><span>其他语言的教程</span><a lang="ja" hreflang="ja" data-pilot="gopad" href="/guides/gopad/ja/">GoPad · 日本語</a> <a lang="vi" hreflang="vi" data-pilot="gomoku" href="/guides/gomoku/vi/">Cờ Caro · Tiếng Việt</a></nav>
       </div>
       <div class="icon-shelf" aria-hidden="true">
         <img src="/download/gomoku/icon.png" width="80" height="80" alt="">
@@ -57,7 +64,7 @@
           <a class="app-link" href="/download/gomoku/zh-hans/">
             <img src="/download/gomoku/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>五子连珠</h3>
+              <h3 data-slug="gomoku" data-alias="gomoku 五子连珠 五子連珠 Gomoku Cờ Caro Tiếng Việt 越南语 越南語 越南文 Vietnamese 离线五子棋。和朋友同机轮流落子、挑战电脑，或从每日挑战的指定棋局开始，练习一手防守兼进攻。">五子连珠</h3>
               <p lang="zh-Hans">白棋已经连四。你能一手堵住它，顺便赢下这盘五子棋吗？</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -73,7 +80,7 @@
           <a class="app-link" href="/download/reversi/zh-hans/">
             <img src="/download/reversi/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>黑白棋</h3>
+              <h3 data-slug="reversi" data-alias="reversi 黑白棋 Reversi Android 黑白棋支持 4×4 到 10×10 的多种棋盘。先在小盘练习多方向翻子，再到经典 8×8 棋盘练习争角。">黑白棋</h3>
               <p lang="zh-Hans">在 4×4 小盘练习翻子，换到 8×8，看看哪一步能守住角。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -89,7 +96,7 @@
           <a class="app-link" href="/download/gopad/zh-hans/">
             <img src="/download/gopad/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>GoPad 围棋</h3>
+              <h3 data-slug="gopad" data-alias="gopad GoPad 围棋 GoPad 圍棋 GoPad 日本語 日语 日文 日語 Japanese 用弈境 GoPad 在手机上下围棋。开一盘 9 路双人练习，结束后确认数子结果，逐手复盘提子前后的变化。">GoPad 围棋</h3>
               <p lang="zh-Hans">一块棋是从哪一手开始危险的？下完围棋，逐手回放找答案。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -105,7 +112,7 @@
           <a class="app-link" href="/download/junqi/zh-hans/">
             <img src="/download/junqi/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>军棋同桌</h3>
+              <h3 data-slug="junqi" data-alias="junqi 军棋同桌 軍棋同桌 Junqi Table 军棋同桌支持离线人机和附近双人对局。查看棋子图鉴，学习工兵的铁路走法，再用 Wi-Fi 或蓝牙和朋友开局。">军棋同桌</h3>
               <p lang="zh-Hans">和朋友各拿一部手机，悄悄布好军棋。也能先和电脑练一局。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -121,7 +128,7 @@
           <a class="app-link" href="/download/jungletable/zh-hans/">
             <img src="/download/jungletable/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>斗兽棋同桌</h3>
+              <h3 data-slug="jungletable" data-alias="jungletable 斗兽棋同桌 鬥獸棋同桌 Jungle Table 斗兽棋同桌有互动教学、人机练习、共用螢幕双人和附近对战。跟着河鼠挡跳一课，比较两条跳河路线。">斗兽棋同桌</h3>
               <p lang="zh-Hans">先离线练一局斗兽棋，再把手机递给朋友，同屏过招。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -137,7 +144,7 @@
           <a class="app-link" href="/tea-banqi/zh-hans/">
             <img src="/tea-banqi/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>茶馆暗棋</h3>
+              <h3 data-slug="tea-banqi" data-alias="tea-banqi 茶馆暗棋 茶館暗棋 Tea House Dark Chess 在手机上下暗棋。先学会翻子定色和隔子吃棋，再和朋友共用螢幕轮流走，或用两部手机在附近对局。">茶馆暗棋</h3>
               <p lang="zh-Hans">先翻一枚棋子，才知道自己执哪一方。和朋友同屏下暗棋。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -152,7 +159,7 @@
           <a class="app-link" href="/download/paperplanes/?lang=zh-Hans">
             <img src="/download/paperplanes/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>纸上猜飞机</h3>
+              <h3 data-slug="paperplanes" data-alias="paperplanes 纸上猜飞机 紙上猜飛機 Paper Planes 在 10×10 方格藏好三架纸飞机。用单人练习学会根据命中和空格找机头，再和附近的朋友互猜。">纸上猜飞机</h3>
               <p lang="zh-Hans">一叉一点能排除哪架飞机？先练一局，再和朋友互猜机头。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -168,7 +175,7 @@
           <a class="app-link" href="/download/picpuzzle/zh-hans/">
             <img src="/download/picpuzzle/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>趣味拼图</h3>
+              <h3 data-slug="picpuzzle" data-alias="picpuzzle 趣味拼图 趣味拼圖 PicPuzzle 从手机选照片，制作 3×3、4×4 或 5×5 滑块拼图。跟着河谷照片的实际操作，学会利用空格还原底边。">趣味拼图</h3>
               <p lang="zh-Hans">把相册里的一张照片变成滑块拼图，再一格格拼回来。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -190,7 +197,7 @@
           <a class="app-link" href="/paperfold-studio/zh-hans/">
             <img src="/paperfold-studio/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>折纸手帖</h3>
+              <h3 data-slug="paperfold-studio" data-alias="paperfold-studio 折纸手帖 摺紙手帖 PaperFold Studio 用 3D 折纸教程制作书角书签。暂停动画，旋转模型，在剖视图里认清口袋的前后两层，再用一张纸跟折。">折纸手帖</h3>
               <p lang="zh-Hans">折到一半看不清夹层？转动 3D 模型，重看刚才那一折。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -205,7 +212,7 @@
           <a class="app-link" href="/download/returnpocket/zh-hans/">
             <img src="/download/returnpocket/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>ReturnPocket</h3>
+              <h3 data-slug="returnpocket" data-alias="returnpocket ReturnPocket 在 Android 手机上管理购买凭证、退货期限、预计退款日与保修到期日。按商品或商店找回本机保存的收据副本。">ReturnPocket</h3>
               <p lang="zh-Hans">外套还能退几天？把期限、收据和退款进度放在同一笔记录里。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -221,7 +228,7 @@
           <a class="app-link" href="/download/amaodash/zh-hans/">
             <img src="/download/amaodash/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>Amao Dash</h3>
+              <h3 data-slug="amaodash" data-alias="amaodash Amao Dash 用 Amao Dash 在 Android 查看 AdMob 预估收入和展示次数。先试演示数据，再通过 Google 只读授权查看自己的发布商报表。">Amao Dash</h3>
               <p lang="zh-Hans">打开手机上的 AdMob 报表，从账号总数查到每款应用的预估收入。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -236,7 +243,7 @@
           <a class="app-link" href="/download/apkmanager/zh-hans/">
             <img src="/download/apkmanager/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>APK 批量管理器</h3>
+              <h3 data-slug="apkmanager" data-alias="apkmanager APK 批量管理器 APK 批次管理器 Apk Manager APK 批量管理器支持备份已安装应用的安装包、导出和恢复前预检。核对版本、签名与拆分文件，另行迁移应用数据。">APK 批量管理器</h3>
               <p lang="zh-Hans">备份的是安装包。换机前核对包名和签名，记得另存聊天记录。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
@@ -251,7 +258,7 @@
           <a class="app-link" href="/download/rideledger/?lang=zh-Hans">
             <img src="/download/rideledger/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
-              <h3>踏程</h3>
+              <h3 data-slug="rideledger" data-alias="rideledger 踏程 Workout Trace Android 骑行记录与室内训练。用 GPS 记录户外路线，用兼容的蓝牙器械骑 10 条离线 3D 路线，回看速度曲线并导出 CSV。">踏程</h3>
               <p lang="zh-Hans">今晚去风岛骑一圈。没有骑行台也能试骑，出门还能用 GPS 记录自己的路线。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>

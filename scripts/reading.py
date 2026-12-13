@@ -5,6 +5,7 @@ import json
 import re
 
 from lessons import LESSONS, ROOT
+from editorial import edition as product
 
 LANGS = ('zh-Hans', 'zh-Hant', 'en')
 HUB = {lang: '/guides/' + ('' if lang == 'en' else lang.lower() + '/') for lang in LANGS}
@@ -62,9 +63,12 @@ def topic(app, lang):
     return unescape(titles[0].strip())
 
 
+PILOT_NAMES = {'ja': '日本語 日语 日文 日語 Japanese', 'vi': 'Tiếng Việt 越南语 越南語 越南文 Vietnamese'}
+
+
 def pilot_nav(lang):
     names = {'ja': '日本語', 'vi': 'Tiếng Việt'}
-    links = ' '.join(f'<a lang="{loc}" hreflang="{loc}" href="{address(app, loc)}">'
+    links = ' '.join(f'<a lang="{loc}" hreflang="{loc}" data-pilot="{app}" href="{address(app, loc)}">'
                      f'{e(item["name"])} · {names[loc]}</a>'
                      for app, items in PILOTS.items() for loc, item in items.items())
     return f'<nav class="read-pilots"><span>{COPY[lang]["pilots"]}</span>{links}</nav>'
@@ -108,12 +112,13 @@ def comparison(sample, lang):
     return f'<span class="read-graph"><small>{COPY[lang]["sample"]}</small>{rows}</span>'
 
 
-def shelf(app, lang, *, on_app=False):
+def shelf(app, lang, *, on_app=False, names=()):
     copy = COPY[lang]
     labels, articles, examples = edition(app, lang)
     heading = copy['explore'].format(name=labels['name']) if on_app else labels['name']
     anchor = 'explore' if on_app else app
     count = copy['count'].format(n=len(articles))
+    tags = f' data-names="{e(" ".join(names))}"' if names else ''
     title = (f'<div class="read-heading"><h2 id="{anchor}-title">{e(heading)}</h2>'
              f'<span>{e(labels["series"])} · {count}</span></div>')
     cards = []
@@ -123,5 +128,32 @@ def shelf(app, lang, *, on_app=False):
                      f'<span class="read-text"><small>{index:02d}　{e(item["short"])}</small>'
                      f'<strong>{e(item["title"])}</strong></span>{graph}'
                      '<span class="read-arrow" aria-hidden="true">↗</span></a>')
-    return (f'<section class="read-shelf" id="{anchor}" aria-labelledby="{anchor}-title">{title}'
+    return (f'<section class="read-shelf" id="{anchor}" aria-labelledby="{anchor}-title"{tags}>{title}'
             f'<div class="read-stories">{"".join(cards)}</div></section>')
+
+
+def aliases(app, lang):
+    """Match the same app across languages, plus the current edition's use cases."""
+    slug = app['page'].rstrip('/').split('/')[-1]
+    names = [slug, app['hans'], app['hant'], app['en']]
+    for locale, row in PILOTS.get(slug, {}).items():
+        names.extend((row['name'], PILOT_NAMES[locale]))
+    return e(' '.join([*dict.fromkeys(names), product(slug, lang)['search']]))
+
+
+def finder(lang, *, articles=False):
+    apps, titles, clear, count, empty = {
+        'zh-Hans': ('按名称或用途找应用', '搜索文章、教程或应用', '清除', '找到 # 项', '没有匹配项。试试应用名称或更短的关键词。'),
+        'zh-Hant': ('依名稱或用途找應用程式', '搜尋文章、教學或應用程式', '清除', '找到 # 項', '找不到相符項目。試試應用程式名稱或更短的關鍵字。'),
+        'en': ('Find an app by name or use', 'Find articles, guides or apps', 'Clear', 'Matches: #',
+               'No matches. Try an app name or a shorter keyword.'),
+    }[lang]
+    label = titles if articles else apps
+    return (f'<search class="finder" hidden data-count="{count}" data-empty="{empty}">'
+            '<div class="finder-field">'
+            '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+            'stroke-width="2" stroke-linecap="round" aria-hidden="true">'
+            '<circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>'
+            f'<input type="search" aria-label="{label}" placeholder="{label}" autocomplete="off" '
+            'autocapitalize="off" spellcheck="false" enterkeyhint="search">'
+            f'<button type="button" hidden>{clear}</button></div><output aria-live="polite"></output></search>')

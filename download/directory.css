@@ -31,6 +31,9 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 }
 
 .wordmark {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
   width: fit-content;
   margin: 0 0 .65rem;
   color: var(--accent);

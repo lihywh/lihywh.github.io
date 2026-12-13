@@ -4,6 +4,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
   <title>文章與教學 · amao</title>
   <meta name="description" content="用兩次騎乘的資料回顧表現，或選一款應用程式，跟著教學動手試試。">
   <link rel="canonical" href="https://lihywh.github.io/guides/zh-hant/">
@@ -21,38 +25,40 @@
   <link rel="stylesheet" href="/guides/examples.css">
   <link rel="stylesheet" href="/guides/practice.css">
   <link rel="stylesheet" href="/guides/reading.css">
+  <script src="/guides/find.js" defer></script>
     <link rel="stylesheet" href="/download/site-analytics.css">
   <script src="/download/site-analytics.js?v=5" defer></script>
 </head>
 <body class="practice">
-<header><a href="/zh-hant/">← 應用程式目錄</a><nav><a lang="zh-Hans" hreflang="zh-Hans" href="/guides/zh-hans/">简体中文</a> <a lang="en" hreflang="en" href="/guides/">English</a></nav></header>
+<header><a href="/zh-hant/"><img src="/favicon.svg" width="36" height="36" alt="">應用程式目錄</a><nav><a lang="zh-Hans" hreflang="zh-Hans" href="/guides/zh-hans/">简体中文</a> <a lang="en" hreflang="en" href="/guides/">English</a></nav></header>
 <main class="read-library">
 <h1>文章與教學</h1>
 <p class="intro">用兩次騎乘的資料回顧表現，或選一款應用程式，跟著教學動手試試。</p>
+<search class="finder" hidden data-count="找到 # 項" data-empty="找不到相符項目。試試應用程式名稱或更短的關鍵字。"><div class="finder-field"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input type="search" aria-label="搜尋文章、教學或應用程式" placeholder="搜尋文章、教學或應用程式" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" hidden>清除</button></div><output aria-live="polite"></output></search>
+<nav class="read-pilots"><span>其他語言的教學</span><a lang="ja" hreflang="ja" data-pilot="gopad" href="/guides/gopad/ja/">GoPad · 日本語</a> <a lang="vi" hreflang="vi" data-pilot="gomoku" href="/guides/gomoku/vi/">Cờ Caro · Tiếng Việt</a></nav>
 <a class="read-skip" href="#guides">跳到操作教學 ↓</a>
-<section class="read-shelf" id="rideledger" aria-labelledby="rideledger-title"><div class="read-heading"><h2 id="rideledger-title">踏程</h2><span>騎完之後 · 5 篇文章</span></div><div class="read-stories"><a class="read-story" href="/guides/rideledger/ai-review/zh-hant/"><span class="read-text"><small>01　用 AI 比較兩次騎乘</small><strong>同樣騎了 12 公里，第二次快了多少？</strong></span><span class="read-graph"><small>模擬資料</small><span>A<i aria-hidden="true"><i style="width:100%"></i></i>30:00</span><span>B<i aria-hidden="true"><i style="width:96%"></i></i>28:48</span></span><span class="read-arrow" aria-hidden="true">↗</span></a><a class="read-story" href="/guides/rideledger/lap-times/zh-hant/"><span class="read-text"><small>02　看懂手動計圈</small><strong>最快的那一圈，可能藏在兩個時間點之間</strong></span><span class="read-arrow" aria-hidden="true">↗</span></a><a class="read-story" href="/guides/rideledger/power-coverage/zh-hant/"><span class="read-text"><small>03　找出功率缺口</small><strong>騎了 20 分鐘，功率計只記了 10 分鐘</strong></span><span class="read-arrow" aria-hidden="true">↗</span></a><a class="read-story" href="/guides/rideledger/indoor-distance/zh-hant/"><span class="read-text"><small>04　分辨室內與場景里程</small><strong>畫面上騎了 10.2 公里，紀錄裡怎麼是 8.4？</strong></span><span class="read-arrow" aria-hidden="true">↗</span></a><a class="read-story" href="/guides/rideledger/private-export/zh-hant/"><span class="read-text"><small>05　分享前挑選欄位</small><strong>只想問均速，需要把整條路線交給 AI 嗎？</strong></span><span class="read-arrow" aria-hidden="true">↗</span></a></div></section>
+<section class="read-shelf" id="rideledger" aria-labelledby="rideledger-title" data-names="踏程 踏程 Workout Trace"><div class="read-heading"><h2 id="rideledger-title">踏程</h2><span>騎完之後 · 5 篇文章</span></div><div class="read-stories"><a class="read-story" href="/guides/rideledger/ai-review/zh-hant/"><span class="read-text"><small>01　用 AI 比較兩次騎乘</small><strong>同樣騎了 12 公里，第二次快了多少？</strong></span><span class="read-graph"><small>模擬資料</small><span>A<i aria-hidden="true"><i style="width:100%"></i></i>30:00</span><span>B<i aria-hidden="true"><i style="width:96%"></i></i>28:48</span></span><span class="read-arrow" aria-hidden="true">↗</span></a><a class="read-story" href="/guides/rideledger/lap-times/zh-hant/"><span class="read-text"><small>02　看懂手動計圈</small><strong>最快的那一圈，可能藏在兩個時間點之間</strong></span><span class="read-arrow" aria-hidden="true">↗</span></a><a class="read-story" href="/guides/rideledger/power-coverage/zh-hant/"><span class="read-text"><small>03　找出功率缺口</small><strong>騎了 20 分鐘，功率計只記了 10 分鐘</strong></span><span class="read-arrow" aria-hidden="true">↗</span></a><a class="read-story" href="/guides/rideledger/indoor-distance/zh-hant/"><span class="read-text"><small>04　分辨室內與場景里程</small><strong>畫面上騎了 10.2 公里，紀錄裡怎麼是 8.4？</strong></span><span class="read-arrow" aria-hidden="true">↗</span></a><a class="read-story" href="/guides/rideledger/private-export/zh-hant/"><span class="read-text"><small>05　分享前挑選欄位</small><strong>只想問均速，需要把整條路線交給 AI 嗎？</strong></span><span class="read-arrow" aria-hidden="true">↗</span></a></div></section>
 <div id="guides">
-<h2>遊戲教學</h2>
+<section class="guide-group"><h2>遊戲教學</h2>
 <div class="grid">
-<a class="card" href="/guides/gomoku/zh-hant/"><span><img src="/download/gomoku/icon.png" width="36" height="36" alt="">五子連珠</span><strong>一手擋住白棋，順勢連五</strong></a>
-<a class="card" href="/guides/reversi/zh-hant/"><span><img src="/download/reversi/icon.png" width="36" height="36" alt="">黑白棋</span><strong>一手棋怎麼翻轉三枚棋子？</strong></a>
-<a class="card" href="/guides/gopad/zh-hant/"><span><img src="/download/gopad/icon.png" width="36" height="36" alt="">GoPad 圍棋</span><strong>覆盤時找出最後一口氣</strong></a>
-<a class="card" href="/guides/junqi/zh-hant/"><span><img src="/download/junqi/icon.png" width="36" height="36" alt="">軍棋同桌</span><strong>讓工兵先進行營，再上鐵路</strong></a>
-<a class="card" href="/guides/jungletable/zh-hant/"><span><img src="/download/jungletable/icon.png" width="36" height="36" alt="">鬥獸棋同桌</span><strong>老虎能跳過這條河嗎？</strong></a>
-<a class="card" href="/guides/tea-banqi/zh-hant/"><span><img src="/tea-banqi/icon.png" width="36" height="36" alt="">茶館暗棋</span><strong>炮能隔著暗子吃棋嗎？</strong></a>
-<a class="card" href="/guides/paperplanes/zh-hant/"><span><img src="/download/paperplanes/icon.png" width="36" height="36" alt="">紙上猜飛機</span><strong>用一次猜空排除一種擺法</strong></a>
-<a class="card" href="/guides/picpuzzle/zh-hant/"><span><img src="/download/picpuzzle/icon.png" width="36" height="36" alt="">趣味拼圖</span><strong>兩步完成 3×3 拼圖</strong></a>
-</div>
-<h2>工具教學</h2>
+<a class="card" href="/guides/gomoku/zh-hant/"><span data-slug="gomoku" data-alias="gomoku 五子连珠 五子連珠 Gomoku Cờ Caro Tiếng Việt 越南语 越南語 越南文 Vietnamese 離線五子棋。和朋友同機輪流落子、挑戰電腦，或從每日挑戰的指定棋局開始，練習一手防守兼進攻。"><img src="/download/gomoku/icon.png" width="36" height="36" alt="">五子連珠</span><strong>一手擋住白棋，順勢連五</strong></a>
+<a class="card" href="/guides/reversi/zh-hant/"><span data-slug="reversi" data-alias="reversi 黑白棋 Reversi Android 黑白棋支援 4×4 到 10×10 的多種棋盤。先在小盤練習多方向翻子，再到經典 8×8 棋盤練習爭角。"><img src="/download/reversi/icon.png" width="36" height="36" alt="">黑白棋</span><strong>一手棋怎麼翻轉三枚棋子？</strong></a>
+<a class="card" href="/guides/gopad/zh-hant/"><span data-slug="gopad" data-alias="gopad GoPad 围棋 GoPad 圍棋 GoPad 日本語 日语 日文 日語 Japanese 用弈境 GoPad 在手機上下圍棋。開一盤 9 路雙人練習，結束後確認數子結果，逐手復盤提子前後的變化。"><img src="/download/gopad/icon.png" width="36" height="36" alt="">GoPad 圍棋</span><strong>覆盤時找出最後一口氣</strong></a>
+<a class="card" href="/guides/junqi/zh-hant/"><span data-slug="junqi" data-alias="junqi 军棋同桌 軍棋同桌 Junqi Table 軍棋同桌支援離線人機和附近雙人對局。檢視棋子圖鑑，學習工兵的鐵路走法，再用 Wi-Fi 或藍牙和朋友開局。"><img src="/download/junqi/icon.png" width="36" height="36" alt="">軍棋同桌</span><strong>讓工兵先進行營，再上鐵路</strong></a>
+<a class="card" href="/guides/jungletable/zh-hant/"><span data-slug="jungletable" data-alias="jungletable 斗兽棋同桌 鬥獸棋同桌 Jungle Table 鬥獸棋同桌有互動教學、人機練習、同螢幕雙人和附近對戰。跟著河鼠擋跳一課，比較兩條跳河路線。"><img src="/download/jungletable/icon.png" width="36" height="36" alt="">鬥獸棋同桌</span><strong>老虎能跳過這條河嗎？</strong></a>
+<a class="card" href="/guides/tea-banqi/zh-hant/"><span data-slug="tea-banqi" data-alias="tea-banqi 茶馆暗棋 茶館暗棋 Tea House Dark Chess 在手機上下暗棋。先學會翻子定色和隔子吃棋，再和朋友共用螢幕輪流走，或用兩部手機在附近對局。"><img src="/tea-banqi/icon.png" width="36" height="36" alt="">茶館暗棋</span><strong>炮能隔著暗子吃棋嗎？</strong></a>
+<a class="card" href="/guides/paperplanes/zh-hant/"><span data-slug="paperplanes" data-alias="paperplanes 纸上猜飞机 紙上猜飛機 Paper Planes 在 10×10 方格藏好三架紙飛機。用單人練習學會根據命中和空格找機頭，再和附近的朋友互猜。"><img src="/download/paperplanes/icon.png" width="36" height="36" alt="">紙上猜飛機</span><strong>用一次猜空排除一種擺法</strong></a>
+<a class="card" href="/guides/picpuzzle/zh-hant/"><span data-slug="picpuzzle" data-alias="picpuzzle 趣味拼图 趣味拼圖 PicPuzzle 從手機選照片，製作 3×3、4×4 或 5×5 滑動拼圖。跟著河谷照片的實際操作，學會利用空格還原底邊。"><img src="/download/picpuzzle/icon.png" width="36" height="36" alt="">趣味拼圖</span><strong>兩步完成 3×3 拼圖</strong></a>
+</div></section>
+<section class="guide-group"><h2>工具教學</h2>
 <div class="grid">
-<a class="card" href="/guides/paperfold-studio/zh-hant/"><span><img src="/paperfold-studio/icon.png" width="36" height="36" alt="">摺紙手帖</span><strong>書角的尖端該塞進哪一層？</strong></a>
-<a class="card" href="/guides/returnpocket/zh-hant/"><span><img src="/download/returnpocket/icon.png" width="36" height="36" alt="">ReturnPocket</span><strong>從記下退貨期限到核對退款</strong></a>
-<a class="card" href="/guides/amaodash/zh-hant/"><span><img src="/download/amaodash/icon.png" width="36" height="36" alt="">Amao Dash</span><strong>總收益沒變，哪款應用程式的收益變了？</strong></a>
-<a class="card" href="/download/apkmanager/zh-hant/backup-apk/"><span><img src="/download/apkmanager/icon.png" width="36" height="36" alt="">APK 批次管理器</span><strong>換 Android 手機前怎麼備份 APK</strong></a>
-<a class="card" href="/guides/rideledger/zh-hant/"><span><img src="/download/rideledger/icon.png" width="36" height="36" alt="">踏程</span><strong>室內訓練開始前，檢查器材是否就緒</strong></a>
+<a class="card" href="/guides/paperfold-studio/zh-hant/"><span data-slug="paperfold-studio" data-alias="paperfold-studio 折纸手帖 摺紙手帖 PaperFold Studio 用 3D 摺紙教程製作書角書籤。暫停動畫，旋轉模型，在剖檢視裡認清口袋的前後兩層，再用一張紙跟折。"><img src="/paperfold-studio/icon.png" width="36" height="36" alt="">摺紙手帖</span><strong>書角的尖端該塞進哪一層？</strong></a>
+<a class="card" href="/guides/returnpocket/zh-hant/"><span data-slug="returnpocket" data-alias="returnpocket ReturnPocket 在 Android 手機上管理購買憑證、退貨期限、預計退款日與保固到期日。按商品或商店找回本機儲存的收據副本。"><img src="/download/returnpocket/icon.png" width="36" height="36" alt="">ReturnPocket</span><strong>從記下退貨期限到核對退款</strong></a>
+<a class="card" href="/guides/amaodash/zh-hant/"><span data-slug="amaodash" data-alias="amaodash Amao Dash 用 Amao Dash 在 Android 檢視 AdMob 預估收入和展示次數。先試示範資料，再透過 Google 只讀授權檢視自己的釋出商報表。"><img src="/download/amaodash/icon.png" width="36" height="36" alt="">Amao Dash</span><strong>總收益沒變，哪款應用程式的收益變了？</strong></a>
+<a class="card" href="/download/apkmanager/zh-hant/backup-apk/"><span data-slug="apkmanager" data-alias="apkmanager APK 批量管理器 APK 批次管理器 Apk Manager APK 批次管理器支援備份已安裝應用程式的安裝檔、匯出和還原前預檢。核對版本、簽章與拆分檔案，另行遷移應用資料。"><img src="/download/apkmanager/icon.png" width="36" height="36" alt="">APK 批次管理器</span><strong>換 Android 手機前怎麼備份 APK</strong></a>
+<a class="card" href="/guides/rideledger/zh-hant/"><span data-slug="rideledger" data-alias="rideledger 踏程 Workout Trace Android 騎乘記錄與室內訓練。用 GPS 記錄戶外路線，用相容的藍牙器材騎 10 條離線 3D 路線，回看速度曲線並匯出 CSV。"><img src="/download/rideledger/icon.png" width="36" height="36" alt="">踏程</span><strong>室內訓練開始前，檢查器材是否就緒</strong></a>
+</div></section>
 </div>
-</div>
-<nav class="read-pilots"><span>其他語言的教學</span><a lang="ja" hreflang="ja" href="/guides/gopad/ja/">GoPad · 日本語</a> <a lang="vi" hreflang="vi" href="/guides/gomoku/vi/">Cờ Caro · Tiếng Việt</a></nav>
 </main>
   <footer class="analytics-settings" data-analytics-settings hidden>
     <details>

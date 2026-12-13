@@ -9,6 +9,7 @@ import subprocess
 import sys
 from urllib.parse import urlsplit
 
+from site_brand import ICONS
 from site_origins import BRAND, LEGACY, WEB_APP
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,7 +17,7 @@ PUBLIC_DIRS = {
     'amao-dash', 'apk-manager', 'download', 'en', 'guides', 'keysprout-mini',
     'paperfold-studio', 'privacy', 'returnpocket', 'tea-banqi', 'zh-hant',
 }
-ROOT_FILES = {'index.html', '404.html', 'robots.txt', 'app-ads.txt', 'sitemap.xml'}
+ROOT_FILES = {'index.html', '404.html', 'robots.txt', 'app-ads.txt', 'sitemap.xml'} | {path[1:] for path in ICONS}
 EXTENSIONS = {'.html', '.js', '.css', '.png', '.jpg', '.webp', '.vtt', '.mp4', '.apk', '.zip', '.txt'}
 MANIFESTS = {'app-home.json', 'apps.json', 'promotions.json', 'manifest.webmanifest', 'SHA256SUMS'}
 
@@ -102,6 +103,9 @@ def build(out, live):
     if live:
         rules.append('https://:project.pages.dev/*')
     rules.extend(['  X-Robots-Tag: noindex', '/app-ads.txt', '  Content-Type: text/plain; charset=utf-8'])
+    rules.extend(['/favicon.ico', '  Content-Type: image/x-icon',
+                  '/favicon.svg', '  Content-Type: image/svg+xml',
+                  '/site.webmanifest', '  Content-Type: application/manifest+json'])
     (out/'_headers').write_text('\n'.join(rules) + '\n')
     if not live:
         # Allow crawlers to see the noindex header. Do not advertise a preview sitemap.

@@ -8,6 +8,14 @@ The [site homepage](https://lihywh.github.io/) uses that same list for the publi
 
 After adding or removing an app or updating its description or download channels, run `python3 scripts/render-app-home.py` and `python3 scripts/update-app-catalog.py`, then commit the affected pages. Both commands support `--check`.
 
+## 官网图标和目录搜索
+
+[官网图标](favicon.svg)使用小写 a 和金色应用方块。三语应用目录、文章与教程目录、通用支持及错误页使用网站标识。各应用和专属文章保留自己的图标。折纸网页版单独维护，避免影响原有安装与进度。首页的 [Web 应用清单](site.webmanifest)只提供名称和图标，保留浏览器模式。
+
+- 以 SVG 为源。在 macOS 上用 `node scripts/site-icons.mjs "$scratch"` 生成 16、32、48 像素的多尺寸 ICO、180 像素的方形触屏图标及 192、512 像素的 PNG。`scratch` 为已有的本地临时目录。查看不同尺寸的浅色和深色效果，核对后更新 `_app-home/visuals.json` 中五个文件的 SHA-256。提交导出文件，部署不依赖 macOS。
+- 共用标签和导出范围见 `scripts/site_brand.py`。应用目录由 `_app-home/directory.html` 与 `scripts/update-app-catalog.py` 生成，文章目录和练习页由 `scripts/tutorials.py` 生成。手写页面同样使用站点标签或自己的产品图标。`scripts/check-pages.py` 检查导出文件、线上内容和响应类型。
+- 搜索在本页内匹配应用名称、当前语言的用途说明、教程或文章标题。入口和关键词取自公开目录及内容源。保持静态链接完整，输入不写入 URL、本地存储或统计事件。用 `node --test scripts/test-site-mark.mjs scripts/test-reading.mjs` 回归，再在三语首页与阅读目录检查输入法、清空、键盘和无脚本浏览。检查日语、越南语入口与应用对应，直接安装及商店链接保持原样。
+
 ## 官网访问统计
 
 统一首页和正式 App 页默认汇总页面打开次数。每次执行网页脚本至多计一次，按北京时间和固定页面标识累加。首页各语言合计，App 按包名合计其各语言和渠道页。不开启 Google Analytics 也可计数。浏览器拦截脚本或请求时可能漏计，结果不能用于推算独立访客。仅保存按日、按页面的计数。每个新统计日会清理超出 365 天窗口的数据。

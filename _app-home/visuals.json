@@ -1567,5 +1567,30 @@
     "sha256": "8bab4b8a3d703046108069213eca75125ab14213d03e4e5f35cb47e1cc965ca8",
     "version": "4.8",
     "source": "/download/apkmanager/screens/en/v4.8-library.png"
+  },
+  "/favicon.svg": {
+    "language": "neutral",
+    "sha256": "0083461047750d1e35672987af176b0b2451d22af211f542a6fa99f00a789197",
+    "source": "amao"
+  },
+  "/favicon.ico": {
+    "language": "neutral",
+    "sha256": "6fc1ff4b4e2a4da8394d8c69ca648c3cedf9fa96b8b4e9b8b9ba0e10d9553d3e",
+    "source": "/favicon.svg"
+  },
+  "/icon-192.png": {
+    "language": "neutral",
+    "sha256": "57cfca6a499be8320c1925b04aa03e1904a08c6684e839f9943f1044d9fd6773",
+    "source": "/favicon.svg"
+  },
+  "/icon-512.png": {
+    "language": "neutral",
+    "sha256": "0934cf8f1a4f21c8de3212f97ec61f614361a9175025ce3f24715a41db0c4cf7",
+    "source": "/favicon.svg"
+  },
+  "/apple-touch-icon.png": {
+    "language": "neutral",
+    "sha256": "7424ff22c3b7bfd47a4603d23bf181c45cc855d1934a3e04036f802ed9039a2c",
+    "source": "/favicon.svg"
   }
 }

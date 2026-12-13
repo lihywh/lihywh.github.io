@@ -4,6 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+$brand_head
+  <link rel="manifest" href="/site.webmanifest">
   <title>$heading · amao</title>
   <meta name="description" content="$description">
   <link rel="canonical" href="$canonical">
@@ -19,6 +21,7 @@ $alternates
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/download/directory.css">
   <link rel="stylesheet" href="/guides/reading.css">
+  <script src="/guides/find.js" defer></script>
   <script src="/download/app-home.js" defer></script>
 $analytics_assets
 </head>
@@ -26,8 +29,9 @@ $analytics_assets
   <main class="directory">
     <header class="masthead">
       <div>
-        <p class="wordmark">amao</p>
+        <p class="wordmark">${brand_mark}amao</p>
         <h1>$heading</h1>
+        $find
 $navigation
 $languages
         $pilots

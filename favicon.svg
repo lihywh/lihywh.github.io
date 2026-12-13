@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64">
+  <title>amao</title>
+  <rect width="64" height="64" rx="15" fill="#115447"/>
+  <path fill="#f7fff9" fill-rule="evenodd" d="M48 36v13a4.25 4.25 0 0 1-8.45.66A18 18 0 1 1 48 36ZM30 26.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Z"/>
+  <rect fill="#ffcf62" x="42" y="9" width="12" height="12" rx="3.6" transform="rotate(14 48 15)"/>
+</svg>

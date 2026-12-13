@@ -70,7 +70,7 @@
 .read-graph span:last-child i i { background: #d9f692; }
 .read-library .intro { margin-bottom: .8rem; font-size: 1.17rem; }
 .read-library .read-shelf { margin-top: 1.3rem; }
-.read-library .read-pilots { margin-top: 2rem; }
+.read-library .read-pilots { margin: .75rem 0; }
 .app-hero + .lesson { margin-top: 1.6rem; }
 @container (min-width: 46rem) {
   .read-stories { grid-template-columns: 1.32fr 1fr 1fr; gap: 1rem; }
@@ -96,3 +96,28 @@
   .read-pilots span { flex-basis: 100%; }
   .read-shelf { margin-top: 1.1rem; }
 }
+
+/* Only the two directories opt into search. Every link is present without JavaScript. */
+.directory [hidden], .read-library [hidden] { display: none; }
+.finder { display: block; width: min(100%, 30rem); margin: 1.15rem 0; }
+.finder-field {
+  display: flex; align-items: center; gap: .65rem; padding-inline: .85rem .35rem;
+  border: 1px solid #8aac9f; border-radius: .85rem; color: #22594b; background: #fff;
+}
+.finder-field:focus-within { border-color: #115447; outline: 2px solid #115447; outline-offset: 2px; }
+.finder svg { flex: none; }
+.finder input {
+  min-width: 0; flex: 1 1 0; width: 100%; border: none; padding: .45rem 0; outline: none;
+  color: #172f2a; background: transparent; font: 1rem/1.4 system-ui, sans-serif; min-height: 2.9rem;
+}
+.finder input::-webkit-search-cancel-button { display: none; }
+.finder input::placeholder { color: #49675d; opacity: 1; }
+.finder button {
+  background: none; border: none; border-radius: .55rem; color: #115447; font: 650 .9rem system-ui;
+  cursor: pointer; min-height: 2.75rem; padding-inline: .65rem;
+}
+.finder button:hover { background: #e9f4ec; }
+.finder button:focus-visible { outline: 2px solid #115447; }
+.finder output:not(:empty) { display: block; margin-top: .65rem; font-size: .94rem; color: #22594b; }
+.practice header > a:has(img) { display: inline-flex; align-items: center; gap: .6rem; }
+.read-library .guide-group { margin-top: 1.8rem; }
