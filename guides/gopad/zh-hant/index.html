@@ -18,6 +18,7 @@
   <meta property="og:image:alt" content="覆盤時找出最後一口氣 | GoPad 圍棋">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/guides/guide.css">
+  <link rel="stylesheet" href="/guides/examples.css">
   <link rel="stylesheet" href="/guides/practice.css">
     <link rel="stylesheet" href="/download/site-analytics.css">
   <script src="/download/site-analytics.js?v=5" defer></script>
@@ -26,23 +27,23 @@
 <header><a href="/guides/zh-hant/">← 文章與教學</a><nav><a lang="zh-Hans" hreflang="zh-Hans" href="/guides/gopad/zh-hans/">简体中文</a> <a lang="ja" hreflang="ja" href="/guides/gopad/ja/">日本語</a></nav></header>
 <main>
   <article>
+    <nav class="language-paths"><a lang="en" href="/guides/gopad/">English</a></nav>
     <span><img src="/download/gopad/icon.png" width="40" height="40" alt="">GoPad 圍棋</span>
     <h1 id="topic">覆盤時找出最後一口氣</h1>
     <p class="intro">把注意力放在 D4 的白子上。即使斜角看起來很空，眼前這顆白子仍然可能被下一手提掉。</p>
-    <div class="watch">
-      <div><video controls playsinline preload="none" poster="/download/learn/gopad-zh-hant.jpg" src="/download/learn/gopad-zh-hant.mp4" width="1280" height="720" aria-labelledby="topic"><track kind="captions" src="/download/learn/gopad-zh-hant.vtt" srclang="zh-Hant"></video><small>教學圖解 · 0:18</small></div>
-      <section>
-        <h2>動手試一次</h2>
-        <p>先在圖裡找到 C4、E4 和 D3 三顆黑子。找一局已結束的棋譜，逐手退到提子之前。每退一步，都重新數一次與整塊棋相鄰的空點。</p>
-      </section>
-    </div>
+    <h2>動手試一次</h2>
+    <p>先用雙人模式擺出下方這盤棋，再回放到提子前。</p>
+    <details class="motion">
+      <summary>教學圖解 · 0:18</summary>
+      <video controls playsinline preload="none" poster="/download/learn/gopad-zh-hant.jpg" src="/download/learn/gopad-zh-hant.mp4" width="1280" height="720" aria-labelledby="topic"><track kind="captions" src="/download/learn/gopad-zh-hant.vtt" srclang="zh-Hant"></video>
+    </details>
     <div class="exercise">
       <section>
         <h2>在應用程式中練習</h2>
         <ol>
-        <li>對局結束並確認結果後，進入本局覆盤。逐手前進，找到一塊棋被提走的那一手。</li>
-        <li>退回一手，沿著相連的棋子數上下左右的空點。斜角不算，共用的空點只算一次。</li>
-        <li>如果只剩一個空點，先猜對手會下在哪裡，再前進一手核對。回到更早一手，試著找出路。</li>
+        <li>新開雙人 9 路局，依次落在 C4、D4、E4、G7、D3、G6、D5。雙方各停一手，確認結果後復盤本局。</li>
+        <li>回放到第六手。把指尖壓在白棋 D4 上，逐個報出左、右、下方的顏色，最後看上方。</li>
+        <li>前進到第七手，看看消失的是哪顆棋。回到第五手，設想白棋把 G6 那一手改下在 D5。</li>
         </ol>
         <aside>
           <h3>如果白棋先下在 D5 呢？</h3>
@@ -51,7 +52,7 @@
         <a class="cta" href="/download/gopad/zh-hant/">前往下載頁 →</a>
 
       </section>
-      <figure><a href="/download/gopad/screens/zh-hant/v0.2.8-home.png"><img src="/download/gopad/screens/zh-hant/v0.2.8-home.png" alt="開啟新局，查看棋盤座標" width="1080" height="2400" loading="lazy"></a><figcaption>開啟新局，查看棋盤座標</figcaption></figure>
+      <figure><a href="/download/gopad/screens/zh-hant/v0.2.8-move-6.png"><img src="/download/gopad/screens/zh-hant/v0.2.8-move-6.png" alt="復盤第六手，D4 白棋還在，D5 是最後一口氣。" width="780" height="1600" loading="lazy"></a><figcaption>復盤第六手，D4 白棋還在，D5 是最後一口氣。</figcaption></figure>
     </div>
   </article>
 </main>

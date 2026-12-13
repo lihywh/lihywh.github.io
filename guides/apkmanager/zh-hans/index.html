@@ -17,6 +17,7 @@
   <meta property="og:image:alt" content="换手机前，先核对 APK 备份 | APK 批量管理器">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/guides/guide.css">
+  <link rel="stylesheet" href="/guides/examples.css">
   <link rel="stylesheet" href="/guides/practice.css">
     <link rel="stylesheet" href="/download/site-analytics.css">
   <script src="/download/site-analytics.js?v=5" defer></script>
@@ -25,23 +26,23 @@
 <header><a href="/guides/zh-hans/">← 文章与教程</a><nav><a lang="zh-Hant" hreflang="zh-Hant" href="/download/apkmanager/zh-hant/backup-apk/">繁體中文</a></nav></header>
 <main>
   <article>
+    <nav class="language-paths"><a lang="en" href="/guides/apkmanager/">English</a></nav>
     <span><img src="/download/apkmanager/icon.png" width="40" height="40" alt="">APK 批量管理器</span>
     <h1 id="topic">换手机前，先核对 APK 备份</h1>
     <p class="intro">新旧手机上有两个图标相同的安装包。先拿一个自己的应用做练习，确认备份里有哪些文件，再决定是否安装。</p>
-    <div class="watch">
-      <div><video controls playsinline preload="none" poster="/download/learn/apkmanager-zh-hans.jpg" src="/download/learn/apkmanager-zh-hans.mp4" width="1280" height="720" aria-labelledby="topic"><track kind="captions" src="/download/learn/apkmanager-zh-hans.vtt" srclang="zh-Hans"></video><small>教学图解 · 0:18</small></div>
-      <section>
-        <h2>动手试一遍</h2>
-        <p>在旧手机的已安装列表中选取应用，导出到自己能找到的文件夹。记下包名、版本号和签名证书信息。如果导出的是拆分包，先确认基础包和其他部分都在。</p>
-      </section>
-    </div>
+    <h2>动手试一遍</h2>
+    <p>在旧手机的已安装列表中选取应用，导出到自己能找到的文件夹。记下包名、版本号和签名证书信息。如果导出的是拆分包，先确认基础包和其他部分都在。</p>
+    <details class="motion">
+      <summary>教学图解 · 0:18</summary>
+      <video controls playsinline preload="none" poster="/download/learn/apkmanager-zh-hans.jpg" src="/download/learn/apkmanager-zh-hans.mp4" width="1280" height="720" aria-labelledby="topic"><track kind="captions" src="/download/learn/apkmanager-zh-hans.vtt" srclang="zh-Hans"></video>
+    </details>
     <div class="exercise">
       <section>
         <h2>在应用中练习</h2>
         <ol>
-        <li>在已安装应用里选中要保留的应用，完成备份，再导出到一个容易找到的文件夹。</li>
-        <li>把备份复制到新手机。如果同一应用有多个拆分包，要一起保留。</li>
-        <li>打开备份，对照原应用核对包名、版本和签名证书。聊天记录和游戏进度需要在原应用里另行迁移。</li>
+        <li>在备份库找到示例里的 1.0.3，点开详情，抄下包名。给自己的应用做一份同样的核对表。</li>
+        <li>选预检并恢复，停在确认前，查看实际包含几个安装文件。拆分包不齐时回到旧设备重新导出。</li>
+        <li>即使名字相同也要看签名。先查清来源，再单独检查原应用里有没有需要保留的聊天记录或存档。</li>
         </ol>
         <aside>
           <h3>两个包的名字一样，签名证书却不同，能直接覆盖吗？</h3>
@@ -50,7 +51,7 @@
         <a class="cta" href="/download/apkmanager/zh-hans/">前往下载页 →</a>
 
       </section>
-      <figure><a href="/download/apkmanager/screens/zh-hans/01.png"><img src="/download/apkmanager/screens/zh-hans/01.png" alt="查看扫描到的安装包（4.6 示例）" width="1080" height="2400" loading="lazy"></a><figcaption>查看扫描到的安装包（4.6 示例）</figcaption></figure>
+      <figure><a href="/download/apkmanager/screens/zh-hans/v4.8-library.png"><img src="/download/apkmanager/screens/zh-hans/v4.8-library.png" alt="备份库中的茶馆暗棋，版本 1.0.3，包名 com.amao.teabanqi。" width="780" height="1600" loading="lazy"></a><figcaption>备份库中的茶馆暗棋，版本 1.0.3，包名 com.amao.teabanqi。</figcaption></figure>
     </div>
   </article>
 </main>

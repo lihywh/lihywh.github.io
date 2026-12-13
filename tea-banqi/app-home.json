@@ -40,7 +40,7 @@
   "translations": {
     "en": {
       "name": "Tea House Dark Chess",
-      "description": "Flip a piece to start a game of dark chess. Play against the computer, share a screen or play with a nearby friend.",
+      "description": "You turn up a red cannon. Your friend reveals a black pawn. One face-down piece sits between them on the same row. Do you turn it over or use it to fire?",
       "screenshots": [
         {
           "path": "/tea-banqi/screens/en/01.jpg",
@@ -71,13 +71,18 @@
           "url": "mailto:lihywh@gmail.com"
         }
       ],
-      "availability_note": "Free, no account needed. For a nearby game, join the same Wi-Fi or hotspot, or use Bluetooth. One player hosts and the other joins. Confirm the same six-digit code before playing.",
-      "preview_alt": "Tea House Dark Chess"
+      "availability_note": "Free, no account needed. For a nearby game, join the same Wi-Fi or hotspot, or use Bluetooth. One player hosts and the other joins. Confirm the same six-digit code before playing."
     },
     "zh-Hans": {
       "name": "茶馆暗棋",
-      "description": "翻一枚棋决定先手阵营。可离线练习、同机双人，或和附近的朋友对弈。",
+      "description": "你翻出红炮，朋友翻出一枚黑卒。两枚棋子中间还有一枚盖着的棋。轮到你了，先翻开看看，还是直接用它做炮架？",
       "screenshots": [
+        {
+          "path": "/tea-banqi/screens/zh-hans/v1.0.3-play.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "人机练习中，明子和暗子同在棋盘上。实际翻子顺序每局不同。"
+        },
         {
           "path": "/tea-banqi/screens/zh-hans/01.png",
           "width": 1080,
@@ -95,13 +100,18 @@
           "url": "mailto:lihywh@gmail.com"
         }
       ],
-      "availability_note": "免费，无需账号。附近对战时加入同一 Wi-Fi 或热点，也可使用蓝牙。一方建房，另一方查找，双方核对六位数字后开始。",
-      "preview_alt": "茶馆暗棋"
+      "availability_note": "免费，无需账号。附近对战时加入同一 Wi-Fi 或热点，也可使用蓝牙。一方建房，另一方查找，双方核对六位数字后开始。"
     }
   },
   "name": "茶館暗棋",
-  "description": "翻一枚棋決定先手陣營。可離線練習、同機雙人，或和附近的朋友對弈。",
+  "description": "你翻出紅炮，朋友翻出一枚黑卒。兩枚棋子中間還有一枚蓋著的棋。輪到你了，先翻開看看，還是直接用它做炮架？",
   "screenshots": [
+    {
+      "path": "/tea-banqi/screens/zh-hant/v1.0.3-play.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "人機練習中，明子和暗子同在棋盤上。實際翻子順序每局不同。"
+    },
     {
       "path": "/tea-banqi/screens/zh-hant/01.png",
       "width": 1080,

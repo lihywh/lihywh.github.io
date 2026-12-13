@@ -47,25 +47,25 @@
     ]
   },
   "name": "GoPad",
-  "description": "Play Go on Android, study positions, and replay your finished games move by move.",
+  "description": "When a group disappears, so does the clue. Step back one move, trace the edge of the white group and predict where Black will play.",
   "screenshots": [
+    {
+      "path": "/download/gopad/screens/en/v0.2.8-move-6.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "Move 6 in review. White is still at D4. D5 is the last liberty."
+    },
+    {
+      "path": "/download/gopad/screens/en/v0.2.8-move-7.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "One step forward. Black plays D5 and removes the white stone at D4."
+    },
     {
       "path": "/download/gopad/screens/en/01.jpg",
       "width": 810,
       "height": 1440,
       "caption": "Play a local game"
-    },
-    {
-      "path": "/download/gopad/screens/en/02.jpg",
-      "width": 810,
-      "height": 1440,
-      "caption": "Review the score"
-    },
-    {
-      "path": "/download/gopad/screens/en/03.jpg",
-      "width": 810,
-      "height": 1440,
-      "caption": "Replay move by move"
     }
   ],
   "resources": [
@@ -74,66 +74,78 @@
       "url": "/download/gopad/galaxy/replay-a-go-game/"
     },
     {
-      "label": "日本語の囲碁復盤ガイド",
+      "label": "日本語 1 · 棋譜の再生方法",
       "url": "/download/gopad/replay-ja/"
     }
   ],
   "translations": {
     "zh-Hans": {
       "name": "GoPad 围棋",
-      "description": "在 Android 上下围棋、练习局面，并逐手复盘已结束的对局。",
+      "description": "白棋被提走的一刻，棋盘上的线索也跟着没了。退回前一手，沿着白棋的边缘找最后一个空点，再走一步验证。",
       "screenshots": [
+        {
+          "path": "/download/gopad/screens/zh-hans/v0.2.8-move-6.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "复盘第六手，D4 白棋还在，D5 是最后一口气。"
+        },
+        {
+          "path": "/download/gopad/screens/zh-hans/v0.2.8-move-7.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "前进一步，黑棋落在 D5，D4 的白棋被提走。"
+        },
         {
           "path": "/download/gopad/screens/zh-hans/01.jpg",
           "width": 810,
           "height": 1440,
           "caption": "本地对局"
-        },
-        {
-          "path": "/download/gopad/screens/zh-hans/02.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "查看比分与结果"
-        },
-        {
-          "path": "/download/gopad/screens/zh-hans/03.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "逐手复盘"
         }
       ],
       "resources": [
         {
           "label": "复盘视频与图文指南（英文）",
           "url": "/download/gopad/galaxy/replay-a-go-game/"
+        },
+        {
+          "label": "日本語 1 · 棋譜の再生方法",
+          "url": "/download/gopad/replay-ja/"
         }
-      ],
-      "preview_alt": "GoPad 围棋"
+      ]
     },
     "zh-Hant": {
       "name": "GoPad 圍棋",
-      "description": "在 Android 上下圍棋、練習局面，並逐手復盤已結束的對局。",
+      "description": "白棋被提走的一刻，棋盤上的線索也跟著沒了。退回前一手，沿著白棋的邊緣找最後一個空點，再走一步驗證。",
       "screenshots": [
+        {
+          "path": "/download/gopad/screens/zh-hant/v0.2.8-move-6.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "復盤第六手，D4 白棋還在，D5 是最後一口氣。"
+        },
+        {
+          "path": "/download/gopad/screens/zh-hant/v0.2.8-move-7.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "前進一步，黑棋落在 D5，D4 的白棋被提走。"
+        },
         {
           "path": "/download/gopad/screens/zh-hant/v0.2.8-home.png",
           "width": 1080,
           "height": 2400,
           "caption": "開啟新局，查看棋盤座標"
-        },
-        {
-          "path": "/download/gopad/screens/zh-hant/v0.2.8-game.png",
-          "width": 1080,
-          "height": 2400,
-          "caption": "前四手的落點與輪到哪一方下棋"
         }
       ],
       "resources": [
         {
           "label": "覆盤影片與圖文教學（英文）",
           "url": "/download/gopad/galaxy/replay-a-go-game/"
+        },
+        {
+          "label": "日本語 1 · 棋譜の再生方法",
+          "url": "/download/gopad/replay-ja/"
         }
-      ],
-      "preview_alt": "GoPad 圍棋"
+      ]
     }
   }
 }

@@ -4,31 +4,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Move an Android installer over Bluetooth | APK Manager</title>
 <link rel="canonical" href="https://lihywh.github.io/guides/apkmanager/">
-<meta name="description" content="We sent Paper Planes 1.0.2 from a Pixel 3 XL to a vivo X70 Pro+ using APK Manager 4.7. Some menus still appear in Chinese. The illustrated steps below are in English.">
+<meta name="description" content="Use APK Manager 4.8 to save an installer, transfer it to another phone and check its identity before you install. Move personal files separately.">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Move an Android installer over Bluetooth | APK Manager">
-<meta property="og:description" content="We sent Paper Planes 1.0.2 from a Pixel 3 XL to a vivo X70 Pro+ using APK Manager 4.7. Some menus still appear in Chinese. The illustrated steps below are in English.">
+<meta property="og:description" content="Use APK Manager 4.8 to save an installer, transfer it to another phone and check its identity before you install. Move personal files separately.">
 <meta property="og:url" content="https://lihywh.github.io/guides/apkmanager/">
-<meta property="og:image" content="https://lihywh.github.io/guides/apkmanager/bluetooth-guide.png">
+<meta property="og:image" content="https://lihywh.github.io/download/apkmanager/screens/en/v4.8-library.png">
 <link rel="stylesheet" href="/guides/guide.css">
   <link rel="stylesheet" href="/download/site-analytics.css">
   <script src="/download/site-analytics.js?v=5" defer></script>
+<link rel="stylesheet" href="/guides/examples.css">
 </head><body>
 <header><a href="/en/">Android apps</a><a href="/guides/">All guides</a></header>
 <main data-guide-code="guide-0025">
 <article>
+<nav class="language-paths"><small>More guides for this app</small> <a lang="zh-Hans" href="/guides/apkmanager/zh-hans/">简体中文</a> <a lang="zh-Hant" href="/download/apkmanager/zh-hant/backup-apk/">繁體中文</a></nav>
 <span><img src="/download/apkmanager/icon.png" alt="" width="36" height="36">APK Manager</span>
 <h1>Move an Android installer over Bluetooth</h1>
-<p class="intro">We sent Paper Planes 1.0.2 from a Pixel 3 XL to a vivo X70 Pro+ using APK Manager 4.7. Some menus still appear in Chinese. The illustrated steps below are in English.</p>
+<p class="intro">Use APK Manager 4.8 to save an installer, transfer it to another phone and check its identity before you install. Move personal files separately.</p>
 <div class="lesson">
 <section>
 <h2>On the sending phone</h2>
-<p>Find the app under installed apps, save a backup and export it to Downloads. Open that APK in APK Manager. Choose the second file action to share the APK as a ZIP over Bluetooth. Select the receiving phone.</p>
+<p>Open Installed apps, select the app and choose Back up app. In Backups, select the version. In this example the package is com.amao.returnpocket, version 1.0.2. Choose Share file / Nearby and select Bluetooth if Android offers it. Check the destination before sending. Keep the parts of a split app together.</p>
 </section>
-<figure><a href="/guides/apkmanager/bluetooth-guide.png"><img src="/guides/apkmanager/bluetooth-guide.png" alt="Backup, Bluetooth transfer and verification"></a><figcaption>Backup, Bluetooth transfer and verification · Tap to enlarge</figcaption></figure>
+<figure><a href="/download/apkmanager/screens/en/v4.8-library.png"><img src="/download/apkmanager/screens/en/v4.8-library.png" alt="ReturnPocket 1.0.2 in Backups, package com.amao.returnpocket."></a><figcaption>ReturnPocket 1.0.2 in Backups, package com.amao.returnpocket. · Tap to enlarge</figcaption></figure>
 <section>
 <h2>On the receiving phone</h2>
-<p>Accept the transfer and open the ZIP from Downloads in APK Manager. Check the app name, version and signing certificate before installing. In our test the certificate check passed and we compared both APK files on a computer. They matched byte for byte. This test covered a single APK. Game progress and messages need their own transfer through the original app.</p>
+<p>Open or import the transferred backup in APK Manager. Choose Review and restore. Compare package, version, signature and the full set of installation files before you continue. Stop if the source or signature is unexpected. The backup contains installers only. Transfer saved games and messages separately through the original app.</p>
 <a class="cta" href="/download/apkmanager/?lang=en">Get APK Manager for Android →</a>
 </section>
 </div>

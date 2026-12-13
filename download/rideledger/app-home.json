@@ -25,8 +25,20 @@
   "translations": {
     "en": {
       "name": "Workout Trace",
-      "description": "Did you ride the same route faster this time? Track outdoor rides with GPS or connect a Bluetooth trainer and explore 10 offline 3D routes. Export a CSV offline and choose which numbers to share with your own AI assistant.",
+      "description": "Rained out? Take the 1.3 km coastal loop past the windmills on Wind Island. You can try the ride even without a trainer.",
       "screenshots": [
+        {
+          "path": "/download/rideledger/screens/en/v0.3.0-wind-island.png",
+          "width": 1600,
+          "height": 780,
+          "caption": "Wind Island simulation. Check time and distance as you pass the windmills."
+        },
+        {
+          "path": "/download/rideledger/screens/en/v0.3.0-simulation.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "The 1.3 km loop with the simulation option. This trial runs without a trainer and is not saved."
+        },
         {
           "path": "/download/rideledger/screens/en/ride.png",
           "width": 778,
@@ -34,26 +46,25 @@
           "caption": "Choose when to start tracking outdoors"
         },
         {
+          "path": "/download/rideledger/screens/en/v0.3.0-saved.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "Open a saved ride in History and select View activity analysis. This example uses simulated GPS points."
+        },
+        {
+          "path": "/download/rideledger/screens/en/v0.3.0-analysis.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "Outdoor example with simulated GPS, 2.96 km in 7 min 08 s. Compare the speed chart and track."
+        },
+        {
           "path": "/download/rideledger/screens/en/indoor.png",
           "width": 778,
           "height": 1600,
           "caption": "Switch between 3D and the dashboard"
-        },
-        {
-          "path": "/download/rideledger/screens/en/gallery.png",
-          "width": 825,
-          "height": 1600,
-          "caption": "Choose an offline 3D route"
-        },
-        {
-          "path": "/download/rideledger/screens/en/route.png",
-          "width": 778,
-          "height": 1600,
-          "caption": "Review a route and metrics (sample workout)"
         }
       ],
       "availability_note": "Download version 0.3.0 here. Google Play is available in the US, Canada, the UK, Australia, New Zealand and Taiwan. The store version may vary.",
-      "preview_alt": "Workout Trace and the Wind Island 3D route",
       "privacy_hint": "Outdoor tracking requires location access. Equipment connections require Bluetooth access. 3D requires a compatible Android System WebView and graphics hardware. Simulations are not saved. Workout records stay on your device by default.",
       "resources": [
         {
@@ -64,8 +75,20 @@
     },
     "zh-Hant": {
       "name": "踏程",
-      "description": "同一條路，這次騎得更快了嗎？用 GPS 記錄戶外騎乘，或連上藍牙器材，騎進 10 條離線 3D 路線。騎完可離線匯出 CSV，只把想比較的資料交給自己慣用的 AI。",
+      "description": "雨天沒法出門？開啟風島的 1.3 公里環線，沿著海岸騎到風車下。手邊沒有訓練台，也能先試騎一圈。",
       "screenshots": [
+        {
+          "path": "/download/rideledger/screens/zh-hant/v0.3.0-wind-island.png",
+          "width": 1600,
+          "height": 780,
+          "caption": "風島環線模擬騎乘，風車旁能看到用時和里程。"
+        },
+        {
+          "path": "/download/rideledger/screens/zh-hant/v0.3.0-simulation.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "選中 1.3 公里環線。不連器材也能啟動模擬，模擬不儲存。"
+        },
         {
           "path": "/download/rideledger/screens/zh-hant/ride.png",
           "width": 778,
@@ -73,26 +96,25 @@
           "caption": "選擇戶外運動的開始條件"
         },
         {
+          "path": "/download/rideledger/screens/zh-hant/v0.3.0-saved.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "在運動記錄開啟已儲存的騎乘，點「檢視運動分析」。範例使用模擬定位。"
+        },
+        {
+          "path": "/download/rideledger/screens/zh-hant/v0.3.0-analysis.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "戶外練習記錄，模擬定位 2.96 公里、7 分 08 秒。對照速度曲線和軌跡。"
+        },
+        {
           "path": "/download/rideledger/screens/zh-hant/indoor.png",
           "width": 778,
           "height": 1600,
           "caption": "室內訓練隨時可切回儀表"
-        },
-        {
-          "path": "/download/rideledger/screens/zh-hant/gallery.png",
-          "width": 825,
-          "height": 1600,
-          "caption": "挑選一條離線 3D 路線"
-        },
-        {
-          "path": "/download/rideledger/screens/zh-hant/route.png",
-          "width": 778,
-          "height": 1600,
-          "caption": "回顧路線與統計（示範記錄）"
         }
       ],
       "availability_note": "官網 APK 已更新至 0.3.0。Google Play 在美國、加拿大、英國、澳洲、紐西蘭及台灣提供，商店版本以當地頁面為準。",
-      "preview_alt": "踏程與風島郵路 3D 場景",
       "privacy_hint": "記錄戶外軌跡需要位置權限。連接器材需要藍牙權限。3D 需要裝置支援系統 WebView 和圖形加速。模擬體驗不會儲存，運動記錄預設留在本機。",
       "resources": [
         {
@@ -103,8 +125,20 @@
     }
   },
   "name": "踏程",
-  "description": "同一条路，这次骑得更快了吗？用 GPS 记录户外骑行，或连上蓝牙器械，骑进 10 条离线 3D 路线。骑完离线导出 CSV，只把想比较的数据交给自己选的 AI。",
+  "description": "雨天没法出门？打开风岛的 1.3 公里环线，沿着海岸骑到风车下。手边没有骑行台，也能先试骑一圈。",
   "screenshots": [
+    {
+      "path": "/download/rideledger/screens/zh-hans/v0.3.0-wind-island.png",
+      "width": 1600,
+      "height": 780,
+      "caption": "风岛环线模拟骑行，风车旁能看到用时和里程。"
+    },
+    {
+      "path": "/download/rideledger/screens/zh-hans/v0.3.0-simulation.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "选中 1.3 公里环线。不连器械也能启动模拟，模拟不保存。"
+    },
     {
       "path": "/download/rideledger/screens/zh-hans/ride.png",
       "width": 778,
@@ -112,22 +146,22 @@
       "caption": "为户外运动选择开始条件"
     },
     {
+      "path": "/download/rideledger/screens/zh-hans/v0.3.0-saved.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "在运动记录打开已保存的骑行，点查看运动分析。示例使用模拟定位。"
+    },
+    {
+      "path": "/download/rideledger/screens/zh-hans/v0.3.0-analysis.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "户外练习记录，模拟定位 2.96 公里、7 分 08 秒。对照速度曲线和轨迹。"
+    },
+    {
       "path": "/download/rideledger/screens/zh-hans/indoor.png",
       "width": 778,
       "height": 1600,
       "caption": "室内训练可以随时切回仪表"
-    },
-    {
-      "path": "/download/rideledger/screens/zh-hans/gallery.png",
-      "width": 825,
-      "height": 1600,
-      "caption": "挑选一条离线 3D 路线"
-    },
-    {
-      "path": "/download/rideledger/screens/zh-hans/route.png",
-      "width": 778,
-      "height": 1600,
-      "caption": "回看路线和统计（演示记录）"
     }
   ],
   "availability_note": "官网 APK 已更新到 0.3.0。Google Play 在美国、加拿大、英国、澳大利亚、新西兰和台湾提供，商店版本以当地页面为准。",

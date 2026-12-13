@@ -10,8 +10,8 @@ $robots
   <link rel="canonical" href="$canonical_url">$alternates
   <link rel="icon" href="$icon">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="$name">
-  <meta property="og:description" content="$description">
+  <meta property="og:title" content="$share_title">
+  <meta property="og:description" content="$share_description">
   <meta property="og:url" content="$canonical_url">
   <meta property="og:image" content="$preview_url">
   <meta property="og:image:width" content="$preview_width">
@@ -31,7 +31,7 @@ $language_nav
       <div class="app-summary">
         <img class="app-icon" src="$icon" width="72" height="72" alt="">
         <h1>$name</h1>
-        <p class="app-description">$description</p>$jump
+        $headline<p class="app-description">$description</p>$lead$jump
         <section class="install" aria-label="$install_label">
 $install_actions
         </section>$guide
@@ -50,7 +50,7 @@ $resources
         </details>
       </div>
       $feature
-    </header>$after_hero
+    </header>$walkthrough$after_hero
 
 $screenshots
 $video

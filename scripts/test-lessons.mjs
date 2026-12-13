@@ -174,7 +174,10 @@ test('Each general download page has a playable same-language lesson and an inde
       assert.ok(listed.has(path));
       const article=read(path+'index.html');
       assert.ok(article.includes('<html lang="'+lang+'"'));
-      assert.doesNotMatch(article,/site-analytics|googletag/);
+      assert.match(article,/src="\/download\/site-analytics\.js(?:\?v=\d+)?"/);
+      assert.doesNotMatch(article,/<script[^>]+src="https?:|<main[^>]*data-analytics-app|googletag/);
+      assert.ok(article.includes('href="/privacy/#'+lang+'"'));
+      assert.ok(article.includes('data-analytics-choice="decline"'));
       localMovie(article,clip.illustration,lang);
       for(const shot of clip.screenshots||[]) validateMedia(shot.path,lang);
     }

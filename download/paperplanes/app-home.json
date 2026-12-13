@@ -40,7 +40,7 @@
   "translations": {
     "en": {
       "name": "Paper Planes",
-      "description": "Hide three paper planes and take turns guessing their nose coordinates. Practise offline or play over Wi-Fi, a hotspot or Bluetooth.",
+      "description": "A hit on E6. A miss just above it on E5. Cross off any plane whose wing would have to cover both squares.",
       "screenshots": [
         {
           "path": "/download/paperplanes/screens/en/01.jpg",
@@ -70,12 +70,11 @@
           "label": "Checksum file",
           "url": "/download/paperplanes/SHA256SUMS.txt"
         }
-      ],
-      "preview_alt": "Paper Planes"
+      ]
     },
     "zh-Hant": {
       "name": "紙上猜飛機",
-      "description": "藏好三架紙飛機，和朋友輪流猜機頭。支援離線練習，也可以用 Wi-Fi、熱點或藍牙對戰。",
+      "description": "E6 猜中機身，正上方的 E5 卻是空的。一架機翼豎著穿過這兩格的飛機，已經可以從草稿上劃掉了。",
       "screenshots": [],
       "resources": [
         {
@@ -87,13 +86,18 @@
           "url": "/download/paperplanes/SHA256SUMS.txt"
         }
       ],
-      "preview_alt": "紙上猜飛機",
       "screenshots_pending": true
     }
   },
   "name": "纸上猜飞机",
-  "description": "藏好三架纸飞机，和朋友轮流猜机头。支持离线练习，也可以用 Wi-Fi、热点或蓝牙对战。",
+  "description": "E6 猜中机身，正上方的 E5 却是空的。一架机翼竖着穿过这两格的飞机，已经可以从草稿上划掉了。",
   "screenshots": [
+    {
+      "path": "/download/paperplanes/screens/zh-hans/v1.0.2-clues.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "单人练习里，E6 是叉，E5 是圆点。E5 不能落在机翼上。"
+    },
     {
       "path": "/download/paperplanes/screens/zh-hans/01.jpg",
       "width": 810,
@@ -105,12 +109,6 @@
       "width": 810,
       "height": 1800,
       "caption": "摆放飞机"
-    },
-    {
-      "path": "/download/paperplanes/screens/zh-hans/03.jpg",
-      "width": 810,
-      "height": 1800,
-      "caption": "猜测机头坐标"
     }
   ],
   "resources": [

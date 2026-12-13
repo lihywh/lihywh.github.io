@@ -41,8 +41,14 @@
     ]
   },
   "name": "Gomoku",
-  "description": "Play five in a row offline. Challenge the computer, share a board with a friend, or try a daily challenge.",
+  "description": "White has four in a row and only one end is open. Before you block, trace the diagonal up to the left. How many black stones are waiting?",
   "screenshots": [
+    {
+      "path": "/download/gomoku/screens/en/v1.9.10-daily.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "Daily Challenge starts from a position. The puzzle changes and is separate from the lesson."
+    },
     {
       "path": "/download/gomoku/screens/en/01.jpg",
       "width": 810,
@@ -65,8 +71,14 @@
   "translations": {
     "zh-Hans": {
       "name": "五子连珠",
-      "description": "离线下五子棋，可以挑战电脑、和朋友同屏对弈，或完成每日挑战。",
+      "description": "白棋横着排了四颗，你只剩一个地方可堵。先别落子，顺着那个空位往左上看，黑棋已经连了几颗？",
       "screenshots": [
+        {
+          "path": "/download/gomoku/screens/zh-hans/v1.9.10-daily.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "每日挑战，从已有棋子的局面开始。每日题目与下方教学例题不同。"
+        },
         {
           "path": "/download/gomoku/screens/zh-hans/01.png",
           "width": 1080,
@@ -79,21 +91,25 @@
           "height": 2400,
           "caption": "在人机对战中查看棋局"
         }
-      ],
-      "preview_alt": "五子连珠"
+      ]
     },
     "zh-Hant": {
       "name": "五子連珠",
-      "description": "離線下五子棋，可以挑戰電腦、和朋友同機對弈，或完成每日挑戰。",
+      "description": "白棋橫著排了四顆，你只剩一個地方可堵。先別落子，順著那個空位往左上看，黑棋已經連了幾顆？",
       "screenshots": [
+        {
+          "path": "/download/gomoku/screens/zh-hant/v1.9.10-daily.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "每日挑戰，從已有棋子的局面開始。每日題目與下方教學例題不同。"
+        },
         {
           "path": "/download/gomoku/screens/zh-hant/01.png",
           "width": 1080,
           "height": 2400,
           "caption": "選擇人機對戰、雙人對戰或每日挑戰"
         }
-      ],
-      "preview_alt": "五子連珠"
+      ]
     }
   }
 }

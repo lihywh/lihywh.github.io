@@ -13,7 +13,8 @@ from xml.sax.saxutils import escape as xml_escape
 
 from site_origins import BRAND, LEGACY, SITE, app_links
 from app_channels import https_link, install_channels
-from lessons import TEXT, LESSONS, card_image, matches, render_lesson
+from lessons import TEXT, LESSONS, matches, render_lesson
+import editorial
 import reading
 import tutorials
 import ride_notes
@@ -132,6 +133,16 @@ def resource_url(url):
 def render_resources(config, labels):
     links = ''.join(f'<li><a href="{escape(resource_url(item["url"]))}">{escape(item["label"])}</a></li>'
                     for item in config.get('resources', []))
+    if config['package_id'] == 'com.amao.origami':
+        items = config.get('resources', [])
+        public, technical = [], []
+        for item in items:
+            part = technical if re.search(r'\.zip|sha256|checksum|校验|校驗|檢查碼|檢核碼|素材|press kit|checksums?', item['url']+' '+item['label'], re.I) else public
+            part.append(f'<li><a href="{escape(resource_url(item["url"]))}">{escape(item["label"])}</a></li>')
+        if technical:
+            heading = ('发行素材与文件校验', '發行素材與檔案驗證', 'Press kit and file verification')[editorial.LANGS.index(config['lang'])]
+            return (f'<nav class="app-resources" aria-label="{labels["resources_label"]}"><ul>{"".join(public)}</ul></nav>'
+                    f'<details class="press-links"><summary>{heading}</summary><ul>{"".join(technical)}</ul></details>')
     return (f'<nav class="app-resources" aria-label="{labels["resources_label"]}"><ul>{links}</ul></nav>'
             if links else '')
 
@@ -167,18 +178,33 @@ def render(config, page, links, language_urls=None, channel=None):
         raise ValueError('A listed page must use the same icon.png as the catalogue')
     slug = page.rstrip('/').split('/')[-1]
     lesson = LESSONS[slug][lang] if listed else None
-    image = card_image(config, lesson) if listed else config['preview_image']
+    headline = lead = walkthrough = ''
+    story = editorial.edition(slug, lang, config) if listed else None
+    share_title = config['name']
+    share_description = config['description']
+    if story:
+        share_title += ' · ' + story['title']
+        share_description = story['share']
+        if not matches(story['cover'], lang):
+            raise ValueError('Wrong product cover ' + slug)
+        image = dict(path=story['cover'], width=1200, height=630, alt=share_title)
+        headline = f'<strong class="story-title">{escape(story["headline"])}</strong>'
+        lead = editorial.lead(config, lang, story)
+        walkthrough = editorial.walkthrough(slug, lang, story, config)
+    else:
+        image = config['preview_image']
     src, width, height = image_info(image)
     page_title = f'{config["name"]} · {labels["home_label"]}'
     search_description = config['description']
     lesson_assets = ''
     local_video = config.get('video')
     if lesson:
-        page_title = f'{config["name"]} · {TEXT[lang][-1]} · {lesson["title"]}'
+        page_title = share_title + ' · ' + TEXT[lang][-1]
+        search_description = story['search']
         if channel:
             page_title = f'{config["name"]} for Android | Galaxy Store'
             search_description = 'For compatible Samsung devices. ' + search_description
-        lesson_assets = '\n  <link rel="stylesheet" href="/download/lessons.css">'
+        lesson_assets = '\n  <link rel="stylesheet" href="/download/lessons.css">\n  <link rel="stylesheet" href="/guides/examples.css">'
         if lesson.get('youtube') and not channel:
             lesson_assets += '\n  <script src="/download/lessons.js" defer></script>'
         feature = render_lesson(lesson, lang, channel)
@@ -235,16 +261,21 @@ def render(config, page, links, language_urls=None, channel=None):
         guide = '\n        ' + reading.guide_link(slug, lang)
         if slug in reading.SERIES:
             copy = reading.COPY[lang]
-            page_title = f'{config["name"]} · {copy["hub"]} · Android'
             label = copy['explore'].format(name=config['name'])
             _, articles, _ = reading.edition(slug, lang)
             count = copy['count'].format(n=len(articles))
             jump = f'\n        <a class="read-jump" href="#explore">{escape(label)} · {count} ↓</a>'
+            if slug == 'rideledger':
+                start = ('户外记录、试骑与器械连接', '戶外記錄、試騎與器材連線',
+                         'Outdoor GPS, simulation and trainer setup')[editorial.LANGS.index(lang)]
+                jump = f'<a class="start-riding" href="#try">{start} ↓</a>' + jump
             after_hero = '\n    ' + feature
             feature = reading.shelf(slug, lang, on_app=True)
         config['resources'].append({'label': reading.COPY[lang]['hub'], 'url': reading.HUB[lang]})
     template = Template((ROOT / '_app-home/index.html').read_text(encoding='utf-8'))
     return template.substitute(
+        headline=headline, lead=lead, walkthrough=walkthrough,
+        share_title=escape(share_title), share_description=escape(share_description),
         **labels, lang=lang, name=escape(config['name']), description=escape(config['description']),
         analytics_app='' if preview else f' data-analytics-app="{escape(config["package_id"])}"',
         analytics_assets='' if preview else '\n' + CATALOG['ANALYTICS_ASSETS'],

@@ -41,7 +41,7 @@
     ]
   },
   "name": "PaperFold Studio",
-  "description": "Learn 20 origami models in interactive 3D. Drag, rotate and replay each step, including a guided look inside a bookmark pocket.",
+  "description": "The bookmark looks right until you slip it onto a page and the tip pops out. Turn the 3D model sideways to see which layer caught it.",
   "screenshots": [
     {
       "path": "/paperfold-studio/screens/en/01.jpg",
@@ -99,7 +99,7 @@
   "translations": {
     "zh-Hans": {
       "name": "折纸手帖",
-      "description": "用互动 3D 学习 20 个折纸模型。每步都可以拖动、旋转和重播，还能查看书角口袋内部的夹层。",
+      "description": "书签正面看着折好了，一套上书页，右边的尖角就翘起来。把 3D 模型转到侧面，看看纸尖究竟落在了哪一层。",
       "screenshots": [
         {
           "path": "/paperfold-studio/screens/zh-hans/01.jpg",
@@ -153,12 +153,11 @@
         "width": 1280,
         "height": 720
       },
-      "availability_note": "iPhone 和 iPad 用户可以在 Safari 中将网页版添加到主屏幕。在支持的浏览器中首次完整加载后，可离线打开课程。",
-      "preview_alt": "折纸手帖"
+      "availability_note": "iPhone 和 iPad 用户可以在 Safari 中将网页版添加到主屏幕。在支持的浏览器中首次完整加载后，可离线打开课程。"
     },
     "zh-Hant": {
       "name": "摺紙手帖",
-      "description": "用互動 3D 學習 20 個摺紙模型。每步都可以拖動、旋轉和重播，還能查看書角口袋內部的夾層。",
+      "description": "書籤正面看著摺好了，一套上書頁，右邊的尖角就翹起來。把 3D 模型轉到側面，看看紙尖究竟落在了哪一層。",
       "screenshots": [],
       "resources": [
         {
@@ -194,7 +193,6 @@
         "height": 720
       },
       "availability_note": "iPhone 和 iPad 使用者可以在 Safari 中將網頁版加入主畫面。在支援的瀏覽器中首次完整載入後，可離線開啟課程。",
-      "preview_alt": "摺紙手帖",
       "screenshots_pending": true
     }
   }

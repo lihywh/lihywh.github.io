@@ -111,7 +111,7 @@
     "en": {
       "title": "Find the last liberty in a replay",
       "steps": [
-        "When a game ends, choose Review This Game. Step through the record until a group disappears.",
+        "Start a two-player 9×9 game and play through a capture. Pass twice, confirm the score and replay the game.",
         "Go back one move. Count empty points directly beside the connected stones. Ignore diagonals and count a shared point only once.",
         "If only one point remains, predict the capture. Tap Next Move to check, then rewind and look for an escape."
       ],
@@ -129,7 +129,7 @@
     "zh-Hans": {
       "title": "复盘时找出最后一口气",
       "steps": [
-        "对局结束并确认结果后，进入本局复盘。逐手前进，找到一块棋被提走的那一步。",
+        "选双人 9 路开新局，试着提掉一颗棋。双方各停一手并确认结果后，选择复盘本局，找到提子前的一手。",
         "退回一步，沿着相连的棋子数上下左右的空点。斜角不算，共用的空点只算一次。",
         "如果只剩一个空点，先猜对手会下在哪里，再前进一步核对。回到更早一手，试着找出路。"
       ],
@@ -145,7 +145,7 @@
     "zh-Hant": {
       "title": "覆盤時找出最後一口氣",
       "steps": [
-        "對局結束並確認結果後，進入本局覆盤。逐手前進，找到一塊棋被提走的那一手。",
+        "選雙人 9 路開新局，試著提掉一顆棋。雙方各停一手並確認結果後，選擇復盤本局，找到提子前的一手。",
         "退回一手，沿著相連的棋子數上下左右的空點。斜角不算，共用的空點只算一次。",
         "如果只剩一個空點，先猜對手會下在哪裡，再前進一手核對。回到更早一手，試著找出路。"
       ],
@@ -163,8 +163,8 @@
     "en": {
       "title": "Move an engineer into a safe camp",
       "steps": [
-        "In the guided exercise, select the highlighted engineer and look at the legal destinations.",
-        "Choose an empty camp. An opponent cannot capture a piece while it stays inside.",
+        "Open the piece guide on the home screen and find the Engineer. In this diagram, trace the line to an empty camp.",
+        "Try moving the Engineer into the empty camp. An opponent cannot capture it inside.",
         "Before moving out, trace the exits. Check the piece guide for the railway route that gets your engineer back into play."
       ],
       "illustration": {
@@ -179,8 +179,8 @@
     "zh-Hans": {
       "title": "让工兵先进行营，再上铁路",
       "steps": [
-        "进入教学练习，选中高亮的工兵，看看哪些位置可以走。",
-        "点选空行营。工兵留在行营里时，对方不能吃掉它。",
+        "打开首页的棋子图鉴，找到工兵。再回到这段图解，沿工兵旁边的线找空行营。",
+        "试着把工兵走进空行营。留在行营里的棋子不能被对方吃掉。",
         "下一回合先找通向铁路的出口，对照棋子图鉴里的工兵走法，再决定是否离开行营。"
       ],
       "illustration": {
@@ -195,8 +195,8 @@
     "zh-Hant": {
       "title": "讓工兵先進行營，再上鐵路",
       "steps": [
-        "進入教學練習，選取標示的工兵，看看哪些位置可以走。",
-        "點選空行營。工兵留在行營裡時，對方不能吃掉它。",
+        "開啟首頁的棋子圖鑑，找到工兵。再回到這段圖解，沿工兵旁邊的線找空行營。",
+        "試著把工兵走進空行營。留在行營裡的棋子不能被對方吃掉。",
         "下一回合先找通往鐵路的出口，對照棋子圖鑑裡的工兵走法，再決定是否離開行營。"
       ],
       "illustration": {
@@ -313,7 +313,7 @@
     "en": {
       "title": "Use a miss to narrow down a guess",
       "steps": [
-        "Keep your layouts hidden. A cross on your sheet marks a body hit and a dot marks empty space.",
+        "Start in solo practice, confirm your layout and guess a square. A cross means body and a dot means empty.",
         "Imagine two ways a plane could cover the cross. Throw out any shape that covers a dot.",
         "Try a square where only one shape has a wing. A miss rules that shape out. Check the remaining nose positions next."
       ],
@@ -329,7 +329,7 @@
     "zh-Hans": {
       "title": "用一次猜空排除一种摆法",
       "steps": [
-        "两人分别摆好飞机，别让对方看到布局。猜测表上的叉代表机身，圆点代表空格。",
+        "先用单人练习熟悉猜测表。随机摆位并确认，猜一格。叉代表机身，圆点代表空格。",
         "围绕一个叉，想象飞机朝向不同的两种摆法。只要有一格压到圆点，就排除这种摆法。",
         "找一个只有其中一种摆法才有机翼的格子。猜空就能排除它，再检查剩下的机头位置。"
       ],
@@ -345,7 +345,7 @@
     "zh-Hant": {
       "title": "用一次猜空排除一種擺法",
       "steps": [
-        "兩人分別擺好飛機，別讓對方看到配置。猜測表上的叉代表機身，圓點代表空格。",
+        "先用單人練習熟悉猜測表。隨機擺位並確認，猜一格。叉代表機身，圓點代表空格。",
         "圍繞一個叉，想像飛機朝向不同的兩種擺法。只要有一格壓到圓點，就排除這種擺法。",
         "找一個只有其中一種擺法才有機翼的格子。猜空就能排除它，再檢查剩下的機頭位置。"
       ],

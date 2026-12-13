@@ -41,7 +41,7 @@
     ]
   },
   "name": "Reversi",
-  "description": "Flip discs and take the corners. Learn Reversi with a tutorial, then play on a classic 8×8 board.",
+  "description": "One move flips three discs. Another flips just one but takes a corner. Swap colours with a friend and see who dares to play next to that corner.",
   "screenshots": [
     {
       "path": "/download/reversi/screens/en/01.jpg",
@@ -65,7 +65,7 @@
   "translations": {
     "zh-Hans": {
       "name": "黑白棋",
-      "description": "翻转棋子、争夺角落，从教程入门，在经典 8×8 棋盘上对弈。",
+      "description": "一手能翻三枚，另一手只翻一枚，却能占住角。和朋友交换颜色，再走一次，看看谁敢把角旁边的格子让出来。",
       "screenshots": [
         {
           "path": "/download/reversi/screens/zh-hans/01.jpg",
@@ -85,12 +85,11 @@
           "height": 1440,
           "caption": "玩法教程"
         }
-      ],
-      "preview_alt": "黑白棋"
+      ]
     },
     "zh-Hant": {
       "name": "黑白棋",
-      "description": "翻轉棋子、爭取角落，從教學入門，在經典 8×8 棋盤上對弈。",
+      "description": "一手能翻三枚，另一手只翻一枚，卻能佔住角。和朋友交換顏色，再走一次，看看誰敢把角旁邊的格子讓出來。",
       "screenshots": [
         {
           "path": "/download/reversi/screens/zh-hant/01.jpg",
@@ -110,8 +109,7 @@
           "height": 1440,
           "caption": "玩法教學"
         }
-      ],
-      "preview_alt": "黑白棋"
+      ]
     }
   }
 }

@@ -1,0 +1,23 @@
+.worked-example { min-width:0; margin:0 0 1rem; padding:1rem; text-align:center; background:#eff4ed; border-radius:1rem; color:#17362c; display:grid; gap:.45rem; }
+.worked-example strong { font-size:.84rem; }
+.worked-example span { display:block; font-weight:650; font-variant-numeric:tabular-nums; }
+.worked-example span:nth-of-type(2) { background:#d0e6d9; border-radius:.45rem; padding:.23rem; }
+.worked-example small { text-align:left; color:#445b50; border-top:1px solid #c7dacc; padding-top:.55rem; margin-top:.3rem; }
+.day-totals { border-collapse:collapse; width:min(100%,34rem); margin:1rem 0 1.35rem; font-variant-numeric:tabular-nums; }
+.day-totals caption { text-align:left; padding-bottom:.4rem; color:#41574e; font-size:.9rem; }
+.day-totals th,.day-totals td { text-align:right; padding:.5rem; border-bottom:1px solid #c9d7cf; }
+.day-totals th:first-child { text-align:left; }
+.day-totals tfoot { background:#e1eee9; font-weight:bold; }
+.language-paths { display:flex; flex-wrap:wrap; gap:.35rem .95rem; line-height:1.65; margin:0 0 1rem; align-items:baseline; }
+.language-paths small { font-weight:600; }
+.practice .motion { margin:2rem 0 1rem; border-top:1px solid #cbdbcd; padding:1rem 0; }
+.motion summary { font-weight:650; color:#165846; cursor:pointer; }
+.motion video { display:block; width:min(100%,43rem); height:auto; margin-top:1rem; border-radius:1rem; }
+.practice .exercise { margin:1.4rem 0; }
+.practice .exercise section { min-width:0; }
+.practice .exercise figure { align-self:start; margin-top:1.1rem; }
+.practice .exercise figure img { max-width:100%; }
+.pilot-steps { margin-top:1rem; }
+.pilot-steps a { overflow-wrap:anywhere; }
+.pilot-steps small { display:block; margin:.75rem 0; }
+.pilot-steps code { overflow-wrap:anywhere; font-size:.88rem; }

@@ -1018,5 +1018,554 @@
   "/tea-banqi/screens/zh-hant/01.png": {
     "language": "zh-Hant",
     "sha256": "a0a910f8a7c9a634f2643cf567cbef5fd747d9529c2b7fc85bc69c0345929ca4"
+  },
+  "/download/rideledger/screens/zh-hans/v0.3.0-wind-island.png": {
+    "language": "zh-Hans",
+    "sha256": "1da33b88fcc8d336ed5757f7be7df6238f6cd8ce09f78b44450b6d6b5fdc7d5f",
+    "version": "0.3.0"
+  },
+  "/download/rideledger/screens/zh-hans/v0.3.0-simulation.png": {
+    "language": "zh-Hans",
+    "sha256": "0847497d11989dd82ba240edd8670603db2a8ea947c8134a47b90a0a68e75778",
+    "version": "0.3.0"
+  },
+  "/download/rideledger/screens/zh-hans/v0.3.0-analysis.png": {
+    "language": "zh-Hans",
+    "sha256": "b22f1a97791632e574e85757a1531a1458475247bfda89f3e93647ded23d211b",
+    "version": "0.3.0"
+  },
+  "/download/rideledger/screens/zh-hans/v0.3.0-saved.png": {
+    "language": "zh-Hans",
+    "sha256": "c142619fd06914372d9b98a88f097e5309077a1dfe3044269e02b12a3f3fae54",
+    "version": "0.3.0"
+  },
+  "/download/rideledger/screens/zh-hant/v0.3.0-wind-island.png": {
+    "language": "zh-Hant",
+    "sha256": "9890cbaa19afbcabade6631105617e2cdcb7063f195c368fc30fdd93ebf59e95",
+    "version": "0.3.0"
+  },
+  "/download/rideledger/screens/zh-hant/v0.3.0-simulation.png": {
+    "language": "zh-Hant",
+    "sha256": "8117959d918b6e14bdce3a575715c151eea06759de7127fd20663bcd6192e24a",
+    "version": "0.3.0"
+  },
+  "/download/rideledger/screens/zh-hant/v0.3.0-analysis.png": {
+    "language": "zh-Hant",
+    "sha256": "dfcd272a8b969092f780511b675d43dc3a27009fa7ec6ffbc0a6b39f85bc2373",
+    "version": "0.3.0"
+  },
+  "/download/rideledger/screens/zh-hant/v0.3.0-saved.png": {
+    "language": "zh-Hant",
+    "sha256": "456436b99cd9b41a12647f8e5fada16091d5ea266ac26089ab3b6832ef5c7a51",
+    "version": "0.3.0"
+  },
+  "/download/rideledger/screens/en/v0.3.0-wind-island.png": {
+    "language": "en",
+    "sha256": "40e2a41db9fcaf212371d53e7c1349b0602cdaebcbe25cc77e2fe9b88ece7f91",
+    "version": "0.3.0"
+  },
+  "/download/rideledger/screens/en/v0.3.0-simulation.png": {
+    "language": "en",
+    "sha256": "eddc07420d1f5448cae2a2e726ab55f76a98af7c2c29908da8187f48a70fa8b5",
+    "version": "0.3.0"
+  },
+  "/download/rideledger/screens/en/v0.3.0-analysis.png": {
+    "language": "en",
+    "sha256": "79dc10e54b5ed98049cfd7d2140812adc0d519a7527cd89a2960035a06f8944c",
+    "version": "0.3.0"
+  },
+  "/download/rideledger/screens/en/v0.3.0-saved.png": {
+    "language": "en",
+    "sha256": "604362e3891271491c211dbb00ed706b41a1bed54b0aaf8f7bd9eb5e5b287bf4",
+    "version": "0.3.0"
+  },
+  "/download/gomoku/screens/zh-hans/v1.9.10-daily.png": {
+    "language": "zh-Hans",
+    "sha256": "4f80798fe637369df99a54bfe289c996dd11006c55e24a4fac8db6283ec9ed8b",
+    "version": "1.9.10"
+  },
+  "/download/gomoku/screens/zh-hant/v1.9.10-daily.png": {
+    "language": "zh-Hant",
+    "sha256": "52cc70aab94d6f08bf3a9f3ff62b8fbc5cf0b5a6a2b30d260e112297d6f78421",
+    "version": "1.9.10"
+  },
+  "/download/gomoku/screens/en/v1.9.10-daily.png": {
+    "language": "en",
+    "sha256": "7287417895006ca3dd2229409691af04457f5e1235629d4e589f5432b14b053c",
+    "version": "1.9.10"
+  },
+  "/download/gopad/screens/zh-hans/v0.2.8-move-6.png": {
+    "language": "zh-Hans",
+    "sha256": "d3c60a4ba062af013ce0db675c0227f8121b57f32380fad4cc304c3a97ae8874",
+    "version": "0.2.8"
+  },
+  "/download/gopad/screens/zh-hans/v0.2.8-move-7.png": {
+    "language": "zh-Hans",
+    "sha256": "fa77d4a029d598eb362e8c252751dc3b52fbebeae4d82aa5b93262e29a63f44d",
+    "version": "0.2.8"
+  },
+  "/download/gopad/screens/zh-hant/v0.2.8-move-6.png": {
+    "language": "zh-Hant",
+    "sha256": "7a8e27136504715dc1dcaaa0fb65acb55fa35b681a98016865cef84ec4afe41c",
+    "version": "0.2.8"
+  },
+  "/download/gopad/screens/zh-hant/v0.2.8-move-7.png": {
+    "language": "zh-Hant",
+    "sha256": "5b240663cf01b02f3fd2fa1bfa3cf0323a6b557c574886b567a5c400111f4aa9",
+    "version": "0.2.8"
+  },
+  "/download/gopad/screens/en/v0.2.8-move-6.png": {
+    "language": "en",
+    "sha256": "f69e82746ba67c09c1bcd271ede356845492fc24347b6b33018547937e26b4b6",
+    "version": "0.2.8"
+  },
+  "/download/gopad/screens/en/v0.2.8-move-7.png": {
+    "language": "en",
+    "sha256": "7c81c8fd9e5fea1c8919a9e60b276c023e995bea97bfa9465431174e20a50b49",
+    "version": "0.2.8"
+  },
+  "/download/junqi/screens/zh-hans/v1.0.7-paired.png": {
+    "language": "zh-Hans",
+    "sha256": "b425861574bceb80dea2fe69d61eeeee727c8917e1a9b984060344ce500d7095",
+    "version": "1.0.7"
+  },
+  "/download/junqi/screens/zh-hans/v1.0.7-formation.png": {
+    "language": "zh-Hans",
+    "sha256": "4ac1f17cb24c63abeb0a9b0f79b1129f330c153f4fc22ea21f02cff53f2aeee7",
+    "version": "1.0.7"
+  },
+  "/download/junqi/screens/zh-hans/v1.0.7-engineer.png": {
+    "language": "zh-Hans",
+    "sha256": "febcda16bd2372269431978d7eeceda653bd297b4e83d77e21817ae82bcb9838",
+    "version": "1.0.7"
+  },
+  "/download/junqi/screens/zh-hant/v1.0.7-paired.png": {
+    "language": "zh-Hant",
+    "sha256": "4f3bece655207457af94cb531032e19ec26333778711d460cd5cbb8b2fbe86ce",
+    "version": "1.0.7"
+  },
+  "/download/junqi/screens/en/v1.0.7-paired.png": {
+    "language": "en",
+    "sha256": "ce3c57e3b5e821daa6ff316b0181def5e12f7fa64624a66f8e7448b19bda24f5",
+    "version": "1.0.7"
+  },
+  "/download/jungletable/screens/zh-hans/v1.0.4-crossing.png": {
+    "language": "zh-Hans",
+    "sha256": "64472b844af72fe2ccda21ce871065a1874a3ab6111afcf9926f0ab706e12bfb",
+    "version": "1.0.4"
+  },
+  "/download/jungletable/screens/zh-hans/v1.0.4-red.png": {
+    "language": "zh-Hans",
+    "sha256": "a56029a9ef08f4593dc63c73c38ccb0c3fde3e64757b53811f6dc45113420075",
+    "version": "1.0.4"
+  },
+  "/download/jungletable/screens/zh-hans/v1.0.4-blue.png": {
+    "language": "zh-Hans",
+    "sha256": "fa2179ee7601b10bc783e0333264f879a2a5a3a2c18f61b3c160c135c18ce402",
+    "version": "1.0.4"
+  },
+  "/download/jungletable/screens/zh-hant/v1.0.4-crossing.png": {
+    "language": "zh-Hant",
+    "sha256": "3d5f32a9a8dd0701a0715ffbbb9fe6b85e21eba55026e27277d59c9d01f073a0",
+    "version": "1.0.4"
+  },
+  "/download/jungletable/screens/en/v1.0.4-crossing.png": {
+    "language": "en",
+    "sha256": "bfe34d07624e448cb0fb62b3aa829efac7799c93dad5eac1d978da4c9f210f7c",
+    "version": "1.0.4"
+  },
+  "/tea-banqi/screens/zh-hans/v1.0.3-play.png": {
+    "language": "zh-Hans",
+    "sha256": "41212d9ac60b6cb2327530fc35e253c4fa423f88820e9d8e278fd1ccc492d514",
+    "version": "1.0.3"
+  },
+  "/tea-banqi/screens/zh-hant/v1.0.3-play.png": {
+    "language": "zh-Hant",
+    "sha256": "4369636736ab128170b2e4b496f4a0d5f5c003e766f6b046f2ff7ca5bc484ba5",
+    "version": "1.0.3"
+  },
+  "/download/paperplanes/screens/zh-hans/v1.0.2-clues.png": {
+    "language": "zh-Hans",
+    "sha256": "7768eb54b800c3ae275bf2a9931afa5cfbf2ed1e5cddbf83096a4e2b3c01f955",
+    "version": "1.0.2"
+  },
+  "/download/picpuzzle/screens/zh-hans/v2.4-photo.png": {
+    "language": "zh-Hans",
+    "sha256": "29ee826972301689c7397f052b2585d3846f9bbfee37447c3c89ef599bf60d11",
+    "version": "2.4"
+  },
+  "/download/picpuzzle/screens/zh-hans/v2.4-mixed.png": {
+    "language": "zh-Hans",
+    "sha256": "3ec1519ac26d14bf1c1eb0c9faea3e8b7d3c5c7a68c423e6424322b47d11a575",
+    "version": "2.4"
+  },
+  "/download/picpuzzle/screens/zh-hans/v2.4-two-left.png": {
+    "language": "zh-Hans",
+    "sha256": "49709ce058c11dd3fd73187bffddcb9acfabfe51ef1e7dacc5568140bd14ecff",
+    "version": "2.4"
+  },
+  "/download/picpuzzle/screens/zh-hans/v2.4-solved.png": {
+    "language": "zh-Hans",
+    "sha256": "fa06de548ae0e2e06c14728db2f985807c99d22c0fbf1bf89485c5f4fd4f9a89",
+    "version": "2.4"
+  },
+  "/download/picpuzzle/screens/en/v2.4-photo.png": {
+    "language": "en",
+    "sha256": "1f045d6e41dd942c83983042d0ff88c2f01d6acfa057c3333d27b25bfb2d4103",
+    "version": "2.4"
+  },
+  "/download/picpuzzle/screens/en/v2.4-mixed.png": {
+    "language": "en",
+    "sha256": "9d3963d7b6f28eca4cb34c99373d7a78460e34def325f0696dbb69bb87cc3645",
+    "version": "2.4"
+  },
+  "/download/picpuzzle/screens/en/v2.4-two-left.png": {
+    "language": "en",
+    "sha256": "34042c340e926ce14bf9a054c95c1f94b8958abec3e47a161ab3243b86a3a5bc",
+    "version": "2.4"
+  },
+  "/download/picpuzzle/screens/en/v2.4-solved.png": {
+    "language": "en",
+    "sha256": "62d329ff3babfe9a1167c2be98b2d997b52c8c70f1d56a884275c4492da294e3",
+    "version": "2.4"
+  },
+  "/download/returnpocket/screens/zh-hans/v1.0.2-refunded.png": {
+    "language": "zh-Hans",
+    "sha256": "342fede45fc9f24ef3b5f4adce0edcdd45123154ce3c967a2476a09007ed000c",
+    "version": "1.0.2"
+  },
+  "/download/returnpocket/screens/zh-hans/v1.0.2-dates.png": {
+    "language": "zh-Hans",
+    "sha256": "fd498e0d3f7d168f302ff010569002c876dc996f0e3bb0e898082f7128737732",
+    "version": "1.0.2"
+  },
+  "/download/returnpocket/screens/zh-hans/v1.0.2-returned.png": {
+    "language": "zh-Hans",
+    "sha256": "e77e822084c03d2807126bf902cec756b2297efe05dc46d7c77b77a9ce5d529f",
+    "version": "1.0.2"
+  },
+  "/download/returnpocket/screens/en/v1.0.2-refunded.png": {
+    "language": "en",
+    "sha256": "2204089de6b4eb159e1a198c939e9ea0d6f69c5f7723c6f34b71dbaf7bfca421",
+    "version": "1.0.2"
+  },
+  "/download/returnpocket/screens/en/v1.0.2-history.png": {
+    "language": "en",
+    "sha256": "7ca6807bdd09470cf64f16e40d820ef38382a3065c3bdd2c0cc08634e623ab99",
+    "version": "1.0.2"
+  },
+  "/download/amaodash/screens/zh-hans/v1.0.3-access.png": {
+    "language": "zh-Hans",
+    "sha256": "a7bddf194204f69a1d89028c91b4d6b39ea9641180fbb2a1c41d9400f3a4b515",
+    "version": "1.0.3"
+  },
+  "/download/amaodash/screens/zh-hant/v1.0.3-access.png": {
+    "language": "zh-Hant",
+    "sha256": "9a01c9dd278d41c9ad04fa8150aa5e4d6e06c0a0333f37849eb234f27425930f",
+    "version": "1.0.3"
+  },
+  "/download/amaodash/screens/en/v1.0.3-access.png": {
+    "language": "en",
+    "sha256": "5615f3a613b3cfba49a013c131281896af84b20820944d8c1b0540e1939b25a3",
+    "version": "1.0.3"
+  },
+  "/download/apkmanager/screens/zh-hans/v4.8-library.png": {
+    "language": "zh-Hans",
+    "sha256": "592425e44df00cca266e937ed6765fed062642e4e90704a9fdf8a7dc58d08312",
+    "version": "4.8"
+  },
+  "/download/apkmanager/screens/zh-hans/v4.8-actions.png": {
+    "language": "zh-Hans",
+    "sha256": "c4823fc956b41e7a39a414cb517c19f07f9cf4d9ca5d29e1ad6429ffcfee0c7f",
+    "version": "4.8"
+  },
+  "/download/apkmanager/screens/zh-hans/v4.8-review.png": {
+    "language": "zh-Hans",
+    "sha256": "01413f93813a8d7a67c8435b94a4d66e580e01322305d1c923ecb98a7a51cad0",
+    "version": "4.8"
+  },
+  "/download/apkmanager/screens/zh-hans/v4.8-home.png": {
+    "language": "zh-Hans",
+    "sha256": "7a6299aa571d5ccbba1c53bdc0ad4d9b9c3c8482b4c98b8e66a3706d46b7ce7a",
+    "version": "4.8"
+  },
+  "/download/apkmanager/screens/zh-hant/v4.8-library.png": {
+    "language": "zh-Hant",
+    "sha256": "b94bdac4d83bf007190739f6d6d82e80ffeb76512676782df3ab7653afda6f50",
+    "version": "4.8"
+  },
+  "/download/apkmanager/screens/zh-hant/v4.8-actions.png": {
+    "language": "zh-Hant",
+    "sha256": "925633376ec260a4a8964436f092a928f5d9470130abb9c71859fd92a2f6cb7c",
+    "version": "4.8"
+  },
+  "/download/apkmanager/screens/zh-hant/v4.8-review.png": {
+    "language": "zh-Hant",
+    "sha256": "def3b005889fe7af0178cd467082add72adc20a5d720cd800fb9c0a24cbd8245",
+    "version": "4.8"
+  },
+  "/download/apkmanager/screens/zh-hant/v4.8-home.png": {
+    "language": "zh-Hant",
+    "sha256": "4186ba208678aada8e994f1195d1af3a842a56d0cc70a5d21c1cafe00bd9f095",
+    "version": "4.8"
+  },
+  "/download/apkmanager/screens/en/v4.8-library.png": {
+    "language": "en",
+    "sha256": "446cd5c20789d8588c361b4aca567b935e233bf92b9047134a8fe08a496277d6",
+    "version": "4.8"
+  },
+  "/download/apkmanager/screens/en/v4.8-actions.png": {
+    "language": "en",
+    "sha256": "732a63a69d0653341026fb5be81c532275d7d4e5a197fbafbdb61394a6e44762",
+    "version": "4.8"
+  },
+  "/download/apkmanager/screens/en/v4.8-review.png": {
+    "language": "en",
+    "sha256": "28304ccfdc79c05bce4b8ad1ef1a6d3526cea994d804a29979b009e2836c1ad5",
+    "version": "4.8"
+  },
+  "/download/apkmanager/screens/en/v4.8-home.png": {
+    "language": "en",
+    "sha256": "627707a8bca845c662c43ecee4e4868dc660712ec7ebd29ddb2bcb0015383b4c",
+    "version": "4.8"
+  },
+  "/download/gomoku/screens/vi/v1.9.10-daily.png": {
+    "language": "vi",
+    "sha256": "a93568570f8ab9138d2516c047ec6712ecae9de4fdb7bca4d9c1a12219279da7",
+    "version": "1.9.10"
+  },
+  "/download/rideledger/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "3bf24af55f7572e3eeab41cc09306b4dbb085cad0b8c3601d6b36efb52b1bd6c",
+    "version": "0.3.0",
+    "source": "/download/rideledger/screens/zh-hans/v0.3.0-wind-island.png"
+  },
+  "/download/rideledger/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "8f6a4a81858cf50a2aa4efef32a1ec0abb8320ef814daa39dd2801ab4af49698",
+    "version": "0.3.0",
+    "source": "/download/rideledger/screens/zh-hant/v0.3.0-wind-island.png"
+  },
+  "/download/rideledger/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "e272b8728c4d06b990be592bdc849719f7ce9783c1b704da65840e15bc62458c",
+    "version": "0.3.0",
+    "source": "/download/rideledger/screens/en/v0.3.0-wind-island.png"
+  },
+  "/download/gomoku/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "f03bfa2ef2c4df7b21931dbbe83f5a7d2d946a3a63a95b8a73d4b7e2dac7a1e8",
+    "version": "1.9.10",
+    "source": "/download/gomoku/screens/zh-hans/v1.9.10-daily.png"
+  },
+  "/download/gomoku/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "6287533e4397e980c25bfaa3ea1afe199abc7236f42dbf8ad2b6a9769ee25c9f",
+    "version": "1.9.10",
+    "source": "/download/gomoku/screens/zh-hant/v1.9.10-daily.png"
+  },
+  "/download/gomoku/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "ac7ea23261270dfcc8578a055c9062e826cb660cf1798205a34c3567200967dc",
+    "version": "1.9.10",
+    "source": "/download/gomoku/screens/en/v1.9.10-daily.png"
+  },
+  "/download/reversi/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "ab85f0e18feca1e60a38bd60ba052c63cb4db59d927f8b5344d49bf607b4fb3a",
+    "version": "1.0.8",
+    "source": "/download/reversi/screens/zh-hans/02.jpg"
+  },
+  "/download/reversi/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "c5e66b311d01695f9e3554595aa743910d7bdbfd454ab9fd80f173756a676fbf",
+    "version": "1.0.8",
+    "source": "/download/reversi/screens/zh-hant/02.jpg"
+  },
+  "/download/reversi/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "598081febd7c6e53c9d20f2277125e7b7906a049e5032f370b9b05ab307fab3b",
+    "version": "1.0.8",
+    "source": "/download/reversi/screens/en/02.jpg"
+  },
+  "/download/gopad/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "882f461ce8fab14d8d75e4abdd29c20655577a8ec895231c81408b16ccaf84ac",
+    "version": "0.2.8",
+    "source": "/download/gopad/screens/zh-hans/v0.2.8-move-6.png"
+  },
+  "/download/gopad/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "6d7213270f3102ff9162c0e6f9a7ddf179d5fba042cb97682e9844813f80d644",
+    "version": "0.2.8",
+    "source": "/download/gopad/screens/zh-hant/v0.2.8-move-6.png"
+  },
+  "/download/gopad/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "e6110df7a50fb58c17fc39f093c72293ef5af084c114e4f9a05b37afbd9c8bd8",
+    "version": "0.2.8",
+    "source": "/download/gopad/screens/en/v0.2.8-move-6.png"
+  },
+  "/download/junqi/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "a0eeb0fa0af609f03be74a3dab4910b66729d7dea9f9b595fe0e3e71ca4ef750",
+    "version": "1.0.7",
+    "source": "/download/junqi/screens/zh-hans/v1.0.7-paired.png"
+  },
+  "/download/junqi/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "7d32842d623207df8d3dc33b4992899b44ba18a46744601815fbea65a3c31081",
+    "version": "1.0.7",
+    "source": "/download/junqi/screens/zh-hant/v1.0.7-paired.png"
+  },
+  "/download/junqi/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "36a15db77852358d2fb6c540a65099c06abf0b48f54cf30fd8dabd774d10fec0",
+    "version": "1.0.7",
+    "source": "/download/junqi/screens/en/v1.0.7-paired.png"
+  },
+  "/download/jungletable/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "1b9893e68629480eb405093c10a4f20bd119fb7f0932989e0e678f7d7658034a",
+    "version": "1.0.4",
+    "source": "/download/jungletable/screens/zh-hans/v1.0.4-crossing.png"
+  },
+  "/download/jungletable/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "75f11cc1853515b4f36749d4e14ea31ed54a86f8f11d077afcc84f101aafebb9",
+    "version": "1.0.4",
+    "source": "/download/jungletable/screens/zh-hant/v1.0.4-crossing.png"
+  },
+  "/download/jungletable/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "8112f466b318256c0f6f2a1833afd801998ccd1eb837288dde0e3981c6949e79",
+    "version": "1.0.4",
+    "source": "/download/jungletable/screens/en/v1.0.4-crossing.png"
+  },
+  "/tea-banqi/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "0e0333f39113ac0af8365d30f9d5e638f07a05e00bad2ab040b9b8999cbe8d96",
+    "version": "1.0.3",
+    "source": "/tea-banqi/screens/zh-hans/v1.0.3-play.png"
+  },
+  "/tea-banqi/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "0ba5c515e2547390df7df43121ede53bce3d7fbdc7ddf39dc758a8089f9e5e12",
+    "version": "1.0.3",
+    "source": "/tea-banqi/screens/zh-hant/v1.0.3-play.png"
+  },
+  "/tea-banqi/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "204c7f85ccbb587ebc465af633f561935b712cc3f6e0d798eca647933eaeb51c",
+    "version": "1.0.3",
+    "source": "/tea-banqi/screens/en/02.jpg"
+  },
+  "/download/paperplanes/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "55d4568239ce6ff8089f95d8ab45d982b242e692e38ae84ff7529662fa281c79",
+    "version": "1.0.2",
+    "source": "/download/paperplanes/screens/zh-hans/v1.0.2-clues.png"
+  },
+  "/download/paperplanes/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "f64db515b02dc3d7fd61360f0d3b7a37b42335571db00e9952a7b2e5252be7f1",
+    "version": "1.0.2",
+    "source": "diagram"
+  },
+  "/download/paperplanes/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "ac4df4298879dbba06d6d9212f78926787e906c6509a7277b4a1246dc302b481",
+    "version": "1.0.2",
+    "source": "/download/paperplanes/screens/en/02.jpg"
+  },
+  "/download/picpuzzle/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "143e28d883f40fe65406cbc73b62e248e9a43dcff573e589083bd76ffc420aa1",
+    "version": "2.4",
+    "source": "/download/picpuzzle/screens/zh-hans/v2.4-mixed.png"
+  },
+  "/download/picpuzzle/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "6f7e46f7fd14375e12428bdf62f65c62ed5f4c4a832062f0d97387dfa4902fa4",
+    "version": "2.4",
+    "source": "diagram"
+  },
+  "/download/picpuzzle/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "96ea5f7a481eda090eb57d99d0817cd081c1935e421ef01ca76e009985069709",
+    "version": "2.4",
+    "source": "/download/picpuzzle/screens/en/v2.4-mixed.png"
+  },
+  "/paperfold-studio/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "585420ba2cbb3dc475fd62518b3aa43fd55075ab74d49aff16b79ace40f75e88",
+    "version": "1.2.0",
+    "source": "/paperfold-studio/screens/zh-hans/03.jpg"
+  },
+  "/paperfold-studio/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "5d239f0c46fa71bf41edc7f4b3db87f0187084161e035c995c43c5462f9f5516",
+    "version": "1.2.0",
+    "source": "diagram"
+  },
+  "/paperfold-studio/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "03d232a26e1c970d945c3763f1e57927e7d0cf9fd4f68f689a7290f30f0f89d3",
+    "version": "1.2.0",
+    "source": "/paperfold-studio/screens/en/03.jpg"
+  },
+  "/download/returnpocket/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "c862d021a2e7fcc1f1f2a508b770a9e0621950aab4a44c6b6d5f6a1428ed1484",
+    "version": "1.0.2",
+    "source": "/download/returnpocket/screens/zh-hans/v1.0.2-refunded.png"
+  },
+  "/download/returnpocket/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "65cea6f67e5ccd326899dee664015f3c32c0a6ab55b2ac56a6bf2c942acfd370",
+    "version": "1.0.2",
+    "source": "diagram"
+  },
+  "/download/returnpocket/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "7b0713f81d8b51ff6c2dd78877a9d991100f162da4aaa97015d68c91f3ae9caa",
+    "version": "1.0.2",
+    "source": "/download/returnpocket/screens/en/v1.0.2-refunded.png"
+  },
+  "/download/amaodash/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "b654919027ca0bf6eeb2433954c11ac1d29c1bea074adebe0f6824427f4f3a16",
+    "version": "1.0.3",
+    "source": "/download/amaodash/screens/zh-hans/02.jpg"
+  },
+  "/download/amaodash/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "3c8e6ce91deaa1c0a8928643091f2c5caa9b9ea51652e944ba72a7cd25d6fe84",
+    "version": "1.0.3",
+    "source": "/download/amaodash/screens/zh-hant/v1.0.3-apps.png"
+  },
+  "/download/amaodash/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "e7e97715266687ebbc205e76d490679ceac1b8c2952ffbfe82a65988df05cd4d",
+    "version": "1.0.3",
+    "source": "/download/amaodash/screens/en/02.jpg"
+  },
+  "/download/apkmanager/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "3df7f038f1f4a0e4e591501a662214c69213a7d6a788e89ecd3b02bf88fe8113",
+    "version": "4.8",
+    "source": "/download/apkmanager/screens/zh-hans/v4.8-library.png"
+  },
+  "/download/apkmanager/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "387e9bed9929fa4f263e5c30cf448067a723b2bce2c6b4c3cc77d3fdddc7879d",
+    "version": "4.8",
+    "source": "/download/apkmanager/screens/zh-hant/v4.8-library.png"
+  },
+  "/download/apkmanager/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "8bab4b8a3d703046108069213eca75125ab14213d03e4e5f35cb47e1cc965ca8",
+    "version": "4.8",
+    "source": "/download/apkmanager/screens/en/v4.8-library.png"
   }
 }

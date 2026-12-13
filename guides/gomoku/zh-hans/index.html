@@ -18,6 +18,7 @@
   <meta property="og:image:alt" content="一手挡住白棋，顺势连五 | 五子连珠">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/guides/guide.css">
+  <link rel="stylesheet" href="/guides/examples.css">
   <link rel="stylesheet" href="/guides/practice.css">
     <link rel="stylesheet" href="/download/site-analytics.css">
   <script src="/download/site-analytics.js?v=5" defer></script>
@@ -26,23 +27,23 @@
 <header><a href="/guides/zh-hans/">← 文章与教程</a><nav><a lang="zh-Hant" hreflang="zh-Hant" href="/guides/gomoku/zh-hant/">繁體中文</a> <a lang="vi" hreflang="vi" href="/guides/gomoku/vi/">Tiếng Việt</a></nav></header>
 <main>
   <article>
+    <nav class="language-paths"><a lang="en" href="/guides/gomoku/">English</a></nav>
     <span><img src="/download/gomoku/icon.png" width="40" height="40" alt="">五子连珠</span>
     <h1 id="topic">一手挡住白棋，顺势连五</h1>
     <p class="intro">白棋横着排了四子，黑棋也有一条斜线。给自己五秒钟，先别动棋子，试着用一根手指把这两条线连起来。</p>
-    <div class="watch">
-      <div><video controls playsinline preload="none" poster="/download/learn/gomoku-zh-hans.jpg" src="/download/learn/gomoku-zh-hans.mp4" width="1280" height="720" aria-labelledby="topic"><track kind="captions" src="/download/learn/gomoku-zh-hans.vtt" srclang="zh-Hans"></video><small>教学图解 · 0:18</small></div>
-      <section>
-        <h2>动手试一遍</h2>
-        <p>在同机双人模式复现时，把图中的空圈当作最后一手。沿横线从左到右摆一颗黑子和四颗白子，在空圈左上方的四个斜交点依次摆上黑子。多出的一手白棋放在远处。</p>
-      </section>
-    </div>
+    <h2>动手试一遍</h2>
+    <p>在同机双人模式复现时，把图中的空圈当作最后一手。沿横线从左到右摆一颗黑子和四颗白子，在空圈左上方的四个斜交点依次摆上黑子。多出的一手白棋放在远处。</p>
+    <details class="motion" open>
+      <summary>教学图解 · 0:18</summary>
+      <video controls playsinline preload="none" poster="/download/learn/gomoku-zh-hans.jpg" src="/download/learn/gomoku-zh-hans.mp4" width="1280" height="720" aria-labelledby="topic"><track kind="captions" src="/download/learn/gomoku-zh-hans.vtt" srclang="zh-Hans"></video>
+    </details>
     <div class="exercise">
       <section>
         <h2>在应用中练习</h2>
         <ol>
-        <li>打开同机双人对局。轮到黑棋时，找一排已有一端被堵住的四颗白子。</li>
-        <li>顺着另一端的空位看两条斜线。如果一条线上已经连着四颗黑子，会发生什么？</li>
-        <li>把黑子落在这个交点。沿斜线数出五颗黑子，再看白棋的两端是否都被堵住了。</li>
+        <li>在纸上画一个交点，标成最后的空位。先盖住图里的左上角，只看横线，判断白棋下一手想下哪里。</li>
+        <li>揭开左上角，从空位往回数。将落点本身算入黑棋的总数，写下两条线各有几颗。</li>
+        <li>拿走最远的一颗黑子再摆一次。比较两盘，区分挡住威胁和当场获胜。</li>
         </ol>
         <aside>
           <h3>如果把左上角最远那颗黑子移开，这一步还能赢吗？</h3>
@@ -51,7 +52,7 @@
         <a class="cta" href="/download/gomoku/zh-hans/">前往下载页 →</a>
 
       </section>
-      <figure><a href="/download/gomoku/screens/zh-hans/01.png"><img src="/download/gomoku/screens/zh-hans/01.png" alt="选择人机对战、双人对战或每日挑战" width="1080" height="2400" loading="lazy"></a><figcaption>选择人机对战、双人对战或每日挑战</figcaption></figure>
+      <figure><a href="/download/gomoku/screens/zh-hans/v1.9.10-daily.png"><img src="/download/gomoku/screens/zh-hans/v1.9.10-daily.png" alt="每日挑战，从已有棋子的局面开始。每日题目与下方教学例题不同。" width="780" height="1600" loading="lazy"></a><figcaption>每日挑战，从已有棋子的局面开始。每日题目与下方教学例题不同。</figcaption></figure>
     </div>
   </article>
 </main>

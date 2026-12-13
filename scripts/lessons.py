@@ -5,7 +5,6 @@ from html import escape
 import json
 from pathlib import Path
 import re
-import struct
 
 ROOT = Path(__file__).resolve().parents[1]
 LESSONS = json.loads((ROOT / '_app-home/lessons.json').read_text(encoding='utf-8'))
@@ -57,28 +56,6 @@ def local_player(movie, lang, label, illustration=False):
     return (f'<video controls playsinline preload="none" poster="{escape(poster)}" src="{escape(src)}" '
             f'width="{movie["width"]}" height="{movie["height"]}" aria-labelledby="{label}">'
             f'{track}</video>')
-
-
-def card_image(config, lesson):
-    """Use a matching share card, local poster, neutral artwork or the actual app icon."""
-    lang = config['lang']
-    image = config['preview_image']
-    if matches(image['path'], lang):
-        return image
-    if movie := lesson.get('youtube') or lesson.get('illustration'):
-        poster = movie['poster']
-        if not matches(poster, lang):
-            raise ValueError(f'Wrong poster language: {poster}')
-        return dict(path=poster, alt=lesson['title'], width=movie['width'], height=movie['height'])
-    if (hero := config.get('hero_image')) and matches(hero['path'], lang):
-        return {**hero, 'alt': config['name']}
-    icon = config['icon']
-    with (ROOT / icon[1:]).open('rb') as stream:
-        header = stream.read(24)
-    if header[:8] != bytes.fromhex('89504e470d0a1a0a'):
-        raise ValueError(f'Expected PNG icon: {icon}')
-    width, height = struct.unpack('>II', header[16:24])
-    return dict(path=icon, alt=config['name'], width=width, height=height)
 
 
 def render_lesson(lesson, lang, channel=None):

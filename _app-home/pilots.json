@@ -44,6 +44,14 @@
         "Đầu bên trái đã bị chặn. Hãy tìm ô trống ở đầu bên phải.",
         "Từ ô trống, đếm ngược lên phía trái. Có bốn quân đen liền nhau.",
         "Đặt quân đen ở giao điểm để chặn Trắng và tạo thành hàng chéo năm quân."
+      ],
+      "screenshots": [
+        {
+          "path": "/download/gomoku/screens/vi/v1.9.10-daily.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "Thử thách hằng ngày bắt đầu với các quân đã đặt sẵn. Thế cờ trong bài tập là một ví dụ riêng."
+        }
       ]
     }
   }

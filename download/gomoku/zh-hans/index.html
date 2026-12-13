@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>五子连珠 · Android 下载 · 一手挡住白棋，顺势连五</title>
-  <meta name="description" content="离线下五子棋，可以挑战电脑、和朋友同屏对弈，或完成每日挑战。">
+  <title>五子连珠 · 同机双人、离线对弈与每日挑战 · Android 下载</title>
+  <meta name="description" content="离线五子棋。和朋友同机轮流落子、挑战电脑，或从每日挑战的指定棋局开始，练习一手防守兼进攻。">
 
   <link rel="canonical" href="https://lihywh.github.io/download/gomoku/zh-hans/">
   <link rel="alternate" hreflang="en" href="https://lihywh.github.io/download/gomoku/">
@@ -14,16 +14,17 @@
   <link rel="alternate" hreflang="x-default" href="https://lihywh.github.io/download/gomoku/">
   <link rel="icon" href="/download/gomoku/icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="五子连珠">
-  <meta property="og:description" content="离线下五子棋，可以挑战电脑、和朋友同屏对弈，或完成每日挑战。">
+  <meta property="og:title" content="五子连珠 · 同机双人、离线对弈与每日挑战">
+  <meta property="og:description" content="把手机递给朋友，看看谁先发现那条藏在横线旁的斜线。">
   <meta property="og:url" content="https://lihywh.github.io/download/gomoku/zh-hans/">
-  <meta property="og:image" content="https://lihywh.github.io/download/learn/gomoku-zh-hans.jpg">
-  <meta property="og:image:width" content="1280">
-  <meta property="og:image:height" content="720">
-  <meta property="og:image:alt" content="一手挡住白棋，顺势连五">
+  <meta property="og:image" content="https://lihywh.github.io/download/gomoku/screens/zh-hans/cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="五子连珠 · 同机双人、离线对弈与每日挑战">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/download/app-home.css">
   <link rel="stylesheet" href="/download/lessons.css">
+  <link rel="stylesheet" href="/guides/examples.css">
   <link rel="stylesheet" href="/guides/reading.css">
 <link rel="stylesheet" href="/download/more-apps.css">
 <script src="/download/more-apps.js" defer></script>
@@ -39,7 +40,7 @@
       <div class="app-summary">
         <img class="app-icon" src="/download/gomoku/icon.png" width="72" height="72" alt="">
         <h1>五子连珠</h1>
-        <p class="app-description">离线下五子棋，可以挑战电脑、和朋友同屏对弈，或完成每日挑战。</p>
+        <strong class="story-title">挡白棋的那一手，黑棋赢了</strong><p class="app-description">白棋横着排了四颗，你只剩一个地方可堵。先别落子，顺着那个空位往左上看，黑棋已经连了几颗？</p><a class="story-shot" href="/download/gomoku/screens/zh-hans/v1.9.10-daily.png"><img src="/download/gomoku/screens/zh-hans/v1.9.10-daily.png" width="780" height="1600" alt="每日挑战，从已有棋子的局面开始。每日题目与下方教学例题不同。" fetchpriority="high"><small>点图放大 ↗</small></a>
         <section class="install" aria-label="下载安装">
           <div class="install-actions"><a class="install-link primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/gomoku-android-1.9.10-v22/Gomoku-1.9.10-22.apk">下载 APK</a><a class="install-link" href="https://play.google.com/store/apps/details?id=com.amao.gomoku">Google Play</a><a class="install-link" href="https://galaxystore.samsung.com/detail/com.amao.gomoku">Samsung Galaxy Store</a></div>
 <p class="install-meta">1.9.10 · Android 8.0+ · 4.6 MiB</p>
@@ -49,7 +50,7 @@
 <a href="https://github.com/lihywh/lihywh.github.io/releases/tag/gomoku-android-1.9.10-v22">查看发行说明</a></details>
         </section>
         <a class="read-guide" href="/guides/gomoku/zh-hans/"><small>操作教程</small>一手挡住白棋，顺势连五<span aria-hidden="true">→</span></a>
-<nav class="app-resources" aria-label="应用资源"><ul><li><a href="/guides/gomoku/vi/">Hướng dẫn tiếng Việt</a></li><li><a href="/guides/zh-hans/">文章与教程</a></li></ul></nav>
+<nav class="app-resources" aria-label="应用资源"><ul><li><a href="/guides/gomoku/vi/">Cờ Caro · Hướng dẫn tiếng Việt</a></li><li><a href="/guides/zh-hans/">文章与教程</a></li></ul></nav>
         <details class="share-panel" data-app-name="五子连珠" data-copy-ok="链接已复制。" data-copy-error="请选中上方地址并手动复制。" data-share-error="无法打开系统分享，请使用「复制链接」。">
           <summary>分享 App</summary>
           <div class="share-content">
@@ -76,11 +77,12 @@
           <li>把黑子落在这个交点。沿斜线数出五颗黑子，再看白棋的两端是否都被堵住了。</li>
         </ol>
       </section>
-    </header>
+    </header><section class="walkthrough" id="try" style="--topic:#442b19" aria-labelledby="try-title"><h2 id="try-title">只想解一道题？</h2><div class="examples"><div><h3>每日挑战</h3><p>从已经摆好的局面开始。先找对手差一颗就连五的线，再检查自己的四连。当天的题目会和下方例题不同。</p></div><div><h3>想重摆这道题</h3><p>选同机双人，轮流摆出图解的横线和斜线。让朋友执黑，先说出落点再揭晓结果。</p></div></div><p class="context-note">如果已经能连五，别漏掉直接获胜的机会。</p></section>
 
     <section class="screenshots" aria-labelledby="screens-title">
       <h2 id="screens-title">应用截图</h2>
       <ul>
+        <li><a href="/download/gomoku/screens/zh-hans/v1.9.10-daily.png"><img src="/download/gomoku/screens/zh-hans/v1.9.10-daily.png" width="780" height="1600" alt="每日挑战，从已有棋子的局面开始。每日题目与下方教学例题不同。" loading="lazy"><span aria-hidden="true">每日挑战，从已有棋子的局面开始。每日题目与下方教学例题不同。</span></a></li>
         <li><a href="/download/gomoku/screens/zh-hans/01.png"><img src="/download/gomoku/screens/zh-hans/01.png" width="1080" height="2400" alt="选择人机对战、双人对战或每日挑战" loading="lazy"><span aria-hidden="true">选择人机对战、双人对战或每日挑战</span></a></li>
         <li><a href="/download/gomoku/screens/zh-hans/02.png"><img src="/download/gomoku/screens/zh-hans/02.png" width="1080" height="2400" alt="在人机对战中查看棋局" loading="lazy"><span aria-hidden="true">在人机对战中查看棋局</span></a></li>
       </ul>

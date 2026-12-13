@@ -18,23 +18,25 @@
   <meta property="og:image:alt" content="Một nước vừa chặn Trắng vừa thắng ván cờ | Cờ Caro">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/guides/guide.css">
+  <link rel="stylesheet" href="/guides/examples.css">
   <link rel="stylesheet" href="/guides/practice.css">
-
+    <link rel="stylesheet" href="/download/site-analytics.css">
+  <script src="/download/site-analytics.js?v=5" defer></script>
 </head>
 <body class="practice">
-<header><a href="/download/gomoku/?lang=en">← Cờ Caro (English)</a><nav><a lang="zh-Hans" hreflang="zh-Hans" href="/guides/gomoku/zh-hans/">简体中文</a> <a lang="zh-Hant" hreflang="zh-Hant" href="/guides/gomoku/zh-hant/">繁體中文</a></nav></header>
+<header><a href="/download/gomoku/?lang=en">← Cờ Caro (Gomoku · English)</a><nav><a lang="zh-Hans" hreflang="zh-Hans" href="/guides/gomoku/zh-hans/">简体中文</a> <a lang="zh-Hant" hreflang="zh-Hant" href="/guides/gomoku/zh-hant/">繁體中文</a></nav></header>
 <main>
   <article>
+    <nav class="language-paths"><a lang="en" href="/guides/gomoku/">English</a></nav>
     <span><img src="/download/gomoku/icon.png" width="40" height="40" alt="">Cờ Caro</span>
     <h1 id="topic">Một nước vừa chặn Trắng vừa thắng ván cờ</h1>
     <p class="intro">Đầu bên trái của hàng Trắng đã bị chặn. Trước khi xem lời giải, hãy chỉ vào ô mà cả hai bên đều muốn chiếm.</p>
-    <div class="watch">
-      <div><video controls playsinline preload="none" poster="/download/learn/gomoku-vi.jpg" src="/download/learn/gomoku-vi.mp4" width="1280" height="720" aria-labelledby="topic"><track kind="captions" src="/download/learn/gomoku-vi.vtt" srclang="vi"></video><small>Ví dụ minh họa · 0:18</small></div>
-      <section>
-        <h2>Thử trên bàn cờ</h2>
-        <p>Trong chế độ hai người trên một máy, đặt một quân Đen rồi bốn quân Trắng trên cùng một hàng. Để trống ô kế tiếp bên phải. Từ ô đó, đếm bốn giao điểm chéo lên bên trái và đặt bốn quân Đen. Đặt quân Trắng còn lại ở xa.</p>
-      </section>
-    </div>
+    <h2>Thử trên bàn cờ</h2>
+    <p>Trong chế độ hai người trên một máy, đặt một quân Đen rồi bốn quân Trắng trên cùng một hàng. Để trống ô kế tiếp bên phải. Từ ô đó, đếm bốn giao điểm chéo lên bên trái và đặt bốn quân Đen. Đặt quân Trắng còn lại ở xa.</p>
+    <details class="motion" open>
+      <summary>Ví dụ minh họa · 0:18</summary>
+      <video controls playsinline preload="none" poster="/download/learn/gomoku-vi.jpg" src="/download/learn/gomoku-vi.mp4" width="1280" height="720" aria-labelledby="topic"><track kind="captions" src="/download/learn/gomoku-vi.vtt" srclang="vi"></video>
+    </details>
     <div class="exercise">
       <section>
         <h2>Thực hành</h2>
@@ -47,13 +49,22 @@
           <h3>Nếu bỏ quân Đen xa nhất ở góc trên bên trái thì sao?</h3>
           <details><summary>Xem lời giải</summary><p>Đen vẫn chặn được hàng Trắng, nhưng đường chéo chỉ còn bốn quân. Hãy đếm cả quân vừa đặt để kiểm tra kết quả.</p></details>
         </aside>
-        <a class="cta" href="/download/gomoku/?lang=en">Tải ứng dụng (tiếng Anh) →</a>
+        <div class="pilot-steps" data-analytics-app="com.amao.gomoku"><a class="cta" data-store="apk" href="https://github.com/lihywh/lihywh.github.io/releases/download/gomoku-android-1.9.10-v22/Gomoku-1.9.10-22.apk">Tải Cờ Caro · APK ↓</a><small>1.9.10 · Android 8.0+ · 4.6 MiB</small><p>Mở tệp APK đã tải. Kiểm tra nguồn trước khi cho phép trình duyệt cài ứng dụng nếu Android yêu cầu.</p><details><summary>Kiểm tra tệp</summary><code>SHA-256 65aab7728b33afecfb34620d03cb0b2f11752809a2c6e22677010b3c01d11115</code></details><a href="/download/gomoku/?lang=en">Xem cửa hàng và thông tin ứng dụng (tiếng Anh) →</a></div>
 
       </section>
-
+      <figure><a href="/download/gomoku/screens/vi/v1.9.10-daily.png"><img src="/download/gomoku/screens/vi/v1.9.10-daily.png" alt="Thử thách hằng ngày bắt đầu với các quân đã đặt sẵn. Thế cờ trong bài tập là một ví dụ riêng." width="780" height="1600" loading="lazy"></a><figcaption>Thử thách hằng ngày bắt đầu với các quân đã đặt sẵn. Thế cờ trong bài tập là một ví dụ riêng.</figcaption></figure>
     </div>
   </article>
 </main>
-
+  <footer class="analytics-settings" data-analytics-settings hidden>
+    <details>
+      <summary>Cài đặt Google Analytics</summary>
+      <p>Cho phép Google Analytics đếm lượt xem trang và lượt nhấp vào liên kết tải ứng dụng trên trang web này? <a href="/privacy/#vi">Quyền riêng tư</a></p>
+      <div class="analytics-choices">
+        <button type="button" data-analytics-choice="allow" aria-pressed="false">Cho phép</button>
+        <button type="button" data-analytics-choice="decline" aria-pressed="false">Từ chối</button>
+      </div>
+    </details>
+  </footer>
 </body>
 </html>

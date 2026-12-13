@@ -41,19 +41,13 @@
     ]
   },
   "name": "Junqi Table",
-  "description": "Play Junqi with a friend on one phone or start a nearby match. Use the guide to learn the pieces and rules.",
+  "description": "You each have a phone. Will you put an Engineer on the railway or hold it back to clear mines? A single opening move can give your plan away.",
   "screenshots": [
     {
-      "path": "/download/junqi/screens/en/01.jpg",
-      "width": 810,
-      "height": 1440,
-      "caption": "Choose a game mode"
-    },
-    {
-      "path": "/download/junqi/screens/en/02.jpg",
-      "width": 810,
-      "height": 1440,
-      "caption": "Play a match"
+      "path": "/download/junqi/screens/en/v1.0.7-paired.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "Both devices are connected over local Wi-Fi. Blue waits for the first move."
     },
     {
       "path": "/download/junqi/screens/en/03.jpg",
@@ -65,19 +59,25 @@
   "translations": {
     "zh-Hans": {
       "name": "军棋同桌",
-      "description": "和朋友同机下军棋，或发起附近对战。可先用指南熟悉棋子和规则。",
+      "description": "和朋友各拿一部手机。你把工兵放在铁路边，还是藏在后排等着排雷？双方各自布阵，第一步棋就可能暴露你的打算。",
       "screenshots": [
         {
-          "path": "/download/junqi/screens/zh-hans/01.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "选择对战模式"
+          "path": "/download/junqi/screens/zh-hans/v1.0.7-formation.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "加入同一房间后，各自布阵，点准备开局。"
         },
         {
-          "path": "/download/junqi/screens/zh-hans/02.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "开始对弈"
+          "path": "/download/junqi/screens/zh-hans/v1.0.7-paired.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "两台设备已在本地 Wi-Fi 连上。蓝方等待对手先走。"
+        },
+        {
+          "path": "/download/junqi/screens/zh-hans/v1.0.7-engineer.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "蓝方的工兵进入右侧行营。上面的红方棋子仍然盖着。"
         },
         {
           "path": "/download/junqi/screens/zh-hans/03.jpg",
@@ -85,24 +85,17 @@
           "height": 1440,
           "caption": "查看规则"
         }
-      ],
-      "preview_alt": "军棋同桌"
+      ]
     },
     "zh-Hant": {
       "name": "軍棋同桌",
-      "description": "和朋友同機下軍棋，或發起附近對戰。可先用指南熟悉棋子和規則。",
+      "description": "和朋友各拿一部手機。你把工兵放在鐵路邊，還是藏在後排等著排雷？雙方各自佈陣，第一步棋就可能暴露你的打算。",
       "screenshots": [
         {
-          "path": "/download/junqi/screens/zh-hant/01.png",
-          "width": 1080,
-          "height": 1920,
-          "caption": "選擇對戰模式與難度"
-        },
-        {
-          "path": "/download/junqi/screens/zh-hant/02.png",
-          "width": 1080,
-          "height": 1920,
-          "caption": "開局前調整棋子配置"
+          "path": "/download/junqi/screens/zh-hant/v1.0.7-paired.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "兩臺裝置已在本地 Wi-Fi 連上。藍方等待對手先走。"
         },
         {
           "path": "/download/junqi/screens/zh-hant/03.png",
@@ -110,8 +103,7 @@
           "height": 1920,
           "caption": "查看棋子圖鑑中的工兵走法"
         }
-      ],
-      "preview_alt": "軍棋同桌"
+      ]
     }
   }
 }

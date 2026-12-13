@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Apk Manager · Android download · Check an APK backup before changing phones</title>
-  <meta name="description" content="Find Android packages in your downloads, check a batch before installation and back up installed apps. The interface follows your device language and supports English, Simplified Chinese and Traditional Chinese.">
+  <title>Apk Manager · Back up and check Android installers · Android download</title>
+  <meta name="description" content="Back up Android installers, export APK files and run a preflight check before restoring. Verify versions, signatures and split files. Move app data separately.">
 
   <link rel="canonical" href="https://lihywh.github.io/download/apkmanager/">
   <link rel="alternate" hreflang="en" href="https://lihywh.github.io/download/apkmanager/">
@@ -14,16 +14,17 @@
   <link rel="alternate" hreflang="x-default" href="https://lihywh.github.io/download/apkmanager/">
   <link rel="icon" href="/download/apkmanager/icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Apk Manager">
-  <meta property="og:description" content="Find Android packages in your downloads, check a batch before installation and back up installed apps. The interface follows your device language and supports English, Simplified Chinese and Traditional Chinese.">
+  <meta property="og:title" content="Apk Manager · Back up and check Android installers">
+  <meta property="og:description" content="Keep the installer and check its identity before restoring. Chats, saved games and sign-ins need a separate move.">
   <meta property="og:url" content="https://lihywh.github.io/download/apkmanager/">
-  <meta property="og:image" content="https://lihywh.github.io/download/apkmanager/preview.png">
+  <meta property="og:image" content="https://lihywh.github.io/download/apkmanager/screens/en/cover.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Apk Manager">
+  <meta property="og:image:alt" content="Apk Manager · Back up and check Android installers">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/download/app-home.css">
   <link rel="stylesheet" href="/download/lessons.css">
+  <link rel="stylesheet" href="/guides/examples.css">
   <link rel="stylesheet" href="/guides/reading.css">
 <link rel="stylesheet" href="/download/more-apps.css">
 <script src="/download/more-apps.js" defer></script>
@@ -39,7 +40,7 @@
       <div class="app-summary">
         <img class="app-icon" src="/download/apkmanager/icon.png" width="72" height="72" alt="">
         <h1>Apk Manager</h1>
-        <p class="app-description">Find Android packages in your downloads, check a batch before installation and back up installed apps. The interface follows your device language and supports English, Simplified Chinese and Traditional Chinese.</p>
+        <strong class="story-title">Can you find that installer again?</strong><p class="app-description">While you still have the old phone, back up one app. Open the backup library and check its package and version before choosing what to take to the new phone.</p><a class="story-shot" href="/download/apkmanager/screens/en/v4.8-library.png"><img src="/download/apkmanager/screens/en/v4.8-library.png" width="780" height="1600" alt="ReturnPocket 1.0.2 in Backups, package com.amao.returnpocket." fetchpriority="high"><small>Enlarge ↗</small></a>
         <section class="install" aria-label="Install">
           <div class="install-actions"><a class="install-link primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/apkmanager-android-4.8-v36/ApkManager-4.8-36.apk">Download APK</a><a class="install-link" href="https://play.google.com/store/apps/details?id=aMao.apkManager">Google Play</a></div>
 <p class="install-meta">4.8 · Android 4.4+ · 0.3 MiB</p>
@@ -76,15 +77,15 @@
           <li>Open the backup and compare its package name, version and signing certificate with the original. Transfer chats and game progress separately in the original app.</li>
         </ol>
       </section>
-    </header>
+    </header><section class="walkthrough" id="try" style="--topic:#234555" aria-labelledby="try-title"><h2 id="try-title">Find one backup before you move</h2><div class="examples"><div><h3>Old phone</h3><p>Select an installed app and back it up. Look for com.amao.returnpocket version 1.0.2 in the library example. Keep all split files together when exporting.</p></div><div><h3>Before restoring</h3><p>Open the backup and choose Review and restore. Compare the package, version and signature. If anything is unexpected, stop and check with the original publisher.</p></div></div><p class="context-note">The backup contains installation files only. Use the original app to move chats, game progress and account data.</p></section>
 
     <section class="screenshots" aria-labelledby="screens-title">
       <h2 id="screens-title">Screenshots</h2>
       <ul>
-        <li><a href="/download/apkmanager/flow-en-48-1.png"><img src="/download/apkmanager/flow-en-48-1.png" width="540" height="960" alt="Scan an authorized folder" loading="lazy"><span aria-hidden="true">Scan an authorized folder</span></a></li>
-        <li><a href="/download/apkmanager/flow-en-48-2.png"><img src="/download/apkmanager/flow-en-48-2.png" width="540" height="960" alt="Review the installation batch" loading="lazy"><span aria-hidden="true">Review the installation batch</span></a></li>
-        <li><a href="/download/apkmanager/flow-en-48-3.png"><img src="/download/apkmanager/flow-en-48-3.png" width="540" height="960" alt="Check individual results" loading="lazy"><span aria-hidden="true">Check individual results</span></a></li>
-        <li><a href="/download/apkmanager/flow-en-48-4.png"><img src="/download/apkmanager/flow-en-48-4.png" width="540" height="960" alt="Keep versioned backups" loading="lazy"><span aria-hidden="true">Keep versioned backups</span></a></li>
+        <li><a href="/download/apkmanager/screens/en/v4.8-home.png"><img src="/download/apkmanager/screens/en/v4.8-home.png" width="780" height="1600" alt="Start from Installed apps or Backups on the home screen." loading="lazy"><span aria-hidden="true">Start from Installed apps or Backups on the home screen.</span></a></li>
+        <li><a href="/download/apkmanager/screens/en/v4.8-library.png"><img src="/download/apkmanager/screens/en/v4.8-library.png" width="780" height="1600" alt="ReturnPocket 1.0.2 in Backups, package com.amao.returnpocket." loading="lazy"><span aria-hidden="true">ReturnPocket 1.0.2 in Backups, package com.amao.returnpocket.</span></a></li>
+        <li><a href="/download/apkmanager/screens/en/v4.8-actions.png"><img src="/download/apkmanager/screens/en/v4.8-actions.png" width="780" height="1600" alt="Tap the backup version to export it to a folder or choose Review and restore." loading="lazy"><span aria-hidden="true">Tap the backup version to export it to a folder or choose Review and restore.</span></a></li>
+        <li><a href="/download/apkmanager/screens/en/v4.8-review.png"><img src="/download/apkmanager/screens/en/v4.8-review.png" width="780" height="1600" alt="Batch review lists one ready item. Check its source before installing." loading="lazy"><span aria-hidden="true">Batch review lists one ready item. Check its source before installing.</span></a></li>
       </ul>
     </section>
 

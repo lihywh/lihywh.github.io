@@ -17,6 +17,7 @@
   <meta property="og:image:alt" content="一手棋怎麼翻轉三枚棋子？ | 黑白棋">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/guides/guide.css">
+  <link rel="stylesheet" href="/guides/examples.css">
   <link rel="stylesheet" href="/guides/practice.css">
     <link rel="stylesheet" href="/download/site-analytics.css">
   <script src="/download/site-analytics.js?v=5" defer></script>
@@ -25,23 +26,23 @@
 <header><a href="/guides/zh-hant/">← 文章與教學</a><nav><a lang="zh-Hans" hreflang="zh-Hans" href="/guides/reversi/zh-hans/">简体中文</a></nav></header>
 <main>
   <article>
+    <nav class="language-paths"><a lang="en" href="/guides/reversi/">English</a></nav>
     <span><img src="/download/reversi/icon.png" width="40" height="40" alt="">黑白棋</span>
     <h1 id="topic">一手棋怎麼翻轉三枚棋子？</h1>
     <p class="intro">從同一個空格出發，黑棋能在兩個方向夾住白棋。先數會翻面的棋子，再看落子後的黑棋數量，兩次答案相差多少？</p>
-    <div class="watch">
-      <div><video controls playsinline preload="none" poster="/download/lessons/reversi-zh-hant.jpg" src="/download/lessons/reversi-zh-hant.mp4" width="800" height="450" aria-labelledby="topic"><track kind="captions" src="/download/lessons/reversi-zh-hant.vtt" srclang="zh-Hant"></video><small>操作示範 · 0:20</small></div>
-      <section>
-        <h2>動手試一次</h2>
-        <p>在影片第 4 秒暫停。用手指沿直線劃到第一枚黑棋，再從起點沿斜線劃一次。碰到空格就停下，每條線只數被夾在中間的白棋。</p>
-      </section>
-    </div>
+    <h2>動手試一次</h2>
+    <p>在影片第 4 秒暫停。用手指沿直線劃到第一枚黑棋，再從起點沿斜線劃一次。碰到空格就停下，每條線只數被夾在中間的白棋。</p>
+    <details class="motion" open>
+      <summary>操作示範 · 0:20</summary>
+      <video controls playsinline preload="none" poster="/download/lessons/reversi-zh-hant.jpg" src="/download/lessons/reversi-zh-hant.mp4" width="800" height="450" aria-labelledby="topic"><track kind="captions" src="/download/lessons/reversi-zh-hant.vtt" srclang="zh-Hant"></video>
+    </details>
     <div class="exercise">
       <section>
         <h2>在應用程式中練習</h2>
         <ol>
-        <li>看範例中黑棋的落點。沿直線看過去，兩枚白棋被剛下的黑棋和另一枚黑棋夾住。</li>
-        <li>回到同一個落點，再看斜線。兩枚黑棋之間還夾著一枚白棋，總共能翻轉三枚。</li>
-        <li>打開遊戲教學，落子前先數一遍各個方向。中途遇到空格，這個方向就不能翻子。</li>
+        <li>先把圖解中的落點蓋住，用手指依次指出哪些黑子能作另一端。</li>
+        <li>在紙上記下落子前後的黑白數量。白棋少了幾枚，黑棋為什麼多得更多？</li>
+        <li>換成一局 8×8，選兩個合法落點。分別替對手看一手，哪一個會讓對手直接拿角？</li>
         </ol>
         <aside>
           <h3>這一手翻了三枚，為什麼黑棋多了四枚？</h3>
@@ -50,7 +51,7 @@
         <a class="cta" href="/download/reversi/zh-hant/">前往下載頁 →</a>
 
       </section>
-      <figure><a href="/download/reversi/screens/zh-hant/01.jpg"><img src="/download/reversi/screens/zh-hant/01.jpg" alt="開始對局" width="810" height="1440" loading="lazy"></a><figcaption>開始對局</figcaption></figure>
+      <figure><a href="/download/reversi/screens/zh-hant/02.jpg"><img src="/download/reversi/screens/zh-hant/02.jpg" alt="在 4×4 棋盤對弈" width="810" height="1440" loading="lazy"></a><figcaption>在 4×4 棋盤對弈</figcaption></figure>
     </div>
   </article>
 </main>

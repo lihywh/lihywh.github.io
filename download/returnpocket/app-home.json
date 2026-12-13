@@ -41,58 +41,50 @@
     ]
   },
   "name": "ReturnPocket",
-  "description": "Keep track of return deadlines, refunds and warranties, and save receipts with the purchases they belong to.",
+  "description": "The parcel arrived back at the shop. The refund hasn’t. Keep those two dates separate so the amount and receipt are ready when you follow up.",
   "screenshots": [
     {
-      "path": "/download/returnpocket/screens/en/01.jpg",
-      "width": 810,
-      "height": 1620,
-      "caption": "See upcoming deadlines"
+      "path": "/download/returnpocket/screens/en/v1.0.2-history.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "Find the headphones under Purchases. Return and warranty deadlines are shown separately."
     },
     {
-      "path": "/download/returnpocket/screens/en/02.jpg",
-      "width": 810,
-      "height": 1620,
-      "caption": "Review a purchase"
-    },
-    {
-      "path": "/download/returnpocket/screens/en/03.jpg",
-      "width": 810,
-      "height": 1620,
-      "caption": "Keep a receipt with the purchase"
+      "path": "/download/returnpocket/screens/en/v1.0.2-refunded.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "Example purchase. Refunded status and the date received after confirming the ¥89 credit."
     }
   ],
   "translations": {
     "zh-Hans": {
       "name": "ReturnPocket",
-      "description": "记录退货期限、退款和保修，把收据保存在相应的购买记录中。",
+      "description": "快递显示签收，银行卡里却还没动静。把退货和到账分开记，下一次催退款时，购买金额、日期和小票就在同一笔记录里。",
       "screenshots": [
         {
-          "path": "/download/returnpocket/screens/zh-hans/v1.0.2-home.png",
-          "width": 1080,
-          "height": 2400,
-          "caption": "从待办队列添加购买记录"
+          "path": "/download/returnpocket/screens/zh-hans/v1.0.2-dates.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "练习数据。耳机 89 元，退货截止日和保修截止日分别记录。"
         },
         {
-          "path": "/download/returnpocket/screens/zh-hans/v1.0.2-new.png",
-          "width": 1080,
-          "height": 2400,
-          "caption": "填写购买日期、金额和币种"
+          "path": "/download/returnpocket/screens/zh-hans/v1.0.2-returned.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "商品已退还，钱还未到账，仍可填写预计退款日期。"
         },
         {
-          "path": "/download/returnpocket/screens/zh-hans/v1.0.2-deadline.png",
-          "width": 1080,
-          "height": 2400,
-          "caption": "选择加 14 天，核对退货截止日期"
+          "path": "/download/returnpocket/screens/zh-hans/v1.0.2-refunded.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "耳机示例。确认收到 89 元后，详情显示已退款和到账日期。"
         }
-      ],
-      "preview_alt": "ReturnPocket"
+      ]
     },
     "zh-Hant": {
       "name": "ReturnPocket",
-      "description": "記錄退貨期限、退款和保固，把收據保存在相對應的購買記錄中。",
+      "description": "包裹已經簽收，退款卻還沒入帳。把退貨和入帳分開記，下一次催退款時，購買金額、日期和收據就在同一筆記錄裡。",
       "screenshots": [],
-      "preview_alt": "ReturnPocket",
       "screenshots_pending": true
     }
   }

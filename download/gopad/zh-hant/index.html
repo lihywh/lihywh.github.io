@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GoPad 圍棋 · Android 下載 · 覆盤時找出最後一口氣</title>
-  <meta name="description" content="在 Android 上下圍棋、練習局面，並逐手復盤已結束的對局。">
+  <title>GoPad 圍棋 · 下一盤圍棋，逐手找出轉折點 · Android 下載</title>
+  <meta name="description" content="用弈境 GoPad 在手機上下圍棋。開一盤 9 路雙人練習，結束後確認數子結果，逐手復盤提子前後的變化。">
 
   <link rel="canonical" href="https://lihywh.github.io/download/gopad/zh-hant/">
   <link rel="alternate" hreflang="en" href="https://lihywh.github.io/download/gopad/">
@@ -14,16 +14,17 @@
   <link rel="alternate" hreflang="x-default" href="https://lihywh.github.io/download/gopad/">
   <link rel="icon" href="/download/gopad/icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="GoPad 圍棋">
-  <meta property="og:description" content="在 Android 上下圍棋、練習局面，並逐手復盤已結束的對局。">
+  <meta property="og:title" content="GoPad 圍棋 · 下一盤圍棋，逐手找出轉折點">
+  <meta property="og:description" content="在 9 路棋盤上擺一次提子，退一手，找出白棋最後的出路。">
   <meta property="og:url" content="https://lihywh.github.io/download/gopad/zh-hant/">
-  <meta property="og:image" content="https://lihywh.github.io/download/learn/gopad-zh-hant.jpg">
-  <meta property="og:image:width" content="1280">
-  <meta property="og:image:height" content="720">
-  <meta property="og:image:alt" content="覆盤時找出最後一口氣">
+  <meta property="og:image" content="https://lihywh.github.io/download/gopad/screens/zh-hant/cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="GoPad 圍棋 · 下一盤圍棋，逐手找出轉折點">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/download/app-home.css">
   <link rel="stylesheet" href="/download/lessons.css">
+  <link rel="stylesheet" href="/guides/examples.css">
   <link rel="stylesheet" href="/guides/reading.css">
 <link rel="stylesheet" href="/download/more-apps.css">
 <script src="/download/more-apps.js" defer></script>
@@ -39,7 +40,7 @@
       <div class="app-summary">
         <img class="app-icon" src="/download/gopad/icon.png" width="72" height="72" alt="">
         <h1>GoPad 圍棋</h1>
-        <p class="app-description">在 Android 上下圍棋、練習局面，並逐手復盤已結束的對局。</p>
+        <strong class="story-title">那塊白棋，早一手能救嗎？</strong><p class="app-description">白棋被提走的一刻，棋盤上的線索也跟著沒了。退回前一手，沿著白棋的邊緣找最後一個空點，再走一步驗證。</p><a class="story-shot" href="/download/gopad/screens/zh-hant/v0.2.8-move-6.png"><img src="/download/gopad/screens/zh-hant/v0.2.8-move-6.png" width="780" height="1600" alt="復盤第六手，D4 白棋還在，D5 是最後一口氣。" fetchpriority="high"><small>點圖放大 ↗</small></a>
         <section class="install" aria-label="下載安裝">
           <div class="install-actions"><a class="install-link primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/gopad-android-0.2.8-v12/GoPad-0.2.8-12.apk">下載 APK</a><a class="install-link" href="https://play.google.com/store/apps/details?id=com.amao.gopad">Google Play</a><a class="install-link" href="https://galaxystore.samsung.com/detail/com.amao.gopad">Samsung Galaxy Store</a></div>
 <p class="install-meta">0.2.8 · Android 8.0+ · 6.6 MiB</p>
@@ -49,7 +50,7 @@
 <a href="https://github.com/lihywh/lihywh.github.io/releases/tag/gopad-android-0.2.8-v12">查看發行說明</a></details>
         </section>
         <a class="read-guide" href="/guides/gopad/zh-hant/"><small>操作教學</small>覆盤時找出最後一口氣<span aria-hidden="true">→</span></a>
-<nav class="app-resources" aria-label="應用程式資源"><ul><li><a href="/download/gopad/galaxy/replay-a-go-game/">覆盤影片與圖文教學（英文）</a></li><li><a href="/guides/gopad/ja/">日本語で練習</a></li><li><a href="/guides/zh-hant/">文章與教學</a></li></ul></nav>
+<nav class="app-resources" aria-label="應用程式資源"><ul><li><a href="/download/gopad/galaxy/replay-a-go-game/">覆盤影片與圖文教學（英文）</a></li><li><a href="/download/gopad/replay-ja/">日本語 1 · 棋譜の再生方法</a></li><li><a href="/guides/gopad/ja/">日本語 2 · 最後の呼吸点を探す</a></li><li><a href="/guides/zh-hant/">文章與教學</a></li></ul></nav>
         <details class="share-panel" data-app-name="GoPad 圍棋" data-copy-ok="連結已複製。" data-copy-error="請選取上方網址並手動複製。" data-share-error="無法開啟系統分享，請使用「複製連結」。">
           <summary>分享 App</summary>
           <div class="share-content">
@@ -71,18 +72,19 @@
           <small>0:18 · 教學圖解</small>
         </div>
         <ol>
-          <li>對局結束並確認結果後，進入本局覆盤。逐手前進，找到一塊棋被提走的那一手。</li>
+          <li>選雙人 9 路開新局，試著提掉一顆棋。雙方各停一手並確認結果後，選擇復盤本局，找到提子前的一手。</li>
           <li>退回一手，沿著相連的棋子數上下左右的空點。斜角不算，共用的空點只算一次。</li>
           <li>如果只剩一個空點，先猜對手會下在哪裡，再前進一手核對。回到更早一手，試著找出路。</li>
         </ol>
       </section>
-    </header>
+    </header><section class="walkthrough" id="try" style="--topic:#493622" aria-labelledby="try-title"><h2 id="try-title">沒有棋譜也能跟著擺</h2><div class="examples"><div><h3>開新局</h3><p>選擇雙人和 9 路，再開始新局。黑白輪流下 C4、D4、E4、G7、D3、G6。白棋 D4 還剩幾口氣？</p></div><div><h3>儲存這一刻</h3><p>黑下 D5。雙方各停一手，確認結果，選擇復盤本局。走到第六手再前進一步，比較 D4 的變化。</p></div></div><p class="context-note">這盤棋只示範一次提子，提前停一手的比分不適合用來判斷棋力。</p></section>
 
     <section class="screenshots" aria-labelledby="screens-title">
       <h2 id="screens-title">應用程式截圖</h2>
       <ul>
+        <li><a href="/download/gopad/screens/zh-hant/v0.2.8-move-6.png"><img src="/download/gopad/screens/zh-hant/v0.2.8-move-6.png" width="780" height="1600" alt="復盤第六手，D4 白棋還在，D5 是最後一口氣。" loading="lazy"><span aria-hidden="true">復盤第六手，D4 白棋還在，D5 是最後一口氣。</span></a></li>
+        <li><a href="/download/gopad/screens/zh-hant/v0.2.8-move-7.png"><img src="/download/gopad/screens/zh-hant/v0.2.8-move-7.png" width="780" height="1600" alt="前進一步，黑棋落在 D5，D4 的白棋被提走。" loading="lazy"><span aria-hidden="true">前進一步，黑棋落在 D5，D4 的白棋被提走。</span></a></li>
         <li><a href="/download/gopad/screens/zh-hant/v0.2.8-home.png"><img src="/download/gopad/screens/zh-hant/v0.2.8-home.png" width="1080" height="2400" alt="開啟新局，查看棋盤座標" loading="lazy"><span aria-hidden="true">開啟新局，查看棋盤座標</span></a></li>
-        <li><a href="/download/gopad/screens/zh-hant/v0.2.8-game.png"><img src="/download/gopad/screens/zh-hant/v0.2.8-game.png" width="1080" height="2400" alt="前四手的落點與輪到哪一方下棋" loading="lazy"><span aria-hidden="true">前四手的落點與輪到哪一方下棋</span></a></li>
       </ul>
     </section>
 

@@ -102,3 +102,16 @@ test('owned guides and 3 legacy pages keep working when consent is denied',()=>{
     p.buttons.decline();assert.deepEqual(snapshot(),orig);
   }
 });
+
+test('pilot reads stay on their own path and require consent, including QA',()=>{
+  for (const path of ['/guides/gomoku/vi/', '/guides/gopad/ja/']) {
+    for (const choice of [null,'decline','allow']) {
+      const p=visit(path+'?ga_test=1',choice);
+      assert.deepEqual(p.hits,[]);
+      assert.equal(p.event('guide_open').length,0);
+      assert.equal(p.event('page_view').length,choice==='allow' ? 1 : 0);
+      if (choice==='allow') assert.equal(p.event('page_view')[0].page_location,root+path);
+      assert.ok(p.installs.some(l=>l.href.endsWith('.apk')));
+    }
+  }
+});

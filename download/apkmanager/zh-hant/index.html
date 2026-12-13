@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>APK 批次管理器 · Android 下載 · 換手機前，先核對 APK 備份</title>
-  <meta name="description" content="掃描已授權的資料夾，批次檢查和安裝 APK，並備份已安裝的應用程式。介面隨系統語言切換，支援繁體中文、簡體中文與英文。">
+  <title>APK 批次管理器 · 備份安裝檔，還原前先核對 · Android 下載</title>
+  <meta name="description" content="APK 批次管理器支援備份已安裝應用程式的安裝檔、匯出和還原前預檢。核對版本、簽章與拆分檔案，另行遷移應用資料。">
 
   <link rel="canonical" href="https://lihywh.github.io/download/apkmanager/zh-hant/">
   <link rel="alternate" hreflang="en" href="https://lihywh.github.io/download/apkmanager/">
@@ -14,16 +14,17 @@
   <link rel="alternate" hreflang="x-default" href="https://lihywh.github.io/download/apkmanager/">
   <link rel="icon" href="/download/apkmanager/icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="APK 批次管理器">
-  <meta property="og:description" content="掃描已授權的資料夾，批次檢查和安裝 APK，並備份已安裝的應用程式。介面隨系統語言切換，支援繁體中文、簡體中文與英文。">
+  <meta property="og:title" content="APK 批次管理器 · 備份安裝檔，還原前先核對">
+  <meta property="og:description" content="留住安裝檔前，先看清它的身份。聊天記錄、存檔和登入狀態需要另行遷移。">
   <meta property="og:url" content="https://lihywh.github.io/download/apkmanager/zh-hant/">
-  <meta property="og:image" content="https://lihywh.github.io/download/learn/apkmanager-zh-hant.jpg">
-  <meta property="og:image:width" content="1280">
-  <meta property="og:image:height" content="720">
-  <meta property="og:image:alt" content="換手機前，先核對 APK 備份">
+  <meta property="og:image" content="https://lihywh.github.io/download/apkmanager/screens/zh-hant/cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="APK 批次管理器 · 備份安裝檔，還原前先核對">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/download/app-home.css">
   <link rel="stylesheet" href="/download/lessons.css">
+  <link rel="stylesheet" href="/guides/examples.css">
   <link rel="stylesheet" href="/guides/reading.css">
 <link rel="stylesheet" href="/download/more-apps.css">
 <script src="/download/more-apps.js" defer></script>
@@ -39,7 +40,7 @@
       <div class="app-summary">
         <img class="app-icon" src="/download/apkmanager/icon.png" width="72" height="72" alt="">
         <h1>APK 批次管理器</h1>
-        <p class="app-description">掃描已授權的資料夾，批次檢查和安裝 APK，並備份已安裝的應用程式。介面隨系統語言切換，支援繁體中文、簡體中文與英文。</p>
+        <strong class="story-title">換機之前，先試著找回一個安裝檔</strong><p class="app-description">舊手機還在手邊，先挑一個想保留的應用程式做備份。開啟備份庫，認準套件名稱和版本，再決定要把哪一份帶到新手機上。</p><a class="story-shot" href="/download/apkmanager/screens/zh-hant/v4.8-library.png"><img src="/download/apkmanager/screens/zh-hant/v4.8-library.png" width="780" height="1600" alt="備份庫中的茶館暗棋，版本 1.0.3，套件名稱 com.amao.teabanqi。" fetchpriority="high"><small>點圖放大 ↗</small></a>
         <section class="install" aria-label="下載安裝">
           <div class="install-actions"><a class="install-link primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/apkmanager-android-4.8-v36/ApkManager-4.8-36.apk">下載 APK</a><a class="install-link" href="https://play.google.com/store/apps/details?id=aMao.apkManager">Google Play</a></div>
 <p class="install-meta">4.8 · Android 4.4+ · 0.3 MiB</p>
@@ -76,9 +77,17 @@
           <li>開啟備份，對照原本的應用程式核對套件名稱、版本及簽章憑證。聊天記錄和遊戲進度需在原本的應用程式中另外移轉。</li>
         </ol>
       </section>
-    </header>
+    </header><section class="walkthrough" id="try" style="--topic:#234555" aria-labelledby="try-title"><h2 id="try-title">從備份庫找回一份安裝檔</h2><div class="examples"><div><h3>舊手機</h3><p>在已安裝列表選擇應用並備份。開啟備份庫，在範例中找 com.amao.teabanqi 和版本 1.0.3。匯出時把拆分檔案一起保留。</p></div><div><h3>還原前</h3><p>開啟那份備份，選擇預檢並還原。對照套件名稱、版本和簽章，任何一項不符合預期就先停下，向原發行方核實。</p></div></div><p class="context-note">備份只儲存安裝檔案。聊天記錄、遊戲進度和帳號資料要在原應用程式中單獨遷移。</p></section>
 
-
+    <section class="screenshots" aria-labelledby="screens-title">
+      <h2 id="screens-title">應用程式截圖</h2>
+      <ul>
+        <li><a href="/download/apkmanager/screens/zh-hant/v4.8-home.png"><img src="/download/apkmanager/screens/zh-hant/v4.8-home.png" width="780" height="1600" alt="從首頁進入已安裝應用或備份庫。" loading="lazy"><span aria-hidden="true">從首頁進入已安裝應用或備份庫。</span></a></li>
+        <li><a href="/download/apkmanager/screens/zh-hant/v4.8-library.png"><img src="/download/apkmanager/screens/zh-hant/v4.8-library.png" width="780" height="1600" alt="備份庫中的茶館暗棋，版本 1.0.3，套件名稱 com.amao.teabanqi。" loading="lazy"><span aria-hidden="true">備份庫中的茶館暗棋，版本 1.0.3，套件名稱 com.amao.teabanqi。</span></a></li>
+        <li><a href="/download/apkmanager/screens/zh-hant/v4.8-actions.png"><img src="/download/apkmanager/screens/zh-hant/v4.8-actions.png" width="780" height="1600" alt="點開備份版本，選擇匯出到資料夾或預檢並還原。" loading="lazy"><span aria-hidden="true">點開備份版本，選擇匯出到資料夾或預檢並還原。</span></a></li>
+        <li><a href="/download/apkmanager/screens/zh-hant/v4.8-review.png"><img src="/download/apkmanager/screens/zh-hant/v4.8-review.png" width="780" height="1600" alt="預檢結果為一項可安裝。安裝前再檢查檔案來源。" loading="lazy"><span aria-hidden="true">預檢結果為一項可安裝。安裝前再檢查檔案來源。</span></a></li>
+      </ul>
+    </section>
 
 
     <section class="app-privacy" aria-labelledby="privacy-title">

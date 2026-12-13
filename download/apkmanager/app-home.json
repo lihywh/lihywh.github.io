@@ -32,31 +32,31 @@
   ],
   "privacy_policy": "/apk-manager/privacy.html",
   "name": "Apk Manager",
-  "description": "Find Android packages in your downloads, check a batch before installation and back up installed apps. The interface follows your device language and supports English, Simplified Chinese and Traditional Chinese.",
+  "description": "While you still have the old phone, back up one app. Open the backup library and check its package and version before choosing what to take to the new phone.",
   "screenshots": [
     {
-      "path": "/download/apkmanager/flow-en-48-1.png",
-      "width": 540,
-      "height": 960,
-      "caption": "Scan an authorized folder"
+      "path": "/download/apkmanager/screens/en/v4.8-home.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "Start from Installed apps or Backups on the home screen."
     },
     {
-      "path": "/download/apkmanager/flow-en-48-2.png",
-      "width": 540,
-      "height": 960,
-      "caption": "Review the installation batch"
+      "path": "/download/apkmanager/screens/en/v4.8-library.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "ReturnPocket 1.0.2 in Backups, package com.amao.returnpocket."
     },
     {
-      "path": "/download/apkmanager/flow-en-48-3.png",
-      "width": 540,
-      "height": 960,
-      "caption": "Check individual results"
+      "path": "/download/apkmanager/screens/en/v4.8-actions.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "Tap the backup version to export it to a folder or choose Review and restore."
     },
     {
-      "path": "/download/apkmanager/flow-en-48-4.png",
-      "width": 540,
-      "height": 960,
-      "caption": "Keep versioned backups"
+      "path": "/download/apkmanager/screens/en/v4.8-review.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "Batch review lists one ready item. Check its source before installing."
     }
   ],
   "video": {
@@ -69,25 +69,31 @@
   "translations": {
     "zh-Hans": {
       "name": "APK 批量管理器",
-      "description": "扫描已授权的文件夹，批量检查和安装 APK，并备份已安装应用。界面跟随系统语言，支持简体中文、繁体中文和英文。",
+      "description": "旧手机还在手边，先挑一个想保留的应用做备份。打开备份库，认准包名和版本，再决定要把哪一份带到新手机上。",
       "screenshots": [
         {
-          "path": "/download/apkmanager/screens/zh-hans/01.png",
-          "width": 1080,
-          "height": 2400,
-          "caption": "查看扫描到的安装包（4.6 示例）"
+          "path": "/download/apkmanager/screens/zh-hans/v4.8-home.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "从首页进入已安装应用或备份库。"
         },
         {
-          "path": "/download/apkmanager/screens/zh-hans/02.png",
-          "width": 1080,
-          "height": 2400,
-          "caption": "批次安装前查看预检结果（4.6 示例）"
+          "path": "/download/apkmanager/screens/zh-hans/v4.8-library.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "备份库中的茶馆暗棋，版本 1.0.3，包名 com.amao.teabanqi。"
         },
         {
-          "path": "/download/apkmanager/screens/zh-hans/03.png",
-          "width": 1080,
-          "height": 2400,
-          "caption": "核对成功和取消的项目（4.6 示例）"
+          "path": "/download/apkmanager/screens/zh-hans/v4.8-actions.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "点开备份版本，选择导出到文件夹或预检并恢复。"
+        },
+        {
+          "path": "/download/apkmanager/screens/zh-hans/v4.8-review.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "预检结果为一项可安装。安装前再检查文件来源。"
         }
       ],
       "video": {
@@ -96,28 +102,50 @@
         "title": "查看操作演示",
         "width": 1280,
         "height": 720
-      },
-      "preview_alt": "APK 批量管理器"
+      }
     },
     "zh-Hant": {
       "name": "APK 批次管理器",
-      "description": "掃描已授權的資料夾，批次檢查和安裝 APK，並備份已安裝的應用程式。介面隨系統語言切換，支援繁體中文、簡體中文與英文。",
+      "description": "舊手機還在手邊，先挑一個想保留的應用程式做備份。開啟備份庫，認準套件名稱和版本，再決定要把哪一份帶到新手機上。",
       "resources": [
         {
           "label": "換 Android 手機前怎麼備份 APK",
           "url": "/download/apkmanager/zh-hant/backup-apk/"
         }
       ],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "path": "/download/apkmanager/screens/zh-hant/v4.8-home.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "從首頁進入已安裝應用或備份庫。"
+        },
+        {
+          "path": "/download/apkmanager/screens/zh-hant/v4.8-library.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "備份庫中的茶館暗棋，版本 1.0.3，套件名稱 com.amao.teabanqi。"
+        },
+        {
+          "path": "/download/apkmanager/screens/zh-hant/v4.8-actions.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "點開備份版本，選擇匯出到資料夾或預檢並還原。"
+        },
+        {
+          "path": "/download/apkmanager/screens/zh-hant/v4.8-review.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "預檢結果為一項可安裝。安裝前再檢查檔案來源。"
+        }
+      ],
       "video": {
         "path": "/download/apkmanager/overview.mp4",
         "poster": "/download/apkmanager/poster.webp",
         "title": "檢視操作演示",
         "width": 1280,
         "height": 720
-      },
-      "preview_alt": "APK 批次管理器",
-      "screenshots_pending": true
+      }
     }
   }
 }

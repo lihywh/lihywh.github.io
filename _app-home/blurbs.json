@@ -1,13 +1,13 @@
 {
   "gomoku": {
-    "zh-Hans": "轮到你落子。和朋友共用一块棋盘，或离线挑战电脑。",
-    "zh-Hant": "輪到你落子了。和朋友共用一張棋盤，或離線挑戰電腦。",
-    "en": "Pass the phone to a friend or play the computer offline. First to five in a row wins."
+    "zh-Hans": "白棋已经连四。你能一手堵住它，顺便赢下这盘五子棋吗？",
+    "zh-Hant": "白棋已經連四。你能一手堵住它，順便贏下這盤五子棋嗎？",
+    "en": "White has four in a row. Can you block and win on the very same move?"
   },
   "reversi": {
-    "zh-Hans": "眼前能翻一大片，要不要先抢角？在 8×8 棋盘上试试。",
-    "zh-Hant": "眼前能翻一大片，要不要先搶角？在 8×8 棋盤上試試。",
-    "en": "Flip a whole row or take a corner? Try both on a classic 8×8 board."
+    "zh-Hans": "在 4×4 小盘练习翻子，换到 8×8，看看哪一步能守住角。",
+    "zh-Hant": "在 4×4 小盤練習翻子，換到 8×8，看看哪一步能守住角。",
+    "en": "Learn to flip on a 4×4 board, then fight for the corners on 8×8."
   },
   "gopad": {
     "zh-Hans": "一块棋是从哪一手开始危险的？下完围棋，逐手回放找答案。",
@@ -15,9 +15,9 @@
     "en": "Replay a finished game of Go, one move at a time, to see where a group got into trouble."
   },
   "junqi": {
-    "zh-Hans": "和朋友下盘军棋，一部手机轮流走，两部手机也能在附近对战。",
-    "zh-Hant": "和朋友下盤軍棋，輪流用一支手機走棋，或用兩支手機在附近對戰。",
-    "en": "Play Junqi side by side. Take turns on one phone or connect two nearby phones."
+    "zh-Hans": "和朋友各拿一部手机，悄悄布好军棋。也能先和电脑练一局。",
+    "zh-Hant": "和朋友各拿一部手機，悄悄布好軍棋。也能先和電腦練一局。",
+    "en": "Arrange your Junqi pieces in secret on two nearby phones, or practise against the computer."
   },
   "jungletable": {
     "zh-Hans": "先离线练一局斗兽棋，再把手机递给朋友，同屏过招。",
@@ -30,9 +30,9 @@
     "en": "The first flip decides your side. Share a screen for a game of dark chess."
   },
   "paperplanes": {
-    "zh-Hans": "把三架纸飞机藏进格子，和朋友比谁先猜中对方的机头。",
-    "zh-Hant": "把三架紙飛機藏進格子，和朋友比誰先猜中對方的機頭。",
-    "en": "Hide three planes on a grid. Take turns guessing where your friend put the noses."
+    "zh-Hans": "一叉一点能排除哪架飞机？先练一局，再和朋友互猜机头。",
+    "zh-Hant": "一叉一點能排除哪架飛機？先練一局，再和朋友互猜機頭。",
+    "en": "Rule out a wing with one hit and one miss. Practise solo, then hunt for a friend’s planes."
   },
   "picpuzzle": {
     "zh-Hans": "把相册里的一张照片变成滑块拼图，再一格格拼回来。",
@@ -55,13 +55,13 @@
     "en": "Break down your AdMob earnings estimate by app, right on your phone."
   },
   "apkmanager": {
-    "zh-Hans": "换机前备份安装包，新手机上一批批核对 APK 再安装。",
-    "zh-Hant": "換機前備份安裝檔，在新手機上逐批核對 APK 再安裝。",
-    "en": "Back up Android installers before switching phones and check a batch of APKs before installing."
+    "zh-Hans": "备份的是安装包。换机前核对包名和签名，记得另存聊天记录。",
+    "zh-Hant": "備份的是安裝檔。換機前核對套件名稱和簽章，記得另存聊天記錄。",
+    "en": "Back up installers, check package signatures and move personal data separately."
   },
   "rideledger": {
-    "zh-Hans": "出门用 GPS 记下骑行，在家骑完一条离线 3D 路线。导出 CSV，比较两次记录。",
-    "zh-Hant": "出門用 GPS 記下騎乘，在家騎完一條離線 3D 路線。匯出 CSV，比較兩次紀錄。",
-    "en": "Track a ride outdoors or take an offline 3D route on your trainer. Export CSV files to compare your rides."
+    "zh-Hans": "今晚去风岛骑一圈。没有骑行台也能试骑，出门还能用 GPS 记录自己的路线。",
+    "zh-Hant": "今晚去風島騎一圈。沒有訓練臺也能試騎，出門還能用 GPS 記錄自己的路線。",
+    "en": "Try Wind Island without a trainer, or take your phone outside and record your own GPS ride."
   }
 }

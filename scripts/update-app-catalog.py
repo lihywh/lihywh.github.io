@@ -39,6 +39,10 @@ DIRECTORY_TEXT = {
 ANALYTICS_ASSETS = ('  <link rel="stylesheet" href="/download/site-analytics.css">\n'
                     '  <script src="/download/site-analytics.js?v=5" defer></script>')
 ANALYTICS_TEXT = {
+    'ja': ('Google アナリティクスの設定', 'このサイトでページの閲覧とダウンロードリンクのクリックを Google アナリティクスで集計してもよいですか？',
+           'プライバシーについて', '許可する', '許可しない'),
+    'vi': ('Cài đặt Google Analytics', 'Cho phép Google Analytics đếm lượt xem trang và lượt nhấp vào liên kết tải ứng dụng trên trang web này?',
+           'Quyền riêng tư', 'Cho phép', 'Từ chối'),
     'en': ('Google Analytics settings', 'Allow Google Analytics to count visits and install-link clicks? Basic page-open totals are counted separately.',
            'Analytics privacy notice', 'Allow Google Analytics', 'Decline Google Analytics'),
     'zh-Hans': ('Google Analytics 设置', '是否允许 Google Analytics 统计访问和安装入口点击？页面打开总次数另行汇总。',

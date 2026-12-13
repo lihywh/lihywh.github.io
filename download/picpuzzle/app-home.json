@@ -41,52 +41,68 @@
     ]
   },
   "name": "PicPuzzle",
-  "description": "Slide photo tiles back into place. Choose a built-in picture or one from your device and try a daily puzzle.",
+  "description": "The water lines up, but the rocks on the bank don’t. Before pushing the last tile toward the corner, make room for it to move.",
   "screenshots": [
     {
-      "path": "/download/picpuzzle/screens/en/v2.4-home.png",
-      "width": 1080,
-      "height": 2400,
-      "caption": "Pick a landscape, a pet or the daily challenge"
+      "path": "/download/picpuzzle/screens/en/v2.4-photo.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "The valley photo imported from the device appears below the theme images."
     },
     {
-      "path": "/download/picpuzzle/screens/en/v2.4-settings.png",
-      "width": 1080,
-      "height": 2400,
-      "caption": "Find the sound switch and check your hint balance"
+      "path": "/download/picpuzzle/screens/en/v2.4-mixed.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "The same photo after shuffling. Look for the edge of the riverbank."
+    },
+    {
+      "path": "/download/picpuzzle/screens/en/v2.4-two-left.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "Two moves left. Slide the lower middle rock up, then the lower right water tile left."
+    },
+    {
+      "path": "/download/picpuzzle/screens/en/v2.4-solved.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "Puzzle complete. This particular shuffle took 26 moves."
     }
   ],
   "translations": {
     "zh-Hans": {
       "name": "趣味拼图",
-      "description": "移动拼图方块还原照片。可以选用内置图片、设备里的照片，或试试每日拼图。",
+      "description": "水面拼上了，岸边的岩石却断了一截。别急着把最后一块往角落里推，先给它腾出一条路。",
       "screenshots": [
         {
-          "path": "/download/picpuzzle/screens/en/01.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "选择图片"
+          "path": "/download/picpuzzle/screens/zh-hans/v2.4-photo.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "通过设备照片导入的河谷样图出现在主题图下方。"
         },
         {
-          "path": "/download/picpuzzle/screens/en/02.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "移动方块"
+          "path": "/download/picpuzzle/screens/zh-hans/v2.4-mixed.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "同一张照片打乱后，观察岩石和河岸的边缘。"
         },
         {
-          "path": "/download/picpuzzle/screens/en/03.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "挑战每日拼图"
+          "path": "/download/picpuzzle/screens/zh-hans/v2.4-two-left.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "只差两步，空格在中央。底部中间的岩石向上，右下的水面向左。"
+        },
+        {
+          "path": "/download/picpuzzle/screens/zh-hans/v2.4-solved.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "完成提示，本次从打乱到复原共走了 20 步。"
         }
-      ],
-      "preview_alt": "趣味拼图"
+      ]
     },
     "zh-Hant": {
       "name": "趣味拼圖",
-      "description": "移動拼圖方塊還原照片。可以選用內建圖片、裝置裡的照片，或試試每日拼圖。",
+      "description": "水面拼上了，岸邊的岩石卻斷了一截。別急著把最後一塊往角落裡推，先給它騰出一條路。",
       "screenshots": [],
-      "preview_alt": "趣味拼圖",
       "screenshots_pending": true
     }
   }

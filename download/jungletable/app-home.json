@@ -1,7 +1,7 @@
 {
   "lang": "en",
   "name": "Jungle Table",
-  "description": "Play Jungle Chess with a friend on one phone, practise offline, or use two nearby phones to share a game.",
+  "description": "A tiger can leap a river. A single rat in the water can stop it, even one on your own team. Hand the position to a friend and race to find a crossing.",
   "package_id": "com.amao.jungletable",
   "group": "game",
   "icon": "/download/jungletable/icon.png",
@@ -33,33 +33,88 @@
     "sha256": "e88698d1d042e80823247b2ce8875ad3af1971db87f6423c8012049605c9ef4c"
   },
   "screenshots": [
-    {"path": "/download/jungletable/screens/en/home.jpg", "width": 810, "height": 1440, "caption": "Choose practice, shared-device or nearby play"},
-    {"path": "/download/jungletable/screens/en/board.jpg", "width": 810, "height": 1440, "caption": "Take turns on the same board"},
-    {"path": "/download/jungletable/screens/en/nearby.jpg", "width": 810, "height": 1440, "caption": "Connect two nearby phones to one game"}
+    {
+      "path": "/download/jungletable/screens/en/v1.0.4-crossing.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "Lesson 2. The rat on B4 blocks A4. Check the crossing from A5."
+    },
+    {
+      "path": "/download/jungletable/screens/en/board.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "Take turns on the same board"
+    },
+    {
+      "path": "/download/jungletable/screens/en/nearby.jpg",
+      "width": 810,
+      "height": 1440,
+      "caption": "The room screen before a second player joins."
+    }
   ],
   "privacy_policy": "/download/jungletable/privacy.html",
   "privacy_hint": "Android may ask for permission when you use nearby play or scan a room code. Offline practice and shared-device play remain available if you decline.",
   "translations": {
     "zh-Hans": {
       "name": "斗兽棋同桌",
-      "description": "一部手机就能和朋友下斗兽棋。也可以离线练习，或用两部手机在附近对弈。",
-      "preview_alt": "斗兽棋同桌的木质象棋子和鼠棋子",
+      "description": "虎能跳过河，却过不了水里那只鼠。哪怕那是你自己的鼠。把棋盘交给朋友，看谁先找到另一条过河的路。",
       "privacy_hint": "附近对战和扫码时，Android 可能要求相应权限。拒绝授权后，仍可离线练习或同机对战。",
       "screenshots": [
-        {"path": "/download/jungletable/screens/zh-hans/home.jpg", "width": 810, "height": 1440, "caption": "选择练习、同机或附近对战"},
-        {"path": "/download/jungletable/screens/zh-hans/board.jpg", "width": 810, "height": 1440, "caption": "和朋友在同一块棋盘轮流走棋"},
-        {"path": "/download/jungletable/screens/zh-hans/nearby.jpg", "width": 810, "height": 1440, "caption": "两部手机连接到同一局"}
+        {
+          "path": "/download/jungletable/screens/zh-hans/v1.0.4-crossing.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "互动教学第二题。B4 的鼠挡住 A4，看看 A5 前面的水面。"
+        },
+        {
+          "path": "/download/jungletable/screens/zh-hans/board.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "和朋友在同一块棋盘轮流走棋"
+        },
+        {
+          "path": "/download/jungletable/screens/zh-hans/nearby.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "附近双人的建房和加入入口，双方连接前的画面。"
+        },
+        {
+          "path": "/download/jungletable/screens/zh-hans/v1.0.4-red.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "同一局第 2 手，红方视角。双方各走了一步，轮到红方。"
+        },
+        {
+          "path": "/download/jungletable/screens/zh-hans/v1.0.4-blue.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "同一局第 2 手，蓝方视角。双方棋盘相反，蓝方等待红方。"
+        }
       ]
     },
     "zh-Hant": {
       "name": "鬥獸棋同桌",
-      "description": "一部手機就能和朋友下鬥獸棋。也可以離線練習，或用兩部手機在附近對弈。",
-      "preview_alt": "鬥獸棋同桌的木製象棋子和鼠棋子",
+      "description": "虎能跳過河，卻過不了水裡那隻鼠。哪怕那是你自己的鼠。把棋盤交給朋友，看誰先找到另一條過河的路。",
       "privacy_hint": "附近對戰和掃描房間碼時，Android 可能要求相應權限。拒絕授權後，仍可離線練習或同機對戰。",
       "screenshots": [
-        {"path": "/download/jungletable/screens/zh-hant/home.jpg", "width": 810, "height": 1440, "caption": "選擇練習、同機或附近對戰"},
-        {"path": "/download/jungletable/screens/zh-hant/board.jpg", "width": 810, "height": 1440, "caption": "和朋友在同一塊棋盤輪流走棋"},
-        {"path": "/download/jungletable/screens/zh-hant/nearby.jpg", "width": 810, "height": 1440, "caption": "兩部手機連線到同一局"}
+        {
+          "path": "/download/jungletable/screens/zh-hant/v1.0.4-crossing.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "互動教學第二題。B4 的鼠擋住 A4，看看 A5 前面的水面。"
+        },
+        {
+          "path": "/download/jungletable/screens/zh-hant/board.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "和朋友在同一塊棋盤輪流走棋"
+        },
+        {
+          "path": "/download/jungletable/screens/zh-hant/nearby.jpg",
+          "width": 810,
+          "height": 1440,
+          "caption": "附近雙人的建房和加入入口，雙方連線前的畫面。"
+        }
       ]
     }
   }

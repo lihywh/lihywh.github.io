@@ -52,16 +52,22 @@ python3 scripts/update-app-catalog.py --check
 - [踏程系列](_app-home/ride-notes/) 的 `examples.json` 同时决定顺序和示例。三份语言稿按相同文章键维护标题、主题与正文。新增系列还需在完整构建中注册正文生成器，为应用和返回入口补测试。编写展示示例时只用公开的模拟数据。
 - 改稿后依次执行 `python3 -B scripts/render-app-home.py` 与 `python3 -B scripts/update-app-catalog.py`。检查新增资源均已由 Git 跟踪，执行 `node --test scripts/test-*.mjs`。在窄屏和桌面重点走查首页、应用页、文章、目录及教程的双向路径。
 
+### 产品页证据与更新
+
+- 在 [stories.json](_app-home/stories.json) 中按应用和语种维护产品标题、首屏题目、搜索摘要、分享说明、场景、限制及独立练习。首屏图 `hero` 与练习例图 `example` 按操作选择，调整图库顺序不会改变选图。缺少界面图时显式填写 `diagram` 和 `interface`。实测版本与公开 APK 对齐后才改 `version`。
+- 用 `python3 -B scripts/cover-templates.py` 输出由本地路径映射到 HTML 的 JSON。在同一站点预览根路径下渲染对应文档，等待图标、图片和字体加载完成，按 1200 × 630、设备缩放 1 倍保存 JPEG 到 `cover`。模板在 [_app-home/cover.html](_app-home/cover.html)。检查文字、裁切、画面语言与使用结果。核对后将卡片的哈希、版本和来源路径或 `diagram` 写入 `visuals.json`。不要把菜单图标、单节课海报或另一语言的画面当作产品图。
+- 验收先运行 `node --test scripts/test-reading.mjs scripts/test-editorial.mjs scripts/test-lessons.mjs scripts/test-promotion-paths.mjs`。检查产品介绍与练习的区别、三语互链、短课的字幕和演示时点、图证与隐私说明。实际下载、截图中的操作结果和分享客户端展示另行验证。
+
 ### 三语上手练习、截图和视频
 
-下载页、应用目录卡片和阅读目录直接显示同语教程题目。英文稿保存在 `guides/<应用>/index.html`，中文练习的情境、操作、问题和答案在 [practice.json](_app-home/practice.json)。原有 APK 管理器繁中备份介绍沿用已公开的网址。GoPad 日文、五子连珠越南文试点读取 [pilots.json](_app-home/pilots.json)，下载页使用标明语言的英文入口。试点不加载统计脚本。详见 [图解生成与验收](_app-home/studio/README.md)。
+下载页、应用目录卡片和阅读目录直接显示同语教程题目。英文稿保存在 `guides/<应用>/index.html`，中文练习的情境、操作、问题和答案在 [practice.json](_app-home/practice.json)。原有 APK 管理器繁中备份介绍沿用已公开的网址。GoPad 日文、五子连珠越南文试点读取 [pilots.json](_app-home/pilots.json)，试点提供本地化直装说明、公开 APK 和校验值，保留标明语言的英文产品页。沿用网站的 Google Analytics 同意设置，按文章原路径核对获准的浏览与点击。验收域流量、旧文访问和商店获取量单独处理。详见 [图解生成与验收](_app-home/studio/README.md)。
 
 每个通用页使用 `youtube` 或 `illustration` 其中一种配置，前者可按需切换来源。截图、图解封面、网站分享图、视频和字幕都核对语言与指纹。下载页的分享链接仍是稳定的 App 主地址，独立语种页的 canonical 和 og:url 均指向自身。已有 Galaxy Store 专页保留渠道入口。新增应用时同步更新统一目录、分享图、指南索引与教程，并检查不同语种互相指向的链接。
 
 
 公开应用在 [lessons.json](_app-home/lessons.json) 中按官网末级目录名和精确语种维护标题、三步练习及配套影片。先从实际发行版、配套指南和片中局面核对操作。每个通用介绍页选一个已核对的同语种视频来源。缺图时以文字和图解提供操作说明。三星专页沿用渠道范围，通用应用页和独立指南可展示视频。
 
-1. 逐张看图中的界面、标题和示例文字。用 `shasum -a 256 文件名` 复核素材，按公开路径在 [visuals.json](_app-home/visuals.json) 记录语言和 SHA-256。无文字的素材可标 `neutral`，混排素材标 `mix` 并保留在原路径。改图需重新核对。暂缺截图时对应语言显式写 `"screenshots": []` 和 `"screenshots_pending": true`，登记补拍项。补齐后移除标记。分享图优先用同语素材，缺图时用应用图标。
+1. 逐张看图中的界面、标题和示例文字。用 `shasum -a 256 文件名` 复核素材，按公开路径在 [visuals.json](_app-home/visuals.json) 记录语言和 SHA-256。无文字的素材可标 `neutral`，混排素材标 `mix` 并保留在原路径。改图需重新核对。暂缺截图时对应语言显式写 `"screenshots": []` 和 `"screenshots_pending": true`，登记补拍项。补齐后移除标记。产品分享图使用同语证据和产品标题。正式应用没有该语言界面时，注明实际界面语言，用同语教学图解替代。
 2. 配对公开 YouTube 视频时，核实频道、可见性、片名、对应版本、界面、字幕和讲解。使用自己保有发布权的原片及同语封面，按视频质检流程复核帧与音轨。为 MP4 的核验记录添加对应 `youtube` ID。在练习的 `youtube` 对象填同一 `id`、`file`、`poster`、封面宽高、时长秒数、暂停问题和可用的 WebVTT 字幕。不要把未列出或送审用视频变成公开内容。独立的 GoPad 英文复盘教程同时检查其 HTML 和指南入口。
 3. 站内播放器设为 `preload="none"`，播放由用户发起。点击切换时才创建 YouTube 隐私增强播放器。保留站内进度及外链。使用离线文件时只提供本机播放器和外链。新资源需按路径加入 Git，Cloudflare 导出仅读取已跟踪的文件。新增扩展名同时检查导出和 MIME 类型。
 4. 执行 `python3 -B scripts/render-app-home.py`、`python3 -B scripts/update-app-catalog.py`，再分别带 `--check` 复验。执行 `node --test scripts/test-*.mjs`。用 320 像素宽和桌面浏览器抽查本机视频、换源、同语导航、分享图及下载入口。视频步骤和应用界面都需人工确认。

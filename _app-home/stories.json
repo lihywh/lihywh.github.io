@@ -1,0 +1,1060 @@
+{
+  "rideledger": {
+    "version": "0.3.0",
+    "accent": "#123438",
+    "editions": {
+      "zh-Hans": {
+        "headline": "今晚，去风岛骑一圈",
+        "search": "Android 骑行记录与室内训练。用 GPS 记录户外路线，用兼容的蓝牙器械骑 10 条离线 3D 路线，回看速度曲线并导出 CSV。",
+        "share": "想知道这趟快在哪一段？把路线和速度曲线放在一起看，自己决定要分享哪些记录。",
+        "question": "下一次骑行，从哪儿出发？",
+        "panels": [
+          [
+            "没有器械",
+            "进入室内器械，选 3D 路线里的风岛环线，点模拟体验。退出后不会留下训练记录。"
+          ],
+          [
+            "户外骑行",
+            "允许定位，等 GPS 就绪再开始。结束时保存记录，打开运动分析。下图的 2.96 公里来自模拟定位，可对照弯道和速度变化。"
+          ],
+          [
+            "在家训练",
+            "用蓝牙连接兼容的 FTMS 骑行台。踩两下，确认读数会变。骑到一半切回仪表，行程仍记在同一条记录里。"
+          ]
+        ],
+        "note": "记录默认留在手机。想用 AI 比较两趟骑行，可从 CSV 里只选距离和用时，去掉位置、时间戳和设备信息，再交给自己选择的外部服务。踏程没有内置 AI 教练。",
+        "exercise": [
+          "把骑行台先留在未连接状态，记下准备页缺的是哪一项。",
+          "只连接心率带时，区分心率数字和器械就绪数。没有骑行台，可以改用模拟体验，保留这项检查待下次做。",
+          "连上骑行台后，轻踩、停下、再轻踩。确认速度或踏频跟着变化，再开始正式记录。"
+        ],
+        "hero": "/download/rideledger/screens/zh-hans/v0.3.0-wind-island.png",
+        "example": "/download/rideledger/screens/zh-hans/indoor.png",
+        "cover": "/download/rideledger/screens/zh-hans/cover.jpg",
+        "title": "去风岛骑一圈，也能记下自己的路线",
+        "heroTitle": "今晚，去风岛骑一圈"
+      },
+      "zh-Hant": {
+        "headline": "今晚，去風島騎一圈",
+        "search": "Android 騎乘記錄與室內訓練。用 GPS 記錄戶外路線，用相容的藍牙器材騎 10 條離線 3D 路線，回看速度曲線並匯出 CSV。",
+        "share": "想知道這趟快在哪一段？把路線和速度曲線放在一起看，自己決定要分享哪些記錄。",
+        "question": "下一次騎乘，從哪兒出發？",
+        "panels": [
+          [
+            "沒有器材",
+            "進入室內器材，選 3D 路線裡的風島環線，點模擬體驗。退出後不會留下訓練記錄。"
+          ],
+          [
+            "戶外騎乘",
+            "允許定位，等 GPS 就緒再開始。結束時儲存記錄，開啟運動分析。下圖的 2.96 公里來自模擬定位，可對照彎道和速度變化。"
+          ],
+          [
+            "在家訓練",
+            "用藍牙連線相容的 FTMS 訓練台。踩兩下，確認讀數會變。騎到一半切回儀表，行程仍記在同一條記錄裡。"
+          ]
+        ],
+        "note": "記錄預設留在手機。想用 AI 比較兩趟騎乘，可從 CSV 裡只選距離和用時，去掉位置、時間戳和裝置資訊，再交給自己選擇的外部服務。踏程沒有內建 AI 教練。",
+        "exercise": [
+          "把訓練台先留在未連線狀態，記下準備頁缺的是哪一項。",
+          "只連線心率帶時，區分心率數字和器材就緒數。沒有訓練台，可以改用模擬體驗，保留這項檢查待下次做。",
+          "連上訓練台後，輕踩、停下、再輕踩。確認速度或踏頻跟著變化，再開始正式記錄。"
+        ],
+        "hero": "/download/rideledger/screens/zh-hant/v0.3.0-wind-island.png",
+        "example": "/download/rideledger/screens/zh-hant/indoor.png",
+        "cover": "/download/rideledger/screens/zh-hant/cover.jpg",
+        "title": "去風島騎一圈，也能記下自己的路線",
+        "heroTitle": "今晚，去風島騎一圈"
+      },
+      "en": {
+        "headline": "One lap around Wind Island",
+        "search": "Record outdoor rides on Android with GPS. Ride 10 offline 3D routes with compatible Bluetooth equipment, inspect speed changes and export a CSV.",
+        "share": "See where you gained time on a ride. Read the route alongside your speed chart and choose which numbers to share.",
+        "question": "Where will you ride next?",
+        "panels": [
+          [
+            "No equipment",
+            "Open indoor equipment, choose the Wind Island loop in 3D routes and start a simulation. It leaves your workout history untouched."
+          ],
+          [
+            "Outdoors",
+            "Allow location access and wait for GPS before you start. Save the ride and open workout analysis. The 2.96 km example below uses simulated GPS points. Compare the bends with the speed chart."
+          ],
+          [
+            "On a trainer",
+            "Connect a compatible FTMS trainer over Bluetooth. Pedal to confirm that the readings change. Switch back to the dashboard mid-ride and keep a single workout record."
+          ]
+        ],
+        "note": "Records stay on your phone by default. To compare rides with AI, copy only distance and elapsed time from the CSV. Leave out locations, timestamps and device details. You choose the external service. There is no built-in AI coach.",
+        "hero": "/download/rideledger/screens/en/v0.3.0-wind-island.png",
+        "example": "/download/rideledger/screens/en/indoor.png",
+        "cover": "/download/rideledger/screens/en/cover.jpg",
+        "title": "Outdoor rides and offline 3D routes",
+        "heroTitle": "One lap around Wind Island"
+      }
+    }
+  },
+  "gomoku": {
+    "version": "1.9.10",
+    "accent": "#442b19",
+    "editions": {
+      "zh-Hans": {
+        "headline": "挡白棋的那一手，黑棋赢了",
+        "search": "离线五子棋。和朋友同机轮流落子、挑战电脑，或从每日挑战的指定棋局开始，练习一手防守兼进攻。",
+        "share": "把手机递给朋友，看看谁先发现那条藏在横线旁的斜线。",
+        "question": "只想解一道题？",
+        "panels": [
+          [
+            "每日挑战",
+            "从已经摆好的局面开始。先找对手差一颗就连五的线，再检查自己的四连。当天的题目会和下方例题不同。"
+          ],
+          [
+            "想重摆这道题",
+            "选同机双人，轮流摆出图解的横线和斜线。让朋友执黑，先说出落点再揭晓结果。"
+          ]
+        ],
+        "note": "如果已经能连五，别漏掉直接获胜的机会。",
+        "exercise": [
+          "在纸上画一个交点，标成最后的空位。先盖住图里的左上角，只看横线，判断白棋下一手想下哪里。",
+          "揭开左上角，从空位往回数。将落点本身算入黑棋的总数，写下两条线各有几颗。",
+          "拿走最远的一颗黑子再摆一次。比较两盘，区分挡住威胁和当场获胜。"
+        ],
+        "hero": "/download/gomoku/screens/zh-hans/v1.9.10-daily.png",
+        "example": "/download/gomoku/screens/zh-hans/v1.9.10-daily.png",
+        "cover": "/download/gomoku/screens/zh-hans/cover.jpg",
+        "title": "同机双人、离线对弈与每日挑战"
+      },
+      "zh-Hant": {
+        "headline": "擋白棋的那一手，黑棋贏了",
+        "search": "離線五子棋。和朋友同機輪流落子、挑戰電腦，或從每日挑戰的指定棋局開始，練習一手防守兼進攻。",
+        "share": "把手機遞給朋友，看看誰先發現那條藏在橫線旁的斜線。",
+        "question": "只想解一道題？",
+        "panels": [
+          [
+            "每日挑戰",
+            "從已經擺好的局面開始。先找對手差一顆就連五的線，再檢查自己的四連。當天的題目會和下方例題不同。"
+          ],
+          [
+            "想重擺這道題",
+            "選同機雙人，輪流擺出圖解的橫線和斜線。讓朋友執黑，先說出落點再揭曉結果。"
+          ]
+        ],
+        "note": "如果已經能連五，別漏掉直接獲勝的機會。",
+        "exercise": [
+          "在紙上畫一個交點，標成最後的空位。先蓋住圖裡的左上角，只看橫線，判斷白棋下一手想下哪裡。",
+          "揭開左上角，從空位往回數。將落點本身算入黑棋的總數，寫下兩條線各有幾顆。",
+          "拿走最遠的一顆黑子再擺一次。比較兩盤，區分擋住威脅和當場獲勝。"
+        ],
+        "hero": "/download/gomoku/screens/zh-hant/v1.9.10-daily.png",
+        "example": "/download/gomoku/screens/zh-hant/v1.9.10-daily.png",
+        "cover": "/download/gomoku/screens/zh-hant/cover.jpg",
+        "title": "同機雙人、離線對弈與每日挑戰"
+      },
+      "en": {
+        "headline": "The block that wins the game",
+        "search": "Play Gomoku offline on Android. Take turns on one phone, face the computer or start from a daily challenge position and look for a winning line.",
+        "share": "Pass the phone around and see who spots the diagonal first.",
+        "question": "Just time for a puzzle?",
+        "panels": [
+          [
+            "Daily challenge",
+            "Start with stones already on the board. Look for both sides’ threats. The day’s position can differ from the example below."
+          ],
+          [
+            "Recreate the puzzle",
+            "Choose two players on one phone and build the row and diagonal in the clip. Let a friend call the winning point for Black."
+          ]
+        ],
+        "note": "Check for your own winning move before you spend a turn defending.",
+        "hero": "/download/gomoku/screens/en/v1.9.10-daily.png",
+        "example": "/download/gomoku/screens/en/v1.9.10-daily.png",
+        "cover": "/download/gomoku/screens/en/cover.jpg",
+        "title": "Offline play and daily challenges"
+      }
+    }
+  },
+  "reversi": {
+    "version": "1.0.8",
+    "accent": "#163e31",
+    "editions": {
+      "zh-Hans": {
+        "headline": "翻三枚，还是拿一个角？",
+        "search": "Android 黑白棋支持 4×4 到 10×10 的多种棋盘。先在小盘练习多方向翻子，再到经典 8×8 棋盘练习争角。",
+        "share": "角落的棋子不会再变色。下次落子之前，先看你给对方留下了哪一步。",
+        "question": "把同一招放回整盘棋",
+        "panels": [
+          [
+            "先算眼前",
+            "图里的小盘是 4×4。横线翻两枚，斜线再翻一枚，算上刚落下的一枚，黑棋多了四枚。"
+          ],
+          [
+            "再算下一手",
+            "在 8×8 对局里，假如这一步会送出空角，先看看有没有别的合法落点。角外没有格子，对手无法从两头把角夹住。"
+          ]
+        ],
+        "note": "翻得多是这一手的收益，能不能守住要等对方回手。",
+        "exercise": [
+          "先把图解中的落点盖住，用手指依次指出哪些黑子能作另一端。",
+          "在纸上记下落子前后的黑白数量。白棋少了几枚，黑棋为什么多得更多？",
+          "换成一局 8×8，选两个合法落点。分别替对手看一手，哪一个会让对手直接拿角？"
+        ],
+        "hero": "/download/reversi/screens/zh-hans/02.jpg",
+        "example": "/download/reversi/screens/zh-hans/02.jpg",
+        "cover": "/download/reversi/screens/zh-hans/cover.jpg",
+        "title": "从 4×4 练习到 8×8 对弈"
+      },
+      "zh-Hant": {
+        "headline": "翻三枚，還是拿一個角？",
+        "search": "Android 黑白棋支援 4×4 到 10×10 的多種棋盤。先在小盤練習多方向翻子，再到經典 8×8 棋盤練習爭角。",
+        "share": "角落的棋子不會再變色。下次落子之前，先看你給對方留下了哪一步。",
+        "question": "把同一招放回整盤棋",
+        "panels": [
+          [
+            "先算眼前",
+            "圖裡的小盤是 4×4。橫線翻兩枚，斜線再翻一枚，算上剛落下的一枚，黑棋多了四枚。"
+          ],
+          [
+            "再算下一手",
+            "在 8×8 對局裡，假如這一步會送出空角，先看看有沒有別的合法落點。角外沒有格子，對手無法從兩頭把角夾住。"
+          ]
+        ],
+        "note": "翻得多是這一手的收益，能不能守住要等對方回手。",
+        "exercise": [
+          "先把圖解中的落點蓋住，用手指依次指出哪些黑子能作另一端。",
+          "在紙上記下落子前後的黑白數量。白棋少了幾枚，黑棋為什麼多得更多？",
+          "換成一局 8×8，選兩個合法落點。分別替對手看一手，哪一個會讓對手直接拿角？"
+        ],
+        "hero": "/download/reversi/screens/zh-hant/02.jpg",
+        "example": "/download/reversi/screens/zh-hant/02.jpg",
+        "cover": "/download/reversi/screens/zh-hant/cover.jpg",
+        "title": "從 4×4 練習到 8×8 對弈"
+      },
+      "en": {
+        "headline": "Three flips or one corner?",
+        "search": "Learn Reversi on a compact 4×4 board, then practise corner play on a classic 8×8 board. Play locally with a friend or the computer on Android.",
+        "share": "A corner stays yours. Before tapping, look for the reply you’re about to give away.",
+        "question": "Look one reply ahead",
+        "panels": [
+          [
+            "Count the gain",
+            "Use the 4×4 board for a quick count. Flip two in a row and one on the diagonal. With the disc you placed, Black gains four."
+          ],
+          [
+            "Check the reply",
+            "On an 8×8 board, see whether that move offers an empty corner. If it does, compare another legal move. A corner has no square beyond it, so it cannot be bracketed."
+          ]
+        ],
+        "note": "A big flip pays now. A corner pays for the rest of the game.",
+        "hero": "/download/reversi/screens/en/02.jpg",
+        "example": "/download/reversi/screens/en/02.jpg",
+        "cover": "/download/reversi/screens/en/cover.jpg",
+        "title": "From a 4×4 warm-up to the classic 8×8"
+      }
+    }
+  },
+  "gopad": {
+    "version": "0.2.8",
+    "accent": "#493622",
+    "editions": {
+      "zh-Hans": {
+        "headline": "那块白棋，早一手能救吗？",
+        "search": "用弈境 GoPad 在手机上下围棋。开一盘 9 路双人练习，结束后确认数子结果，逐手复盘提子前后的变化。",
+        "share": "在 9 路棋盘上摆一次提子，退一手，找出白棋最后的出路。",
+        "question": "没有棋谱也能跟着摆",
+        "panels": [
+          [
+            "开新局",
+            "选择双人和 9 路，再开始新局。黑白轮流下 C4、D4、E4、G7、D3、G6。白棋 D4 还剩几口气？"
+          ],
+          [
+            "保存这一刻",
+            "黑下 D5。双方各停一手，确认结果，选择复盘本局。走到第六手再前进一步，比较 D4 的变化。"
+          ]
+        ],
+        "note": "这盘棋只示範一次提子，提前停一手的比分不适合用来判断棋力。",
+        "exercise": [
+          "新开双人 9 路局，依次落在 C4、D4、E4、G7、D3、G6、D5。双方各停一手，确认结果后复盘本局。",
+          "回放到第六手。把指尖压在白棋 D4 上，逐个报出左、右、下方的颜色，最后看上方。",
+          "前进到第七手，看看消失的是哪颗棋。回到第五手，设想白棋把 G6 那一手改下在 D5。"
+        ],
+        "hero": "/download/gopad/screens/zh-hans/v0.2.8-move-6.png",
+        "example": "/download/gopad/screens/zh-hans/v0.2.8-move-6.png",
+        "cover": "/download/gopad/screens/zh-hans/cover.jpg",
+        "title": "下一盘围棋，逐手找出转折点"
+      },
+      "zh-Hant": {
+        "headline": "那塊白棋，早一手能救嗎？",
+        "search": "用弈境 GoPad 在手機上下圍棋。開一盤 9 路雙人練習，結束後確認數子結果，逐手復盤提子前後的變化。",
+        "share": "在 9 路棋盤上擺一次提子，退一手，找出白棋最後的出路。",
+        "question": "沒有棋譜也能跟著擺",
+        "panels": [
+          [
+            "開新局",
+            "選擇雙人和 9 路，再開始新局。黑白輪流下 C4、D4、E4、G7、D3、G6。白棋 D4 還剩幾口氣？"
+          ],
+          [
+            "儲存這一刻",
+            "黑下 D5。雙方各停一手，確認結果，選擇復盤本局。走到第六手再前進一步，比較 D4 的變化。"
+          ]
+        ],
+        "note": "這盤棋只示範一次提子，提前停一手的比分不適合用來判斷棋力。",
+        "exercise": [
+          "新開雙人 9 路局，依次落在 C4、D4、E4、G7、D3、G6、D5。雙方各停一手，確認結果後復盤本局。",
+          "回放到第六手。把指尖壓在白棋 D4 上，逐個報出左、右、下方的顏色，最後看上方。",
+          "前進到第七手，看看消失的是哪顆棋。回到第五手，設想白棋把 G6 那一手改下在 D5。"
+        ],
+        "hero": "/download/gopad/screens/zh-hant/v0.2.8-move-6.png",
+        "example": "/download/gopad/screens/zh-hant/v0.2.8-move-6.png",
+        "cover": "/download/gopad/screens/zh-hant/cover.jpg",
+        "title": "下一盤圍棋，逐手找出轉折點"
+      },
+      "en": {
+        "headline": "Could White escape a move earlier?",
+        "search": "Play a short 9×9 Go game on Android. Confirm the score, replay the game one move at a time and learn to count liberties before a capture.",
+        "share": "Set up a capture on a 9×9 board. Rewind one move to find White’s last way out.",
+        "question": "Start with an empty board",
+        "panels": [
+          [
+            "New game",
+            "Choose two players and a 9×9 board. Start a game and alternate C4, D4, E4, G7, D3, G6. How many liberties does White at D4 have?"
+          ],
+          [
+            "Replay",
+            "Play Black at D5. Pass for both players, confirm the score and replay this game. Advance to move six, then step once more. Watch D4."
+          ]
+        ],
+        "note": "The early finish is deliberate. Use this position to study a capture, not the score.",
+        "hero": "/download/gopad/screens/en/v0.2.8-move-6.png",
+        "example": "/download/gopad/screens/en/v0.2.8-move-6.png",
+        "cover": "/download/gopad/screens/en/cover.jpg",
+        "title": "Play Go and replay the turning point"
+      }
+    }
+  },
+  "junqi": {
+    "version": "1.0.7",
+    "accent": "#373b28",
+    "editions": {
+      "zh-Hans": {
+        "headline": "隔桌布阵，谁先露出破绽？",
+        "search": "军棋同桌支持离线人机和附近双人对局。查看棋子图鉴，学习工兵的铁路走法，再用 Wi-Fi 或蓝牙和朋友开局。",
+        "share": "各自在手机上排好阵，再猜猜对方把工兵放在了哪里。",
+        "question": "两人怎样开第一局？",
+        "panels": [
+          [
+            "房主",
+            "两部手机连到同一个 Wi-Fi 或热点。打开附近双人，一方创建房间，另一方查找附近房间，选中同一房间。"
+          ],
+          [
+            "两位棋手",
+            "按提示核对连接。各自在自己一侧调整阵型并准备好，确认轮到哪一方后再走第一步。一个人时，可以从人机对战熟悉布阵。"
+          ]
+        ],
+        "note": "不认识工兵？先打开首页的棋子图鉴，对照下面的行营图解看它能走哪条线。",
+        "exercise": [
+          "从首页打开棋子图鉴，找到工兵。回到本页图解，先指认工兵、空行营和铁路。",
+          "沿着工兵和行营之间的线移动手指。先把行营当成空位，再假设里面有一枚对方棋子，判断哪次能进。",
+          "在对局里找一座空行营，先看出口再走。下回合重新核对铁路有没有被挡住。"
+        ],
+        "hero": "/download/junqi/screens/zh-hans/v1.0.7-paired.png",
+        "example": "/download/junqi/screens/zh-hans/v1.0.7-engineer.png",
+        "cover": "/download/junqi/screens/zh-hans/cover.jpg",
+        "title": "两部手机，各自布阵"
+      },
+      "zh-Hant": {
+        "headline": "隔桌布陣，誰先露出破綻？",
+        "search": "軍棋同桌支援離線人機和附近雙人對局。檢視棋子圖鑑，學習工兵的鐵路走法，再用 Wi-Fi 或藍牙和朋友開局。",
+        "share": "各自在手機上排好陣，再猜猜對方把工兵放在了哪裡。",
+        "question": "兩人怎樣開第一局？",
+        "panels": [
+          [
+            "房主",
+            "兩部手機連到同一個 Wi-Fi 或熱點。開啟附近雙人，一方建立房間，另一方查詢附近房間，選中同一房間。"
+          ],
+          [
+            "兩位棋手",
+            "按提示核對連線。各自在自己一側調整陣型並準備好，確認輪到哪一方後再走第一步。一個人時，可以從人機對戰熟悉佈陣。"
+          ]
+        ],
+        "note": "不認識工兵？先開啟首頁的棋子圖鑑，對照下面的行營圖解看它能走哪條線。",
+        "exercise": [
+          "從首頁開啟棋子圖鑑，找到工兵。回到本頁圖解，先指認工兵、空行營和鐵路。",
+          "沿著工兵和行營之間的線移動手指。先把行營當成空位，再假設裡面有一枚對方棋子，判斷哪次能進。",
+          "在對局裡找一座空行營，先看出口再走。下回合重新核對鐵路有沒有被擋住。"
+        ],
+        "hero": "/download/junqi/screens/zh-hant/v1.0.7-paired.png",
+        "example": "/download/junqi/screens/zh-hant/03.png",
+        "cover": "/download/junqi/screens/zh-hant/cover.jpg",
+        "title": "兩支手機，各自布陣"
+      },
+      "en": {
+        "headline": "Two phones, two hidden setups",
+        "search": "Play Junqi against the computer or a nearby friend on Android. Study the Engineer in the piece guide, set your formation and play over Wi-Fi or Bluetooth.",
+        "share": "Set up your side in secret, then try to read a friend’s opening move.",
+        "question": "Get to the first move",
+        "panels": [
+          [
+            "Host",
+            "Connect both phones to the same Wi-Fi or hotspot. Open nearby play and create a room. Have your friend find and select that room."
+          ],
+          [
+            "Both players",
+            "Check the connection as prompted, arrange your pieces separately and get ready. Check whose turn it is before moving. Practise your setup against the computer when you’re alone."
+          ]
+        ],
+        "note": "New to the Engineer? Open the piece guide on the home screen, then follow the camp diagram below.",
+        "hero": "/download/junqi/screens/en/v1.0.7-paired.png",
+        "example": "/download/junqi/screens/en/03.jpg",
+        "cover": "/download/junqi/screens/en/cover.jpg",
+        "title": "Set up in secret on two phones"
+      }
+    }
+  },
+  "jungletable": {
+    "version": "1.0.4",
+    "accent": "#15443c",
+    "editions": {
+      "zh-Hans": {
+        "headline": "一只鼠，拦住了整条河",
+        "search": "斗兽棋同桌有互动教学、人机练习、共用螢幕双人和附近对战。跟着河鼠挡跳一课，比较两条跳河路线。",
+        "share": "从 A4 望向 D4，先别看岸上的对手。水里那一格才决定这步能不能走。",
+        "question": "换一行，再过河",
+        "panels": [
+          [
+            "独自练习",
+            "从互动教学打开第二题。B4 有鼠，A4 的虎不能直跳 D4。先走到 A5，重新检查 B5、C5 和对岸的 D5。"
+          ],
+          [
+            "附近对局",
+            "两部手机连到同一 Wi-Fi，一方创建房间，一方查找。两边六位数字相同才确认。各走一步，双方都应显示第 2 手，棋盘方向相反。"
+          ]
+        ],
+        "note": "只有一部手机也能玩。选共用螢幕双人，走完把手机交给对方。",
+        "exercise": [
+          "进入互动教学第二题，先点 A4 的虎，试着点 D4，看看应用给出的提示。",
+          "先移动到 A5。把手指从左向右移过 B5、C5，最后停在 D5，哪一格和刚才那一行不同？",
+          "再试一次。在落子前先说出鼠挡住的是哪一行、对岸有没有可落脚的位置。"
+        ],
+        "hero": "/download/jungletable/screens/zh-hans/v1.0.4-crossing.png",
+        "example": "/download/jungletable/screens/zh-hans/v1.0.4-crossing.png",
+        "cover": "/download/jungletable/screens/zh-hans/cover.jpg",
+        "title": "学会跳河，和朋友对弈"
+      },
+      "zh-Hant": {
+        "headline": "一隻鼠，攔住了整條河",
+        "search": "鬥獸棋同桌有互動教學、人機練習、同螢幕雙人和附近對戰。跟著河鼠擋跳一課，比較兩條跳河路線。",
+        "share": "從 A4 望向 D4，先別看岸上的對手。水裡那一格才決定這步能不能走。",
+        "question": "換一行，再過河",
+        "panels": [
+          [
+            "獨自練習",
+            "從互動教學開啟第二題。B4 有鼠，A4 的虎不能直跳 D4。先走到 A5，重新檢查 B5、C5 和對岸的 D5。"
+          ],
+          [
+            "附近對局",
+            "兩部手機連到同一 Wi-Fi，一方建立房間，一方查詢。兩邊六位數字相同才確認。各走一步，雙方都應顯示第 2 手，棋盤方向相反。"
+          ]
+        ],
+        "note": "只有一部手機也能玩。選同螢幕雙人，走完把手機交給對方。",
+        "exercise": [
+          "進入互動教學第二題，先點 A4 的虎，試著點 D4，看看應用給出的提示。",
+          "先移動到 A5。把手指從左向右移過 B5、C5，最後停在 D5，哪一格和剛才那一行不同？",
+          "再試一次。在落子前先說出鼠擋住的是哪一行、對岸有沒有可落腳的位置。"
+        ],
+        "hero": "/download/jungletable/screens/zh-hant/v1.0.4-crossing.png",
+        "example": "/download/jungletable/screens/zh-hant/v1.0.4-crossing.png",
+        "cover": "/download/jungletable/screens/zh-hant/cover.jpg",
+        "title": "學會跳河，和朋友對弈"
+      },
+      "en": {
+        "headline": "A rat stops a tiger mid-leap",
+        "search": "Learn Jungle with interactive exercises. Compare two river jumps, play the computer, share one Android screen or join a nearby match.",
+        "share": "Can the tiger cross from A4 to D4? The deciding square is in the water.",
+        "question": "Shift one row before crossing",
+        "panels": [
+          [
+            "Practice",
+            "Open the second interactive lesson. A rat on B4 blocks the leap from A4 to D4. Move to A5 and check B5, C5 and the landing on D5."
+          ],
+          [
+            "Nearby match",
+            "Use the same Wi-Fi. Create a room on one phone and find it on the other. Confirm only if the six digits match. After one move each, both boards show move 2 from opposite ends."
+          ]
+        ],
+        "note": "One phone between you? Choose shared play and pass it after each turn.",
+        "hero": "/download/jungletable/screens/en/v1.0.4-crossing.png",
+        "example": "/download/jungletable/screens/en/v1.0.4-crossing.png",
+        "cover": "/download/jungletable/screens/en/cover.jpg",
+        "title": "Learn the river rules and play a friend"
+      }
+    }
+  },
+  "tea-banqi": {
+    "version": "1.0.3",
+    "accent": "#512f1f",
+    "editions": {
+      "zh-Hans": {
+        "headline": "翻开第一枚，才知道你是哪边",
+        "search": "在手机上下暗棋。先学会翻子定色和隔子吃棋，再和朋友共用螢幕轮流走，或用两部手机在附近对局。",
+        "share": "炮和目标之间那一枚暗子，翻开之前就能派上用场。",
+        "question": "同一条线上，数的是棋子",
+        "panels": [
+          [
+            "正好一枚",
+            "如果炮和敌子在同一行或同一列，中间只有一枚棋，它盖着也能当炮架。可以直接试吃。"
+          ],
+          [
+            "多一枚或少一枚",
+            "把炮架移开，炮就没法隔子吃了。中间如果还有第二枚，也得等局面再变。"
+          ]
+        ],
+        "note": "每局翻出来的棋都不同。下方练习局展示了明暗子混排，例题单独摆出炮和目标。",
+        "exercise": [
+          "在练习局里先翻一枚棋，确认自己执哪一方。找到一枚己方的炮，横着或竖着找敌子。",
+          "用两根手指盖住炮和目标，只数中间的棋子。把空格跳过去，把没翻开的也算上。",
+          "在纸上把唯一的炮架翻面，再把它拿开。比较哪一次真的改变了吃法。"
+        ],
+        "hero": "/tea-banqi/screens/zh-hans/v1.0.3-play.png",
+        "example": "/tea-banqi/screens/zh-hans/v1.0.3-play.png",
+        "cover": "/tea-banqi/screens/zh-hans/cover.jpg",
+        "title": "翻子定色，同屏过招"
+      },
+      "zh-Hant": {
+        "headline": "翻開第一枚，才知道你是哪邊",
+        "search": "在手機上下暗棋。先學會翻子定色和隔子吃棋，再和朋友共用螢幕輪流走，或用兩部手機在附近對局。",
+        "share": "炮和目標之間那一枚暗子，翻開之前就能派上用場。",
+        "question": "同一條線上，數的是棋子",
+        "panels": [
+          [
+            "正好一枚",
+            "如果炮和敵子在同一行或同一列，中間只有一枚棋，它蓋著也能當炮架。可以直接試吃。"
+          ],
+          [
+            "多一枚或少一枚",
+            "把炮架移開，炮就沒法隔子吃了。中間如果還有第二枚，也得等局面再變。"
+          ]
+        ],
+        "note": "每局翻出來的棋都不同。下方練習局展示了明暗子混排，例題單獨擺出炮和目標。",
+        "exercise": [
+          "在練習局裡先翻一枚棋，確認自己執哪一方。找到一枚己方的炮，橫著或豎著找敵子。",
+          "用兩根手指蓋住炮和目標，只數中間的棋子。把空格跳過去，把沒翻開的也算上。",
+          "在紙上把唯一的炮架翻面，再把它拿開。比較哪一次真的改變了吃法。"
+        ],
+        "hero": "/tea-banqi/screens/zh-hant/v1.0.3-play.png",
+        "example": "/tea-banqi/screens/zh-hant/v1.0.3-play.png",
+        "cover": "/tea-banqi/screens/zh-hant/cover.jpg",
+        "title": "翻子定色，共用螢幕對弈"
+      },
+      "en": {
+        "headline": "Your first flip picks your side",
+        "search": "Play Banqi on Android. Flip for sides, learn to capture over a hidden piece and play a friend on one screen or two nearby phones.",
+        "share": "That piece between the cannon and its target is useful before you even turn it over.",
+        "question": "Count the pieces between",
+        "panels": [
+          [
+            "Exactly one",
+            "A cannon can capture an exposed enemy in its row or column across a single piece. A face-down piece counts, so you can try the capture now."
+          ],
+          [
+            "Zero or two",
+            "Move the screen away and the shot disappears. Put a second piece in between and the cannon is blocked again."
+          ]
+        ],
+        "note": "The flips change every game. The practice board shows a game in progress. The diagram isolates the cannon and its target.",
+        "hero": "/tea-banqi/screens/en/02.jpg",
+        "example": "/tea-banqi/screens/en/02.jpg",
+        "cover": "/tea-banqi/screens/en/cover.jpg",
+        "title": "Flip for sides and play a friend"
+      }
+    }
+  },
+  "paperplanes": {
+    "version": "1.0.2",
+    "accent": "#233c58",
+    "editions": {
+      "zh-Hans": {
+        "headline": "猜空了一格，反而有了线索",
+        "search": "在 10×10 方格藏好三架纸飞机。用单人练习学会根据命中和空格找机头，再和附近的朋友互猜。",
+        "share": "三个机头藏在哪儿？把猜空的位置也记下来，每一轮都能少猜一种可能。",
+        "question": "从单人练习到隔桌对猜",
+        "panels": [
+          [
+            "一个人",
+            "打开单人练习，随机摆位后确认。猜一格，看清叉、圆点和三角分别代表机身、空格和机头。练习局每次布局不同。"
+          ],
+          [
+            "两个人",
+            "选附近双人，各自藏好三架飞机。轮到你时挑一个能区分两种摆法的格子，猜完把不成立的轮廓划掉。"
+          ]
+        ],
+        "note": "一次命中也可能属于另一架飞机。先排除不可能的位置，再判断机头。",
+        "exercise": [
+          "打开单人练习，确认摆位。观察本页示例的 E6 和 E5，先写下叉和圆点分别代表什么。",
+          "在纸上画出一条必须同时经过 E5、E6 的竖直机翼，再画一条只经过 E6 的横向机翼。",
+          "擦去撞上圆点的那一条。为另一条机翼选一个新格子，分别推演猜中和猜空会排除什么。"
+        ],
+        "hero": "/download/paperplanes/screens/zh-hans/v1.0.2-clues.png",
+        "example": "/download/paperplanes/screens/zh-hans/v1.0.2-clues.png",
+        "cover": "/download/paperplanes/screens/zh-hans/cover.jpg",
+        "title": "藏好三架飞机，轮流猜机头"
+      },
+      "zh-Hant": {
+        "headline": "猜空了一格，反而有了線索",
+        "search": "在 10×10 方格藏好三架紙飛機。用單人練習學會根據命中和空格找機頭，再和附近的朋友互猜。",
+        "share": "三個機頭藏在哪兒？把猜空的位置也記下來，每一輪都能少猜一種可能。",
+        "question": "從單人練習到隔桌對猜",
+        "panels": [
+          [
+            "一個人",
+            "開啟單人練習，隨機擺位後確認。猜一格，看清叉、圓點和三角分別代表機身、空格和機頭。練習局每次佈局不同。"
+          ],
+          [
+            "兩個人",
+            "選附近雙人，各自藏好三架飛機。輪到你時挑一個能區分兩種擺法的格子，猜完把不成立的輪廓劃掉。"
+          ]
+        ],
+        "note": "下圖是教學範例。一次命中也可能屬於另一架飛機，先排除不可能的位置，再判斷機頭。",
+        "exercise": [
+          "開啟單人練習，確認擺位。觀察本頁範例的 E6 和 E5，先寫下叉和圓點分別代表什麼。",
+          "在紙上畫出一條必須同時經過 E5、E6 的豎直機翼，再畫一條只經過 E6 的橫向機翼。",
+          "擦去撞上圓點的那一條。為另一條機翼選一個新格子，分別推演猜中和猜空會排除什麼。"
+        ],
+        "diagram": [
+          "E6 ×　機身",
+          "E5 ·　空格",
+          "排除機翼同時經過兩格的擺法"
+        ],
+        "interface": "英文",
+        "cover": "/download/paperplanes/screens/zh-hant/cover.jpg",
+        "title": "藏好三架飛機，輪流猜機頭"
+      },
+      "en": {
+        "headline": "A miss gives the wing away",
+        "search": "Hide three planes on a 10×10 grid. Learn to locate a nose from hits and misses in solo practice, then challenge a nearby friend.",
+        "share": "Three noses are hidden on the grid. Keep the misses on your map as you narrow down each plane.",
+        "question": "Test a hunch before playing a friend",
+        "panels": [
+          [
+            "Solo",
+            "Open solo practice, randomise the layout and confirm. Guess a square. A cross means body, a dot means empty and a triangle marks a nose. Layouts vary."
+          ],
+          [
+            "With a friend",
+            "Choose nearby play and hide three planes each. Pick a square where two possible layouts disagree, then rule one out after your guess."
+          ]
+        ],
+        "note": "A hit could belong to a different plane. Keep more than one possible nose in mind.",
+        "hero": "/download/paperplanes/screens/en/02.jpg",
+        "example": "/download/paperplanes/screens/en/02.jpg",
+        "cover": "/download/paperplanes/screens/en/cover.jpg",
+        "title": "Hide three planes and hunt for the noses"
+      }
+    }
+  },
+  "picpuzzle": {
+    "version": "2.4",
+    "accent": "#273764",
+    "editions": {
+      "zh-Hans": {
+        "headline": "把旅途中的一张照片拼回来",
+        "search": "从手机选照片，制作 3×3、4×4 或 5×5 滑块拼图。跟着河谷照片的实际操作，学会利用空格还原底边。",
+        "share": "拿一张熟悉的风景照试试。离拼好只差两步，你会先挪哪一块？",
+        "question": "同一张河谷照片，最后两步",
+        "panels": [
+          [
+            "选照片",
+            "选择设备照片，挑一张轮廓分明的图。回到选图页，选简单 3×3，点刚导入的缩略图。"
+          ],
+          [
+            "拼底边",
+            "对齐上排和两侧。对照下方倒数第二张图，先把底边中间的岩石向上移，再把右下的水面向左移，直到出现完成提示。"
+          ]
+        ],
+        "note": "这里把应用自带的河谷样图另存到测试设备，再从相册选回。第一次练习用风景照就好，避免选到带证件或人脸的照片。",
+        "exercise": [
+          "把九宫格的八个数字换成照片上的地标。先找出底边中间的岩石，再看空格是在它的上方还是旁边。",
+          "在示例的最后两步里，先让岩石向上补进画面中央。用手指指出新空格，别急着碰右下角。",
+          "把右下角的水面向左挪。检查底边是否接上、右下是否空出，再对照完成提示。"
+        ],
+        "hero": "/download/picpuzzle/screens/zh-hans/v2.4-mixed.png",
+        "example": "/download/picpuzzle/screens/zh-hans/v2.4-two-left.png",
+        "cover": "/download/picpuzzle/screens/zh-hans/cover.jpg",
+        "title": "把相册里的照片变成拼图"
+      },
+      "zh-Hant": {
+        "headline": "把旅途中的一張照片拼回來",
+        "search": "從手機選照片，製作 3×3、4×4 或 5×5 滑動拼圖。跟著河谷照片的實際操作，學會利用空格還原底邊。",
+        "share": "拿一張熟悉的風景照試試。離拼好只差兩步，你會先挪哪一塊？",
+        "question": "同一張河谷照片，最後兩步",
+        "panels": [
+          [
+            "選照片",
+            "從裝置選取照片，選簡單 3×3，點剛匯入的縮圖。"
+          ],
+          [
+            "拼底邊",
+            "下圖的空格在中央。先將 5 往上滑，再把右下角的 8 往左滑，底邊就會接上。"
+          ]
+        ],
+        "note": "這裡把應用程式內建的河谷樣圖另存到測試裝置，再從相簿選回。第一次練習用風景照就好，避免選到帶證件或人臉的照片。",
+        "exercise": [
+          "先看圖解中的九宮格。試著把 8 移進中間，哪條規則擋住了你？",
+          "讓 5 向上移一格。指出新的空格，檢查它旁邊的數字。",
+          "把 8 向左移，對照最後一排。換成照片時，用河岸或地平線代替數字來對齊。"
+        ],
+        "diagram": [
+          "1 2 3 / 4 □ 6 / 7 5 8",
+          "5 ↑　8 ←",
+          "1 2 3 / 4 5 6 / 7 8 □"
+        ],
+        "interface": "簡體中文",
+        "cover": "/download/picpuzzle/screens/zh-hant/cover.jpg",
+        "title": "把相簿裡的照片變成拼圖"
+      },
+      "en": {
+        "headline": "Rebuild a photo from your trip",
+        "search": "Turn a device photo into a 3×3, 4×4 or 5×5 sliding puzzle on Android. Follow a river scene from the photo picker to the final two moves.",
+        "share": "Try a familiar landscape. Two moves from the finish, which tile would you slide first?",
+        "question": "One river photo, two moves left",
+        "panels": [
+          [
+            "Choose a photo",
+            "Pick a device photo with a clear outline. Back on the image screen, select Easy 3×3 and tap the imported thumbnail."
+          ],
+          [
+            "Finish the bank",
+            "Match the top and sides. In the next-to-last screenshot, move the lower middle rock up. Slide the water at bottom right to the left to complete the picture."
+          ]
+        ],
+        "note": "For this example we saved the sample landscape to a test device and picked it from Photos. A landscape without faces or personal details works well for a first puzzle.",
+        "hero": "/download/picpuzzle/screens/en/v2.4-mixed.png",
+        "example": "/download/picpuzzle/screens/en/v2.4-two-left.png",
+        "cover": "/download/picpuzzle/screens/en/cover.jpg",
+        "title": "Turn your photos into sliding puzzles"
+      }
+    }
+  },
+  "paperfold-studio": {
+    "version": "1.2.0",
+    "accent": "#633c46",
+    "editions": {
+      "zh-Hans": {
+        "headline": "这一折，纸尖藏到哪儿去了？",
+        "search": "用 3D 折纸教程制作书角书签。暂停动画，旋转模型，在剖视图里认清口袋的前后两层，再用一张纸跟折。",
+        "share": "折不进去的时候，从侧面看一眼。撑开两层纸，把尖角收进口袋。",
+        "question": "用一页书，检查这一折",
+        "panels": [
+          [
+            "先停在入口",
+            "在书角课程里找到塞入纸尖的动作。暂停，切到剖视图。手里的纸先别压平，留一道能看见的缝。"
+          ],
+          [
+            "再试书页",
+            "沿前壁和后壁之间的空隙把纸尖送进去，压平后套到页角。若纸尖勾住书页，退回上一步，看它有没有绕到口袋外侧。"
+          ]
+        ],
+        "note": "一张纸就能验收这一折。取下书签，观察尖角会不会自己弹出来。",
+        "exercise": [
+          "找一张方纸，跟到书角课程中纸尖接近口袋的那一帧。先用指尖固定前壁，找出后壁。",
+          "把剖视图和手上的纸转到相同方向。轻轻推入纸尖，观察后壁有没有被一起推走。",
+          "用书页试套一次。如果纸尖还露在外面，退回入口重新撑开两层，别靠加重折痕硬压。"
+        ],
+        "hero": "/paperfold-studio/screens/zh-hans/03.jpg",
+        "example": "/paperfold-studio/screens/zh-hans/03.jpg",
+        "cover": "/paperfold-studio/screens/zh-hans/cover.jpg",
+        "title": "旋转 3D 模型，看懂纸的夹层"
+      },
+      "zh-Hant": {
+        "headline": "這一摺，紙尖藏到哪兒去了？",
+        "search": "用 3D 摺紙教程製作書角書籤。暫停動畫，旋轉模型，在剖檢視裡認清口袋的前後兩層，再用一張紙跟折。",
+        "share": "折不進去的時候，從側面看一眼。撐開兩層紙，把尖角收進口袋。",
+        "question": "用一頁書，檢查這一摺",
+        "panels": [
+          [
+            "先停在入口",
+            "在書角課程裡找到塞入紙尖的動作。暫停，切到剖檢視。手上的紙先別壓平，留一道能看見的縫。"
+          ],
+          [
+            "再試書頁",
+            "沿前壁和後壁之間的空隙把紙尖送進去，壓平後套到頁角。若紙尖勾住書頁，退回上一步，看它有沒有繞到口袋外側。"
+          ]
+        ],
+        "note": "一張紙就能驗收這一摺。取下書籤，觀察尖角會不會自己彈出來。",
+        "exercise": [
+          "找一張方紙，跟到書角課程中紙尖接近口袋的那一幀。先用指尖固定前壁，找出後壁。",
+          "把剖檢視和手上的紙轉到相同方向。輕輕推入紙尖，觀察後壁有沒有被一起推走。",
+          "用書頁試套一次。如果紙尖還露在外面，退回入口重新撐開兩層，別靠加重摺痕硬壓。"
+        ],
+        "diagram": [
+          "口袋前壁",
+          "↳ 紙尖滑入兩層之間",
+          "口袋後壁"
+        ],
+        "interface": "簡體中文",
+        "cover": "/paperfold-studio/screens/zh-hant/cover.jpg",
+        "title": "旋轉 3D 模型，看懂紙的夾層"
+      },
+      "en": {
+        "headline": "Where did the paper tip go?",
+        "search": "Fold a corner bookmark with a 3D paper model. Pause the animation, rotate the fold and use the cutaway to see inside the pocket.",
+        "share": "A side view shows the gap between the layers. Tuck the tip into that pocket and try the bookmark on a page.",
+        "question": "Check the fold with a page",
+        "panels": [
+          [
+            "Stop at the opening",
+            "Pause the bookmark lesson just before the tuck. Switch to the cutaway. Keep the real pocket slightly open so you can see the gap."
+          ],
+          [
+            "Try a page",
+            "Feed the tip between the front and back walls. Flatten it and slip it over a page corner. If the tip catches, step back and check whether it went behind the pocket."
+          ]
+        ],
+        "note": "Take the bookmark off once. Does the tip stay tucked in without your fingers holding it?",
+        "hero": "/paperfold-studio/screens/en/03.jpg",
+        "example": "/paperfold-studio/screens/en/03.jpg",
+        "cover": "/paperfold-studio/screens/en/cover.jpg",
+        "title": "Turn the model and see inside the fold"
+      }
+    }
+  },
+  "returnpocket": {
+    "version": "1.0.2",
+    "accent": "#214b3d",
+    "editions": {
+      "zh-Hans": {
+        "headline": "包裹退了，钱回来了吗？",
+        "search": "在 Android 手机上管理购买凭证、退货期限、预计退款日与保修到期日。按商品或商店找回本机保存的收据副本。",
+        "share": "一副 89 元的耳机，寄回后还要做什么？等到账再确认退款，留下可以查到的日期。",
+        "question": "89 元耳机的两种去向",
+        "panels": [
+          [
+            "退货",
+            "填好商品和金额，按商家规则核对退货日。交还后标记已退货，补上预计退款日。到账后核对 89 元，再确认退款并记下日期。"
+          ],
+          [
+            "留下保修",
+            "决定保留时，填入凭证上的保修截止日，附上收据。以后从购买记录搜商品名或商店，打开详情查日期和凭证。"
+          ]
+        ],
+        "note": "购买记录和收据副本保存在本机。删除记录也会删掉对应副本，请另存重要凭证。退款状态由你确认，应用不会查询银行流水。",
+        "exercise": [
+          "为外套试填 10 月 6 日、89.90 欧元和 10 月 25 日。再和商家的说明核对，不要直接套用快捷天数。",
+          "寄回后先标记已退货。对照另一笔耳机示例，找到预计退款日期。商家确认到账前，先别点确认退款。",
+          "如果最后决定留下外套，换到购买记录，搜索商品名并查看保修日期。收据副本保存在本机，重要原件另存。"
+        ],
+        "hero": "/download/returnpocket/screens/zh-hans/v1.0.2-refunded.png",
+        "example": "/download/returnpocket/screens/zh-hans/v1.0.2-returned.png",
+        "cover": "/download/returnpocket/screens/zh-hans/cover.jpg",
+        "title": "收好小票，跟进退货和保修"
+      },
+      "zh-Hant": {
+        "headline": "包裹退了，錢回來了嗎？",
+        "search": "在 Android 手機上管理購買憑證、退貨期限、預計退款日與保固到期日。按商品或商店找回本機儲存的收據副本。",
+        "share": "一副 89 元的耳機，寄回後還要做什麼？等入帳再確認退款，留下可以查到的日期。",
+        "question": "89 元耳機的兩種選擇",
+        "panels": [
+          [
+            "退貨",
+            "填好商品和金額，按商家規則核對退貨日。交還後標記已退貨，補上預計退款日。入帳後核對 89 元，再確認退款並記下日期。"
+          ],
+          [
+            "留下保固",
+            "決定保留時，填入憑證上的保固截止日，附上收據。以後從購買紀錄搜商品名或商店，開啟詳情查日期和憑證。"
+          ]
+        ],
+        "note": "購買紀錄和收據副本儲存在本機。刪除記錄也會刪掉對應副本，請另存重要憑證。退款狀態由你確認，應用不會查詢銀行流水。",
+        "exercise": [
+          "替外套填入 10 月 6 日、89.90 歐元和 10 月 25 日。再對照店家說明核對期限。",
+          "寄回後先標記已退貨，找到預計退款日期。下方耳機圖解是另一筆範例。實際入帳後才確認退款。",
+          "若決定保留外套，從購買紀錄搜尋商品，查看保固日期。收據副本留在裝置，請另存重要憑證。"
+        ],
+        "diagram": [
+          "耳機　¥89",
+          "已退貨　等待入帳",
+          "核對 ¥89　確認退款"
+        ],
+        "interface": "英文",
+        "cover": "/download/returnpocket/screens/zh-hant/cover.jpg",
+        "title": "收好收據，追蹤退貨和保固"
+      },
+      "en": {
+        "headline": "Parcel returned. Money back?",
+        "search": "Track return deadlines, expected refunds and warranties on Android. Search by item or shop to find the receipt copy saved on your device.",
+        "share": "Follow a pair of headphones from return to refund. Keep the date the money actually came back.",
+        "question": "Two outcomes for a ¥89 purchase",
+        "panels": [
+          [
+            "Return them",
+            "Enter the item and price. Check the shop’s deadline. Mark the item returned and add the expected refund date. When the ¥89 credit appears, confirm the refund and record the date."
+          ],
+          [
+            "Keep them",
+            "Enter the warranty end date from the paperwork and attach the receipt. Search Purchases by item or shop to find the date and receipt later."
+          ]
+        ],
+        "note": "Records and receipt copies are stored on the device. Deleting a record also deletes its copy, so keep important originals. You confirm the refund yourself. The app doesn’t check your bank.",
+        "hero": "/download/returnpocket/screens/en/v1.0.2-refunded.png",
+        "example": "/download/returnpocket/screens/en/v1.0.2-refunded.png",
+        "cover": "/download/returnpocket/screens/en/cover.jpg",
+        "title": "Keep receipts and track refunds"
+      }
+    }
+  },
+  "amaodash": {
+    "version": "1.0.3",
+    "accent": "#273953",
+    "editions": {
+      "zh-Hans": {
+        "headline": "两天都是 18 美元，谁少赚了？",
+        "search": "用 Amao Dash 在 Android 查看 AdMob 预估收入和展示次数。先试演示数据，再通过 Google 只读授权查看自己的发布商报表。",
+        "share": "两天各 18 美元的练习题，教你在报表里找出相互抵消的涨跌。",
+        "question": "两天的练习账单（美元）",
+        "panels": [
+          [
+            "试用",
+            "在登录页选择示例数据，打开应用列表。下面的两日算例用于练习，手机截图是另一组演示报表。"
+          ],
+          [
+            "查看本人报表",
+            "在设置中退出示範模式，回到登录页，选择有 AdMob 权限的 Google 账号，确认只读授权。用相同币种比较两个完整日。"
+          ]
+        ],
+        "note": "示範模式不连接你的 AdMob。预估收入可能调整，请勿把它当成已结算的款项。",
+        "exercise": [
+          "先盖住第二天的总额。把 A 的 12 美元和 B 的 6 美元相加，再用第一天的数据验算一次。",
+          "分别用第二天减第一天，写出 A、B 的变化。不要把界面中另一列的展示次数加到收入里。",
+          "切到个人报表时先确认退出示範模式，再核对币种和完整日期。找出下滑的应用，查看它的展示次数是否也有变化。"
+        ],
+        "hero": "/download/amaodash/screens/zh-hans/02.jpg",
+        "example": "/download/amaodash/screens/zh-hans/02.jpg",
+        "cover": "/download/amaodash/screens/zh-hans/cover.jpg",
+        "title": "按应用拆开看 AdMob 收入"
+      },
+      "zh-Hant": {
+        "headline": "兩天都是 18 美元，誰少賺了？",
+        "search": "用 Amao Dash 在 Android 檢視 AdMob 預估收入和展示次數。先試示範資料，再透過 Google 只讀授權檢視自己的釋出商報表。",
+        "share": "兩天各 18 美元的練習題，教你在報表裡找出互相抵銷的漲跌。",
+        "question": "兩天的練習帳單（美元）",
+        "panels": [
+          [
+            "試用",
+            "在登入頁選擇範例資料，開啟應用程式清單。下面的兩日算例用於練習，手機截圖是另一組示範報表。"
+          ],
+          [
+            "檢視本人報表",
+            "在設定中退出示範模式，回到登入頁，選擇有 AdMob 許可權的 Google 帳號，確認只讀授權。用相同幣種比較兩個完整日。"
+          ]
+        ],
+        "note": "示範模式不連線你的 AdMob。預估收入可能調整，請勿把它當成已結算的款項。",
+        "exercise": [
+          "先蓋住第二天的總額。把 A 的 12 美元和 B 的 6 美元相加，再用第一天的資料驗算一次。",
+          "分別用第二天減第一天，寫出 A、B 的變化。不要把介面中另一列的展示次數加到收入裡。",
+          "切到個人報表時先確認退出示範模式，再核對幣種和完整日期。找出下滑的應用，檢視它的展示次數是否也有變化。"
+        ],
+        "hero": "/download/amaodash/screens/zh-hant/v1.0.3-apps.png",
+        "example": "/download/amaodash/screens/zh-hant/v1.0.3-apps.png",
+        "cover": "/download/amaodash/screens/zh-hant/cover.jpg",
+        "title": "按應用程式查看 AdMob 收入"
+      },
+      "en": {
+        "headline": "Same $18 total. Which app fell?",
+        "search": "Check estimated AdMob earnings and impressions by app on Android. Explore sample data first or grant read-only access to your publisher reports.",
+        "share": "Practise with two $18 days, then use the app breakdown to spot changes hidden in your own totals.",
+        "question": "A two-day example in USD",
+        "panels": [
+          [
+            "Try the demo",
+            "Choose demo data on the sign-in screen and open the app list. The two days here are a worked example. The screenshots show a separate demo report."
+          ],
+          [
+            "Use your own reports",
+            "Exit demo mode in Settings. Continue with a Google account that can access your AdMob publisher account and review the read-only permission. Compare two complete days in the same currency."
+          ]
+        ],
+        "note": "The demo does not connect to your AdMob account. Estimated earnings may change before payment.",
+        "hero": "/download/amaodash/screens/en/02.jpg",
+        "example": "/download/amaodash/screens/en/02.jpg",
+        "cover": "/download/amaodash/screens/en/cover.jpg",
+        "title": "See AdMob earnings by app"
+      }
+    }
+  },
+  "apkmanager": {
+    "version": "4.8",
+    "accent": "#234555",
+    "editions": {
+      "zh-Hans": {
+        "headline": "换机之前，先试着找回一个安装包",
+        "search": "APK 批量管理器支持备份已安装应用的安装包、导出和恢复前预检。核对版本、签名与拆分文件，另行迁移应用数据。",
+        "share": "留住安装包前，先看清它的身份。聊天记录、存档和登录状态需要另行迁移。",
+        "question": "从备份库找回一份安装包",
+        "panels": [
+          [
+            "旧手机",
+            "在已安装列表选择应用并备份。打开备份库，在示例中找 com.amao.teabanqi 和版本 1.0.3。导出时把拆分文件一起保留。"
+          ],
+          [
+            "恢复前",
+            "打开那份备份，选择预检并恢复。对照包名、版本和签名，任何一项不符合预期就先停下，向原发行方核实。"
+          ]
+        ],
+        "note": "备份只保存安装文件。聊天记录、游戏进度和账号数据要在原应用中单独迁移。",
+        "exercise": [
+          "在备份库找到示例里的 1.0.3，点开详情，抄下包名。给自己的应用做一份同样的核对表。",
+          "选预检并恢复，停在确认前，查看实际包含几个安装文件。拆分包不齐时回到旧设备重新导出。",
+          "即使名字相同也要看签名。先查清来源，再单独检查原应用里有没有需要保留的聊天记录或存档。"
+        ],
+        "hero": "/download/apkmanager/screens/zh-hans/v4.8-library.png",
+        "example": "/download/apkmanager/screens/zh-hans/v4.8-library.png",
+        "cover": "/download/apkmanager/screens/zh-hans/cover.jpg",
+        "title": "备份安装包，恢复前先核对"
+      },
+      "zh-Hant": {
+        "headline": "換機之前，先試著找回一個安裝檔",
+        "search": "APK 批次管理器支援備份已安裝應用程式的安裝檔、匯出和還原前預檢。核對版本、簽章與拆分檔案，另行遷移應用資料。",
+        "share": "留住安裝檔前，先看清它的身份。聊天記錄、存檔和登入狀態需要另行遷移。",
+        "question": "從備份庫找回一份安裝檔",
+        "panels": [
+          [
+            "舊手機",
+            "在已安裝列表選擇應用並備份。開啟備份庫，在範例中找 com.amao.teabanqi 和版本 1.0.3。匯出時把拆分檔案一起保留。"
+          ],
+          [
+            "還原前",
+            "開啟那份備份，選擇預檢並還原。對照套件名稱、版本和簽章，任何一項不符合預期就先停下，向原發行方核實。"
+          ]
+        ],
+        "note": "備份只儲存安裝檔案。聊天記錄、遊戲進度和帳號資料要在原應用程式中單獨遷移。",
+        "exercise": [
+          "在備份庫找到範例裡的 1.0.3，點開詳情，抄下套件名稱。給自己的應用做一份同樣的核對表。",
+          "選預檢並還原，停在確認前，檢視實際包含幾個安裝檔案。拆分包不齊時回到舊裝置重新匯出。",
+          "即使名字相同也要看簽章。先查清來源，再單獨檢查原應用裡有沒有需要保留的聊天記錄或存檔。"
+        ],
+        "hero": "/download/apkmanager/screens/zh-hant/v4.8-library.png",
+        "example": "/download/apkmanager/screens/zh-hant/v4.8-library.png",
+        "cover": "/download/apkmanager/screens/zh-hant/cover.jpg",
+        "title": "備份安裝檔，還原前先核對"
+      },
+      "en": {
+        "headline": "Can you find that installer again?",
+        "search": "Back up Android installers, export APK files and run a preflight check before restoring. Verify versions, signatures and split files. Move app data separately.",
+        "share": "Keep the installer and check its identity before restoring. Chats, saved games and sign-ins need a separate move.",
+        "question": "Find one backup before you move",
+        "panels": [
+          [
+            "Old phone",
+            "Select an installed app and back it up. Look for com.amao.returnpocket version 1.0.2 in the library example. Keep all split files together when exporting."
+          ],
+          [
+            "Before restoring",
+            "Open the backup and choose Review and restore. Compare the package, version and signature. If anything is unexpected, stop and check with the original publisher."
+          ]
+        ],
+        "note": "The backup contains installation files only. Use the original app to move chats, game progress and account data.",
+        "hero": "/download/apkmanager/screens/en/v4.8-library.png",
+        "example": "/download/apkmanager/screens/en/v4.8-library.png",
+        "cover": "/download/apkmanager/screens/en/cover.jpg",
+        "title": "Back up and check Android installers"
+      }
+    }
+  }
+}

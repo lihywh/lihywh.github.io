@@ -18,23 +18,25 @@
   <meta property="og:image:alt" content="白石を取るにはどこに打つ？ | GoPad">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/guides/guide.css">
+  <link rel="stylesheet" href="/guides/examples.css">
   <link rel="stylesheet" href="/guides/practice.css">
-
+    <link rel="stylesheet" href="/download/site-analytics.css">
+  <script src="/download/site-analytics.js?v=5" defer></script>
 </head>
 <body class="practice">
 <header><a href="/download/gopad/?lang=en">← GoPad (English)</a><nav><a lang="zh-Hans" hreflang="zh-Hans" href="/guides/gopad/zh-hans/">简体中文</a> <a lang="zh-Hant" hreflang="zh-Hant" href="/guides/gopad/zh-hant/">繁體中文</a></nav></header>
 <main>
   <article>
+    <nav class="language-paths"><a lang="en" href="/guides/gopad/">English</a><a lang="ja" href="/download/gopad/replay-ja/">1 · 棋譜の再生方法</a></nav>
     <span><img src="/download/gopad/icon.png" width="40" height="40" alt="">GoPad</span>
     <h1 id="topic">白石を取るにはどこに打つ？</h1>
     <p class="intro">D4 の白石は、斜めに空きがあっても次の一手で取られます。黒番として、どこをふさぐか考えてみましょう。</p>
-    <div class="watch">
-      <div><video controls playsinline preload="none" poster="/download/learn/gopad-ja.jpg" src="/download/learn/gopad-ja.mp4" width="1280" height="720" aria-labelledby="topic"><track kind="captions" src="/download/learn/gopad-ja.vtt" srclang="ja"></video><small>図解レッスン · 0:18</small></div>
-      <section>
-        <h2>盤面で試す</h2>
-        <p>図の C4、E4、D3 にある黒石を確認します。次に、終局した対局の棋譜を開き、石が取られる直前まで戻ってください。石がつながっているときは、ひとまとまりで呼吸点を数えます。</p>
-      </section>
-    </div>
+    <h2>盤面で試す</h2>
+    <p>図の C4、E4、D3 にある黒石を確認します。次に、終局した対局の棋譜を開き、石が取られる直前まで戻ってください。石がつながっているときは、ひとまとまりで呼吸点を数えます。</p>
+    <details class="motion" open>
+      <summary>図解レッスン · 0:18</summary>
+      <video controls playsinline preload="none" poster="/download/learn/gopad-ja.jpg" src="/download/learn/gopad-ja.mp4" width="1280" height="720" aria-labelledby="topic"><track kind="captions" src="/download/learn/gopad-ja.vtt" srclang="ja"></video>
+    </details>
     <div class="exercise">
       <section>
         <h2>アプリで試す</h2>
@@ -47,13 +49,22 @@
           <h3>もし白が先に D5 に打ったら？</h3>
           <details><summary>答えを確認する</summary><p>白石が二つつながり、C5、E5、D6 の三つが呼吸点になります。黒がすぐに取ることはできません。</p></details>
         </aside>
-        <a class="cta" href="/download/gopad/?lang=en">ダウンロード（英語） →</a>
-        <p><a href="/download/gopad/replay-ja/">棋譜の再生方法を見る →</a></p>
+        <div class="pilot-steps" data-analytics-app="com.amao.gopad"><a class="cta" data-store="apk" href="https://github.com/lihywh/lihywh.github.io/releases/download/gopad-android-0.2.8-v12/GoPad-0.2.8-12.apk">GoPad をダウンロード · APK ↓</a><small>0.2.8 · Android 8.0+ · 6.6 MiB</small><p>ダウンロードした APK を開きます。提供元を確認し、必要な場合だけ、このブラウザからのインストールを許可してください。</p><details><summary>ファイルの確認</summary><code>SHA-256 6238cbfd30c5a0339d303f260a995cf340f0eefc6562531c6069153aac8f2966</code></details><a href="/download/gopad/?lang=en">ストアとアプリ情報（英語） →</a></div>
+
       </section>
       <figure><a href="/download/gopad/screens/ja/v0.2.8-game.png"><img src="/download/gopad/screens/ja/v0.2.8-game.png" alt="4手目までの盤面。黒の手番と左下の石を確認する。" width="1080" height="2400" loading="lazy"></a><figcaption>4手目までの盤面。黒の手番と左下の石を確認する。</figcaption></figure>
     </div>
   </article>
 </main>
-
+  <footer class="analytics-settings" data-analytics-settings hidden>
+    <details>
+      <summary>Google アナリティクスの設定</summary>
+      <p>このサイトでページの閲覧とダウンロードリンクのクリックを Google アナリティクスで集計してもよいですか？ <a href="/privacy/#ja">プライバシーについて</a></p>
+      <div class="analytics-choices">
+        <button type="button" data-analytics-choice="allow" aria-pressed="false">許可する</button>
+        <button type="button" data-analytics-choice="decline" aria-pressed="false">許可しない</button>
+      </div>
+    </details>
+  </footer>
 </body>
 </html>

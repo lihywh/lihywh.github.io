@@ -32,77 +32,75 @@
   ],
   "privacy_policy": "/amao-dash/privacy-policy.html",
   "name": "Amao Dash",
-  "description": "Review AdMob reports on Android. Check estimated earnings and performance for your account and apps.",
+  "description": "Imagine two days with the same $18 estimate. Open the app breakdown and the flat total splits into a $4 gain and a $4 loss.",
   "screenshots": [
     {
-      "path": "/download/amaodash/screens/en/01.jpg",
-      "width": 810,
-      "height": 1440,
-      "caption": "Review the dashboard"
+      "path": "/download/amaodash/screens/en/v1.0.3-access.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "Choose demo data or continue with a Google account that has access to AdMob."
     },
     {
       "path": "/download/amaodash/screens/en/02.jpg",
       "width": 810,
       "height": 1440,
-      "caption": "Compare apps"
+      "caption": "Demo app list. These report figures are separate from the two $18 practice days."
     },
     {
-      "path": "/download/amaodash/screens/en/03.jpg",
+      "path": "/download/amaodash/screens/en/01.jpg",
       "width": 810,
       "height": 1440,
-      "caption": "Manage reporting preferences"
+      "caption": "Review the dashboard"
     }
   ],
   "translations": {
     "zh-Hans": {
       "name": "Amao Dash",
-      "description": "在 Android 手机上查看 AdMob 报表，了解账号和各应用的预估收入与广告表现。",
+      "description": "举个例子，昨天 18 美元，今天还是 18 美元。点开应用列表，才看见一款多了 4 美元，恰好抵消了另一款的下滑。",
       "screenshots": [
         {
-          "path": "/download/amaodash/screens/zh-hans/01.jpg",
-          "width": 810,
-          "height": 1440,
-          "caption": "查看报表首页"
+          "path": "/download/amaodash/screens/zh-hans/v1.0.3-access.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "从登录页选择示例数据，或使用有 AdMob 权限的 Google 账号继续。"
         },
         {
           "path": "/download/amaodash/screens/zh-hans/02.jpg",
           "width": 810,
           "height": 1440,
-          "caption": "比较各应用表现"
+          "caption": "应用列表中的演示数据。这里的统计周期和两天各 18 美元的算例不同。"
         },
         {
-          "path": "/download/amaodash/screens/zh-hans/03.jpg",
+          "path": "/download/amaodash/screens/zh-hans/01.jpg",
           "width": 810,
           "height": 1440,
-          "caption": "查看语言设置"
+          "caption": "查看报表首页"
         }
-      ],
-      "preview_alt": "Amao Dash"
+      ]
     },
     "zh-Hant": {
       "name": "Amao Dash",
-      "description": "在 Android 手機上查看 AdMob 報表，了解帳戶和各應用程式的預估收益與廣告表現。",
+      "description": "舉個例子，昨天 18 美元，今天還是 18 美元。點開應用程式清單，才看見一款多了 4 美元，恰好抵消了另一款的下滑。",
       "screenshots": [
         {
-          "path": "/download/amaodash/screens/zh-hant/v1.0.3-home.png",
+          "path": "/download/amaodash/screens/zh-hant/v1.0.3-access.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "從登入頁選擇範例資料，或使用有 AdMob 許可權的 Google 帳號繼續。"
+        },
+        {
+          "path": "/download/amaodash/screens/zh-hant/v1.0.3-apps.png",
           "width": 1080,
           "height": 2400,
-          "caption": "從登入畫面選擇範例資料體驗"
+          "caption": "應用程式清單中的演示資料。這裡的統計週期和兩天各 18 美元的算例不同。"
         },
         {
           "path": "/download/amaodash/screens/zh-hant/v1.0.3-week.png",
           "width": 1080,
           "height": 2400,
           "caption": "查看近 7 天的預估收益與曝光次數（示範資料）"
-        },
-        {
-          "path": "/download/amaodash/screens/zh-hant/v1.0.3-apps.png",
-          "width": 1080,
-          "height": 2400,
-          "caption": "逐一比較應用程式的表現（示範資料）"
         }
-      ],
-      "preview_alt": "Amao Dash"
+      ]
     }
   }
 }
