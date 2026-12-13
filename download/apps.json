@@ -24,6 +24,13 @@
     "group": "game"
   },
   {
+    "page": "/download/chesstable/",
+    "en": "Chess Table",
+    "hans": "国际象棋同桌",
+    "hant": "國際象棋同桌",
+    "group": "game"
+  },
+  {
     "page": "/download/junqi/",
     "en": "Junqi Table",
     "hans": "军棋同桌",

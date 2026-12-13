@@ -42,10 +42,10 @@ test('guides cannot inflate the anonymous homepage count',()=>{
     for (const consent of ['allow','decline',null]) assert.deepEqual(visit(page,consent).hits,[]);
   }
 });
-for (const qa of [true,false]) test('13 distinct YouTube targets, one hub, QA='+qa,()=>{
+for (const qa of [true,false]) test('14 distinct YouTube targets, one hub, QA='+qa,()=>{
   const hub=visit(guide+(qa?'&ga_test=1':''));
   const cards=hub.links.filter(l=>l.tag.includes('class="card"'));
-  assert.equal(cards.length,13);assert.equal(hub.event('promo_arrival').length,1);
+  assert.equal(cards.length,14);assert.equal(hub.event('promo_arrival').length,1);
   const pkgs=new Set();
   for (const card of cards) {
     const article=visit(card.href);
@@ -79,7 +79,7 @@ for (const qa of [true,false]) test('13 distinct YouTube targets, one hub, QA='+
       } else assert.ok(!u.searchParams.has('referrer'));
     }
   }
-  assert.equal(pkgs.size,13);
+  assert.equal(pkgs.size,14);
 });
 test('Reddit and revocation, duplicate tag, mismatched package, unpublished code',()=>{
   const page=visit(reddit,null);

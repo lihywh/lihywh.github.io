@@ -63,5 +63,10 @@
     "zh-Hans": "今晚去风岛骑一圈。没有骑行台也能试骑，出门还能用 GPS 记录自己的路线。",
     "zh-Hant": "今晚去風島騎一圈。沒有訓練臺也能試騎，出門還能用 GPS 記錄自己的路線。",
     "en": "Try Wind Island without a trainer, or take your phone outside and record your own GPS ride."
+  },
+  "chesstable": {
+    "en": "Play e4 on a shared board and trace the paths it opens.",
+    "zh-Hans": "同屏下出第一手 e4，再沿斜线找找白后的新出路。",
+    "zh-Hant": "同桌下出第一手 e4，再沿斜線找找白后的新出路。"
   }
 }

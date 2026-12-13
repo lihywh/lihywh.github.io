@@ -662,5 +662,55 @@
         "captions": "/download/learn/rideledger-zh-hant.vtt"
       }
     }
+  },
+  "chesstable": {
+    "en": {
+      "title": "Play your first pawn move",
+      "steps": [
+        "Tap 双人同屏 on the home screen.",
+        "Find the white pawn in front of the king on e2 and select it.",
+        "Tap e4. Look for e4 in the move list and pass the phone to Black."
+      ],
+      "illustration": {
+        "file": "/download/chesstable/screens/en/lesson.mp4",
+        "poster": "/download/chesstable/screens/en/poster.jpg",
+        "captions": "/download/chesstable/screens/en/lesson.vtt",
+        "seconds": 15,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "zh-Hans": {
+      "title": "白兵第一步怎么走",
+      "steps": [
+        "在首页点「双人同屏」。",
+        "找到白王正前方的 e2 兵，点一下选中。",
+        "点 e4，确认走法栏出现 e4，再把手机交给黑方。"
+      ],
+      "illustration": {
+        "file": "/download/chesstable/screens/zh-hans/lesson.mp4",
+        "poster": "/download/chesstable/screens/zh-hans/poster.jpg",
+        "captions": "/download/chesstable/screens/zh-hans/lesson.vtt",
+        "seconds": 15,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "zh-Hant": {
+      "title": "白兵第一步怎麼走",
+      "steps": [
+        "在首頁點「双人同屏」。",
+        "點選白王前方的 e2 兵。",
+        "點 e4，核對紀錄中的 e4，再把手機交給黑方。"
+      ],
+      "illustration": {
+        "file": "/download/chesstable/screens/zh-hant/lesson.mp4",
+        "poster": "/download/chesstable/screens/zh-hant/poster.jpg",
+        "captions": "/download/chesstable/screens/zh-hant/lesson.vtt",
+        "seconds": 15,
+        "width": 1280,
+        "height": 720
+      }
+    }
   }
 }

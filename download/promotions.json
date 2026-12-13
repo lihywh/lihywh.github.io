@@ -24,7 +24,8 @@
       "returnpocket",
       "amaodash",
       "apkmanager",
-      "rideledger"
+      "rideledger",
+      "chesstable"
     ]
   },
   "guide-0001": {
@@ -129,6 +130,14 @@
     "entry": "/guides/apkmanager/",
     "targets": [
       "apkmanager"
+    ]
+  },
+  "guide-0027": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/chesstable/",
+    "targets": [
+      "chesstable"
     ]
   }
 }

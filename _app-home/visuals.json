@@ -1592,5 +1592,98 @@
     "language": "neutral",
     "sha256": "7424ff22c3b7bfd47a4603d23bf181c45cc855d1934a3e04036f802ed9039a2c",
     "source": "/favicon.svg"
+  },
+  "/download/chesstable/screens/en/lesson.vtt": {
+    "language": "en",
+    "sha256": "1d8840c5dc7eac92fa75eafea816f6ff03d82ea282543038c7071b3d94bbb9ab",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/en/poster.jpg": {
+    "language": "en",
+    "sha256": "3a49bc7af9ed5029055a4a92d76b3cf0e5c62f3720d90b7b79af9aa2770437cf",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/en/home.jpg": {
+    "language": "en",
+    "sha256": "3a49bc7af9ed5029055a4a92d76b3cf0e5c62f3720d90b7b79af9aa2770437cf",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/en/lesson.mp4": {
+    "language": "en",
+    "sha256": "9660545c6df6db4215c48c8cfe27f3bccf483bdf7d5907b16c8ab10f69e6fde5",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "42e150a599fb04e8423bab3ec6c7800c4e4b519555688581d461ccfc4f581bdf",
+    "version": "1.0.4",
+    "source": "/download/chesstable/screens/en/home.jpg"
+  },
+  "/download/chesstable/screens/en/play.jpg": {
+    "language": "en",
+    "sha256": "3d5bed910120d891a20ff4198ef4812aaccda75b52b924dbd16a45145a4264c9",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/zh-hans/lesson.vtt": {
+    "language": "zh-Hans",
+    "sha256": "90ed0e32b28b95e8efc8db9316bf65b86050045eeabb2bad80c7ef85d39af891",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/zh-hans/poster.jpg": {
+    "language": "zh-Hans",
+    "sha256": "16dfbc8552dc1ef1fdc3b63b943a2903bd6cc4d3e7dda8423162d4a0c8e2420c",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/zh-hans/home.jpg": {
+    "language": "zh-Hans",
+    "sha256": "16dfbc8552dc1ef1fdc3b63b943a2903bd6cc4d3e7dda8423162d4a0c8e2420c",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/zh-hans/lesson.mp4": {
+    "language": "zh-Hans",
+    "sha256": "16c2b263a67e97cf0846404981a4a8d09dc9b71c928dfb19a9417dc753a346f1",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "62b8f3445060212981afbfb2c661f5ee41b64a17695bc7519d2edd5dffb1aa6e",
+    "version": "1.0.4",
+    "source": "/download/chesstable/screens/zh-hans/home.jpg"
+  },
+  "/download/chesstable/screens/zh-hans/play.jpg": {
+    "language": "zh-Hans",
+    "sha256": "0e4807f9d9b4221f03eccd4381f1d569d6d325f38d9931658424aa3596db8487",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/zh-hant/lesson.vtt": {
+    "language": "zh-Hant",
+    "sha256": "ed910bec447a7a5cfed031a91de00db7794263efb61cc501afdf216342be7ffc",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/zh-hant/poster.jpg": {
+    "language": "zh-Hant",
+    "sha256": "fa9d1243115157124f6748cd1a1c3d76a902417949e391659d6bef313d96bdd5",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/zh-hant/home.jpg": {
+    "language": "zh-Hant",
+    "sha256": "fa9d1243115157124f6748cd1a1c3d76a902417949e391659d6bef313d96bdd5",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/zh-hant/lesson.mp4": {
+    "language": "zh-Hant",
+    "sha256": "b2b64c647171e781cafe2ff7abc13415a812849b7f31ffa0cad1c626a4d3dd04",
+    "version": "1.0.4"
+  },
+  "/download/chesstable/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "3627e9235e1239e1f8661d9d2b0ff23940202bde260e0d776ccd7fbaad283047",
+    "version": "1.0.4",
+    "source": "/download/chesstable/screens/zh-hant/home.jpg"
+  },
+  "/download/chesstable/screens/zh-hant/play.jpg": {
+    "language": "zh-Hant",
+    "sha256": "3e311487aa78ea10e31b9a589ed9b267d146dddd144aae873aaa166def74c992",
+    "version": "1.0.4"
   }
 }

@@ -1,0 +1,79 @@
+{
+  "lang": "en",
+  "name": "Chess Table",
+  "package_id": "com.amao.chesstable",
+  "group": "game",
+  "icon": "/download/chesstable/icon.png",
+  "description": "Play offline against four computer levels, pass one phone or connect two over local Wi-Fi or Bluetooth. Review a game and replay a turning point. The interface is in Simplified Chinese.",
+  "privacy_policy": "/download/chesstable/privacy.html",
+  "stores": [],
+  "preview_image": {
+    "path": "/download/chesstable/screens/en/cover.jpg",
+    "width": 1200,
+    "height": 630,
+    "alt": "Chess Table"
+  },
+  "screenshots": [
+    {
+      "path": "/download/chesstable/screens/en/home.jpg",
+      "width": 1280,
+      "height": 720,
+      "caption": "Choose shared play (Chinese interface)"
+    },
+    {
+      "path": "/download/chesstable/screens/en/play.jpg",
+      "width": 1280,
+      "height": 720,
+      "caption": "White has played e4 (Chinese interface)"
+    }
+  ],
+  "translations": {
+    "zh-Hans": {
+      "name": "国际象棋同桌",
+      "description": "离线挑战四档电脑，或和朋友同屏轮流走棋。两台设备可用同一局域网或蓝牙对弈。复盘时任选一步重新推演。",
+      "preview_alt": "国际象棋同桌",
+      "screenshots": [
+        {
+          "path": "/download/chesstable/screens/zh-hans/home.jpg",
+          "width": 1280,
+          "height": 720,
+          "caption": "首页双人同屏"
+        },
+        {
+          "path": "/download/chesstable/screens/zh-hans/play.jpg",
+          "width": 1280,
+          "height": 720,
+          "caption": "白方第一手 e4"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "name": "國際象棋同桌",
+      "description": "離線挑戰四種難度的電腦，或與朋友共用一台手機下棋。兩台裝置也能透過區域網路或藍牙對弈。可回看棋局並從關鍵一步重新推演。介面為簡體中文。",
+      "preview_alt": "國際象棋同桌",
+      "screenshots": [
+        {
+          "path": "/download/chesstable/screens/zh-hant/home.jpg",
+          "width": 1280,
+          "height": 720,
+          "caption": "選擇雙人同螢幕（簡中介面）"
+        },
+        {
+          "path": "/download/chesstable/screens/zh-hant/play.jpg",
+          "width": 1280,
+          "height": 720,
+          "caption": "白方第一手 e4（簡中介面）"
+        }
+      ]
+    }
+  },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "chesstable-android-1.0.4-v5",
+    "asset": "ChessTable-1.0.4-5.apk",
+    "version": "1.0.4",
+    "min_android": "8.0+",
+    "size_bytes": 18144840,
+    "sha256": "bb53bf8228401df7b79793f8c200d1365fb0b23464114b3123528b53a3f03a9a"
+  }
+}

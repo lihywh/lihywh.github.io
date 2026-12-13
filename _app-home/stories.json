@@ -1056,5 +1056,84 @@
         "title": "Back up and check Android installers"
       }
     }
+  },
+  "chesstable": {
+    "version": "1.0.4",
+    "accent": "#10544c",
+    "editions": {
+      "en": {
+        "title": "One phone, two players",
+        "headline": "What changes after e4?",
+        "search": "Chess Table · Play e4 on a shared board and trace the paths it opens.",
+        "share": "One phone, two players · What changes after e4?",
+        "question": "Trace two diagonals",
+        "panels": [
+          [
+            "d1 → h5",
+            "From the queen, trace e2, f3 and g4 before h5."
+          ],
+          [
+            "f1 → c4",
+            "From the bishop, go through e2 and d3 to c4."
+          ]
+        ],
+        "note": "Black moves next. These lines are possible routes, not extra turns.",
+        "hero": "/download/chesstable/screens/en/home.jpg",
+        "example": "/download/chesstable/screens/en/play.jpg",
+        "cover": "/download/chesstable/screens/en/cover.jpg"
+      },
+      "zh-Hans": {
+        "title": "两人一机对弈",
+        "headline": "走完 e4，哪两枚棋子有了出路？",
+        "search": "国际象棋同桌 · 同屏下出第一手 e4，再沿斜线找找白后的新出路。",
+        "share": "两人一机对弈 · 走完 e4，哪两枚棋子有了出路？",
+        "question": "从空出的 e2 看两条斜线",
+        "panels": [
+          [
+            "d1 → h5",
+            "从白后出发，依次经过 e2、f3、g4 到 h5。"
+          ],
+          [
+            "f1 → c4",
+            "从白象出发，经过 e2 和 d3 到 c4。"
+          ]
+        ],
+        "note": "下一手轮到黑方。这里只看路线，不能接着走白棋。",
+        "hero": "/download/chesstable/screens/zh-hans/home.jpg",
+        "example": "/download/chesstable/screens/zh-hans/play.jpg",
+        "cover": "/download/chesstable/screens/zh-hans/cover.jpg",
+        "exercise": [
+          "先看白后右前方的 e2，记住挡路的棋子。",
+          "把 e2 的兵走到 e4，沿 d1 到 h5 数出途经的格子。",
+          "再从 f1 的白象往 c4 看，找出两条线相交的格子。"
+        ]
+      },
+      "zh-Hant": {
+        "title": "兩人一機對弈",
+        "headline": "走完 e4，哪兩枚棋子有了出路？",
+        "search": "國際象棋同桌 · 同桌下出第一手 e4，再沿斜線找找白后的新出路。",
+        "share": "兩人一機對弈 · 走完 e4，哪兩枚棋子有了出路？",
+        "question": "從空出的 e2 看兩條斜線",
+        "panels": [
+          [
+            "d1 → h5",
+            "從白后出發，依序經過 e2、f3、g4 到 h5。"
+          ],
+          [
+            "f1 → c4",
+            "從白象出發，經過 e2 和 d3 到 c4。"
+          ]
+        ],
+        "note": "下一手輪到黑方。這裡只看路線，不能接著走白棋。",
+        "hero": "/download/chesstable/screens/zh-hant/home.jpg",
+        "example": "/download/chesstable/screens/zh-hant/play.jpg",
+        "cover": "/download/chesstable/screens/zh-hant/cover.jpg",
+        "exercise": [
+          "先看白后右前方的 e2，記住擋路的棋子。",
+          "把 e2 的兵走到 e4，沿 d1 到 h5 數出途經的格子。",
+          "再從 f1 的白象往 c4 看，找出兩條線相交的格子。"
+        ]
+      }
+    }
   }
 }

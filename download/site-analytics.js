@@ -85,7 +85,8 @@
         "returnpocket",
         "amaodash",
         "apkmanager",
-        "rideledger"
+        "rideledger",
+        "chesstable"
       ]
     },
     "guide-0001": {
@@ -191,6 +192,14 @@
       "targets": [
         "apkmanager"
       ]
+    },
+    "guide-0027": {
+      "source": "website",
+      "medium": "referral",
+      "entry": "/guides/chesstable/",
+      "targets": [
+        "chesstable"
+      ]
     }
   };
   const destinations = {
@@ -208,6 +217,11 @@
       "app": "com.amao.gopad",
       "path": "/download/gopad/",
       "guide": "/guides/gopad/"
+    },
+    "chesstable": {
+      "app": "com.amao.chesstable",
+      "path": "/download/chesstable/",
+      "guide": "/guides/chesstable/"
     },
     "junqi": {
       "app": "com.amao.junqi",
