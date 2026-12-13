@@ -35,10 +35,16 @@
   "description": "While you still have the old phone, back up one app. Open the backup library and check its package and version before choosing what to take to the new phone.",
   "screenshots": [
     {
-      "path": "/download/apkmanager/screens/en/v4.8-home.png",
+      "path": "/download/apkmanager/screens/en/v4.10-home.png",
       "width": 780,
       "height": 1600,
-      "caption": "Start from Installed apps or Backups on the home screen."
+      "caption": "Tap Enable storage scan on Android 11 or later."
+    },
+    {
+      "path": "/download/apkmanager/screens/en/v4.10-guide.png",
+      "width": 780,
+      "height": 1600,
+      "caption": "Grant access in Settings or scan only available locations."
     },
     {
       "path": "/download/apkmanager/screens/en/v4.8-library.png",
@@ -72,10 +78,16 @@
       "description": "旧手机还在手边，先挑一个想保留的应用做备份。打开备份库，认准包名和版本，再决定要把哪一份带到新手机上。",
       "screenshots": [
         {
-          "path": "/download/apkmanager/screens/zh-hans/v4.8-home.png",
+          "path": "/download/apkmanager/screens/zh-hans/v4.10-home.png",
           "width": 780,
           "height": 1600,
-          "caption": "从首页进入已安装应用或备份库。"
+          "caption": "Android 11 及以上，点「开启存储扫描」。"
+        },
+        {
+          "path": "/download/apkmanager/screens/zh-hans/v4.10-guide.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "在系统设置中授权，也可以先查可访问的位置。"
         },
         {
           "path": "/download/apkmanager/screens/zh-hans/v4.8-library.png",
@@ -115,10 +127,16 @@
       ],
       "screenshots": [
         {
-          "path": "/download/apkmanager/screens/zh-hant/v4.8-home.png",
+          "path": "/download/apkmanager/screens/zh-hant/v4.10-home.png",
           "width": 780,
           "height": 1600,
-          "caption": "從首頁進入已安裝應用或備份庫。"
+          "caption": "Android 11 以上，點選「開啟儲存掃描」。"
+        },
+        {
+          "path": "/download/apkmanager/screens/zh-hant/v4.10-guide.png",
+          "width": 780,
+          "height": 1600,
+          "caption": "在系統設定中授權，也可以先查可存取的位置。"
         },
         {
           "path": "/download/apkmanager/screens/zh-hant/v4.8-library.png",

@@ -1272,17 +1272,20 @@
   "/download/apkmanager/screens/zh-hans/v4.8-library.png": {
     "language": "zh-Hans",
     "sha256": "592425e44df00cca266e937ed6765fed062642e4e90704a9fdf8a7dc58d08312",
-    "version": "4.8"
+    "version": "4.10",
+    "capturedVersion": "4.8"
   },
   "/download/apkmanager/screens/zh-hans/v4.8-actions.png": {
     "language": "zh-Hans",
     "sha256": "c4823fc956b41e7a39a414cb517c19f07f9cf4d9ca5d29e1ad6429ffcfee0c7f",
-    "version": "4.8"
+    "version": "4.10",
+    "capturedVersion": "4.8"
   },
   "/download/apkmanager/screens/zh-hans/v4.8-review.png": {
     "language": "zh-Hans",
     "sha256": "01413f93813a8d7a67c8435b94a4d66e580e01322305d1c923ecb98a7a51cad0",
-    "version": "4.8"
+    "version": "4.10",
+    "capturedVersion": "4.8"
   },
   "/download/apkmanager/screens/zh-hans/v4.8-home.png": {
     "language": "zh-Hans",
@@ -1292,17 +1295,20 @@
   "/download/apkmanager/screens/zh-hant/v4.8-library.png": {
     "language": "zh-Hant",
     "sha256": "b94bdac4d83bf007190739f6d6d82e80ffeb76512676782df3ab7653afda6f50",
-    "version": "4.8"
+    "version": "4.10",
+    "capturedVersion": "4.8"
   },
   "/download/apkmanager/screens/zh-hant/v4.8-actions.png": {
     "language": "zh-Hant",
     "sha256": "925633376ec260a4a8964436f092a928f5d9470130abb9c71859fd92a2f6cb7c",
-    "version": "4.8"
+    "version": "4.10",
+    "capturedVersion": "4.8"
   },
   "/download/apkmanager/screens/zh-hant/v4.8-review.png": {
     "language": "zh-Hant",
     "sha256": "def3b005889fe7af0178cd467082add72adc20a5d720cd800fb9c0a24cbd8245",
-    "version": "4.8"
+    "version": "4.10",
+    "capturedVersion": "4.8"
   },
   "/download/apkmanager/screens/zh-hant/v4.8-home.png": {
     "language": "zh-Hant",
@@ -1312,17 +1318,20 @@
   "/download/apkmanager/screens/en/v4.8-library.png": {
     "language": "en",
     "sha256": "446cd5c20789d8588c361b4aca567b935e233bf92b9047134a8fe08a496277d6",
-    "version": "4.8"
+    "version": "4.10",
+    "capturedVersion": "4.8"
   },
   "/download/apkmanager/screens/en/v4.8-actions.png": {
     "language": "en",
     "sha256": "732a63a69d0653341026fb5be81c532275d7d4e5a197fbafbdb61394a6e44762",
-    "version": "4.8"
+    "version": "4.10",
+    "capturedVersion": "4.8"
   },
   "/download/apkmanager/screens/en/v4.8-review.png": {
     "language": "en",
     "sha256": "28304ccfdc79c05bce4b8ad1ef1a6d3526cea994d804a29979b009e2836c1ad5",
-    "version": "4.8"
+    "version": "4.10",
+    "capturedVersion": "4.8"
   },
   "/download/apkmanager/screens/en/v4.8-home.png": {
     "language": "en",
@@ -1553,20 +1562,23 @@
   "/download/apkmanager/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "3df7f038f1f4a0e4e591501a662214c69213a7d6a788e89ecd3b02bf88fe8113",
-    "version": "4.8",
-    "source": "/download/apkmanager/screens/zh-hans/v4.8-library.png"
+    "version": "4.10",
+    "source": "/download/apkmanager/screens/zh-hans/v4.8-library.png",
+    "capturedVersion": "4.8"
   },
   "/download/apkmanager/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "387e9bed9929fa4f263e5c30cf448067a723b2bce2c6b4c3cc77d3fdddc7879d",
-    "version": "4.8",
-    "source": "/download/apkmanager/screens/zh-hant/v4.8-library.png"
+    "version": "4.10",
+    "source": "/download/apkmanager/screens/zh-hant/v4.8-library.png",
+    "capturedVersion": "4.8"
   },
   "/download/apkmanager/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "8bab4b8a3d703046108069213eca75125ab14213d03e4e5f35cb47e1cc965ca8",
-    "version": "4.8",
-    "source": "/download/apkmanager/screens/en/v4.8-library.png"
+    "version": "4.10",
+    "source": "/download/apkmanager/screens/en/v4.8-library.png",
+    "capturedVersion": "4.8"
   },
   "/favicon.svg": {
     "language": "neutral",
@@ -1685,5 +1697,35 @@
     "language": "zh-Hant",
     "sha256": "3e311487aa78ea10e31b9a589ed9b267d146dddd144aae873aaa166def74c992",
     "version": "1.0.4"
+  },
+  "/download/apkmanager/screens/en/v4.10-home.png": {
+    "language": "en",
+    "sha256": "d55e63da2fc1f1a3fe1da53e8851562f9f1107c64bb37fda92f5ff0a101d4bbe",
+    "version": "4.10"
+  },
+  "/download/apkmanager/screens/en/v4.10-guide.png": {
+    "language": "en",
+    "sha256": "6c504e9b167262cf1e805074dc590b902746109422280c4a0f54ee836f356e9b",
+    "version": "4.10"
+  },
+  "/download/apkmanager/screens/zh-hans/v4.10-home.png": {
+    "language": "zh-Hans",
+    "sha256": "3449e25afa6149edb81bfbbb7f91915698ff7135f54020c6436ea9492fa15040",
+    "version": "4.10"
+  },
+  "/download/apkmanager/screens/zh-hans/v4.10-guide.png": {
+    "language": "zh-Hans",
+    "sha256": "de52f8cac9fcb93a86e68ce55c4b7307aee0e3c9a9231128015b0a93bd5610c7",
+    "version": "4.10"
+  },
+  "/download/apkmanager/screens/zh-hant/v4.10-home.png": {
+    "language": "zh-Hant",
+    "sha256": "cd2c2a1cbc7a21973c3e98843db4a3e9d96b0591d34aa921f3c667ca2b0ade32",
+    "version": "4.10"
+  },
+  "/download/apkmanager/screens/zh-hant/v4.10-guide.png": {
+    "language": "zh-Hant",
+    "sha256": "b5da38e85e71c9d3fef1e8ce50d8f417b30b1f4e8360dae9fe942d6fe690092c",
+    "version": "4.10"
   }
 }
