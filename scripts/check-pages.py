@@ -85,8 +85,10 @@ def check(out, live):
     for absolute in urls:
         require(absolute.startswith(BRAND + '/'), 'Wrong sitemap origin: ' + absolute)
         path = urlsplit(absolute).path
-        targets.add(path)
+        targets.add(absolute[len(BRAND):])
         doc = Page(read(path))
+        pinned = '?lang=' + doc.values('html', 'lang')[0] if 'data-detect-language' in read(path) else ''
+        require(absolute == BRAND + path + pinned, 'Unstable language in sitemap: ' + absolute)
         require(doc.values('link', 'href', rel='canonical') == [absolute], 'Wrong canonical: ' + path)
     for file in out.rglob('*.html'):
         path = '/' + file.relative_to(out).as_posix().removesuffix('index.html')
@@ -124,12 +126,13 @@ def check(out, live):
         targets.add(path + 'icon.png')
         for suffix in ['', *(lang.lower() + '/' for lang in meta.get('translations', {}))]:
             address = path + suffix
-            require(BRAND + address in urls, 'Missing locale: ' + address)
+            pinned = '?lang=' + meta['lang'] if not suffix and meta.get('translations') else ''
+            require(BRAND + address + pinned in urls, 'Missing locale: ' + address)
             doc = Page(read(address))
             require(doc.links('install-link') == expected, 'Wrong install links: ' + address)
             require(doc.values('input', 'value', id='app-address') == [BRAND + path], 'Wrong share: ' + address)
             # Keep the app share target stable. Cards for localized URLs identify their own page.
-            require(doc.values('meta', 'content', property='og:url') == [BRAND + address], 'Wrong card: ' + address)
+            require(doc.values('meta', 'content', property='og:url') == [BRAND + address + pinned], 'Wrong card: ' + address)
             require(urljoin(BRAND, meta['privacy_policy']) in doc.values('a','href'), 'Wrong policy: ' + address)
             lang = doc.values('html', 'lang')[0]
             wanted = set()
@@ -181,7 +184,7 @@ def remote(out, paths, live, preview=False):
                         require(response.headers.get_content_type() in ICONS[path],
                                 'Site asset MIME: ' + response.headers.get_content_type())
                     received = response.read()
-                    expected = local_path(out, path).read_bytes()
+                    expected = local_path(out, urlsplit(path).path).read_bytes()
                     require(received == expected, 'Unexpected response sha256=' + hashlib.sha256(received).hexdigest())
                 return None
             except (HTTPError, ValueError) as error:

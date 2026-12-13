@@ -81,16 +81,25 @@ test('official defaults, historical pages, and sitemap share a single canonical 
   assert.ok(map.length > 0);
   assert.ok(map.some(u=>u.pathname==='/'));
   assert.ok(read(root,'robots.txt').includes('Sitemap: '+brand+'/sitemap.xml'));
-  const paths = new Set(map.map(u=>u.pathname));
-  for (const {origin,pathname} of map) {
+  const links = new Set(map.map(u=>u.href));
+  assert.equal(new Set(map.map(u=>u.pathname)).size,map.length);
+  for (const {origin,pathname,search,href} of map) {
     assert.equal(origin,brand);
     const page = read(root,pathname.slice(1)+'index.html');
-    assert.ok(page.includes('rel="canonical" href="'+brand+pathname+'"'),pathname);
+    const language = page.match(/<html [^>]*lang="([^"]+)"/)[1];
+    assert.equal(search, page.includes('data-detect-language') ? '?lang='+language : '', pathname);
+    assert.ok(page.includes('rel="canonical" href="'+href+'"'),pathname);
     assert.doesNotMatch(page, /<meta[^>]+noindex/i,pathname);
-    for (const [,url] of page.matchAll(/<link rel="alternate" hreflang="[^"]+" href="([^"]+)"/g)) {
+    for (const [,locale,url] of page.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)) {
       const u=new URL(url);
       assert.equal(u.origin,brand);
-      assert.ok(paths.has(u.pathname),url);
+      if (locale === 'x-default') {
+        assert.equal(u.search,'');
+        assert.ok(map.some(item=>item.pathname===u.pathname),url);
+      } else {
+        assert.ok(links.has(u.href),url);
+        if (locale === language) assert.equal(url,href);
+      }
     }
     for (const [,url] of page.matchAll(/<meta property="og:(?:url|image)" content="([^"]+)"/g)) {
       assert.equal(new URL(url).origin,brand);

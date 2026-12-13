@@ -207,7 +207,8 @@ test('Guides have reciprocal locale links and catalog covers match the requested
       assert.ok(listed.has(dest.pathname),ref);
       const other=read(dest.pathname+'index.html');
       assert.ok(other.includes('<html lang="'+locale+'"'),ref);
-      assert.ok(other.includes('hreflang="'+lang+'" href="'+dest.origin+path+'"'),path+' from '+ref);
+      const source=html.match(/<link rel="canonical" href="([^"]+)"/)[1];
+      assert.ok(other.includes('hreflang="'+lang+'" href="'+source+'"'),path+' from '+ref);
     }
   }
 });

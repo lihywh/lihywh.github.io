@@ -8,6 +8,13 @@ SITE = BRAND
 WEB_APP = '/paperfold-studio/app/'
 
 
+def localized_paths(paths):
+    """Pin the auto-detecting first entry to its language, just like a manual link."""
+    default = next(iter(paths))
+    return {lang: path + ('?lang=' + lang if lang == default else '')
+            for lang, path in paths.items()}
+
+
 def production_build():
     """The same build command runs on production and PR preview branches."""
     return (SITE == BRAND and os.getenv('CF_PAGES') == '1'

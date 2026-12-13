@@ -11,7 +11,7 @@ from string import Template
 from urllib.parse import urlsplit
 from xml.sax.saxutils import escape as xml_escape
 
-from site_origins import BRAND, LEGACY, SITE, app_links
+from site_origins import BRAND, LEGACY, SITE, app_links, localized_paths
 from app_channels import https_link, install_channels
 from lessons import TEXT, LESSONS, matches, render_lesson
 import editorial
@@ -246,13 +246,15 @@ def render(config, page, links, language_urls=None, channel=None):
     catalog = CATALOG['render_catalog'](apps, catalog_entry, lang, channel)
     language_nav = ('    ' + CATALOG['render_language_nav'](lang, language_urls, labels['languages_label'], 'app-languages')
                     if language_urls else '')
-    canonical_url = SITE + language_urls[lang] if language_urls and not preview else links['official_url']
+    canonical_url = links['official_url']
     alternates = ''
     if language_urls and not preview:
         default_path = next(iter(language_urls.values()))
+        indexed = localized_paths(language_urls)
+        canonical_url = SITE + indexed[lang]
         alternates = '\n' + '\n'.join(
             f'  <link rel="alternate" hreflang="{locale}" href="{escape(SITE + path)}">'
-            for locale, path in (*language_urls.items(), ('x-default', default_path))
+            for locale, path in (*indexed.items(), ('x-default', default_path))
         )
     after_hero = jump = guide = ''
     if listed and not channel:
@@ -375,7 +377,7 @@ def main():
     sitemap_paths = {
         *('/' + guide.parent.relative_to(ROOT).as_posix() + '/'
           for guide in (ROOT / 'guides').rglob('index.html')),
-        *CATALOG['DIRECTORY_URLS'].values(),
+        *localized_paths(CATALOG['DIRECTORY_URLS']).values(),
         '/download/apkmanager/zh-hant/backup-apk/',
         '/download/gopad/galaxy/replay-a-go-game/',
         '/download/gopad/replay-ja/',
@@ -400,6 +402,8 @@ def main():
                 output = ROOT / url.lstrip('/') / 'index.html'
                 write_generated(output, content, args.check)
                 if page in catalogue_paths and not config.get('preview') and not url.startswith(page + 'galaxy/'):
+                    if url == page and config.get('translations'):
+                        url += '?lang=' + config['lang']
                     sitemap_paths.add(url)
         except (KeyError, ValueError, OSError) as error:
             parser.exit(1, f'{manifest}: {error}\n')
@@ -408,10 +412,11 @@ def main():
             for url, content in tutorials.collections(apps, CATALOG):
                 write_generated(ROOT / url.lstrip('/') / 'index.html', content, args.check)
                 sitemap_paths.add(url)
-            for path in sitemap_paths:
+            physical_paths = {urlsplit(path).path for path in sitemap_paths}
+            for path in physical_paths:
                 if not CATALOG['site_file'](path + 'index.html').is_file():
                     raise ValueError(f'Missing sitemap page: {path}')
-            if not catalogue_paths.issubset(sitemap_paths):
+            if not catalogue_paths.issubset(physical_paths):
                 raise ValueError('Sitemap is missing catalogued apps')
             write_generated(ROOT / 'sitemap.xml', sitemap(sitemap_paths), args.check)
         except (ValueError, OSError) as error:

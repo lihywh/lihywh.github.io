@@ -92,7 +92,7 @@ python3 scripts/update-app-catalog.py --check
 
 多语言应用可在 `translations` 下按语言覆盖名称、介绍、截图、分享图说明和隐私指引。静态语言页共用同一官网分享地址、政策和安装渠道。首页与多语言应用页共用上述语言偏好。
 
-各语言正式页面使用自己的 canonical，并通过 `hreflang` 互相指向。`x-default` 指向应用主页面。完整运行 `scripts/render-app-home.py` 会同步生成 `sitemap.xml`，收录目录首页、公开应用的语言页面和指定教程。模板预览及渠道专页另有入口。上线后核对公开 XML 和 `robots.txt`，再在 Search Console 提交站点地图并保留回执。
+各语言正式页面使用自己的 canonical，并通过 `hreflang` 互相指向。`x-default` 指向应用主页面。首页和应用主页面会自动选语言。相应的默认语言在 canonical、hreflang、分享卡片和站点地图中使用 `?lang=` 固定，其他语种使用独立路径。普通分享地址与 `x-default` 仍使用无参数入口。核验时用不同于目标页面的浏览器偏好打开地图里的地址，确认不跳转。完整运行 `scripts/render-app-home.py` 会同步生成 `sitemap.xml`，收录目录首页、公开应用的语言页面和指定教程。模板预览及渠道专页另有入口。上线后核对公开 XML 和 `robots.txt`，再在 Search Console 提交站点地图并保留回执。
 
 已有三星专页的应用使用同一配置的 `galaxy` 对象生成原 `/galaxy/` 地址。专页展示已核验的 Galaxy Store 安装按钮。应用有公开 APK 时，专页也提供前往通用官网查看下载方式的链接。推荐目录只展示 `apps.json` 中标有 `galaxy: true` 的其他应用。待上架时用 `availability_note` 显示真实状态，保留专页地址。`resources` 可保留网页版、指南、支持和素材入口，`video` 可引用各语言已发布的演示。
 

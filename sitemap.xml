@@ -1,40 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://amaoapps.com/</loc></url>
-  <url><loc>https://amaoapps.com/download/amaodash/</loc></url>
+  <url><loc>https://amaoapps.com/?lang=zh-Hans</loc></url>
+  <url><loc>https://amaoapps.com/download/amaodash/?lang=en</loc></url>
   <url><loc>https://amaoapps.com/download/amaodash/zh-hans/</loc></url>
   <url><loc>https://amaoapps.com/download/amaodash/zh-hant/</loc></url>
-  <url><loc>https://amaoapps.com/download/apkmanager/</loc></url>
+  <url><loc>https://amaoapps.com/download/apkmanager/?lang=en</loc></url>
   <url><loc>https://amaoapps.com/download/apkmanager/zh-hans/</loc></url>
   <url><loc>https://amaoapps.com/download/apkmanager/zh-hant/</loc></url>
   <url><loc>https://amaoapps.com/download/apkmanager/zh-hant/backup-apk/</loc></url>
-  <url><loc>https://amaoapps.com/download/gomoku/</loc></url>
+  <url><loc>https://amaoapps.com/download/gomoku/?lang=en</loc></url>
   <url><loc>https://amaoapps.com/download/gomoku/zh-hans/</loc></url>
   <url><loc>https://amaoapps.com/download/gomoku/zh-hant/</loc></url>
-  <url><loc>https://amaoapps.com/download/gopad/</loc></url>
+  <url><loc>https://amaoapps.com/download/gopad/?lang=en</loc></url>
   <url><loc>https://amaoapps.com/download/gopad/galaxy/replay-a-go-game/</loc></url>
   <url><loc>https://amaoapps.com/download/gopad/replay-ja/</loc></url>
   <url><loc>https://amaoapps.com/download/gopad/zh-hans/</loc></url>
   <url><loc>https://amaoapps.com/download/gopad/zh-hant/</loc></url>
-  <url><loc>https://amaoapps.com/download/jungletable/</loc></url>
+  <url><loc>https://amaoapps.com/download/jungletable/?lang=en</loc></url>
   <url><loc>https://amaoapps.com/download/jungletable/zh-hans/</loc></url>
   <url><loc>https://amaoapps.com/download/jungletable/zh-hant/</loc></url>
-  <url><loc>https://amaoapps.com/download/junqi/</loc></url>
+  <url><loc>https://amaoapps.com/download/junqi/?lang=en</loc></url>
   <url><loc>https://amaoapps.com/download/junqi/zh-hans/</loc></url>
   <url><loc>https://amaoapps.com/download/junqi/zh-hant/</loc></url>
-  <url><loc>https://amaoapps.com/download/paperplanes/</loc></url>
+  <url><loc>https://amaoapps.com/download/paperplanes/?lang=zh-Hans</loc></url>
   <url><loc>https://amaoapps.com/download/paperplanes/en/</loc></url>
   <url><loc>https://amaoapps.com/download/paperplanes/zh-hant/</loc></url>
-  <url><loc>https://amaoapps.com/download/picpuzzle/</loc></url>
+  <url><loc>https://amaoapps.com/download/picpuzzle/?lang=en</loc></url>
   <url><loc>https://amaoapps.com/download/picpuzzle/zh-hans/</loc></url>
   <url><loc>https://amaoapps.com/download/picpuzzle/zh-hant/</loc></url>
-  <url><loc>https://amaoapps.com/download/returnpocket/</loc></url>
+  <url><loc>https://amaoapps.com/download/returnpocket/?lang=en</loc></url>
   <url><loc>https://amaoapps.com/download/returnpocket/zh-hans/</loc></url>
   <url><loc>https://amaoapps.com/download/returnpocket/zh-hant/</loc></url>
-  <url><loc>https://amaoapps.com/download/reversi/</loc></url>
+  <url><loc>https://amaoapps.com/download/reversi/?lang=en</loc></url>
   <url><loc>https://amaoapps.com/download/reversi/zh-hans/</loc></url>
   <url><loc>https://amaoapps.com/download/reversi/zh-hant/</loc></url>
-  <url><loc>https://amaoapps.com/download/rideledger/</loc></url>
+  <url><loc>https://amaoapps.com/download/rideledger/?lang=zh-Hans</loc></url>
   <url><loc>https://amaoapps.com/download/rideledger/en/</loc></url>
   <url><loc>https://amaoapps.com/download/rideledger/zh-hant/</loc></url>
   <url><loc>https://amaoapps.com/en/</loc></url>
@@ -96,10 +96,10 @@
   <url><loc>https://amaoapps.com/guides/tea-banqi/zh-hant/</loc></url>
   <url><loc>https://amaoapps.com/guides/zh-hans/</loc></url>
   <url><loc>https://amaoapps.com/guides/zh-hant/</loc></url>
-  <url><loc>https://amaoapps.com/paperfold-studio/</loc></url>
+  <url><loc>https://amaoapps.com/paperfold-studio/?lang=en</loc></url>
   <url><loc>https://amaoapps.com/paperfold-studio/zh-hans/</loc></url>
   <url><loc>https://amaoapps.com/paperfold-studio/zh-hant/</loc></url>
-  <url><loc>https://amaoapps.com/tea-banqi/</loc></url>
+  <url><loc>https://amaoapps.com/tea-banqi/?lang=zh-Hant</loc></url>
   <url><loc>https://amaoapps.com/tea-banqi/en/</loc></url>
   <url><loc>https://amaoapps.com/tea-banqi/zh-hans/</loc></url>
   <url><loc>https://amaoapps.com/zh-hant/</loc></url>

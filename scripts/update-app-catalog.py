@@ -9,7 +9,7 @@ from pathlib import Path
 import re
 from string import Template
 
-from site_origins import SITE
+from site_origins import SITE, localized_paths
 from app_channels import install_channels
 from lessons import matches
 import reading
@@ -87,13 +87,12 @@ def render_language_nav(lang, urls, label, css_class):
     default = next(iter(urls))
     detect = ' data-detect-language' if lang == default else ''
     choices = []
-    for locale, url in urls.items():
+    for locale, url in localized_paths(urls).items():
         name = LANGUAGES[locale]
         if locale == lang:
             choices.append(f'<span lang="{locale}" aria-current="true">{name}</span>')
         else:
-            explicit = '?lang=' + locale if locale == default else ''
-            choices.append(f'<a lang="{locale}" hreflang="{locale}" href="{escape(url + explicit)}">{name}</a>')
+            choices.append(f'<a lang="{locale}" hreflang="{locale}" href="{escape(url)}">{name}</a>')
     return f'<nav class="{css_class}" aria-label="{escape(label)}"{detect}>{"".join(choices)}</nav>'
 
 def render_analytics_settings(lang):
@@ -207,8 +206,9 @@ def render_directory(apps, lang):
         ]))
 
     template = Template(site_file('_app-home/directory.html').read_text(encoding='utf-8'))
+    indexed = localized_paths(DIRECTORY_URLS)
     alternates = [f'  <link rel="alternate" hreflang="{locale}" href="{SITE}{url}">'
-                  for locale, url in DIRECTORY_URLS.items()]
+                  for locale, url in indexed.items()]
     alternates.append(f'  <link rel="alternate" hreflang="x-default" href="{SITE}/">')
     categories = f'        <nav class="category-links" aria-label="{escape(labels["categories"])}">'
     navigation.append(f'          <a href="{reading.HUB[lang]}">{escape(reading.COPY[lang]["hub"])}</a>')
@@ -219,7 +219,7 @@ def render_directory(apps, lang):
         share_image=SITE + cover, pilots=reading.pilot_nav(lang),
         spotlight=reading.spotlight(featured, lang) if featured else '',
         lang=lang, heading=escape(labels['heading']), description=escape(labels['description']),
-        canonical=SITE + DIRECTORY_URLS[lang], alternates='\n'.join(alternates),
+        canonical=SITE + indexed[lang], alternates='\n'.join(alternates),
         analytics_assets=ANALYTICS_ASSETS, analytics_settings=render_analytics_settings(lang),
         languages='        ' + render_language_nav(lang, DIRECTORY_URLS, labels['language'], 'directory-languages'),
         navigation='\n'.join([categories, *navigation, '        </nav>']) if navigation else '',
