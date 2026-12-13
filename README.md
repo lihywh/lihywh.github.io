@@ -8,6 +8,14 @@ The [site homepage](https://lihywh.github.io/) uses that same list for the publi
 
 After adding or removing an app or updating its description or download channels, run `python3 scripts/render-app-home.py` and `python3 scripts/update-app-catalog.py`, then commit the affected pages. Both commands support `--check`.
 
+## 首页与应用页语言
+
+访问根目录或应用的默认网址时，[语言菜单](download/app-home.js)优先使用在本站手动选过的语言。没有偏好就按浏览器的语言顺序匹配简体中文、繁體中文或英文。中文先看书写系统，再看地区。全部不匹配时使用英文。日文和越南文目前仅有指定教程。
+
+点击语言名称（包括当前语言）时才把语言代码存入当前浏览器、当前域名的 `localStorage`。选择「跟随浏览器」即可清除。带有明确语言路径或默认页附有效 `?lang=` 的链接只决定本次访问，不改偏好。根目录的简体中文直达链接为 `/?lang=zh-Hans`。语言切换保留其他查询参数和锚点。存储受限时仍能手动切换。禁用脚本时使用原有静态页面和语言链接。
+
+运行 `node --test scripts/test-language.mjs`。在隔离浏览器中复测跨页签重访、指定语言链接、恢复自动判断、禁用存储及单次页面计数。详见下方的统计验收方法。
+
 ## 官网图标和目录搜索
 
 [官网图标](favicon.svg)使用小写 a 和金色应用方块。三语应用目录、文章与教程目录、通用支持及错误页使用网站标识。各应用和专属文章保留自己的图标。折纸网页版单独维护，避免影响原有安装与进度。首页的 [Web 应用清单](site.webmanifest)只提供名称和图标，保留浏览器模式。
@@ -82,7 +90,7 @@ python3 scripts/update-app-catalog.py --check
 
 ### 语言与渠道
 
-多语言应用可在 `translations` 下按语言覆盖名称、介绍、截图、分享图说明和隐私指引。静态语言页共用同一官网分享地址、政策和安装渠道。浏览器可按中文偏好进入对应语言，用户也可在页面手动切换。
+多语言应用可在 `translations` 下按语言覆盖名称、介绍、截图、分享图说明和隐私指引。静态语言页共用同一官网分享地址、政策和安装渠道。首页与多语言应用页共用上述语言偏好。
 
 各语言正式页面使用自己的 canonical，并通过 `hreflang` 互相指向。`x-default` 指向应用主页面。完整运行 `scripts/render-app-home.py` 会同步生成 `sitemap.xml`，收录目录首页、公开应用的语言页面和指定教程。模板预览及渠道专页另有入口。上线后核对公开 XML 和 `robots.txt`，再在 Search Console 提交站点地图并保留回执。
 

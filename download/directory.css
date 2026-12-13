@@ -16,7 +16,7 @@
 
 body { margin: 0; }
 a { color: inherit; }
-a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .directory { width: min(100%, 76rem); margin: 0 auto; padding: clamp(1rem, 4vw, 3.5rem); }
 
 .masthead {
@@ -71,6 +71,18 @@ h2 { margin: 0 0 1rem; font-size: clamp(1.4rem, 2.6vw, 2rem); }
 .directory-languages a, .directory-languages span { padding: .35rem .2rem; }
 .directory-languages a { color: var(--accent); text-underline-offset: .18em; }
 .directory-languages span { font-weight: 700; }
+.directory-languages button {
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  cursor: pointer;
+  padding: .35rem .2rem;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.directory-languages button[aria-current] { color: var(--ink); font-weight: 700; text-decoration-style: dotted; }
+
 
 .icon-shelf {
   display: grid;

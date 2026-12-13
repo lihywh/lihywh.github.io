@@ -23,7 +23,17 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .app-home { width: min(100%, 73rem); margin: auto; padding: clamp(1rem, 4vw, 3.25rem); }
 .preview-notice { color: var(--muted); margin: 0 0 .7rem; font-size: .875rem; }
 .app-languages { display: flex; flex-wrap: wrap; justify-content: end; gap: .9rem; margin-bottom: .7rem; font-size: .875rem; }
-.app-languages [aria-current] { color: var(--muted); font-weight: 650; }
+.app-languages button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.app-languages [aria-current] { color: var(--muted); font-weight: 650; text-decoration-style: dotted; }
 
 .app-hero {
   display: grid;
