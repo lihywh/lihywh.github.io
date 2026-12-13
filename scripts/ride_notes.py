@@ -1,20 +1,18 @@
 """Build the three editions of the Workout Trace field notes from the same worked examples."""
 from html import escape as h
-import json
 import re
 
 from lessons import ROOT, matches
 from site_origins import SITE
-from tutorials import address
+from reading import address, COPY, edition, HUB, story_url
 
-SOURCE = ROOT / '_app-home/ride-notes'
 LANGS = {'zh-Hans': '简体中文', 'zh-Hant': '繁體中文', 'en': 'English'}
 APP = '/download/rideledger/'
 ASSETS = '/guides/rideledger/'
 
 
 def path(slug, lang):
-    return ASSETS + slug + '/' + ('' if lang == 'en' else lang.lower() + '/')
+    return story_url('rideledger', slug, lang)
 
 
 def graph(rows):
@@ -32,21 +30,17 @@ def graph(rows):
 
 
 def generate(catalog):
-    examples = json.loads((SOURCE / 'examples.json').read_text(encoding='utf-8'))
-    if not all(re.fullmatch('[a-z]+-[a-z]+', key) for key in examples):
-        raise ValueError('Invalid article path')
     for lang in LANGS:
-        edition = json.loads((SOURCE / (lang + '.json')).read_text(encoding='utf-8'))
-        if edition['articles'].keys() != examples.keys():
-            raise ValueError('Missing article in ' + lang)
+        labels, articles, examples = edition('rideledger', lang)
+        if not all(re.fullmatch('[a-z]+-[a-z]+', key) for key in examples):
+            raise ValueError('Invalid article path')
         for number, (slug, example) in enumerate(examples.items(), 1):
             yield ROOT / path(slug, lang)[1:] / 'index.html', page(
-                catalog, lang, number, slug, example, list(examples), edition)
+                catalog, lang, number, slug, example, list(examples), labels, articles)
 
 
-def page(catalog, lang, number, slug, example, slugs, edition):
-    text = {key: h(value) for key, value in edition['labels'].items()}
-    articles = edition['articles']
+def page(catalog, lang, number, slug, example, slugs, labels, articles):
+    text = {key: h(value) for key, value in labels.items()}
     item = articles[slug]
     links = {loc: path(slug, loc) for loc in LANGS}
     alternates = '\n'.join(
@@ -143,6 +137,7 @@ def page(catalog, lang, number, slug, example, slugs, edition):
     <aside>
       <nav id="series" aria-label="{text['nav']}">
         <h2>{text['series']}</h2><ol>{''.join(topics)}</ol>
+        <a href="{HUB[lang]}#rideledger">← {h(COPY[lang]['hub'])}</a>
       </nav>
       <figure>
         <a href="{image}"><img loading="lazy" src="{image}" alt="{image_label}"></a>

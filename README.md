@@ -44,9 +44,17 @@ python3 scripts/render-app-home.py --check
 python3 scripts/update-app-catalog.py --check
 ```
 
+### 三语文章与教程
+
+[scripts/reading.py](scripts/reading.py) 共用首页推荐位、应用卡片、产品页和阅读目录。每款应用在 [_app-home/blurbs.json](_app-home/blurbs.json) 写简体、繁体及英文的一句话使用场景，产品页长介绍仍在各自的 `app-home.json`。三语目录分别在 `/guides/zh-hans/`、`/guides/zh-hant/` 和 `/guides/`。日语及越南语是单篇试点，单列教程入口。
+
+- 有系列的应用在 `SERIES` 注册，首个在架系列的首篇进入首页推荐。没有系列的应用直接展示操作教程。文章永久路径使用 `story_url`，应用页的 `#explore` 和目录的应用锚点列出整组标题。操作教程保留原地址。
+- [踏程系列](_app-home/ride-notes/) 的 `examples.json` 同时决定顺序和示例。三份语言稿按相同文章键维护标题、主题与正文。新增系列还需在完整构建中注册正文生成器，为应用和返回入口补测试。编写展示示例时只用公开的模拟数据。
+- 改稿后依次执行 `python3 -B scripts/render-app-home.py` 与 `python3 -B scripts/update-app-catalog.py`。检查新增资源均已由 Git 跟踪，执行 `node --test scripts/test-*.mjs`。在窄屏和桌面重点走查首页、应用页、文章、目录及教程的双向路径。
+
 ### 三语上手练习、截图和视频
 
-独立教程在公开下载页下方的资源区互链。英文稿保存在 `guides/<应用>/index.html`，中文练习的情境、操作、问题和答案在 [practice.json](_app-home/practice.json)。原有 APK 管理器繁中备份介绍沿用已公开的网址。GoPad 日文、五子连珠越南文试点读取 [pilots.json](_app-home/pilots.json)，下载页使用标明语言的英文入口。试点不加载统计脚本。详见 [图解生成与验收](_app-home/studio/README.md)。
+下载页、应用目录卡片和阅读目录直接显示同语教程题目。英文稿保存在 `guides/<应用>/index.html`，中文练习的情境、操作、问题和答案在 [practice.json](_app-home/practice.json)。原有 APK 管理器繁中备份介绍沿用已公开的网址。GoPad 日文、五子连珠越南文试点读取 [pilots.json](_app-home/pilots.json)，下载页使用标明语言的英文入口。试点不加载统计脚本。详见 [图解生成与验收](_app-home/studio/README.md)。
 
 每个通用页使用 `youtube` 或 `illustration` 其中一种配置，前者可按需切换来源。截图、图解封面、网站分享图、视频和字幕都核对语言与指纹。下载页的分享链接仍是稳定的 App 主地址，独立语种页的 canonical 和 og:url 均指向自身。已有 Galaxy Store 专页保留渠道入口。新增应用时同步更新统一目录、分享图、指南索引与教程，并检查不同语种互相指向的链接。
 

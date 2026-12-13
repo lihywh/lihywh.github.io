@@ -1,0 +1,67 @@
+{
+  "gomoku": {
+    "zh-Hans": "轮到你落子。和朋友共用一块棋盘，或离线挑战电脑。",
+    "zh-Hant": "輪到你落子了。和朋友共用一張棋盤，或離線挑戰電腦。",
+    "en": "Pass the phone to a friend or play the computer offline. First to five in a row wins."
+  },
+  "reversi": {
+    "zh-Hans": "眼前能翻一大片，要不要先抢角？在 8×8 棋盘上试试。",
+    "zh-Hant": "眼前能翻一大片，要不要先搶角？在 8×8 棋盤上試試。",
+    "en": "Flip a whole row or take a corner? Try both on a classic 8×8 board."
+  },
+  "gopad": {
+    "zh-Hans": "一块棋是从哪一手开始危险的？下完围棋，逐手回放找答案。",
+    "zh-Hant": "一塊棋是從哪一手開始陷入危險的？下完圍棋，逐手重播找答案。",
+    "en": "Replay a finished game of Go, one move at a time, to see where a group got into trouble."
+  },
+  "junqi": {
+    "zh-Hans": "和朋友下盘军棋，一部手机轮流走，两部手机也能在附近对战。",
+    "zh-Hant": "和朋友下盤軍棋，輪流用一支手機走棋，或用兩支手機在附近對戰。",
+    "en": "Play Junqi side by side. Take turns on one phone or connect two nearby phones."
+  },
+  "jungletable": {
+    "zh-Hans": "先离线练一局斗兽棋，再把手机递给朋友，同屏过招。",
+    "zh-Hant": "先離線練一局鬥獸棋，再把手機交給朋友，同機對弈。",
+    "en": "Practise Jungle Chess offline, then challenge a friend on one phone or two."
+  },
+  "tea-banqi": {
+    "zh-Hans": "先翻一枚棋子，才知道自己执哪一方。和朋友同屏下暗棋。",
+    "zh-Hant": "翻開第一枚棋子，才知道自己拿哪一色。和朋友用同一支手機下暗棋。",
+    "en": "The first flip decides your side. Share a screen for a game of dark chess."
+  },
+  "paperplanes": {
+    "zh-Hans": "把三架纸飞机藏进格子，和朋友比谁先猜中对方的机头。",
+    "zh-Hant": "把三架紙飛機藏進格子，和朋友比誰先猜中對方的機頭。",
+    "en": "Hide three planes on a grid. Take turns guessing where your friend put the noses."
+  },
+  "picpuzzle": {
+    "zh-Hans": "把相册里的一张照片变成滑块拼图，再一格格拼回来。",
+    "zh-Hant": "把相簿裡的一張照片變成滑塊拼圖，再一格格拼回來。",
+    "en": "Turn a favourite photo into a sliding puzzle and piece it back together."
+  },
+  "paperfold-studio": {
+    "zh-Hans": "折到一半看不清夹层？转动 3D 模型，重看刚才那一折。",
+    "zh-Hant": "折到一半看不清夾層？轉動 3D 模型，重看剛才那一折。",
+    "en": "Lost track of a fold? Rotate the 3D model and replay that step."
+  },
+  "returnpocket": {
+    "zh-Hans": "外套还能退几天？把期限、收据和退款进度放在同一笔记录里。",
+    "zh-Hant": "外套還能退幾天？把期限、收據和退款進度放在同一筆紀錄裡。",
+    "en": "Can you still return that jacket? Keep the deadline, receipt and refund status together."
+  },
+  "amaodash": {
+    "zh-Hans": "打开手机上的 AdMob 报表，从账号总数查到每款应用的预估收入。",
+    "zh-Hant": "在手機上查看 AdMob 報表，從帳戶總額查到每款應用程式的預估收益。",
+    "en": "Break down your AdMob earnings estimate by app, right on your phone."
+  },
+  "apkmanager": {
+    "zh-Hans": "换机前备份安装包，新手机上一批批核对 APK 再安装。",
+    "zh-Hant": "換機前備份安裝檔，在新手機上逐批核對 APK 再安裝。",
+    "en": "Back up Android installers before switching phones and check a batch of APKs before installing."
+  },
+  "rideledger": {
+    "zh-Hans": "出门用 GPS 记下骑行，在家骑完一条离线 3D 路线。导出 CSV，比较两次记录。",
+    "zh-Hant": "出門用 GPS 記下騎乘，在家騎完一條離線 3D 路線。匯出 CSV，比較兩次紀錄。",
+    "en": "Track a ride outdoors or take an offline 3D route on your trainer. Export CSV files to compare your rides."
+  }
+}

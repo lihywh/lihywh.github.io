@@ -12,6 +12,7 @@ from string import Template
 from site_origins import SITE
 from app_channels import install_channels
 from lessons import matches
+import reading
 
 ROOT = Path(__file__).resolve().parents[1]
 LANGUAGES = {'en': 'English', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文'}
@@ -19,18 +20,18 @@ DIRECTORY_URLS = {'zh-Hans': '/', 'en': '/en/', 'zh-Hant': '/zh-hant/'}
 NAME_FIELDS = {'zh-Hans': 'hans', 'en': 'en', 'zh-Hant': 'hant'}
 DIRECTORY_TEXT = {
     'zh-Hans': {
-        'heading': '应用目录', 'description': '浏览 amao 的游戏和实用工具，查看官网和公开下载渠道。',
+        'heading': '应用目录', 'description': '挑选一款游戏或实用工具，先读一篇文章、试一道练习，或直接下载 Android 应用。',
         'language': '页面语言', 'categories': '应用分类', 'game': '游戏', 'utility': '工具',
         'empty': '暂无可公开安装的应用。', 'apk': '下载 APK', 'downloads': '{name}的下载渠道',
     },
     'en': {
-        'heading': 'App directory', 'description': 'Explore games and tools by amao, visit their official sites, and find public downloads.',
+        'heading': 'App directory', 'description': 'Explore Android games and tools by amao. Read a featured article, try a guide or download an app.',
         'language': 'Page language', 'categories': 'App categories', 'game': 'Games', 'utility': 'Tools',
         'empty': 'No apps are currently available for public install.', 'apk': 'Download APK',
         'downloads': 'Download options for {name}',
     },
     'zh-Hant': {
-        'heading': '應用程式目錄', 'description': '瀏覽 amao 的遊戲與實用工具，查看官網和公開下載管道。',
+        'heading': '應用程式目錄', 'description': '選一款遊戲或實用工具，先讀一篇文章、試做一道練習，或直接下載 Android 應用程式。',
         'language': '頁面語言', 'categories': '應用程式分類', 'game': '遊戲', 'utility': '工具',
         'empty': '目前沒有可公開安裝的應用程式。', 'apk': '下載 APK', 'downloads': '{name}的下載管道',
     },
@@ -143,10 +144,8 @@ def directory_card(app, lang, labels):
     page = app['page']
     config = app['config']
     apk, stores = app['channels']
-    translations = config.get('translations', {})
-    localized = translations.get(lang, {})
-    description = localized.get('description') or config['description']
-    description_lang = lang if localized.get('description') else config['lang']
+    slug = page.rstrip('/').split('/')[-1]
+    description = reading.BLURBS[slug][lang]
     official = localized_href(page, lang, config)
     name = app[NAME_FIELDS[lang]]
     channels = [(labels['apk'], apk['url'])]
@@ -161,10 +160,11 @@ def directory_card(app, lang, labels):
         f'            <img src="{escape(page)}icon.png" width="52" height="52" alt="" loading="lazy">',
         '            <div>',
         f'              <h3>{escape(name)}</h3>',
-        f'              <p lang="{escape(description_lang)}">{escape(description)}</p>',
+        f'              <p lang="{escape(lang)}">{escape(description)}</p>',
         '            </div>',
         '            <span class="app-arrow" aria-hidden="true">→</span>',
         '          </a>',
+        '          ' + reading.directory_links(slug, lang),
         f'          <div class="app-downloads" role="group" aria-label="{escape(labels["downloads"].format(name=name))}">',
         *downloads,
         '          </div>',
@@ -205,14 +205,13 @@ def render_directory(apps, lang):
     alternates = [f'  <link rel="alternate" hreflang="{locale}" href="{SITE}{url}">'
                   for locale, url in DIRECTORY_URLS.items()]
     alternates.append(f'  <link rel="alternate" hreflang="x-default" href="{SITE}/">')
-    if lang == 'en':
-        navigation.append('          <a href="/guides/">Guides</a>')
     categories = f'        <nav class="category-links" aria-label="{escape(labels["categories"])}">'
-    guide, label = {'en': ('/guides/', 'Guides'), 'zh-Hans': ('/guides/zh-hans/', '图文教程'),
-                    'zh-Hant': ('/guides/zh-hant/', '圖文教學')}[lang]
-    navigation.append(f'          <a href="{guide}">{label}</a>')
+    navigation.append(f'          <a href="{reading.HUB[lang]}">{escape(reading.COPY[lang]["hub"])}</a>')
+    listed = {app['page'].rstrip('/').split('/')[-1] for app in apps}
+    featured = next((slug for slug in reading.SERIES if slug in listed), None)
     return template.substitute(
-        share_image=SITE + cover,
+        share_image=SITE + cover, pilots=reading.pilot_nav(lang),
+        spotlight=reading.spotlight(featured, lang) if featured else '',
         lang=lang, heading=escape(labels['heading']), description=escape(labels['description']),
         canonical=SITE + DIRECTORY_URLS[lang], alternates='\n'.join(alternates),
         analytics_assets=ANALYTICS_ASSETS, analytics_settings=render_analytics_settings(lang),

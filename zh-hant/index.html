@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>應用程式目錄 · amao</title>
-  <meta name="description" content="瀏覽 amao 的遊戲與實用工具，查看官網和公開下載管道。">
+  <meta name="description" content="選一款遊戲或實用工具，先讀一篇文章、試做一道練習，或直接下載 Android 應用程式。">
   <link rel="canonical" href="https://lihywh.github.io/zh-hant/">
   <link rel="alternate" hreflang="zh-Hans" href="https://lihywh.github.io/">
   <link rel="alternate" hreflang="en" href="https://lihywh.github.io/en/">
@@ -13,7 +13,7 @@
   <link rel="alternate" hreflang="x-default" href="https://lihywh.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="應用程式目錄 · amao">
-  <meta property="og:description" content="瀏覽 amao 的遊戲與實用工具，查看官網和公開下載管道。">
+  <meta property="og:description" content="選一款遊戲或實用工具，先讀一篇文章、試做一道練習，或直接下載 Android 應用程式。">
   <meta property="og:url" content="https://lihywh.github.io/zh-hant/">
   <meta property="og:image" content="https://lihywh.github.io/download/learn/directory-zh-hant.jpg">
   <meta property="og:image:width" content="1200">
@@ -21,6 +21,7 @@
   <meta property="og:image:alt" content="amao · 應用程式目錄">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/download/directory.css">
+  <link rel="stylesheet" href="/guides/reading.css">
   <script src="/download/app-home.js" defer></script>
   <link rel="stylesheet" href="/download/site-analytics.css">
   <script src="/download/site-analytics.js?v=5" defer></script>
@@ -34,9 +35,10 @@
         <nav class="category-links" aria-label="應用程式分類">
           <a href="#game">遊戲 <span aria-hidden="true">↓</span></a>
           <a href="#utility">工具 <span aria-hidden="true">↓</span></a>
-          <a href="/guides/zh-hant/">圖文教學</a>
+          <a href="/guides/zh-hant/">文章與教學</a>
         </nav>
         <nav class="directory-languages" aria-label="頁面語言"><a lang="zh-Hans" hreflang="zh-Hans" href="/?lang=zh-Hans">简体中文</a><a lang="en" hreflang="en" href="/en/">English</a><span lang="zh-Hant" aria-current="true">繁體中文</span></nav>
+        <nav class="read-pilots"><span>其他語言的教學</span><a lang="ja" hreflang="ja" href="/guides/gopad/ja/">GoPad · 日本語</a> <a lang="vi" hreflang="vi" href="/guides/gomoku/vi/">Cờ Caro · Tiếng Việt</a></nav>
       </div>
       <div class="icon-shelf" aria-hidden="true">
         <img src="/download/gomoku/icon.png" width="80" height="80" alt="">
@@ -47,6 +49,7 @@
         <img src="/download/amaodash/icon.png" width="80" height="80" alt="">
       </div>
     </header>
+    <aside class="read-spot"><a href="/guides/rideledger/ai-review/zh-hant/"><small>推薦閱讀 · 踏程</small><strong>同樣騎了 12 公里，第二次快了多少？</strong></a><a class="read-more" href="/guides/zh-hant/#rideledger">騎完之後 · 5 篇文章 →</a></aside>
     <section class="app-group" id="game" aria-labelledby="game-title">
       <h2 id="game-title">遊戲</h2>
       <ul class="app-grid">
@@ -55,10 +58,11 @@
             <img src="/download/gomoku/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>五子連珠</h3>
-              <p lang="zh-Hant">離線下五子棋，可以挑戰電腦、和朋友同機對弈，或完成每日挑戰。</p>
+              <p lang="zh-Hant">輪到你落子了。和朋友共用一張棋盤，或離線挑戰電腦。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="read-links"><a class="read-guide" href="/guides/gomoku/zh-hant/"><small>操作教學</small>一手擋住白棋，順勢連五<span aria-hidden="true">→</span></a></div>
           <div class="app-downloads" role="group" aria-label="五子連珠的下載管道">
             <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/gomoku-android-1.9.10-v22/Gomoku-1.9.10-22.apk">下載 APK</a>
             <a class="app-download" href="https://play.google.com/store/apps/details?id=com.amao.gomoku">Google Play</a>
@@ -70,10 +74,11 @@
             <img src="/download/reversi/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>黑白棋</h3>
-              <p lang="zh-Hant">翻轉棋子、爭取角落，從教學入門，在經典 8×8 棋盤上對弈。</p>
+              <p lang="zh-Hant">眼前能翻一大片，要不要先搶角？在 8×8 棋盤上試試。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="read-links"><a class="read-guide" href="/guides/reversi/zh-hant/"><small>操作教學</small>一手棋怎麼翻轉三枚棋子？<span aria-hidden="true">→</span></a></div>
           <div class="app-downloads" role="group" aria-label="黑白棋的下載管道">
             <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/reversi-android-1.0.8-v11/Reversi-1.0.8-11.apk">下載 APK</a>
             <a class="app-download" href="https://play.google.com/store/apps/details?id=com.amao.reversi">Google Play</a>
@@ -85,10 +90,11 @@
             <img src="/download/gopad/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>GoPad 圍棋</h3>
-              <p lang="zh-Hant">在 Android 上下圍棋、練習局面，並逐手復盤已結束的對局。</p>
+              <p lang="zh-Hant">一塊棋是從哪一手開始陷入危險的？下完圍棋，逐手重播找答案。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="read-links"><a class="read-guide" href="/guides/gopad/zh-hant/"><small>操作教學</small>覆盤時找出最後一口氣<span aria-hidden="true">→</span></a></div>
           <div class="app-downloads" role="group" aria-label="GoPad 圍棋的下載管道">
             <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/gopad-android-0.2.8-v12/GoPad-0.2.8-12.apk">下載 APK</a>
             <a class="app-download" href="https://play.google.com/store/apps/details?id=com.amao.gopad">Google Play</a>
@@ -100,10 +106,11 @@
             <img src="/download/junqi/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>軍棋同桌</h3>
-              <p lang="zh-Hant">和朋友同機下軍棋，或發起附近對戰。可先用指南熟悉棋子和規則。</p>
+              <p lang="zh-Hant">和朋友下盤軍棋，輪流用一支手機走棋，或用兩支手機在附近對戰。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="read-links"><a class="read-guide" href="/guides/junqi/zh-hant/"><small>操作教學</small>讓工兵先進行營，再上鐵路<span aria-hidden="true">→</span></a></div>
           <div class="app-downloads" role="group" aria-label="軍棋同桌的下載管道">
             <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/junqi-android-1.0.7-v9/JunqiTable-1.0.7-9.apk">下載 APK</a>
             <a class="app-download" href="https://play.google.com/store/apps/details?id=com.amao.junqi">Google Play</a>
@@ -115,10 +122,11 @@
             <img src="/download/jungletable/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>鬥獸棋同桌</h3>
-              <p lang="zh-Hant">一部手機就能和朋友下鬥獸棋。也可以離線練習，或用兩部手機在附近對弈。</p>
+              <p lang="zh-Hant">先離線練一局鬥獸棋，再把手機交給朋友，同機對弈。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="read-links"><a class="read-guide" href="/guides/jungletable/zh-hant/"><small>操作教學</small>老虎能跳過這條河嗎？<span aria-hidden="true">→</span></a></div>
           <div class="app-downloads" role="group" aria-label="鬥獸棋同桌的下載管道">
             <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/jungletable-android-1.0.4/JungleTable-1.0.4.apk">下載 APK</a>
             <a class="app-download" href="https://play.google.com/store/apps/details?id=com.amao.jungletable">Google Play</a>
@@ -130,10 +138,11 @@
             <img src="/tea-banqi/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>茶館暗棋</h3>
-              <p lang="zh-Hant">翻一枚棋決定先手陣營。可離線練習、同機雙人，或和附近的朋友對弈。</p>
+              <p lang="zh-Hant">翻開第一枚棋子，才知道自己拿哪一色。和朋友用同一支手機下暗棋。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="read-links"><a class="read-guide" href="/guides/tea-banqi/zh-hant/"><small>操作教學</small>炮能隔著暗子吃棋嗎？<span aria-hidden="true">→</span></a></div>
           <div class="app-downloads" role="group" aria-label="茶館暗棋的下載管道">
             <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/teabanqi-android-1.0.3/TeaHouseDarkChess-1.0.3.apk">下載 APK</a>
             <a class="app-download" href="https://play.google.com/store/apps/details?id=com.amao.teabanqi">Google Play</a>
@@ -144,10 +153,11 @@
             <img src="/download/paperplanes/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>紙上猜飛機</h3>
-              <p lang="zh-Hant">藏好三架紙飛機，和朋友輪流猜機頭。支援離線練習，也可以用 Wi-Fi、熱點或藍牙對戰。</p>
+              <p lang="zh-Hant">把三架紙飛機藏進格子，和朋友比誰先猜中對方的機頭。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="read-links"><a class="read-guide" href="/guides/paperplanes/zh-hant/"><small>操作教學</small>用一次猜空排除一種擺法<span aria-hidden="true">→</span></a></div>
           <div class="app-downloads" role="group" aria-label="紙上猜飛機的下載管道">
             <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/paperplanes-android-1.0.2/PaperPlanes-1.0.2.apk">下載 APK</a>
             <a class="app-download" href="https://play.google.com/store/apps/details?id=com.amao.paperplanes">Google Play</a>
@@ -159,10 +169,11 @@
             <img src="/download/picpuzzle/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>趣味拼圖</h3>
-              <p lang="zh-Hant">移動拼圖方塊還原照片。可以選用內建圖片、裝置裡的照片，或試試每日拼圖。</p>
+              <p lang="zh-Hant">把相簿裡的一張照片變成滑塊拼圖，再一格格拼回來。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="read-links"><a class="read-guide" href="/guides/picpuzzle/zh-hant/"><small>操作教學</small>兩步完成 3×3 拼圖<span aria-hidden="true">→</span></a></div>
           <div class="app-downloads" role="group" aria-label="趣味拼圖的下載管道">
             <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/picpuzzle-android-2.4-v9/PicPuzzle-2.4-9.apk">下載 APK</a>
             <a class="app-download" href="https://play.google.com/store/apps/details?id=com.amao.pipuzzle">Google Play</a>
@@ -180,10 +191,11 @@
             <img src="/paperfold-studio/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>摺紙手帖</h3>
-              <p lang="zh-Hant">用互動 3D 學習 20 個摺紙模型。每步都可以拖動、旋轉和重播，還能查看書角口袋內部的夾層。</p>
+              <p lang="zh-Hant">折到一半看不清夾層？轉動 3D 模型，重看剛才那一折。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="read-links"><a class="read-guide" href="/guides/paperfold-studio/zh-hant/"><small>操作教學</small>書角的尖端該塞進哪一層？<span aria-hidden="true">→</span></a></div>
           <div class="app-downloads" role="group" aria-label="摺紙手帖的下載管道">
             <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/paperfold-studio-android-1.2.0/PaperFold-Studio-1.2.0.apk">下載 APK</a>
             <a class="app-download" href="https://galaxystore.samsung.com/detail/com.amao.origami">Samsung Galaxy Store</a>
@@ -194,10 +206,11 @@
             <img src="/download/returnpocket/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>ReturnPocket</h3>
-              <p lang="zh-Hant">記錄退貨期限、退款和保固，把收據保存在相對應的購買記錄中。</p>
+              <p lang="zh-Hant">外套還能退幾天？把期限、收據和退款進度放在同一筆紀錄裡。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="read-links"><a class="read-guide" href="/guides/returnpocket/zh-hant/"><small>操作教學</small>從記下退貨期限到核對退款<span aria-hidden="true">→</span></a></div>
           <div class="app-downloads" role="group" aria-label="ReturnPocket的下載管道">
             <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/returnpocket-android-1.0.2-v3/ReturnPocket-1.0.2-3.apk">下載 APK</a>
             <a class="app-download" href="https://play.google.com/store/apps/details?id=com.amao.returnpocket">Google Play</a>
@@ -209,10 +222,11 @@
             <img src="/download/amaodash/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>Amao Dash</h3>
-              <p lang="zh-Hant">在 Android 手機上查看 AdMob 報表，了解帳戶和各應用程式的預估收益與廣告表現。</p>
+              <p lang="zh-Hant">在手機上查看 AdMob 報表，從帳戶總額查到每款應用程式的預估收益。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="read-links"><a class="read-guide" href="/guides/amaodash/zh-hant/"><small>操作教學</small>總收益沒變，哪款應用程式的收益變了？<span aria-hidden="true">→</span></a></div>
           <div class="app-downloads" role="group" aria-label="Amao Dash的下載管道">
             <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/amaodash-android-1.0.3-v4/AmaoDash-1.0.3-4.apk">下載 APK</a>
             <a class="app-download" href="https://play.google.com/store/apps/details?id=com.amao.dash">Google Play</a>
@@ -223,10 +237,11 @@
             <img src="/download/apkmanager/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>APK 批次管理器</h3>
-              <p lang="zh-Hant">掃描已授權的資料夾，批次檢查和安裝 APK，並備份已安裝的應用程式。介面隨系統語言切換，支援繁體中文、簡體中文與英文。</p>
+              <p lang="zh-Hant">換機前備份安裝檔，在新手機上逐批核對 APK 再安裝。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="read-links"><a class="read-guide" href="/download/apkmanager/zh-hant/backup-apk/"><small>操作教學</small>換 Android 手機前怎麼備份 APK<span aria-hidden="true">→</span></a></div>
           <div class="app-downloads" role="group" aria-label="APK 批次管理器的下載管道">
             <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/apkmanager-android-4.8-v36/ApkManager-4.8-36.apk">下載 APK</a>
             <a class="app-download" href="https://play.google.com/store/apps/details?id=aMao.apkManager">Google Play</a>
@@ -237,10 +252,11 @@
             <img src="/download/rideledger/icon.png" width="52" height="52" alt="" loading="lazy">
             <div>
               <h3>踏程</h3>
-              <p lang="zh-Hant">用 GPS 記錄戶外活動，連接藍牙器材進行室內訓練，體驗 10 條離線 3D 路線。運動後可離線匯出 CSV，挑選需要的資料，用自己慣用的 AI 回顧。</p>
+              <p lang="zh-Hant">出門用 GPS 記下騎乘，在家騎完一條離線 3D 路線。匯出 CSV，比較兩次紀錄。</p>
             </div>
             <span class="app-arrow" aria-hidden="true">→</span>
           </a>
+          <div class="read-links"><a class="read-lead" href="/guides/rideledger/ai-review/zh-hant/"><small>騎完之後</small>同樣騎了 12 公里，第二次快了多少？ →</a><a class="read-more" href="/guides/zh-hant/#rideledger">騎完之後 · 5 篇文章 →</a><a class="read-guide" href="/guides/rideledger/zh-hant/"><small>操作教學</small>室內訓練開始前，檢查器材是否就緒<span aria-hidden="true">→</span></a></div>
           <div class="app-downloads" role="group" aria-label="踏程的下載管道">
             <a class="app-download primary" href="https://github.com/lihywh/lihywh.github.io/releases/download/rideledger-android-0.3.0/WorkoutTrace-0.3.0.apk">下載 APK</a>
             <a class="app-download" href="https://play.google.com/store/apps/details?id=cycling.rideledger.app">Google Play</a>

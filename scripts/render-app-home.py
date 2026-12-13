@@ -14,6 +14,7 @@ from xml.sax.saxutils import escape as xml_escape
 from site_origins import BRAND, LEGACY, SITE, app_links
 from app_channels import https_link, install_channels
 from lessons import TEXT, LESSONS, card_image, matches, render_lesson
+import reading
 import tutorials
 import ride_notes
 
@@ -227,8 +228,21 @@ def render(config, page, links, language_urls=None, channel=None):
             f'  <link rel="alternate" hreflang="{locale}" href="{escape(SITE + path)}">'
             for locale, path in (*language_urls.items(), ('x-default', default_path))
         )
+    after_hero = jump = guide = ''
     if listed and not channel:
+        lesson_assets += '\n  <link rel="stylesheet" href="/guides/reading.css">'
         config = {**config, 'resources': tutorials.resources(slug, lang, config.get('resources', []))}
+        guide = '\n        ' + reading.guide_link(slug, lang)
+        if slug in reading.SERIES:
+            copy = reading.COPY[lang]
+            page_title = f'{config["name"]} · {copy["hub"]} · Android'
+            label = copy['explore'].format(name=config['name'])
+            _, articles, _ = reading.edition(slug, lang)
+            count = copy['count'].format(n=len(articles))
+            jump = f'\n        <a class="read-jump" href="#explore">{escape(label)} · {count} ↓</a>'
+            after_hero = '\n    ' + feature
+            feature = reading.shelf(slug, lang, on_app=True)
+        config['resources'].append({'label': reading.COPY[lang]['hub'], 'url': reading.HUB[lang]})
     template = Template((ROOT / '_app-home/index.html').read_text(encoding='utf-8'))
     return template.substitute(
         **labels, lang=lang, name=escape(config['name']), description=escape(config['description']),
@@ -240,7 +254,8 @@ def render(config, page, links, language_urls=None, channel=None):
         preview_url=escape(SITE + src), preview_width=width, preview_height=height,
         preview_alt=escape(image['alt']), preview_notice=notice,
         install_actions='          ' + installs.strip() if installs else '',
-        feature=feature, lesson_assets=lesson_assets, page_title=escape(page_title),
+        feature=feature, after_hero=after_hero, jump=jump, guide=guide,
+        lesson_assets=lesson_assets, page_title=escape(page_title),
         search_description=escape(search_description),
         privacy_hint=f'      <p>{escape(hint)}</p>' if hint else '', screenshots=screenshots,
         resources=render_resources(config, labels), video=render_video(config) if local_video else '',

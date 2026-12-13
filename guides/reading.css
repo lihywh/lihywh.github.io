@@ -1,0 +1,98 @@
+/* The same shelf is used in the directory, app pages and reading index. */
+.read-pilots, .practice .read-pilots {
+  display: flex; align-items: baseline; flex-wrap: wrap; gap: .25rem 1rem;
+  font-size: .86rem; margin-top: .6rem; padding-top: .6rem; border-top: 1px solid #bdd3c6;
+}
+.read-pilots span { color: #405f54; font-size: inherit; font-weight: 500; }
+.read-pilots a { color: #195747; padding: .3rem 0; text-underline-offset: .2em; }
+.read-spot, .read-spot a:first-child, .read-heading {
+  display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1.25rem;
+}
+.read-spot {
+  background: #173e34; margin-top: 1rem; color: #fff; padding: .95rem 1.5rem;
+  border-radius: 1.1rem; justify-content: space-between; line-height: 1.4;
+}
+.read-spot a { text-decoration: none; padding: .35rem 0; }
+.read-spot a:first-child { flex: 1 1 22rem; gap: .35rem 1.2rem; }
+.read-spot small { color: #c3edbe; font-weight: 650; }
+.read-spot strong { font-size: 1.1rem; }
+.read-more { color: #1e614d; font-size: .88rem; font-weight: 650; text-underline-offset: .2em; }
+.read-spot .read-more { color: #deefbc; }
+.read-spot a:focus-visible { outline-color: #daffad; }
+.read-links { margin: 0 1.05rem 1rem; border-top: 1px solid #d6e4db; }
+.read-guide, .read-lead {
+  display: block; font-size: .93rem; line-height: 1.5; font-weight: 600; color: #193f36;
+  text-decoration: none; padding-top: .65rem; overflow-wrap: anywhere;
+}
+.read-guide small, .read-lead small { display: block; color: #386650; font-weight: 550; margin-bottom: .15rem; }
+.read-guide span { margin-left: .4em; color: #226248; }
+.read-links .read-more { display: inline-block; padding: .45rem 0; }
+.read-spot a:hover, .read-guide:hover, .read-lead:hover, .read-story:hover strong {
+  text-decoration: underline; text-underline-offset: .22em;
+}
+.app-summary .read-guide { background: #eef5eb; border-radius: .85rem; padding: .8rem 1rem; margin-top: 1rem; }
+.app-summary:has(.read-jump) h1 { font-size: clamp(2rem, 3.7vw, 3.1rem); }
+.read-jump, .read-skip { display: inline-block; font-size: .95rem; font-weight: 650; margin: -.35rem 0 .95rem; }
+.read-shelf, #guides { scroll-margin-top: 1.2rem; }
+.read-shelf { container-type: inline-size; min-width: 0; }
+.read-heading { gap: .3rem 1rem; justify-content: space-between; margin: 0 0 .9rem; }
+.read-heading h2 { font-size: clamp(1.35rem, 3vw, 1.8rem); margin: 0; letter-spacing: -.025em; }
+.read-heading span { font-size: .875rem; color: #3a6655; font-weight: 600; }
+.read-stories { display: grid; gap: .7rem; grid-template-columns: repeat(2,minmax(0,1fr)); }
+.read-story {
+  display: flex; align-items: baseline; gap: .5rem; padding: 1rem; border-radius: 1rem;
+  border: 1px solid #cddfd6; background: #f4f8f0; color: #183e33; text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.read-story:nth-child(3), .read-story:nth-child(4) { background: #eff5f6; border-color: #cfdee1; }
+.read-story:first-child {
+  grid-column: 1/-1; background: #173e34; border-color: #173e34; color: #fff; padding: 1.25rem;
+  gap: 1rem; align-items: center;
+}
+.read-story:hover, .read-story:focus-visible { border-color: #28765e; box-shadow: 0 4px 14px #173e3415; }
+.read-story:focus-visible { outline: 3px solid #278361; outline-offset: 3px; }
+.read-story .read-text { display: block; flex: 1 1 auto; font-size: 1rem; color: inherit; min-width: 0; }
+.read-story small { display: block; color: #3c6556; font-size: .8rem; line-height: 1.4; font-weight: 600; }
+.read-story:first-child small { color: #c3edbe; }
+.read-story .read-text strong {
+  display: block; font-size: 1.02rem; line-height: 1.45; margin: .4rem 0 0; text-wrap: pretty;
+  letter-spacing: -.01em; font-weight: 680;
+}
+.read-story:first-child .read-text strong { font-size: clamp(1.15rem, 4.6cqi, 1.65rem); line-height: 1.35; }
+.read-story .read-arrow { display: inline-block; color: inherit; font-size: .95rem; }
+.read-story .read-graph {
+  display: grid; flex: 0 0 32%; min-width: 8.7rem; gap: .28rem; color: white;
+  font-size: .84rem; font-variant-numeric: tabular-nums;
+}
+.read-graph span { display: flex; align-items: center; gap: .5rem; color: inherit; font-size: inherit; }
+.read-graph i { display: block; flex: 1; background: #487367; height: .5rem; border-radius: 1rem; }
+.read-graph i i { background: #a4d6c7; }
+.read-graph span:last-child i i { background: #d9f692; }
+.read-library .intro { margin-bottom: .8rem; font-size: 1.17rem; }
+.read-library .read-shelf { margin-top: 1.3rem; }
+.read-library .read-pilots { margin-top: 2rem; }
+.app-hero + .lesson { margin-top: 1.6rem; }
+@container (min-width: 46rem) {
+  .read-stories { grid-template-columns: 1.32fr 1fr 1fr; gap: 1rem; }
+  .read-story:first-child { grid-area: 1 / 1 / 3 / 2; flex-direction: column; align-items: stretch; padding: 1.6rem; }
+  .read-story:first-child .read-graph { flex-basis: auto; max-width: 17rem; }
+  .read-story:first-child .read-arrow { display: none; }
+  .read-story:not(:first-child) { padding: 1.25rem; background: white; }
+  .read-story:not(:first-child):hover { background: #eef6ef; }
+  .read-story .read-text strong { font-size: 1.15rem; }
+}
+@container (max-width: 27rem) {
+  .read-stories { grid-template-columns: minmax(0,1fr); }
+  .read-story:first-child { flex-wrap: wrap; gap: .75rem; }
+  .read-story:first-child .read-graph { flex-basis: 85%; }
+}
+@media(min-width: 50rem) {
+  .app-hero + .lesson { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2rem; align-items: center; }
+  .app-hero + .lesson .lesson-player { grid-area: 1/1/4/2; }
+  .app-hero + .lesson ol { margin-top: 0; }
+}
+@media(max-width: 42rem) {
+  .read-spot { padding: 1rem 1.2rem; gap: .2rem; }
+  .read-pilots span { flex-basis: 100%; }
+  .read-shelf { margin-top: 1.1rem; }
+}
