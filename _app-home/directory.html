@@ -24,20 +24,22 @@ $alternates
   <script src="/guides/find.js" defer></script>
   <script src="/download/app-home.js" defer></script>
 $analytics_assets
+  <link rel="stylesheet" href="/download/gallery.css">
+  <script src="/download/gallery.js" defer></script>
 </head>
 <body>
   <main class="directory">
     <header class="masthead">
-      <div>
-        <p class="wordmark">${brand_mark}amao</p>
-        <h1>$heading</h1>
-        $find
-$navigation
+      <p class="wordmark">${brand_mark}amao</p>
 $languages
-        $pilots
-      </div>
-$shelf
     </header>
+    $gallery
+    <div class="browse">
+      <h1>$heading</h1>
+      $find
+$navigation
+      $pilots
+    </div>
     $spotlight
 $sections
   </main>

@@ -175,6 +175,57 @@ def directory_card(app, lang, labels):
         '        </li>',
     ])
 
+def render_gallery(apps, lang):
+    featured = json.loads(site_file('_app-home/gallery.json').read_text(encoding='utf-8'))
+    index = ['zh-Hans', 'zh-Hant', 'en'].index(lang)
+    title, prev, nxt, action = [
+        ('应用画廊', '上一张', '下一张', '查看介绍'),
+        ('應用畫廊', '上一張', '下一張', '查看介紹'),
+        ('App gallery', 'Previous poster', 'Next poster', 'Explore app'),
+    ][index]
+    items = {a['page'].rstrip('/').split('/')[-1]: a for a in apps}
+    # An introduction is public before the installable app joins the directory.
+    if 'xiangqi' not in items:
+        page = '/download/xiangqi/'
+        config = manifest_for(page)
+        items['xiangqi'] = {'page': page, 'config': config, NAME_FIELDS[lang]:
+                            config['translations'].get(lang, config)['name']}
+    slides, icons = [], []
+    order = [key for key in featured if key in items]
+    for i, slug in enumerate(dict.fromkeys([*order, *items])):
+        app = items[slug]
+        name = escape(app[NAME_FIELDS[lang]])
+        page = app['page']
+        href = escape(localized_href(page, lang, app['config']))
+        icon = page + 'icon.png'
+        folder = page + 'screens/' + lang.lower() + '/'
+        image = folder + 'cover.jpg'
+        caption = ''
+        kind = 'print'
+        if slug in featured:
+            asset = featured[slug][0]
+            kind = 'framed ' + slug if asset == 'cover.jpg' else slug
+            image = icon if asset == 'icon.png' else folder + asset
+            heading, body = map(escape, featured[slug][index + 1])
+            caption = (f'<div class="pitch"><b><img src="{icon}" alt="">{name}</b>'
+                       f'<h2>{heading}</h2><p>{body}</p><strong>{action} →</strong></div>')
+        if not site_file(image).is_file():
+            raise ValueError('Missing gallery image: ' + image)
+        load = 'loading="lazy"' if i else 'fetchpriority="high"'
+        slides.append(f'<a id="poster-{slug}" class="poster {kind}" href="{href}" '
+                      f'aria-label="{action} · {name}"><img class="art" src="{image}" {load} alt="">'
+                      f'{caption}</a>')
+        icons.append(f'<a href="#poster-{slug}" title="{name}"><img src="{icon}" alt="{name}"></a>')
+    return f"""<section class="gallery" aria-label="{title}">
+      <div class="posters">{''.join(slides)}</div>
+      <div class="strip"><button type="button" aria-label="{prev}" hidden>←</button>
+        <div class="picks">{''.join(icons)}</div>
+        <output>01 / {len(slides)}</output>
+        <button type="button" aria-label="{nxt}" hidden>→</button>
+      </div>
+    </section>"""
+
+
 def render_directory(apps, lang):
     cover = '/download/learn/directory-' + lang.lower() + '.jpg'
     if not matches(cover, lang):
@@ -188,14 +239,11 @@ def render_directory(apps, lang):
 
     sections = []
     navigation = []
-    shelf = []
     for group, members in groups.items():
         if not members:
             continue
         label = labels[group]
         navigation.append(f'          <a href="#{group}">{label} <span aria-hidden="true">↓</span></a>')
-        shelf.extend(f'        <img src="{escape(app["page"])}icon.png" width="80" height="80" alt="">'
-                     for app in members[:3])
         sections.append('\n'.join([
             f'    <section class="app-group" id="{group}" aria-labelledby="{group}-title">',
             f'      <h2 id="{group}-title">{label}</h2>',
@@ -223,7 +271,7 @@ def render_directory(apps, lang):
         analytics_assets=ANALYTICS_ASSETS, analytics_settings=render_analytics_settings(lang),
         languages='        ' + render_language_nav(lang, DIRECTORY_URLS, labels['language'], 'directory-languages'),
         navigation='\n'.join([categories, *navigation, '        </nav>']) if navigation else '',
-        shelf='\n'.join(['      <div class="icon-shelf" aria-hidden="true">', *shelf, '      </div>']) if shelf else '',
+        gallery=render_gallery(apps, lang),
         sections='\n\n'.join(sections) if sections else f'    <p>{escape(labels["empty"])}</p>',
     )
 
