@@ -1,0 +1,91 @@
+{
+  "lang": "en",
+  "package_id": "com.amao.scanbridge",
+  "group": "utility",
+  "icon": "/download/scanbridge/icon.png",
+  "preview_image": {
+    "path": "/download/scanbridge/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "ScanBridge"
+  },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "scanbridge-android-1.0.0-v6",
+    "asset": "ScanBridge-1.0.0-6.apk",
+    "version": "1.0.0",
+    "min_android": "9.0+",
+    "size_bytes": 14586087,
+    "sha256": "27ab8011e939150d5546d109ac76e30fcfc9c6755acf734a27f407c8b458d184"
+  },
+  "stores": [],
+  "privacy_policy": "/download/scanbridge/privacy.html",
+  "name": "ScanBridge",
+  "description": "Scan an ID on your Android phone and type it into the focused field on a paired computer. Test the US keyboard layout first.",
+  "screenshots": [
+    {
+      "path": "/download/scanbridge/screens/en/01-demo.png",
+      "width": 1080,
+      "height": 2052,
+      "caption": "Try a local demo without sending keys"
+    },
+    {
+      "path": "/download/scanbridge/screens/en/02-output.png",
+      "width": 1080,
+      "height": 2052,
+      "caption": "Choose Enter or Tab"
+    },
+    {
+      "path": "/download/scanbridge/screens/en/03-speed.png",
+      "width": 1080,
+      "height": 2052,
+      "caption": "Adjust the report interval"
+    },
+    {
+      "path": "/download/scanbridge/screens/en/04-history.png",
+      "width": 1080,
+      "height": 2052,
+      "caption": "Review this session"
+    }
+  ],
+  "translations": {
+    "zh-Hans": {
+      "name": "扫码桥",
+      "description": "手机扫条码，蓝牙键盘把编号输入电脑当前光标处。先试打，再按需要选择换行、换格和查重。",
+      "preview_alt": "扫码桥",
+      "screenshots": [
+        {
+          "path": "/download/scanbridge/screens/zh-hans/01-demo.png",
+          "width": 1080,
+          "height": 2052,
+          "caption": "先在手机上演示，不发送按键"
+        },
+        {
+          "path": "/download/scanbridge/screens/zh-hans/02-output.png",
+          "width": 1080,
+          "height": 2052,
+          "caption": "选择换行或换格"
+        },
+        {
+          "path": "/download/scanbridge/screens/zh-hans/03-speed.png",
+          "width": 1080,
+          "height": 2052,
+          "caption": "调整发送间隔"
+        },
+        {
+          "path": "/download/scanbridge/screens/zh-hans/04-history.png",
+          "width": 1080,
+          "height": 2052,
+          "caption": "查看本次记录"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "name": "掃碼橋",
+      "description": "用 Android 手機掃描條碼，在配對電腦的游標處輸入編號。請先試打並確認鍵盤配置。介面提供簡體中文及英文。",
+      "preview_alt": "ScanBridge",
+      "screenshots": [],
+      "screenshots_pending": true
+    }
+  }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <title>Check barcode input in a spreadsheet | ScanBridge</title>
+  <meta name="description" content="Test a label with leading zeros before you enter a batch.">
+  <link rel="canonical" href="https://amaoapps.com/guides/scanbridge/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Check barcode input in a spreadsheet | ScanBridge">
+  <meta property="og:description" content="Test a label with leading zeros before you enter a batch.">
+  <meta property="og:url" content="https://amaoapps.com/guides/scanbridge/">
+  <meta property="og:image" content="https://amaoapps.com/download/scanbridge/screens/en/cover.jpg">
+  <meta property="og:image:alt" content="Check barcode input in a spreadsheet | ScanBridge">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/guides/guide.css">
+  <link rel="stylesheet" href="/guides/examples.css">
+  <link rel="stylesheet" href="/guides/practice.css">
+    <link rel="stylesheet" href="/download/site-analytics.css">
+  <script src="/download/site-analytics.js?v=5" defer></script>
+</head>
+<body class="practice">
+<main data-guide-code="guide-0029"><article class="example"><nav><a href="/guides/">Guides</a> · <a lang="zh-Hans" href="/guides/scanbridge/zh-hans/">简体中文</a> · <a lang="zh-Hant" href="/guides/scanbridge/zh-hant/">繁體中文</a></nav>
+<h1>Keep 000731 intact when scanning into a sheet</h1>
+<p>A parcel label reads 000731. The sheet shows 731. Before scanning more labels, use a blank sheet to check how your software treats numbers.</p>
+<h2>First check the keyboard</h2><p>Pair your phone with the computer, choose a US keyboard layout and turn off Caps Lock. Open an empty text editor. Run the test in ScanBridge. Verify every character in Sb-007_9, including the underscore, before confirming.</p>
+<h2>Test three cells</h2><ol><li>Format A3 through C3 as Text. Select A3 once, without editing it. Leave D3 empty.</li><li>Choose Settings → Spreadsheet test. Choose Tab. Keep the sheet focused.</li><li>Verify 000731 in A3, 12345678901234567890 in B3 and QA_07.2/3 in C3. Confirm the cursor is in D3.</li></ol>
+<details><summary>What if the first cell reads 731?</summary><p>Pause. If the editor showed all six digits, recheck the cell format. Changing it afterwards will not restore omitted zeros. Clear the test cells and repeat in a fresh text column.</p></details>
+<p>Press Pause on the phone before changing windows. A keyboard cannot check which field received an ID.</p>
+<a class="cta" href="/download/scanbridge/?lang=en">Get ScanBridge</a></article></main>
+  <footer class="analytics-settings" data-analytics-settings hidden>
+    <details>
+      <summary>Google Analytics settings</summary>
+      <p>Allow Google Analytics to count visits and install-link clicks? Basic page-open totals are counted separately. <a href="/privacy/#en">Analytics privacy notice</a></p>
+      <div class="analytics-choices">
+        <button type="button" data-analytics-choice="allow" aria-pressed="false">Allow Google Analytics</button>
+        <button type="button" data-analytics-choice="decline" aria-pressed="false">Decline Google Analytics</button>
+      </div>
+    </details>
+  </footer>
+</body>
+</html>

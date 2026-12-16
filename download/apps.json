@@ -103,5 +103,12 @@
     "hans": "踏程",
     "hant": "踏程",
     "group": "utility"
+  },
+  {
+    "page": "/download/scanbridge/",
+    "en": "ScanBridge",
+    "hans": "扫码桥",
+    "hant": "掃碼橋",
+    "group": "utility"
   }
 ]

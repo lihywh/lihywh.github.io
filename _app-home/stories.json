@@ -1135,5 +1135,100 @@
         ]
       }
     }
+  },
+  "scanbridge": {
+    "version": "1.0.0",
+    "accent": "#102238",
+    "editions": {
+      "en": {
+        "title": "Bluetooth barcode entry",
+        "headline": "Keep the leading zeros",
+        "search": "Scan a barcode on your Android phone and enter it into the focused field on a paired computer using Bluetooth.",
+        "share": "Keep the leading zeros in 000731 when entering it in a blank spreadsheet by formatting the cell as text first.",
+        "question": "Test a spreadsheet with the ID 000731",
+        "panels": [
+          [
+            "Text format",
+            "Format the column as Text before typing."
+          ],
+          [
+            "Test input",
+            "Run the test in a blank sheet."
+          ],
+          [
+            "Check the result",
+            "Check the ID and the next cell."
+          ]
+        ],
+        "note": "Pair a compatible Bluetooth host first. Use a US keyboard and verify Sb-007_9. Enter usually moves down. Tab usually moves right. Check your own sheet.",
+        "cover": "/download/scanbridge/screens/en/cover.jpg",
+        "hero": "/download/scanbridge/screens/en/01-demo.png",
+        "example": "/download/scanbridge/screens/en/02-output.png"
+      },
+      "zh-Hans": {
+        "title": "蓝牙扫码录入",
+        "headline": "别丢了开头的零",
+        "search": "用安卓手机扫描条码，通过蓝牙将编号输入配对电脑的当前光标处。",
+        "share": "在空白表格中输入 000731 前，先将单元格设为文本，保留前导零。",
+        "question": "用 000731 测试表格录入",
+        "panels": [
+          [
+            "文本格式",
+            "先把空白列设为文本格式。"
+          ],
+          [
+            "测试输入",
+            "选中空白单元格，再做表格测试。"
+          ],
+          [
+            "检查结果",
+            "核对开头的零和下一格位置。"
+          ]
+        ],
+        "note": "先配对兼容的蓝牙主机，使用美式英文键盘，核对试打内容 Sb-007_9。 Enter 通常向下，Tab 通常向右。请以当前表格的实际移动方向为准。",
+        "cover": "/download/scanbridge/screens/zh-hans/cover.jpg",
+        "hero": "/download/scanbridge/screens/zh-hans/01-demo.png",
+        "example": "/download/scanbridge/screens/zh-hans/02-output.png",
+        "exercise": [
+          "在空白表中选中 A3，设置文本格式。",
+          "试打核对后，打开设置中的表格测试，选择 Tab。",
+          "核对 A3 的 000731、B3 的长编号和 C3 的标点，确认焦点在 D3。"
+        ]
+      },
+      "zh-Hant": {
+        "title": "藍牙掃碼輸入",
+        "headline": "別丟了開頭的零",
+        "search": "用 Android 手機掃描條碼，透過藍牙將編號輸入配對電腦的游標處。",
+        "share": "在空白試算表中輸入 000731 前，先將儲存格設為文字格式，保留前導零。",
+        "question": "用 000731 測試試算表輸入",
+        "panels": [
+          [
+            "文字格式",
+            "先把空白欄設為文字格式。"
+          ],
+          [
+            "測試輸入",
+            "選取空白儲存格，再做表格測試。"
+          ],
+          [
+            "檢查結果",
+            "核對開頭的零和下一格位置。"
+          ]
+        ],
+        "note": "先配對相容的藍牙主機，使用美式英文鍵盤，核對試打內容 Sb-007_9。 Enter 通常向下，Tab 通常向右。請以目前試算表的實際移動方向為準。",
+        "cover": "/download/scanbridge/screens/zh-hant/cover.jpg",
+        "interface": "簡體中文",
+        "diagram": [
+          "A3　000731",
+          "Enter　↓ A4",
+          "Tab　→ B3"
+        ],
+        "exercise": [
+          "在空白表中選取 A3，設定文字格式。",
+          "試打核對後，開啟設定中的表格測試，選擇 Tab。",
+          "核對 A3 的 000731、B3 的長編號與 C3 的標點，確認焦點在 D3。"
+        ]
+      }
+    }
   }
 }

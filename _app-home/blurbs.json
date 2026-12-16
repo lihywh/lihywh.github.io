@@ -68,5 +68,10 @@
     "en": "Play e4 on a shared board and trace the paths it opens.",
     "zh-Hans": "同屏下出第一手 e4，再沿斜线找找白后的新出路。",
     "zh-Hant": "同桌下出第一手 e4，再沿斜線找找白后的新出路。"
+  },
+  "scanbridge": {
+    "en": "Test a spreadsheet with the ID 000731",
+    "zh-Hans": "用 000731 测试表格录入",
+    "zh-Hant": "用 000731 測試試算表輸入"
   }
 }

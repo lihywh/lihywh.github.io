@@ -25,7 +25,8 @@
       "amaodash",
       "apkmanager",
       "rideledger",
-      "chesstable"
+      "chesstable",
+      "scanbridge"
     ]
   },
   "guide-0001": {
@@ -778,6 +779,14 @@
     "entry": "/download/apkmanager/",
     "targets": [
       "apkmanager"
+    ]
+  },
+  "guide-0029": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/scanbridge/",
+    "targets": [
+      "scanbridge"
     ]
   }
 }

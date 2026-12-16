@@ -86,7 +86,8 @@
         "amaodash",
         "apkmanager",
         "rideledger",
-        "chesstable"
+        "chesstable",
+        "scanbridge"
       ]
     },
     "guide-0001": {
@@ -840,6 +841,14 @@
       "targets": [
         "apkmanager"
       ]
+    },
+    "guide-0029": {
+      "source": "website",
+      "medium": "referral",
+      "entry": "/guides/scanbridge/",
+      "targets": [
+        "scanbridge"
+      ]
     }
   };
   const destinations = {
@@ -912,6 +921,11 @@
       "app": "cycling.rideledger.app",
       "path": "/download/rideledger/en/",
       "guide": "/guides/rideledger/"
+    },
+    "scanbridge": {
+      "app": "com.amao.scanbridge",
+      "path": "/download/scanbridge/",
+      "guide": "/guides/scanbridge/"
     }
   };
   // End of public registry.

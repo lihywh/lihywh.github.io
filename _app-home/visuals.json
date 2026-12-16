@@ -1727,5 +1727,91 @@
     "language": "zh-Hant",
     "sha256": "b5da38e85e71c9d3fef1e8ce50d8f417b30b1f4e8360dae9fe942d6fe690092c",
     "version": "4.10"
+  },
+  "/download/scanbridge/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "97e907e70c076f0d5a3ac042f983ecdf6f605772d509c4411fa51516c75adf73",
+    "version": "1.0.0",
+    "source": "/download/scanbridge/screens/en/01-demo.png"
+  },
+  "/download/scanbridge/screens/en/01-demo.png": {
+    "language": "en",
+    "sha256": "ada53ffb65bc08f8bc3ddb3998b139c9aacb843fbd7cc8c182fbab098c008cc1"
+  },
+  "/download/scanbridge/screens/en/02-output.png": {
+    "language": "en",
+    "sha256": "e67644c95f583c74ca4e1e9d20d5ca4eabe93cc96804ffb1bd7c3c17672043a8"
+  },
+  "/download/scanbridge/screens/en/03-speed.png": {
+    "language": "en",
+    "sha256": "1b29d4d9461c026bce72ceafdddd98de50ee3ab897d8a0fef0935cfe53a4cbc9"
+  },
+  "/download/scanbridge/screens/en/04-history.png": {
+    "language": "en",
+    "sha256": "d3c925f1fc427a978f78d425465bbec64d0ca64dcfdb313fd3425b6958da6150"
+  },
+  "/download/learn/scanbridge-en.mp4": {
+    "language": "en",
+    "sha256": "edd940f23e2b690a4dfbaecd776417531b229241fecf3886341ad5231e043d9a"
+  },
+  "/download/learn/scanbridge-en.jpg": {
+    "language": "en",
+    "sha256": "99cfa3c91ae2b25182248c23494311097bef19ad4293f5eef39b8474606acf51"
+  },
+  "/download/learn/scanbridge-en.vtt": {
+    "language": "en",
+    "sha256": "9c37357c70a8ebc80de9750fc7d5fe7a9032b0332a1363ab894735360a222597"
+  },
+  "/download/scanbridge/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "36d22cba5541055804d068a94a087e465f591031fa4c7a1e5bf98854bde7a615",
+    "version": "1.0.0",
+    "source": "/download/scanbridge/screens/zh-hans/01-demo.png"
+  },
+  "/download/scanbridge/screens/zh-hans/01-demo.png": {
+    "language": "zh-Hans",
+    "sha256": "8528aa7affd4c8792f24f9bdefaadda504b0914e82fd1c7e8e2e6784f720032c"
+  },
+  "/download/scanbridge/screens/zh-hans/02-output.png": {
+    "language": "zh-Hans",
+    "sha256": "53ce1499d32d22fbf1c02be39c4c5027fdfaaa3f2c9cd6cfa4b065b28e6a2c8f"
+  },
+  "/download/scanbridge/screens/zh-hans/03-speed.png": {
+    "language": "zh-Hans",
+    "sha256": "9b5c69e54d598ba273098b2c6bbd32bcd91ac718f58cbc1777c7b6630069460c"
+  },
+  "/download/scanbridge/screens/zh-hans/04-history.png": {
+    "language": "zh-Hans",
+    "sha256": "1f06ad505ac447dedec27af49196f2b71106c81b13900144f8216b4021fa5954"
+  },
+  "/download/learn/scanbridge-zh-hans.mp4": {
+    "language": "zh-Hans",
+    "sha256": "d0dddd19f80a251f227f161e4da43fe41a0575ed78308a929d2ad7733bd33630"
+  },
+  "/download/learn/scanbridge-zh-hans.jpg": {
+    "language": "zh-Hans",
+    "sha256": "6a7536666a3fe13f8ca9c0834b4f78683a16ce9efb1252ed060a926a88a7b15f"
+  },
+  "/download/learn/scanbridge-zh-hans.vtt": {
+    "language": "zh-Hans",
+    "sha256": "bdd1f1e12e68d8bc93008bc741b8bdb4d0eab6353e4048c59795d921e0a3dcc0"
+  },
+  "/download/scanbridge/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "ea61dd45b35abdfff31a2286dadcbdd68dfc129f704c1c73d284d2944dbfdf99",
+    "version": "1.0.0",
+    "source": "diagram"
+  },
+  "/download/learn/scanbridge-zh-hant.mp4": {
+    "language": "zh-Hant",
+    "sha256": "9006635c68ee90b36c715634d651a929802a19fc70d473f6860decb3de84ebe2"
+  },
+  "/download/learn/scanbridge-zh-hant.jpg": {
+    "language": "zh-Hant",
+    "sha256": "a52c6e05931791c78a648fa0f719ee3ecd43f2d191cfe1721a7362485382c062"
+  },
+  "/download/learn/scanbridge-zh-hant.vtt": {
+    "language": "zh-Hant",
+    "sha256": "3efa26ceae49216fa342e879796a28c4b6139f49f095e11a661fbefa0634a5e2"
   }
 }

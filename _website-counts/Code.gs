@@ -11,6 +11,7 @@ const COUNT_KEYS = new Set([
   'com.amao.paperplanes',
   'com.amao.pipuzzle',
   'com.amao.returnpocket',
+  'com.amao.scanbridge',
   'com.amao.reversi',
   'com.amao.teabanqi',
   'cycling.rideledger.app',

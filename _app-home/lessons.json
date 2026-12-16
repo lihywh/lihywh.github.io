@@ -712,5 +712,55 @@
         "height": 720
       }
     }
+  },
+  "scanbridge": {
+    "en": {
+      "title": "Test a spreadsheet with the ID 000731",
+      "steps": [
+        "Pair a compatible Bluetooth host first. Use a US keyboard and verify Sb-007_9. Format the column as Text before typing.",
+        "Run the test in a blank sheet.",
+        "Check the ID and the next cell. Enter usually moves down. Tab usually moves right. Check your own sheet."
+      ],
+      "illustration": {
+        "file": "/download/learn/scanbridge-en.mp4",
+        "poster": "/download/learn/scanbridge-en.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/scanbridge-en.vtt"
+      }
+    },
+    "zh-Hans": {
+      "title": "用 000731 测试表格录入",
+      "steps": [
+        "先配对兼容的蓝牙主机，使用美式英文键盘，核对试打内容 Sb-007_9。 先把空白列设为文本格式。",
+        "选中空白单元格，再做表格测试。",
+        "核对开头的零和下一格位置。 Enter 通常向下，Tab 通常向右。请以当前表格的实际移动方向为准。"
+      ],
+      "illustration": {
+        "file": "/download/learn/scanbridge-zh-hans.mp4",
+        "poster": "/download/learn/scanbridge-zh-hans.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/scanbridge-zh-hans.vtt"
+      }
+    },
+    "zh-Hant": {
+      "title": "用 000731 測試試算表輸入",
+      "steps": [
+        "先配對相容的藍牙主機，使用美式英文鍵盤，核對試打內容 Sb-007_9。 先把空白欄設為文字格式。",
+        "選取空白儲存格，再做表格測試。",
+        "核對開頭的零和下一格位置。 Enter 通常向下，Tab 通常向右。請以目前試算表的實際移動方向為準。"
+      ],
+      "illustration": {
+        "file": "/download/learn/scanbridge-zh-hant.mp4",
+        "poster": "/download/learn/scanbridge-zh-hant.jpg",
+        "seconds": 18,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/learn/scanbridge-zh-hant.vtt"
+      }
+    }
   }
 }
