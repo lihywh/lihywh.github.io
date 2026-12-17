@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "picpuzzle-android-2.4-v9",
-    "asset": "PicPuzzle-2.4-9.apk",
-    "version": "2.4",
+    "tag": "picpuzzle-android-2.5-v10",
+    "asset": "PicPuzzle-2.5-10.apk",
+    "version": "2.5",
     "min_android": "10+",
-    "size_bytes": 11181005,
-    "sha256": "bda42bdcfc038220a0e1d50ed6babf8a182de8f8fe59044c837450db6bb27df2"
+    "size_bytes": 21094752,
+    "sha256": "5340e5ef76dff4bff8223bab773e4ebbe1f66f3c32cfe697671de35a1fe09b71"
   },
   "stores": [
     {

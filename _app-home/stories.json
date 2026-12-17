@@ -331,7 +331,7 @@
     }
   },
   "junqi": {
-    "version": "1.0.7",
+    "version": "1.0.14",
     "accent": "#373b28",
     "editions": {
       "zh-Hans": {
@@ -489,7 +489,7 @@
     }
   },
   "tea-banqi": {
-    "version": "1.0.3",
+    "version": "1.0.5",
     "accent": "#512f1f",
     "editions": {
       "zh-Hans": {
@@ -651,7 +651,7 @@
     }
   },
   "picpuzzle": {
-    "version": "2.4",
+    "version": "2.5",
     "accent": "#273764",
     "editions": {
       "zh-Hans": {
