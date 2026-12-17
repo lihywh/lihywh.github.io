@@ -331,7 +331,7 @@
     }
   },
   "junqi": {
-    "version": "1.0.14",
+    "version": "1.0.15",
     "accent": "#373b28",
     "editions": {
       "zh-Hans": {
@@ -489,7 +489,7 @@
     }
   },
   "tea-banqi": {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "accent": "#512f1f",
     "editions": {
       "zh-Hans": {

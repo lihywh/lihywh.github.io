@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "junqi-android-1.0.14-v22",
-    "asset": "JunqiTable-1.0.14-22.apk",
-    "version": "1.0.14",
+    "tag": "junqi-android-1.0.15-v24",
+    "asset": "JunqiTable-1.0.15-24.apk",
+    "version": "1.0.15",
     "min_android": "8.0+",
-    "size_bytes": 16792464,
-    "sha256": "c553957eedd4b389766287a98a4a907f9f78cf2b20554b20485c838820d92bbf"
+    "size_bytes": 16828668,
+    "sha256": "a14bdf85d86a2c3abb1152dae1868c94c80e1065d23ee3d3c88a8810e2a051f6"
   },
   "stores": [
     {

@@ -217,7 +217,7 @@
   },
   "/download/junqi/preview.png": {
     "language": "en",
-    "sha256": "464996be09f04bfc7c091b01a1a4df423e6171e4a967493f04023548d9bab4f3"
+    "sha256": "0a3548e6a8085a7b01bf6601753e347786dd949aeb2bdf4391f99ea46443f34c"
   },
   "/download/junqi/screens/en/01.jpg": {
     "language": "en",
@@ -1127,7 +1127,7 @@
   "/download/junqi/screens/zh-hans/v1.0.7-paired.png": {
     "language": "zh-Hans",
     "sha256": "b425861574bceb80dea2fe69d61eeeee727c8917e1a9b984060344ce500d7095",
-    "version": "1.0.14",
+    "version": "1.0.15",
     "capturedVersion": "1.0.7"
   },
   "/download/junqi/screens/zh-hans/v1.0.7-formation.png": {
@@ -1138,19 +1138,19 @@
   "/download/junqi/screens/zh-hans/v1.0.7-engineer.png": {
     "language": "zh-Hans",
     "sha256": "febcda16bd2372269431978d7eeceda653bd297b4e83d77e21817ae82bcb9838",
-    "version": "1.0.14",
+    "version": "1.0.15",
     "capturedVersion": "1.0.7"
   },
   "/download/junqi/screens/zh-hant/v1.0.7-paired.png": {
     "language": "zh-Hant",
     "sha256": "4f3bece655207457af94cb531032e19ec26333778711d460cd5cbb8b2fbe86ce",
-    "version": "1.0.14",
+    "version": "1.0.15",
     "capturedVersion": "1.0.7"
   },
   "/download/junqi/screens/en/v1.0.7-paired.png": {
     "language": "en",
     "sha256": "ce3c57e3b5e821daa6ff316b0181def5e12f7fa64624a66f8e7448b19bda24f5",
-    "version": "1.0.14",
+    "version": "1.0.15",
     "capturedVersion": "1.0.7"
   },
   "/download/jungletable/screens/zh-hans/v1.0.4-crossing.png": {
@@ -1181,13 +1181,13 @@
   "/tea-banqi/screens/zh-hans/v1.0.3-play.png": {
     "language": "zh-Hans",
     "sha256": "41212d9ac60b6cb2327530fc35e253c4fa423f88820e9d8e278fd1ccc492d514",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "capturedVersion": "1.0.3"
   },
   "/tea-banqi/screens/zh-hant/v1.0.3-play.png": {
     "language": "zh-Hant",
     "sha256": "4369636736ab128170b2e4b496f4a0d5f5c003e766f6b046f2ff7ca5bc484ba5",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "capturedVersion": "1.0.3"
   },
   "/download/paperplanes/screens/zh-hans/v1.0.2-clues.png": {
@@ -1427,20 +1427,20 @@
   },
   "/download/junqi/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
-    "sha256": "29bbd028daf50870e13e35946dd765d1d656fdfad0b4682ff88263334478c2d3",
-    "version": "1.0.14",
+    "sha256": "850bfd16e36316a03dc4dda9764ad6dd595d5a7612ed9dcca83e123b6577d889",
+    "version": "1.0.15",
     "source": "/download/junqi/screens/zh-hans/v1.0.7-paired.png"
   },
   "/download/junqi/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
-    "sha256": "a6953cce3bddab18076e3f0fe185f63d3523d18a4bb4d34807cb00b70a909375",
-    "version": "1.0.14",
+    "sha256": "971a51126f5657d7dd6a29ad88682cf0d301480c59afc83ab4ca2b9e14d5d386",
+    "version": "1.0.15",
     "source": "/download/junqi/screens/zh-hant/v1.0.7-paired.png"
   },
   "/download/junqi/screens/en/cover.jpg": {
     "language": "en",
-    "sha256": "8b948a8d3b31271e8aa2a51262e1d529cde0bd10b3474a6cc949043fcbca25f6",
-    "version": "1.0.14",
+    "sha256": "80cd7c09edabf0747e1c54ae056ffe41c1faf7148645b44ecd649a94d897fbc0",
+    "version": "1.0.15",
     "source": "/download/junqi/screens/en/v1.0.7-paired.png"
   },
   "/download/jungletable/screens/zh-hans/cover.jpg": {
@@ -1463,20 +1463,20 @@
   },
   "/tea-banqi/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
-    "sha256": "a02dc7bb6724ae1a325e76cfa9c3ea944cd8d38cf5eb5452f04d27aa67779051",
-    "version": "1.0.5",
+    "sha256": "4410a8896fa20a056b5a3a9b8ee589c794309602e7949af944cb4923f6716a93",
+    "version": "1.0.6",
     "source": "/tea-banqi/screens/zh-hans/v1.0.3-play.png"
   },
   "/tea-banqi/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
-    "sha256": "b3638aaa30dd95708b66eb537be7c3de0f3b51f6a30594b18d953570ea7951d4",
-    "version": "1.0.5",
+    "sha256": "4e3effb059dce616a6b6c5ade52aacc163bbfa332ded2fba99f5a4d0a225dbb4",
+    "version": "1.0.6",
     "source": "/tea-banqi/screens/zh-hant/v1.0.3-play.png"
   },
   "/tea-banqi/screens/en/cover.jpg": {
     "language": "en",
-    "sha256": "6cf8a84385ebdfcc8c679c1f582a3aa34b18315fb03871d35d781062650aacab",
-    "version": "1.0.5",
+    "sha256": "d7a30afc59e2a9e6baa614ab3ca27b9cf1486376783ec14ebf984a4032f754a2",
+    "version": "1.0.6",
     "source": "/tea-banqi/screens/en/02.jpg"
   },
   "/download/paperplanes/screens/zh-hans/cover.jpg": {
