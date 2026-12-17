@@ -1127,7 +1127,8 @@
   "/download/junqi/screens/zh-hans/v1.0.7-paired.png": {
     "language": "zh-Hans",
     "sha256": "b425861574bceb80dea2fe69d61eeeee727c8917e1a9b984060344ce500d7095",
-    "version": "1.0.7"
+    "version": "1.0.14",
+    "capturedVersion": "1.0.7"
   },
   "/download/junqi/screens/zh-hans/v1.0.7-formation.png": {
     "language": "zh-Hans",
@@ -1137,17 +1138,20 @@
   "/download/junqi/screens/zh-hans/v1.0.7-engineer.png": {
     "language": "zh-Hans",
     "sha256": "febcda16bd2372269431978d7eeceda653bd297b4e83d77e21817ae82bcb9838",
-    "version": "1.0.7"
+    "version": "1.0.14",
+    "capturedVersion": "1.0.7"
   },
   "/download/junqi/screens/zh-hant/v1.0.7-paired.png": {
     "language": "zh-Hant",
     "sha256": "4f3bece655207457af94cb531032e19ec26333778711d460cd5cbb8b2fbe86ce",
-    "version": "1.0.7"
+    "version": "1.0.14",
+    "capturedVersion": "1.0.7"
   },
   "/download/junqi/screens/en/v1.0.7-paired.png": {
     "language": "en",
     "sha256": "ce3c57e3b5e821daa6ff316b0181def5e12f7fa64624a66f8e7448b19bda24f5",
-    "version": "1.0.7"
+    "version": "1.0.14",
+    "capturedVersion": "1.0.7"
   },
   "/download/jungletable/screens/zh-hans/v1.0.4-crossing.png": {
     "language": "zh-Hans",
@@ -1177,12 +1181,14 @@
   "/tea-banqi/screens/zh-hans/v1.0.3-play.png": {
     "language": "zh-Hans",
     "sha256": "41212d9ac60b6cb2327530fc35e253c4fa423f88820e9d8e278fd1ccc492d514",
-    "version": "1.0.3"
+    "version": "1.0.5",
+    "capturedVersion": "1.0.3"
   },
   "/tea-banqi/screens/zh-hant/v1.0.3-play.png": {
     "language": "zh-Hant",
     "sha256": "4369636736ab128170b2e4b496f4a0d5f5c003e766f6b046f2ff7ca5bc484ba5",
-    "version": "1.0.3"
+    "version": "1.0.5",
+    "capturedVersion": "1.0.3"
   },
   "/download/paperplanes/screens/zh-hans/v1.0.2-clues.png": {
     "language": "zh-Hans",
@@ -1197,12 +1203,14 @@
   "/download/picpuzzle/screens/zh-hans/v2.4-mixed.png": {
     "language": "zh-Hans",
     "sha256": "3ec1519ac26d14bf1c1eb0c9faea3e8b7d3c5c7a68c423e6424322b47d11a575",
-    "version": "2.4"
+    "version": "2.5",
+    "capturedVersion": "2.4"
   },
   "/download/picpuzzle/screens/zh-hans/v2.4-two-left.png": {
     "language": "zh-Hans",
     "sha256": "49709ce058c11dd3fd73187bffddcb9acfabfe51ef1e7dacc5568140bd14ecff",
-    "version": "2.4"
+    "version": "2.5",
+    "capturedVersion": "2.4"
   },
   "/download/picpuzzle/screens/zh-hans/v2.4-solved.png": {
     "language": "zh-Hans",
@@ -1217,12 +1225,14 @@
   "/download/picpuzzle/screens/en/v2.4-mixed.png": {
     "language": "en",
     "sha256": "9d3963d7b6f28eca4cb34c99373d7a78460e34def325f0696dbb69bb87cc3645",
-    "version": "2.4"
+    "version": "2.5",
+    "capturedVersion": "2.4"
   },
   "/download/picpuzzle/screens/en/v2.4-two-left.png": {
     "language": "en",
     "sha256": "34042c340e926ce14bf9a054c95c1f94b8958abec3e47a161ab3243b86a3a5bc",
-    "version": "2.4"
+    "version": "2.5",
+    "capturedVersion": "2.4"
   },
   "/download/picpuzzle/screens/en/v2.4-solved.png": {
     "language": "en",
@@ -1417,20 +1427,20 @@
   },
   "/download/junqi/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
-    "sha256": "a0eeb0fa0af609f03be74a3dab4910b66729d7dea9f9b595fe0e3e71ca4ef750",
-    "version": "1.0.7",
+    "sha256": "29bbd028daf50870e13e35946dd765d1d656fdfad0b4682ff88263334478c2d3",
+    "version": "1.0.14",
     "source": "/download/junqi/screens/zh-hans/v1.0.7-paired.png"
   },
   "/download/junqi/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
-    "sha256": "7d32842d623207df8d3dc33b4992899b44ba18a46744601815fbea65a3c31081",
-    "version": "1.0.7",
+    "sha256": "a6953cce3bddab18076e3f0fe185f63d3523d18a4bb4d34807cb00b70a909375",
+    "version": "1.0.14",
     "source": "/download/junqi/screens/zh-hant/v1.0.7-paired.png"
   },
   "/download/junqi/screens/en/cover.jpg": {
     "language": "en",
-    "sha256": "36a15db77852358d2fb6c540a65099c06abf0b48f54cf30fd8dabd774d10fec0",
-    "version": "1.0.7",
+    "sha256": "8b948a8d3b31271e8aa2a51262e1d529cde0bd10b3474a6cc949043fcbca25f6",
+    "version": "1.0.14",
     "source": "/download/junqi/screens/en/v1.0.7-paired.png"
   },
   "/download/jungletable/screens/zh-hans/cover.jpg": {
@@ -1453,20 +1463,20 @@
   },
   "/tea-banqi/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
-    "sha256": "0e0333f39113ac0af8365d30f9d5e638f07a05e00bad2ab040b9b8999cbe8d96",
-    "version": "1.0.3",
+    "sha256": "a02dc7bb6724ae1a325e76cfa9c3ea944cd8d38cf5eb5452f04d27aa67779051",
+    "version": "1.0.5",
     "source": "/tea-banqi/screens/zh-hans/v1.0.3-play.png"
   },
   "/tea-banqi/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
-    "sha256": "0ba5c515e2547390df7df43121ede53bce3d7fbdc7ddf39dc758a8089f9e5e12",
-    "version": "1.0.3",
+    "sha256": "b3638aaa30dd95708b66eb537be7c3de0f3b51f6a30594b18d953570ea7951d4",
+    "version": "1.0.5",
     "source": "/tea-banqi/screens/zh-hant/v1.0.3-play.png"
   },
   "/tea-banqi/screens/en/cover.jpg": {
     "language": "en",
-    "sha256": "204c7f85ccbb587ebc465af633f561935b712cc3f6e0d798eca647933eaeb51c",
-    "version": "1.0.3",
+    "sha256": "6cf8a84385ebdfcc8c679c1f582a3aa34b18315fb03871d35d781062650aacab",
+    "version": "1.0.5",
     "source": "/tea-banqi/screens/en/02.jpg"
   },
   "/download/paperplanes/screens/zh-hans/cover.jpg": {
@@ -1489,20 +1499,20 @@
   },
   "/download/picpuzzle/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
-    "sha256": "143e28d883f40fe65406cbc73b62e248e9a43dcff573e589083bd76ffc420aa1",
-    "version": "2.4",
+    "sha256": "a2bc476e585b802589d99d57e83275161c9472300e917656099b55f0eaa8f146",
+    "version": "2.5",
     "source": "/download/picpuzzle/screens/zh-hans/v2.4-mixed.png"
   },
   "/download/picpuzzle/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
-    "sha256": "6f7e46f7fd14375e12428bdf62f65c62ed5f4c4a832062f0d97387dfa4902fa4",
-    "version": "2.4",
+    "sha256": "a485f2cb60d6ecb74bcdaf4ba986200f9a23c36aad6ec1d1258aba611112582e",
+    "version": "2.5",
     "source": "diagram"
   },
   "/download/picpuzzle/screens/en/cover.jpg": {
     "language": "en",
-    "sha256": "96ea5f7a481eda090eb57d99d0817cd081c1935e421ef01ca76e009985069709",
-    "version": "2.4",
+    "sha256": "b8a3b59ae889d442a1635f2d1aae26659fad6509849d25beb488e2bd5b09035c",
+    "version": "2.5",
     "source": "/download/picpuzzle/screens/en/v2.4-mixed.png"
   },
   "/paperfold-studio/screens/zh-hans/cover.jpg": {
