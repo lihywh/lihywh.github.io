@@ -788,5 +788,21 @@
     "targets": [
       "scanbridge"
     ]
+  },
+  "am2612-p0116": {
+    "source": "linkedin",
+    "medium": "organic_social",
+    "entry": "/download/scanbridge/",
+    "targets": [
+      "scanbridge"
+    ]
+  },
+  "am2612-p0117": {
+    "source": "blogger",
+    "medium": "referral",
+    "entry": "/download/scanbridge/",
+    "targets": [
+      "scanbridge"
+    ]
   }
 }
