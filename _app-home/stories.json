@@ -1230,5 +1230,84 @@
         ]
       }
     }
+  },
+  "xiangqi": {
+    "version": "1.0.7",
+    "accent": "#103e34",
+    "editions": {
+      "en": {
+        "title": "The central cannon opening",
+        "headline": "Which pawn lets the cannon capture?",
+        "search": "Try the central cannon opening in Xiangqi Together. Play on one Android device or connect two nearby. Menus are in Simplified Chinese.",
+        "share": "Find the screen between the red cannon and the black pawn. Can your opponent change that line?",
+        "question": "Find the cannon’s screen",
+        "panels": [
+          [
+            "Move",
+            "The cannon can slide along the empty row to the centre."
+          ],
+          [
+            "Capture",
+            "A capture needs exactly one piece in between. Here the red pawn is the screen."
+          ]
+        ],
+        "note": "Black moves next and can change the position. The game interface is in Simplified Chinese.",
+        "hero": "/download/xiangqi/screens/en/select.jpg",
+        "example": "/download/xiangqi/screens/en/play.jpg",
+        "cover": "/download/xiangqi/screens/en/cover.jpg"
+      },
+      "zh-Hans": {
+        "title": "第一手当头炮",
+        "headline": "中路两枚兵卒，谁是炮架？",
+        "search": "在象棋同桌里学走炮二平五。可离线练棋，也能和朋友用同一台设备或两部手机对弈。",
+        "share": "红炮平到中路，隔着自己的兵，为什么能打到对面的卒？",
+        "question": "少一枚兵，炮还能吃吗？",
+        "panels": [
+          [
+            "平移",
+            "从右炮到中路，一路都是空位，炮可以直接平移。"
+          ],
+          [
+            "隔子打卒",
+            "吃子要隔一枚棋。红中兵正好在红炮和黑中卒之间。"
+          ]
+        ],
+        "note": "现在轮到黑方，下一手局面可能会变。",
+        "hero": "/download/xiangqi/screens/zh-hans/select.jpg",
+        "example": "/download/xiangqi/screens/zh-hans/play.jpg",
+        "cover": "/download/xiangqi/screens/zh-hans/cover.jpg",
+        "exercise": [
+          "看例图，从红炮沿中路向上找到黑卒。",
+          "不算起点和目标，数一数中间隔了几枚棋子。",
+          "假设把红中兵移到旁边，红炮还能直接吃到这枚黑卒吗？"
+        ]
+      },
+      "zh-Hant": {
+        "title": "第一手當頭炮",
+        "headline": "中路兩枚兵卒，誰是炮架？",
+        "search": "用象棋同桌練習炮二平五。可離線練棋，也能與朋友共用一台裝置或連接兩支手機對弈。介面為簡體中文。",
+        "share": "紅炮平到中路，隔著自己的兵，為什麼能打到對面的卒？",
+        "question": "少一枚兵，炮還能吃嗎？",
+        "panels": [
+          [
+            "平移",
+            "從右炮到中路，沿途都是空位，炮可以直接平移。"
+          ],
+          [
+            "隔子打卒",
+            "吃子要隔一枚棋。紅中兵正好在紅炮和黑中卒之間。"
+          ]
+        ],
+        "note": "現在輪到黑方，下一手局面可能會變。遊戲介面為簡體中文。",
+        "hero": "/download/xiangqi/screens/zh-hant/select.jpg",
+        "example": "/download/xiangqi/screens/zh-hant/play.jpg",
+        "cover": "/download/xiangqi/screens/zh-hant/cover.jpg",
+        "exercise": [
+          "看例圖，從紅炮沿中路往上找到黑卒。",
+          "不算起點和目標，數一數中間隔了幾枚棋子。",
+          "假設把紅中兵移到旁邊，紅炮還能直接吃到這枚黑卒嗎？"
+        ]
+      }
+    }
   }
 }

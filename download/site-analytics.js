@@ -87,7 +87,8 @@
         "apkmanager",
         "rideledger",
         "chesstable",
-        "scanbridge"
+        "scanbridge",
+        "xiangqi"
       ]
     },
     "guide-0001": {
@@ -865,6 +866,14 @@
       "targets": [
         "scanbridge"
       ]
+    },
+    "guide-0031": {
+      "source": "website",
+      "medium": "referral",
+      "entry": "/guides/xiangqi/",
+      "targets": [
+        "xiangqi"
+      ]
     }
   };
   const destinations = {
@@ -887,6 +896,11 @@
       "app": "com.amao.chesstable",
       "path": "/download/chesstable/",
       "guide": "/guides/chesstable/"
+    },
+    "xiangqi": {
+      "app": "com.amao.xiangqi",
+      "path": "/download/xiangqi/",
+      "guide": "/guides/xiangqi/"
     },
     "junqi": {
       "app": "com.amao.junqi",

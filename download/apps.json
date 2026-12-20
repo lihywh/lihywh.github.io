@@ -31,6 +31,13 @@
     "group": "game"
   },
   {
+    "page": "/download/xiangqi/",
+    "en": "Xiangqi Together",
+    "hans": "象棋同桌",
+    "hant": "象棋同桌",
+    "group": "game"
+  },
+  {
     "page": "/download/junqi/",
     "en": "Junqi Table",
     "hans": "军棋同桌",

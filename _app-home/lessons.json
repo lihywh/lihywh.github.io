@@ -762,5 +762,55 @@
         "captions": "/download/learn/scanbridge-zh-hant.vtt"
       }
     }
+  },
+  "xiangqi": {
+    "en": {
+      "title": "Play your first cannon move",
+      "steps": [
+        "On the home screen, tap 双人同屏 to share a board.",
+        "Tap 文字 for traditional pieces. With Red at the bottom, select the right cannon.",
+        "Tap the green dot just below the central red pawn. Check for 炮二平五 and pass the phone to Black."
+      ],
+      "illustration": {
+        "file": "/download/xiangqi/screens/en/lesson.mp4",
+        "poster": "/download/xiangqi/screens/en/poster.jpg",
+        "captions": "/download/xiangqi/screens/en/lesson.vtt",
+        "seconds": 15,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "zh-Hans": {
+      "title": "走出炮二平五",
+      "steps": [
+        "在首页点「双人同屏」。",
+        "点上方的「文字」，红方在下，选中右边的红炮。",
+        "点红方中兵正下方的绿点。看到「炮二平五」，把手机交给黑方。"
+      ],
+      "illustration": {
+        "file": "/download/xiangqi/screens/zh-hans/lesson.mp4",
+        "poster": "/download/xiangqi/screens/zh-hans/poster.jpg",
+        "captions": "/download/xiangqi/screens/zh-hans/lesson.vtt",
+        "seconds": 15,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "zh-Hant": {
+      "title": "試走當頭炮",
+      "steps": [
+        "在首頁點「双人同屏」。",
+        "點上方的「文字」，紅方在下，選取右邊的紅炮。",
+        "點紅方中兵正下方的綠點。看到「炮二平五」後，把手機交給黑方。"
+      ],
+      "illustration": {
+        "file": "/download/xiangqi/screens/zh-hant/lesson.mp4",
+        "poster": "/download/xiangqi/screens/zh-hant/poster.jpg",
+        "captions": "/download/xiangqi/screens/zh-hant/lesson.vtt",
+        "seconds": 15,
+        "width": 1280,
+        "height": 720
+      }
+    }
   }
 }

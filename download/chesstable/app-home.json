@@ -6,7 +6,18 @@
   "icon": "/download/chesstable/icon.png",
   "description": "Play offline against four computer levels, pass one phone or connect two over local Wi-Fi or Bluetooth. Review a game and replay a turning point. The interface is in Simplified Chinese.",
   "privacy_policy": "/download/chesstable/privacy.html",
-  "stores": [],
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.chesstable",
+      "status": "public"
+    },
+    {
+      "name": "Samsung Galaxy Store",
+      "url": "https://galaxystore.samsung.com/detail/com.amao.chesstable",
+      "status": "public"
+    }
+  ],
   "preview_image": {
     "path": "/download/chesstable/screens/en/cover.jpg",
     "width": 1200,

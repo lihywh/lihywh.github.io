@@ -2,6 +2,7 @@ const COUNT_TIME_ZONE = 'Asia/Shanghai';
 const COUNT_KEYS = new Set([
   'home',
   'aMao.apkManager',
+  'com.amao.chesstable',
   'com.amao.dash',
   'com.amao.gomoku',
   'com.amao.gopad',
@@ -14,6 +15,7 @@ const COUNT_KEYS = new Set([
   'com.amao.scanbridge',
   'com.amao.reversi',
   'com.amao.teabanqi',
+  'com.amao.xiangqi',
   'cycling.rideledger.app',
 ]);
 

@@ -73,5 +73,10 @@
     "en": "Test a spreadsheet with the ID 000731",
     "zh-Hans": "用 000731 测试表格录入",
     "zh-Hant": "用 000731 測試試算表輸入"
+  },
+  "xiangqi": {
+    "en": "Share one board and see how a red pawn helps a cannon attack.",
+    "zh-Hans": "同屏走一步当头炮，找出帮红炮打黑卒的那枚棋子。",
+    "zh-Hant": "同桌走一步當頭炮，找出幫紅炮打黑卒的那枚棋子。"
   }
 }

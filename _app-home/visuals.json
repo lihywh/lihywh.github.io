@@ -1823,5 +1823,123 @@
   "/download/learn/scanbridge-zh-hant.vtt": {
     "language": "zh-Hant",
     "sha256": "3efa26ceae49216fa342e879796a28c4b6139f49f095e11a661fbefa0634a5e2"
+  },
+  "/download/xiangqi/screens/en/lesson.mp4": {
+    "language": "en",
+    "sha256": "47e6325c3d294c05682956c92948f8614ce33c50f9dcbc80bfda6c928ef63a2d",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/en/lesson.vtt": {
+    "language": "en",
+    "sha256": "e389ce4cc40c48e17dc39029798ff563e7504150d0404fb8e061cd86a9a00549",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/en/play.jpg": {
+    "language": "en",
+    "sha256": "80c0353318f1ba9e6c817e8cd552643f2479054ff1ba00547ba8117b1cd96963",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/en/poster.jpg": {
+    "language": "en",
+    "sha256": "32a512d03954ebeee33cd4a4d3079194e8a31f8f5054c3fed9988d7948534d30",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/en/select.jpg": {
+    "language": "en",
+    "sha256": "565b8ffca4cfb442b2b194b84e4b04e7df0d2d6b625af7677dc4fdfecff329a8",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/zh-hans/lesson.mp4": {
+    "language": "zh-Hans",
+    "sha256": "b5cc33356280c7760a79da77e86ac586893a7a4989fa4704b81331a343dbfa1e",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/zh-hans/lesson.vtt": {
+    "language": "zh-Hans",
+    "sha256": "a73e21ec4bae2f0d80c531969fc0fecdd664e163c07ae8d7f2174abaee9d5e78",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/zh-hans/play.jpg": {
+    "language": "zh-Hans",
+    "sha256": "64d5a92d13a93ec2af8c480ea36672460512ed16973efb5d8f5bd9e92d807385",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/zh-hans/poster.jpg": {
+    "language": "zh-Hans",
+    "sha256": "e0268f8d177008b9151c542188df9deba5bd773946a948b7d4873088d18e5b50",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/zh-hans/select.jpg": {
+    "language": "zh-Hans",
+    "sha256": "c713fd69511ee0f7149f180b67b03aa3cb534acaec4ca92d2805d69b3da4b785",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/zh-hant/lesson.mp4": {
+    "language": "zh-Hant",
+    "sha256": "640f05aba4e8668f982d93f124ef44b5f294adc4702a61b2fff29920f0daed04",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/zh-hant/lesson.vtt": {
+    "language": "zh-Hant",
+    "sha256": "dce4a24795a0191bf6ea170e0fd81c6e9e755c554d88720e765b6392b025b00f",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/zh-hant/play.jpg": {
+    "language": "zh-Hant",
+    "sha256": "c14837e1aab1fb5a20e869e0cb1df5cbacf4e341b86d6d8d3708097a72560da9",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/zh-hant/poster.jpg": {
+    "language": "zh-Hant",
+    "sha256": "cc199e82dffd1721bf98005fae1c7705553870296bd868f5c42818410755de80",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/zh-hant/select.jpg": {
+    "language": "zh-Hant",
+    "sha256": "ccce55e270edda0eb02cda2c0e387939bad19cc9e1b2c79585f70fc8a0bf658f",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "5fa3b30ff20df8756f427cfe1c35bac6f888d571b2c483b3bdc20439961819da",
+    "version": "1.0.7",
+    "source": "/download/xiangqi/screens/en/select.jpg"
+  },
+  "/download/xiangqi/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "2015eaac992f8a16434bd23462193088ce5d811c16be219fa93d0d60a9efcf9c",
+    "version": "1.0.7",
+    "source": "/download/xiangqi/screens/zh-hans/select.jpg"
+  },
+  "/download/xiangqi/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "e99147a2fed3b2798574b52ed07aa0ec05a6d7109ed3bc340e8361e0440c2182",
+    "version": "1.0.7",
+    "source": "/download/xiangqi/screens/zh-hant/select.jpg"
+  },
+  "/download/xiangqi/screens/en/boards.jpg": {
+    "language": "en",
+    "sha256": "cb8920e1c92833b182bbb1a969414c1d8eff24fac78b7b2ad692faeff9d66e61",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/wood.jpg": {
+    "language": "zh-Hans",
+    "sha256": "ab2584413c4d53456ac8fc71d70fbffa35956ee098f007a69420298ac689ef79",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/classic.jpg": {
+    "language": "zh-Hans",
+    "sha256": "5606e4ffebc9c9374c500d5bd9755e1ad36a0039e0260c0a2e3dfadc0961430b",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/computer.jpg": {
+    "language": "zh-Hans",
+    "sha256": "75254edd82b6534047d3128c90db13e4fb1bd1c8f2ffc35ea2976e05118165fd",
+    "version": "1.0.7"
+  },
+  "/download/xiangqi/screens/zh-hant/boards.jpg": {
+    "language": "zh-Hant",
+    "sha256": "e9cc544046813abcf1d43cfd6de7e1f02dda139d07a7f64ee1427dff8f82396f",
+    "version": "1.0.7"
   }
 }
