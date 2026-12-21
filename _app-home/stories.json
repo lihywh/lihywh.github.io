@@ -568,7 +568,7 @@
     }
   },
   "paperplanes": {
-    "version": "1.0.2",
+    "version": "1.1.0",
     "accent": "#233c58",
     "editions": {
       "zh-Hans": {
@@ -623,7 +623,7 @@
           "E5 ·　空格",
           "排除機翼同時經過兩格的擺法"
         ],
-        "interface": "英文",
+        "interface": "繁體中文",
         "cover": "/download/paperplanes/screens/zh-hant/cover.jpg",
         "title": "藏好三架飛機，輪流猜機頭"
       },
