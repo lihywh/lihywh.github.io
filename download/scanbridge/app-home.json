@@ -11,14 +11,20 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "scanbridge-android-1.0.0-v6",
-    "asset": "ScanBridge-1.0.0-6.apk",
-    "version": "1.0.0",
+    "tag": "scanbridge-android-1.0.1-v7",
+    "asset": "ScanBridge-1.0.1-7.apk",
+    "version": "1.0.1",
     "min_android": "9.0+",
-    "size_bytes": 14586087,
-    "sha256": "27ab8011e939150d5546d109ac76e30fcfc9c6755acf734a27f407c8b458d184"
+    "size_bytes": 14618855,
+    "sha256": "b6fd7ad8e07c7a39b801758ae12bf9cda323ecad0119de4f7182d63b156ef86f"
   },
-  "stores": [],
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.scanbridge",
+      "status": "public"
+    }
+  ],
   "privacy_policy": "/download/scanbridge/privacy.html",
   "name": "ScanBridge",
   "description": "Scan an ID on your Android phone and type it into the focused field on a paired computer. Test the US keyboard layout first.",
