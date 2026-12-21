@@ -589,11 +589,11 @@
         "note": "一次命中也可能属于另一架飞机。先排除不可能的位置，再判断机头。",
         "exercise": [
           "打开单人练习，确认摆位。观察本页示例的 E6 和 E5，先写下叉和圆点分别代表什么。",
-          "在纸上画出一条必须同时经过 E5、E6 的竖直机翼，再画一条只经过 E6 的横向机翼。",
+          "画一条同时穿过 E5、E6 的竖直机翼，再画一条穿过 E5 的横向机翼。",
           "擦去撞上圆点的那一条。为另一条机翼选一个新格子，分别推演猜中和猜空会排除什么。"
         ],
-        "hero": "/download/paperplanes/screens/zh-hans/v1.0.2-clues.png",
-        "example": "/download/paperplanes/screens/zh-hans/v1.0.2-clues.png",
+        "hero": "/download/paperplanes/screens/zh-hans/v1.1.0-clues.png",
+        "example": "/download/paperplanes/screens/zh-hans/v1.1.0-clues.png",
         "cover": "/download/paperplanes/screens/zh-hans/cover.jpg",
         "title": "藏好三架飞机，轮流猜机头"
       },
@@ -643,8 +643,8 @@
           ]
         ],
         "note": "A hit could belong to a different plane. Keep more than one possible nose in mind.",
-        "hero": "/download/paperplanes/screens/en/02.jpg",
-        "example": "/download/paperplanes/screens/en/02.jpg",
+        "hero": "/download/paperplanes/screens/en/v1.1.0-clues.png",
+        "example": "/download/paperplanes/screens/en/v1.1.0-clues.png",
         "cover": "/download/paperplanes/screens/en/cover.jpg",
         "title": "Hide three planes and hunt for the noses"
       }

@@ -49,10 +49,10 @@
           "caption": "Place your planes"
         },
         {
-          "path": "/download/paperplanes/screens/en/02.jpg",
-          "width": 810,
-          "height": 1800,
-          "caption": "Guess the coordinates"
+          "path": "/download/paperplanes/screens/en/v1.1.0-clues.png",
+          "width": 3096,
+          "height": 2064,
+          "caption": "A hit at C3. Where could the nose be?"
         },
         {
           "path": "/download/paperplanes/screens/en/03.jpg",
@@ -90,13 +90,13 @@
     }
   },
   "name": "纸上猜飞机",
-  "description": "E6 猜中机身，正上方的 E5 却是空的。一架机翼竖着穿过这两格的飞机，已经可以从草稿上划掉了。",
+  "description": "E5 猜中机身，正下方的 E6 却是空的。如果你画的机翼竖着穿过这两格，就可以把它从草稿上划掉了。",
   "screenshots": [
     {
-      "path": "/download/paperplanes/screens/zh-hans/v1.0.2-clues.png",
-      "width": 780,
-      "height": 1600,
-      "caption": "单人练习里，E6 是叉，E5 是圆点。E5 不能落在机翼上。"
+      "path": "/download/paperplanes/screens/zh-hans/v1.1.0-clues.png",
+      "width": 1440,
+      "height": 2960,
+      "caption": "单人练习里，E5 是叉，E6 是圆点。机翼不能穿过 E6。"
     },
     {
       "path": "/download/paperplanes/screens/zh-hans/01.jpg",

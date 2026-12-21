@@ -1487,21 +1487,21 @@
   },
   "/download/paperplanes/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
-    "sha256": "55d4568239ce6ff8089f95d8ab45d982b242e692e38ae84ff7529662fa281c79",
-    "version": "1.0.2",
-    "source": "/download/paperplanes/screens/zh-hans/v1.0.2-clues.png"
+    "sha256": "41d040d6c256485de1cee3c6f2db2086f51bc8ca84d2d37db9e9a2778a9bba20",
+    "version": "1.1.0",
+    "source": "/download/paperplanes/screens/zh-hans/v1.1.0-clues.png"
   },
   "/download/paperplanes/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
-    "sha256": "f64db515b02dc3d7fd61360f0d3b7a37b42335571db00e9952a7b2e5252be7f1",
-    "version": "1.0.2",
+    "sha256": "4e7b997e34475fb5a09977834c879ba1d3662d125a349f7026d5a4b4eb378055",
+    "version": "1.1.0",
     "source": "diagram"
   },
   "/download/paperplanes/screens/en/cover.jpg": {
     "language": "en",
-    "sha256": "ac4df4298879dbba06d6d9212f78926787e906c6509a7277b4a1246dc302b481",
-    "version": "1.0.2",
-    "source": "/download/paperplanes/screens/en/02.jpg"
+    "sha256": "77cc2728187a52fcd08b0b4395a15b8b3bad91c3f360fcca408b2dc42d0841ea",
+    "version": "1.1.0",
+    "source": "/download/paperplanes/screens/en/v1.1.0-clues.png"
   },
   "/download/picpuzzle/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
@@ -1947,5 +1947,15 @@
     "language": "zh-Hant",
     "sha256": "e9cc544046813abcf1d43cfd6de7e1f02dda139d07a7f64ee1427dff8f82396f",
     "version": "1.0.7"
+  },
+  "/download/paperplanes/screens/zh-hans/v1.1.0-clues.png": {
+    "language": "zh-Hans",
+    "sha256": "bb9d2b94701ea21e15fafbf070e28bb71909ec989f6b03d4d37989220cc4e643",
+    "version": "1.1.0"
+  },
+  "/download/paperplanes/screens/en/v1.1.0-clues.png": {
+    "language": "en",
+    "sha256": "d1a50df03b4176e335597bb8955d4f1a5335ad070bd952ed0b93d90bb6e9e1d3",
+    "version": "1.1.0"
   }
 }
