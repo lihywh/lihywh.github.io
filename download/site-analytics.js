@@ -1059,7 +1059,7 @@
   const noAds = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
   let choice;
   let tagLoaded = false;
-  let pendingTag = null;
+  let keepPageUntil = 0;
   let counted = false;
 
   function recordPageOpen() {
@@ -1097,8 +1097,8 @@
       const tag = document.createElement('script');
       tag.async = true;
       tag.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
-      pendingTag = tag;
-      tag.onload = tag.onerror = () => { if (pendingTag === tag) pendingTag = null; };
+      keepPageUntil = Date.now() + 5000;
+      tag.onload = tag.onerror = () => { keepPageUntil = 0; };
       document.head.append(tag);
     }
     if (!counted) {
@@ -1170,7 +1170,7 @@
   });
 
   function keepPage(e, a, u) {
-    if (!pendingTag || choice !== 'allow' || e.defaultPrevented ||
+    if (Date.now() >= keepPageUntil || choice !== 'allow' || e.defaultPrevented ||
         !e.isTrusted || e.type !== 'click' || e.button !== 0 ||
         e.detail < 1 ||
         e.ctrlKey || e.metaKey || e.shiftKey || e.altKey ||

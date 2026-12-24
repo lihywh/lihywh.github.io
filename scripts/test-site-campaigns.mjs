@@ -10,7 +10,7 @@ function loadPage({
   packageId = 'com.amao.gopad', preference, existingReferrer,
 } = {}) {
   const clickHandlers = {};
-  let tag;
+  let tag, clock = 100;
   const choices = {};
   const fetches = [];
   const preferenceStore = new Map(preference ? [['amao-website-analytics-v1', preference]] : []);
@@ -41,7 +41,7 @@ function loadPage({
   const location = new URL('https://lihywh.github.io/download/example/' + search);
   const window = { addEventListener() {} };
   runInNewContext(script, {
-    URL, URLSearchParams, setTimeout, window, document, location,
+    URL, URLSearchParams, setTimeout, Date: class extends Date { static now() { return clock; } }, window, document, location,
     fetch(url, options) { fetches.push({ url, ...options }); return Promise.resolve(); },
     localStorage: {
       getItem: key => preferenceStore.get(key), setItem: (key, value) => preferenceStore.set(key, value),
@@ -53,6 +53,7 @@ function loadPage({
   });
   return {
     direct, apk, choices, fetches,
+    tick: ms => { clock += ms; },
     settle: name => tag[name](),
     press: (link, extra) => clickHandlers.click({ type: 'click', isTrusted: true, button: 0, detail: 1,
       target: { closest: () => link }, ...extra }),
@@ -172,7 +173,8 @@ test('keep the queue alive only for eligible activations during consented tag lo
     page.press(a);
     assert.equal(a.target, undefined);
     page.choices.allow();
-    page.settle(kind === 'apk' ? 'onerror' : 'onload');
+    if (kind === 'galaxy') page.tick(5100);
+    else page.settle(kind === 'apk' ? 'onerror' : 'onload');
     page.press(a);
     assert.equal(a.target, undefined);
   }
