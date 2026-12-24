@@ -1059,6 +1059,7 @@
   const noAds = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
   let choice;
   let tagLoaded = false;
+  let pendingTag = null;
   let counted = false;
 
   function recordPageOpen() {
@@ -1096,6 +1097,8 @@
       const tag = document.createElement('script');
       tag.async = true;
       tag.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
+      pendingTag = tag;
+      tag.onload = tag.onerror = () => { if (pendingTag === tag) pendingTag = null; };
       document.head.append(tag);
     }
     if (!counted) {
@@ -1166,6 +1169,28 @@
     }
   });
 
+  function keepPage(e, a, u) {
+    if (!pendingTag || choice !== 'allow' || e.defaultPrevented ||
+        !e.isTrusted || e.type !== 'click' || e.button !== 0 ||
+        e.detail < 1 ||
+        e.ctrlKey || e.metaKey || e.shiftKey || e.altKey ||
+        u.protocol !== 'https:' || u.origin === location.origin ||
+        a.hasAttribute('download')) return;
+    const t = a.getAttribute('target'), r = a.getAttribute('rel');
+    const base = document.querySelector('base[target]')?.target;
+    if (!['', '_self'].includes((t || base || '').toLowerCase())) return;
+
+    // Let a trusted tap follow its original URL while the consented tag initializes.
+    a.target = '_blank';
+    a.relList.add('noopener');
+    const rel = a.getAttribute('rel');
+    setTimeout(() => {
+      for (const [k, old, set] of [['target', t, '_blank'], ['rel', r, rel]])
+        if (a.getAttribute(k) === set)
+          old === null ? a.removeAttribute(k) : a.setAttribute(k, old);
+    }, 0);
+  }
+
   function recordInstallClick(event) {
     if (choice !== 'allow' || event.defaultPrevented || (event.type === 'auxclick' && event.button !== 1)) return;
     if (ownGuide && campaignActive) {
@@ -1186,6 +1211,7 @@
     const attribution = directGuide ? {app_campaign:ownGuide,app_campaign_source:'website'}
       : campaignActive && allowedPackage(appPackage) ? campaignFields : {};
     window.gtag('event', name, { ...context, ...attribution, app_package: appPackage });
+    keepPage(event, link, url);
   }
   document.addEventListener('click', recordInstallClick);
   document.addEventListener('auxclick', recordInstallClick);

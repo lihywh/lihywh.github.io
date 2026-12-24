@@ -31,3 +31,20 @@
 .analytics-choices button:hover { background: #ecf5f0; }
 .analytics-choices button[aria-pressed="true"] { color: #fff; background: #22594b; }
 .analytics-settings :focus-visible { outline: 3px solid #22594b; outline-offset: 3px; }
+
+/* Keep both choices visible together without covering the first install action. */
+@media (max-width: 40rem) {
+  .analytics-settings[data-pending] {
+    width: calc(100% - 1rem);
+    padding: .5rem .65rem;
+    bottom: max(.25rem, env(safe-area-inset-bottom));
+    font-size: .8125rem;
+    line-height: 1.35;
+  }
+  .analytics-settings p { margin: .35rem 0; }
+  .analytics-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .analytics-choices button { overflow-wrap: anywhere; padding: .25rem; }
+}
+@media (max-height: 32rem) {
+  .analytics-settings[data-pending] { position: static; }
+}

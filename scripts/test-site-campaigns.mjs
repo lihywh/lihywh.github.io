@@ -10,6 +10,7 @@ function loadPage({
   packageId = 'com.amao.gopad', preference, existingReferrer,
 } = {}) {
   const clickHandlers = {};
+  let tag;
   const choices = {};
   const fetches = [];
   const preferenceStore = new Map(preference ? [['amao-website-analytics-v1', preference]] : []);
@@ -34,13 +35,13 @@ function loadPage({
       return null;
     },
     title: 'Pilot app', referrer: '', cookie: '',
-    createElement: () => ({}), head: { append() {} },
+    createElement: () => ({}), head: { append(el) { tag = el; } },
     addEventListener(event, handler) { clickHandlers[event] = handler; },
   };
   const location = new URL('https://lihywh.github.io/download/example/' + search);
   const window = { addEventListener() {} };
   runInNewContext(script, {
-    URL, URLSearchParams, window, document, location,
+    URL, URLSearchParams, setTimeout, window, document, location,
     fetch(url, options) { fetches.push({ url, ...options }); return Promise.resolve(); },
     localStorage: {
       getItem: key => preferenceStore.get(key), setItem: (key, value) => preferenceStore.set(key, value),
@@ -52,6 +53,9 @@ function loadPage({
   });
   return {
     direct, apk, choices, fetches,
+    settle: name => tag[name](),
+    press: (link, extra) => clickHandlers.click({ type: 'click', isTrusted: true, button: 0, detail: 1,
+      target: { closest: () => link }, ...extra }),
     commands: () => (window.dataLayer ?? []).map(args => Array.from(args)),
     click: link => clickHandlers.click({ type: 'click', target: { closest: () => link } }),
   };
@@ -131,4 +135,45 @@ test('other packages, arbitrary query values, and an existing Play referrer stay
   assert.equal(unknown.commands().find(([kind]) => kind === 'event')[2].app_campaign, undefined);
   const existing = loadPage({ preference: 'allow', existingReferrer: 'utm_source=original' });
   assert.equal(referrer(existing.direct).get('utm_source'), 'original');
+});
+
+test('keep the queue alive only for eligible activations during consented tag loading', async () => {
+  for (const kind of ['apk', 'play', 'galaxy']) {
+    const page = loadPage({ search: '' });
+    const a = kind === 'apk' ? page.apk : page.direct;
+    if (kind === 'galaxy') a.href = 'https://galaxystore.samsung.com/detail/com.amao.gopad';
+    const href = a.href;
+    Object.assign(a, {
+      rel: 'nofollow', getAttribute: key => a[key] ?? null, hasAttribute: key => key in a,
+      relList: { add: token => { a.rel += ' ' + token; } },
+      setAttribute: (key, val) => { a[key] = val; }, removeAttribute: key => { delete a[key]; },
+    });
+    page.press(a);
+    assert.equal(a.target, undefined);
+    page.choices.allow();
+    for (const extra of [{isTrusted:false},{ctrlKey:true},{shiftKey:true},{detail:0},{button:1},{defaultPrevented:true}]) {
+      page.press(a, extra);
+      assert.equal(a.target, undefined);
+    }
+    a.download = '';
+    page.press(a);
+    assert.equal(a.target, undefined);
+    delete a.download;
+    const count = page.commands().length;
+    page.press(a, {pointerType:'touch'});
+    assert.equal(page.commands().length, count + 1);
+    assert.equal(a.target, '_blank');
+    assert.equal(a.rel, 'nofollow noopener');
+    assert.equal(a.href, href);
+    await new Promise(resolve => setTimeout(resolve, 5));
+    assert.equal(a.target, undefined);
+    assert.equal(a.rel, 'nofollow');
+    page.choices.decline();
+    page.press(a);
+    assert.equal(a.target, undefined);
+    page.choices.allow();
+    page.settle(kind === 'apk' ? 'onerror' : 'onload');
+    page.press(a);
+    assert.equal(a.target, undefined);
+  }
 });
