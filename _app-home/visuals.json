@@ -1082,23 +1082,26 @@
   "/download/gomoku/screens/zh-hans/v1.9.10-daily.png": {
     "language": "zh-Hans",
     "sha256": "4f80798fe637369df99a54bfe289c996dd11006c55e24a4fac8db6283ec9ed8b",
-    "version": "1.9.10"
+    "version": "1.9.14",
+    "captured_version": "1.9.10"
   },
   "/download/gomoku/screens/zh-hant/v1.9.10-daily.png": {
     "language": "zh-Hant",
     "sha256": "52cc70aab94d6f08bf3a9f3ff62b8fbc5cf0b5a6a2b30d260e112297d6f78421",
-    "version": "1.9.10"
+    "version": "1.9.14",
+    "captured_version": "1.9.10"
   },
   "/download/gomoku/screens/en/v1.9.10-daily.png": {
     "language": "en",
     "sha256": "7287417895006ca3dd2229409691af04457f5e1235629d4e589f5432b14b053c",
-    "version": "1.9.10"
+    "version": "1.9.14",
+    "captured_version": "1.9.10"
   },
   "/download/gopad/screens/zh-hans/v0.2.8-move-6.png": {
     "language": "zh-Hans",
     "sha256": "d3c60a4ba062af013ce0db675c0227f8121b57f32380fad4cc304c3a97ae8874",
     "captured_version": "0.2.8",
-    "version": "0.2.10"
+    "version": "0.2.12"
   },
   "/download/gopad/screens/zh-hans/v0.2.8-move-7.png": {
     "language": "zh-Hans",
@@ -1110,7 +1113,7 @@
     "language": "zh-Hant",
     "sha256": "7a8e27136504715dc1dcaaa0fb65acb55fa35b681a98016865cef84ec4afe41c",
     "captured_version": "0.2.8",
-    "version": "0.2.10"
+    "version": "0.2.12"
   },
   "/download/gopad/screens/zh-hant/v0.2.8-move-7.png": {
     "language": "zh-Hant",
@@ -1122,7 +1125,7 @@
     "language": "en",
     "sha256": "f69e82746ba67c09c1bcd271ede356845492fc24347b6b33018547937e26b4b6",
     "captured_version": "0.2.8",
-    "version": "0.2.10"
+    "version": "0.2.12"
   },
   "/download/gopad/screens/en/v0.2.8-move-7.png": {
     "language": "en",
@@ -1133,7 +1136,7 @@
   "/download/junqi/screens/zh-hans/v1.0.7-paired.png": {
     "language": "zh-Hans",
     "sha256": "b425861574bceb80dea2fe69d61eeeee727c8917e1a9b984060344ce500d7095",
-    "version": "1.0.15",
+    "version": "1.0.16",
     "capturedVersion": "1.0.7"
   },
   "/download/junqi/screens/zh-hans/v1.0.7-formation.png": {
@@ -1144,25 +1147,26 @@
   "/download/junqi/screens/zh-hans/v1.0.7-engineer.png": {
     "language": "zh-Hans",
     "sha256": "febcda16bd2372269431978d7eeceda653bd297b4e83d77e21817ae82bcb9838",
-    "version": "1.0.15",
+    "version": "1.0.16",
     "capturedVersion": "1.0.7"
   },
   "/download/junqi/screens/zh-hant/v1.0.7-paired.png": {
     "language": "zh-Hant",
     "sha256": "4f3bece655207457af94cb531032e19ec26333778711d460cd5cbb8b2fbe86ce",
-    "version": "1.0.15",
+    "version": "1.0.16",
     "capturedVersion": "1.0.7"
   },
   "/download/junqi/screens/en/v1.0.7-paired.png": {
     "language": "en",
     "sha256": "ce3c57e3b5e821daa6ff316b0181def5e12f7fa64624a66f8e7448b19bda24f5",
-    "version": "1.0.15",
+    "version": "1.0.16",
     "capturedVersion": "1.0.7"
   },
   "/download/jungletable/screens/zh-hans/v1.0.4-crossing.png": {
     "language": "zh-Hans",
     "sha256": "64472b844af72fe2ccda21ce871065a1874a3ab6111afcf9926f0ab706e12bfb",
-    "version": "1.0.4"
+    "version": "1.1.1",
+    "captured_version": "1.0.4"
   },
   "/download/jungletable/screens/zh-hans/v1.0.4-red.png": {
     "language": "zh-Hans",
@@ -1177,23 +1181,25 @@
   "/download/jungletable/screens/zh-hant/v1.0.4-crossing.png": {
     "language": "zh-Hant",
     "sha256": "3d5f32a9a8dd0701a0715ffbbb9fe6b85e21eba55026e27277d59c9d01f073a0",
-    "version": "1.0.4"
+    "version": "1.1.1",
+    "captured_version": "1.0.4"
   },
   "/download/jungletable/screens/en/v1.0.4-crossing.png": {
     "language": "en",
     "sha256": "bfe34d07624e448cb0fb62b3aa829efac7799c93dad5eac1d978da4c9f210f7c",
-    "version": "1.0.4"
+    "version": "1.1.1",
+    "captured_version": "1.0.4"
   },
   "/tea-banqi/screens/zh-hans/v1.0.3-play.png": {
     "language": "zh-Hans",
     "sha256": "41212d9ac60b6cb2327530fc35e253c4fa423f88820e9d8e278fd1ccc492d514",
-    "version": "1.0.6",
+    "version": "1.0.7",
     "capturedVersion": "1.0.3"
   },
   "/tea-banqi/screens/zh-hant/v1.0.3-play.png": {
     "language": "zh-Hant",
     "sha256": "4369636736ab128170b2e4b496f4a0d5f5c003e766f6b046f2ff7ca5bc484ba5",
-    "version": "1.0.6",
+    "version": "1.0.7",
     "capturedVersion": "1.0.3"
   },
   "/download/paperplanes/screens/zh-hans/v1.0.2-clues.png": {
@@ -1380,20 +1386,23 @@
   "/download/gomoku/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "f03bfa2ef2c4df7b21931dbbe83f5a7d2d946a3a63a95b8a73d4b7e2dac7a1e8",
-    "version": "1.9.10",
-    "source": "/download/gomoku/screens/zh-hans/v1.9.10-daily.png"
+    "version": "1.9.14",
+    "source": "/download/gomoku/screens/zh-hans/v1.9.10-daily.png",
+    "captured_version": "1.9.10"
   },
   "/download/gomoku/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "6287533e4397e980c25bfaa3ea1afe199abc7236f42dbf8ad2b6a9769ee25c9f",
-    "version": "1.9.10",
-    "source": "/download/gomoku/screens/zh-hant/v1.9.10-daily.png"
+    "version": "1.9.14",
+    "source": "/download/gomoku/screens/zh-hant/v1.9.10-daily.png",
+    "captured_version": "1.9.10"
   },
   "/download/gomoku/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "ac7ea23261270dfcc8578a055c9062e826cb660cf1798205a34c3567200967dc",
-    "version": "1.9.10",
-    "source": "/download/gomoku/screens/en/v1.9.10-daily.png"
+    "version": "1.9.14",
+    "source": "/download/gomoku/screens/en/v1.9.10-daily.png",
+    "captured_version": "1.9.10"
   },
   "/download/reversi/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
@@ -1416,92 +1425,107 @@
   "/download/gopad/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "882f461ce8fab14d8d75e4abdd29c20655577a8ec895231c81408b16ccaf84ac",
-    "version": "0.2.10",
-    "source": "/download/gopad/screens/zh-hans/v0.2.8-move-6.png"
+    "version": "0.2.12",
+    "source": "/download/gopad/screens/zh-hans/v0.2.8-move-6.png",
+    "captured_version": "0.2.10"
   },
   "/download/gopad/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "6d7213270f3102ff9162c0e6f9a7ddf179d5fba042cb97682e9844813f80d644",
-    "version": "0.2.10",
-    "source": "/download/gopad/screens/zh-hant/v0.2.8-move-6.png"
+    "version": "0.2.12",
+    "source": "/download/gopad/screens/zh-hant/v0.2.8-move-6.png",
+    "captured_version": "0.2.10"
   },
   "/download/gopad/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "e6110df7a50fb58c17fc39f093c72293ef5af084c114e4f9a05b37afbd9c8bd8",
-    "version": "0.2.10",
-    "source": "/download/gopad/screens/en/v0.2.8-move-6.png"
+    "version": "0.2.12",
+    "source": "/download/gopad/screens/en/v0.2.8-move-6.png",
+    "captured_version": "0.2.10"
   },
   "/download/junqi/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "850bfd16e36316a03dc4dda9764ad6dd595d5a7612ed9dcca83e123b6577d889",
-    "version": "1.0.15",
-    "source": "/download/junqi/screens/zh-hans/v1.0.7-paired.png"
+    "version": "1.0.16",
+    "source": "/download/junqi/screens/zh-hans/v1.0.7-paired.png",
+    "captured_version": "1.0.15"
   },
   "/download/junqi/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "971a51126f5657d7dd6a29ad88682cf0d301480c59afc83ab4ca2b9e14d5d386",
-    "version": "1.0.15",
-    "source": "/download/junqi/screens/zh-hant/v1.0.7-paired.png"
+    "version": "1.0.16",
+    "source": "/download/junqi/screens/zh-hant/v1.0.7-paired.png",
+    "captured_version": "1.0.15"
   },
   "/download/junqi/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "80cd7c09edabf0747e1c54ae056ffe41c1faf7148645b44ecd649a94d897fbc0",
-    "version": "1.0.15",
-    "source": "/download/junqi/screens/en/v1.0.7-paired.png"
+    "version": "1.0.16",
+    "source": "/download/junqi/screens/en/v1.0.7-paired.png",
+    "captured_version": "1.0.15"
   },
   "/download/jungletable/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "1b9893e68629480eb405093c10a4f20bd119fb7f0932989e0e678f7d7658034a",
-    "version": "1.0.4",
-    "source": "/download/jungletable/screens/zh-hans/v1.0.4-crossing.png"
+    "version": "1.1.1",
+    "source": "/download/jungletable/screens/zh-hans/v1.0.4-crossing.png",
+    "captured_version": "1.0.4"
   },
   "/download/jungletable/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "75f11cc1853515b4f36749d4e14ea31ed54a86f8f11d077afcc84f101aafebb9",
-    "version": "1.0.4",
-    "source": "/download/jungletable/screens/zh-hant/v1.0.4-crossing.png"
+    "version": "1.1.1",
+    "source": "/download/jungletable/screens/zh-hant/v1.0.4-crossing.png",
+    "captured_version": "1.0.4"
   },
   "/download/jungletable/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "8112f466b318256c0f6f2a1833afd801998ccd1eb837288dde0e3981c6949e79",
-    "version": "1.0.4",
-    "source": "/download/jungletable/screens/en/v1.0.4-crossing.png"
+    "version": "1.1.1",
+    "source": "/download/jungletable/screens/en/v1.0.4-crossing.png",
+    "captured_version": "1.0.4"
   },
   "/tea-banqi/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "4410a8896fa20a056b5a3a9b8ee589c794309602e7949af944cb4923f6716a93",
-    "version": "1.0.6",
-    "source": "/tea-banqi/screens/zh-hans/v1.0.3-play.png"
+    "version": "1.0.7",
+    "source": "/tea-banqi/screens/zh-hans/v1.0.3-play.png",
+    "captured_version": "1.0.6"
   },
   "/tea-banqi/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "4e3effb059dce616a6b6c5ade52aacc163bbfa332ded2fba99f5a4d0a225dbb4",
-    "version": "1.0.6",
-    "source": "/tea-banqi/screens/zh-hant/v1.0.3-play.png"
+    "version": "1.0.7",
+    "source": "/tea-banqi/screens/zh-hant/v1.0.3-play.png",
+    "captured_version": "1.0.6"
   },
   "/tea-banqi/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "d7a30afc59e2a9e6baa614ab3ca27b9cf1486376783ec14ebf984a4032f754a2",
-    "version": "1.0.6",
-    "source": "/tea-banqi/screens/en/02.jpg"
+    "version": "1.0.7",
+    "source": "/tea-banqi/screens/en/02.jpg",
+    "captured_version": "1.0.6"
   },
   "/download/paperplanes/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "41d040d6c256485de1cee3c6f2db2086f51bc8ca84d2d37db9e9a2778a9bba20",
-    "version": "1.1.0",
-    "source": "/download/paperplanes/screens/zh-hans/v1.1.0-clues.png"
+    "version": "1.1.2",
+    "source": "/download/paperplanes/screens/zh-hans/v1.1.0-clues.png",
+    "captured_version": "1.1.0"
   },
   "/download/paperplanes/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "4e7b997e34475fb5a09977834c879ba1d3662d125a349f7026d5a4b4eb378055",
-    "version": "1.1.0",
-    "source": "diagram"
+    "version": "1.1.2",
+    "source": "diagram",
+    "captured_version": "1.1.0"
   },
   "/download/paperplanes/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "77cc2728187a52fcd08b0b4395a15b8b3bad91c3f360fcca408b2dc42d0841ea",
-    "version": "1.1.0",
-    "source": "/download/paperplanes/screens/en/v1.1.0-clues.png"
+    "version": "1.1.2",
+    "source": "/download/paperplanes/screens/en/v1.1.0-clues.png",
+    "captured_version": "1.1.0"
   },
   "/download/picpuzzle/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
@@ -1634,7 +1658,8 @@
   "/download/chesstable/screens/en/home.jpg": {
     "language": "en",
     "sha256": "3a49bc7af9ed5029055a4a92d76b3cf0e5c62f3720d90b7b79af9aa2770437cf",
-    "version": "1.0.4"
+    "version": "1.1.1",
+    "captured_version": "1.0.4"
   },
   "/download/chesstable/screens/en/lesson.mp4": {
     "language": "en",
@@ -1644,13 +1669,15 @@
   "/download/chesstable/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "42e150a599fb04e8423bab3ec6c7800c4e4b519555688581d461ccfc4f581bdf",
-    "version": "1.0.4",
-    "source": "/download/chesstable/screens/en/home.jpg"
+    "version": "1.1.1",
+    "source": "/download/chesstable/screens/en/home.jpg",
+    "captured_version": "1.0.4"
   },
   "/download/chesstable/screens/en/play.jpg": {
     "language": "en",
     "sha256": "3d5bed910120d891a20ff4198ef4812aaccda75b52b924dbd16a45145a4264c9",
-    "version": "1.0.4"
+    "version": "1.1.1",
+    "captured_version": "1.0.4"
   },
   "/download/chesstable/screens/zh-hans/lesson.vtt": {
     "language": "zh-Hans",
@@ -1665,7 +1692,8 @@
   "/download/chesstable/screens/zh-hans/home.jpg": {
     "language": "zh-Hans",
     "sha256": "16dfbc8552dc1ef1fdc3b63b943a2903bd6cc4d3e7dda8423162d4a0c8e2420c",
-    "version": "1.0.4"
+    "version": "1.1.1",
+    "captured_version": "1.0.4"
   },
   "/download/chesstable/screens/zh-hans/lesson.mp4": {
     "language": "zh-Hans",
@@ -1675,13 +1703,15 @@
   "/download/chesstable/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "62b8f3445060212981afbfb2c661f5ee41b64a17695bc7519d2edd5dffb1aa6e",
-    "version": "1.0.4",
-    "source": "/download/chesstable/screens/zh-hans/home.jpg"
+    "version": "1.1.1",
+    "source": "/download/chesstable/screens/zh-hans/home.jpg",
+    "captured_version": "1.0.4"
   },
   "/download/chesstable/screens/zh-hans/play.jpg": {
     "language": "zh-Hans",
     "sha256": "0e4807f9d9b4221f03eccd4381f1d569d6d325f38d9931658424aa3596db8487",
-    "version": "1.0.4"
+    "version": "1.1.1",
+    "captured_version": "1.0.4"
   },
   "/download/chesstable/screens/zh-hant/lesson.vtt": {
     "language": "zh-Hant",
@@ -1696,7 +1726,8 @@
   "/download/chesstable/screens/zh-hant/home.jpg": {
     "language": "zh-Hant",
     "sha256": "fa9d1243115157124f6748cd1a1c3d76a902417949e391659d6bef313d96bdd5",
-    "version": "1.0.4"
+    "version": "1.1.1",
+    "captured_version": "1.0.4"
   },
   "/download/chesstable/screens/zh-hant/lesson.mp4": {
     "language": "zh-Hant",
@@ -1706,13 +1737,15 @@
   "/download/chesstable/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "3627e9235e1239e1f8661d9d2b0ff23940202bde260e0d776ccd7fbaad283047",
-    "version": "1.0.4",
-    "source": "/download/chesstable/screens/zh-hant/home.jpg"
+    "version": "1.1.1",
+    "source": "/download/chesstable/screens/zh-hant/home.jpg",
+    "captured_version": "1.0.4"
   },
   "/download/chesstable/screens/zh-hant/play.jpg": {
     "language": "zh-Hant",
     "sha256": "3e311487aa78ea10e31b9a589ed9b267d146dddd144aae873aaa166def74c992",
-    "version": "1.0.4"
+    "version": "1.1.1",
+    "captured_version": "1.0.4"
   },
   "/download/apkmanager/screens/en/v4.10-home.png": {
     "language": "en",
@@ -1843,7 +1876,8 @@
   "/download/xiangqi/screens/en/play.jpg": {
     "language": "en",
     "sha256": "80c0353318f1ba9e6c817e8cd552643f2479054ff1ba00547ba8117b1cd96963",
-    "version": "1.0.7"
+    "version": "1.0.8",
+    "captured_version": "1.0.7"
   },
   "/download/xiangqi/screens/en/poster.jpg": {
     "language": "en",
@@ -1853,7 +1887,8 @@
   "/download/xiangqi/screens/en/select.jpg": {
     "language": "en",
     "sha256": "565b8ffca4cfb442b2b194b84e4b04e7df0d2d6b625af7677dc4fdfecff329a8",
-    "version": "1.0.7"
+    "version": "1.0.8",
+    "captured_version": "1.0.7"
   },
   "/download/xiangqi/screens/zh-hans/lesson.mp4": {
     "language": "zh-Hans",
@@ -1868,7 +1903,8 @@
   "/download/xiangqi/screens/zh-hans/play.jpg": {
     "language": "zh-Hans",
     "sha256": "64d5a92d13a93ec2af8c480ea36672460512ed16973efb5d8f5bd9e92d807385",
-    "version": "1.0.7"
+    "version": "1.0.8",
+    "captured_version": "1.0.7"
   },
   "/download/xiangqi/screens/zh-hans/poster.jpg": {
     "language": "zh-Hans",
@@ -1878,7 +1914,8 @@
   "/download/xiangqi/screens/zh-hans/select.jpg": {
     "language": "zh-Hans",
     "sha256": "c713fd69511ee0f7149f180b67b03aa3cb534acaec4ca92d2805d69b3da4b785",
-    "version": "1.0.7"
+    "version": "1.0.8",
+    "captured_version": "1.0.7"
   },
   "/download/xiangqi/screens/zh-hant/lesson.mp4": {
     "language": "zh-Hant",
@@ -1893,7 +1930,8 @@
   "/download/xiangqi/screens/zh-hant/play.jpg": {
     "language": "zh-Hant",
     "sha256": "c14837e1aab1fb5a20e869e0cb1df5cbacf4e341b86d6d8d3708097a72560da9",
-    "version": "1.0.7"
+    "version": "1.0.8",
+    "captured_version": "1.0.7"
   },
   "/download/xiangqi/screens/zh-hant/poster.jpg": {
     "language": "zh-Hant",
@@ -1903,25 +1941,29 @@
   "/download/xiangqi/screens/zh-hant/select.jpg": {
     "language": "zh-Hant",
     "sha256": "ccce55e270edda0eb02cda2c0e387939bad19cc9e1b2c79585f70fc8a0bf658f",
-    "version": "1.0.7"
+    "version": "1.0.8",
+    "captured_version": "1.0.7"
   },
   "/download/xiangqi/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "5fa3b30ff20df8756f427cfe1c35bac6f888d571b2c483b3bdc20439961819da",
-    "version": "1.0.7",
-    "source": "/download/xiangqi/screens/en/select.jpg"
+    "version": "1.0.8",
+    "source": "/download/xiangqi/screens/en/select.jpg",
+    "captured_version": "1.0.7"
   },
   "/download/xiangqi/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "2015eaac992f8a16434bd23462193088ce5d811c16be219fa93d0d60a9efcf9c",
-    "version": "1.0.7",
-    "source": "/download/xiangqi/screens/zh-hans/select.jpg"
+    "version": "1.0.8",
+    "source": "/download/xiangqi/screens/zh-hans/select.jpg",
+    "captured_version": "1.0.7"
   },
   "/download/xiangqi/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "e99147a2fed3b2798574b52ed07aa0ec05a6d7109ed3bc340e8361e0440c2182",
-    "version": "1.0.7",
-    "source": "/download/xiangqi/screens/zh-hant/select.jpg"
+    "version": "1.0.8",
+    "source": "/download/xiangqi/screens/zh-hant/select.jpg",
+    "captured_version": "1.0.7"
   },
   "/download/xiangqi/screens/en/boards.jpg": {
     "language": "en",
@@ -1951,11 +1993,13 @@
   "/download/paperplanes/screens/zh-hans/v1.1.0-clues.png": {
     "language": "zh-Hans",
     "sha256": "bb9d2b94701ea21e15fafbf070e28bb71909ec989f6b03d4d37989220cc4e643",
-    "version": "1.1.0"
+    "version": "1.1.2",
+    "captured_version": "1.1.0"
   },
   "/download/paperplanes/screens/en/v1.1.0-clues.png": {
     "language": "en",
     "sha256": "d1a50df03b4176e335597bb8955d4f1a5335ad070bd952ed0b93d90bb6e9e1d3",
-    "version": "1.1.0"
+    "version": "1.1.2",
+    "captured_version": "1.1.0"
   }
 }
