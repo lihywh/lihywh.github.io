@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "gopad-android-0.2.10-v14",
-    "asset": "GoPad-0.2.10-14.apk",
-    "version": "0.2.10",
+    "tag": "gopad-android-0.2.12-v16",
+    "asset": "GoPad-0.2.12-16.apk",
+    "version": "0.2.12",
     "min_android": "8.0+",
     "size_bytes": 13106664,
-    "sha256": "cc476b57860e548f4aa21847ec2648fcd9e6785336cc72edf7e4e92204b1100e"
+    "sha256": "d9c9be9274a746ea25fa436f7fbff3e0384d848c3d3932198dcd2bcabd80502c"
   },
   "stores": [
     {

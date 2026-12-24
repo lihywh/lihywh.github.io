@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "gomoku-android-1.9.10-v22",
-    "asset": "Gomoku-1.9.10-22.apk",
-    "version": "1.9.10",
+    "tag": "gomoku-android-1.9.14-v27",
+    "asset": "Gomoku-1.9.14-27.apk",
+    "version": "1.9.14",
     "min_android": "8.0+",
-    "size_bytes": 4858378,
-    "sha256": "65aab7728b33afecfb34620d03cb0b2f11752809a2c6e22677010b3c01d11115"
+    "size_bytes": 10465756,
+    "sha256": "cee04bd50fa17727470f01c901f5ad14c9635d008344070c2beca820822fd137"
   },
   "stores": [
     {

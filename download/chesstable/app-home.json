@@ -80,11 +80,11 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "chesstable-android-1.0.4-v5",
-    "asset": "ChessTable-1.0.4-5.apk",
-    "version": "1.0.4",
+    "tag": "chesstable-android-1.1.1-v7",
+    "asset": "ChessTable-1.1.1-7.apk",
+    "version": "1.1.1",
     "min_android": "8.0+",
-    "size_bytes": 18144840,
-    "sha256": "bb53bf8228401df7b79793f8c200d1365fb0b23464114b3123528b53a3f03a9a"
+    "size_bytes": 18279948,
+    "sha256": "cdc33ddf422c049c1fe80e90b24492dfeaaed08dec83e99635899397999071cf"
   }
 }

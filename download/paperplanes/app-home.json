@@ -30,12 +30,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "paperplanes-android-1.1.0",
-    "asset": "PaperPlanes-1.1.0.apk",
-    "version": "1.1.0",
+    "tag": "paperplanes-android-1.1.2-v14",
+    "asset": "PaperPlanes-1.1.2-14.apk",
+    "version": "1.1.2",
     "min_android": "8.0+",
-    "size_bytes": 9515566,
-    "sha256": "884af0a7505265d20924d83ce4a933370cba2a4b7ec416fc3dbda2094e718cc4"
+    "size_bytes": 13819148,
+    "sha256": "5deab7ed28c879cd34340ffe35dacc665e519312dc7b319d5fdbe7579ccdeb1e"
   },
   "translations": {
     "en": {

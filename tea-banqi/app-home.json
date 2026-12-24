@@ -30,12 +30,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "teabanqi-android-1.0.6-v10",
-    "asset": "TeaHouseDarkChess-1.0.6-10.apk",
-    "version": "1.0.6",
+    "tag": "teabanqi-android-1.0.7-v12",
+    "asset": "TeaHouseDarkChess-1.0.7-12.apk",
+    "version": "1.0.7",
     "min_android": "8.0+",
-    "size_bytes": 16335821,
-    "sha256": "5dfb0fd00170d3219c84e69557f4243685c870e91042f043571612b9b88490f5"
+    "size_bytes": 20372831,
+    "sha256": "89456feb7ebdbd2cd10a10c586dd1dc7276ede363d822f2fac33d6afe29a7ddb"
   },
   "translations": {
     "en": {

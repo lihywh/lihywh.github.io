@@ -110,11 +110,11 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "xiangqi-android-1.0.7-v8",
-    "asset": "Xiangqi-1.0.7-8.apk",
-    "version": "1.0.7",
+    "tag": "xiangqi-android-1.0.8-v9",
+    "asset": "Xiangqi-1.0.8-9.apk",
+    "version": "1.0.8",
     "min_android": "8.0+",
-    "size_bytes": 30085975,
-    "sha256": "9810784467d91cf012e3893f481311b9d78dbd7db8f0ce90f720c83dae8652b8"
+    "size_bytes": 30102359,
+    "sha256": "406c3cb8434cdb8681fa7eb3eb5707694f5f3ec95f790cd45388034beea6a0c4"
   }
 }

@@ -25,12 +25,12 @@
   ],
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "jungletable-android-1.0.4",
-    "asset": "JungleTable-1.0.4.apk",
-    "version": "1.0.4",
+    "tag": "jungletable-android-1.1.1-v13",
+    "asset": "JungleTable-1.1.1-13.apk",
+    "version": "1.1.1",
     "min_android": "8.0+",
-    "size_bytes": 8494733,
-    "sha256": "e88698d1d042e80823247b2ce8875ad3af1971db87f6423c8012049605c9ef4c"
+    "size_bytes": 15887768,
+    "sha256": "9425437575ca13cf6eb2d603333e45447084852199300ed8af04024123d504f0"
   },
   "screenshots": [
     {
