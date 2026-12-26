@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "reversi-android-1.0.8-v11",
-    "asset": "Reversi-1.0.8-11.apk",
-    "version": "1.0.8",
+    "tag": "reversi-android-1.0.13-v16",
+    "asset": "Reversi-1.0.13-16.apk",
+    "version": "1.0.13",
     "min_android": "6.0+",
-    "size_bytes": 5183321,
-    "sha256": "ea9a7de81b685c8bbdf99390cc6d51016216d0e981e03d0e20de5d51747c5049"
+    "size_bytes": 9016416,
+    "sha256": "bc6d26cf5d70c02ac80a2c79abd051cf01afa52fd27741fe298fd1d381b40f49"
   },
   "stores": [
     {

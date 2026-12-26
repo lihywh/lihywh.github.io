@@ -1022,7 +1022,8 @@
   "/download/rideledger/screens/zh-hans/v0.3.0-wind-island.png": {
     "language": "zh-Hans",
     "sha256": "1da33b88fcc8d336ed5757f7be7df6238f6cd8ce09f78b44450b6d6b5fdc7d5f",
-    "version": "0.3.0"
+    "version": "0.4.21",
+    "captured_version": "0.3.0"
   },
   "/download/rideledger/screens/zh-hans/v0.3.0-simulation.png": {
     "language": "zh-Hans",
@@ -1042,7 +1043,8 @@
   "/download/rideledger/screens/zh-hant/v0.3.0-wind-island.png": {
     "language": "zh-Hant",
     "sha256": "9890cbaa19afbcabade6631105617e2cdcb7063f195c368fc30fdd93ebf59e95",
-    "version": "0.3.0"
+    "version": "0.4.21",
+    "captured_version": "0.3.0"
   },
   "/download/rideledger/screens/zh-hant/v0.3.0-simulation.png": {
     "language": "zh-Hant",
@@ -1062,7 +1064,8 @@
   "/download/rideledger/screens/en/v0.3.0-wind-island.png": {
     "language": "en",
     "sha256": "40e2a41db9fcaf212371d53e7c1349b0602cdaebcbe25cc77e2fe9b88ece7f91",
-    "version": "0.3.0"
+    "version": "0.4.21",
+    "captured_version": "0.3.0"
   },
   "/download/rideledger/screens/en/v0.3.0-simulation.png": {
     "language": "en",
@@ -1215,13 +1218,13 @@
   "/download/picpuzzle/screens/zh-hans/v2.4-mixed.png": {
     "language": "zh-Hans",
     "sha256": "3ec1519ac26d14bf1c1eb0c9faea3e8b7d3c5c7a68c423e6424322b47d11a575",
-    "version": "2.5",
+    "version": "2.6",
     "capturedVersion": "2.4"
   },
   "/download/picpuzzle/screens/zh-hans/v2.4-two-left.png": {
     "language": "zh-Hans",
     "sha256": "49709ce058c11dd3fd73187bffddcb9acfabfe51ef1e7dacc5568140bd14ecff",
-    "version": "2.5",
+    "version": "2.6",
     "capturedVersion": "2.4"
   },
   "/download/picpuzzle/screens/zh-hans/v2.4-solved.png": {
@@ -1237,13 +1240,13 @@
   "/download/picpuzzle/screens/en/v2.4-mixed.png": {
     "language": "en",
     "sha256": "9d3963d7b6f28eca4cb34c99373d7a78460e34def325f0696dbb69bb87cc3645",
-    "version": "2.5",
+    "version": "2.6",
     "capturedVersion": "2.4"
   },
   "/download/picpuzzle/screens/en/v2.4-two-left.png": {
     "language": "en",
     "sha256": "34042c340e926ce14bf9a054c95c1f94b8958abec3e47a161ab3243b86a3a5bc",
-    "version": "2.5",
+    "version": "2.6",
     "capturedVersion": "2.4"
   },
   "/download/picpuzzle/screens/en/v2.4-solved.png": {
@@ -1368,20 +1371,23 @@
   "/download/rideledger/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "3bf24af55f7572e3eeab41cc09306b4dbb085cad0b8c3601d6b36efb52b1bd6c",
-    "version": "0.3.0",
-    "source": "/download/rideledger/screens/zh-hans/v0.3.0-wind-island.png"
+    "version": "0.4.21",
+    "source": "/download/rideledger/screens/zh-hans/v0.3.0-wind-island.png",
+    "captured_version": "0.3.0"
   },
   "/download/rideledger/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "8f6a4a81858cf50a2aa4efef32a1ec0abb8320ef814daa39dd2801ab4af49698",
-    "version": "0.3.0",
-    "source": "/download/rideledger/screens/zh-hant/v0.3.0-wind-island.png"
+    "version": "0.4.21",
+    "source": "/download/rideledger/screens/zh-hant/v0.3.0-wind-island.png",
+    "captured_version": "0.3.0"
   },
   "/download/rideledger/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "e272b8728c4d06b990be592bdc849719f7ce9783c1b704da65840e15bc62458c",
-    "version": "0.3.0",
-    "source": "/download/rideledger/screens/en/v0.3.0-wind-island.png"
+    "version": "0.4.21",
+    "source": "/download/rideledger/screens/en/v0.3.0-wind-island.png",
+    "captured_version": "0.3.0"
   },
   "/download/gomoku/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
@@ -1407,20 +1413,23 @@
   "/download/reversi/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "ab85f0e18feca1e60a38bd60ba052c63cb4db59d927f8b5344d49bf607b4fb3a",
-    "version": "1.0.8",
-    "source": "/download/reversi/screens/zh-hans/02.jpg"
+    "version": "1.0.13",
+    "source": "/download/reversi/screens/zh-hans/02.jpg",
+    "captured_version": "1.0.8"
   },
   "/download/reversi/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "c5e66b311d01695f9e3554595aa743910d7bdbfd454ab9fd80f173756a676fbf",
-    "version": "1.0.8",
-    "source": "/download/reversi/screens/zh-hant/02.jpg"
+    "version": "1.0.13",
+    "source": "/download/reversi/screens/zh-hant/02.jpg",
+    "captured_version": "1.0.8"
   },
   "/download/reversi/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "598081febd7c6e53c9d20f2277125e7b7906a049e5032f370b9b05ab307fab3b",
-    "version": "1.0.8",
-    "source": "/download/reversi/screens/en/02.jpg"
+    "version": "1.0.13",
+    "source": "/download/reversi/screens/en/02.jpg",
+    "captured_version": "1.0.8"
   },
   "/download/gopad/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
@@ -1530,20 +1539,23 @@
   "/download/picpuzzle/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "a2bc476e585b802589d99d57e83275161c9472300e917656099b55f0eaa8f146",
-    "version": "2.5",
-    "source": "/download/picpuzzle/screens/zh-hans/v2.4-mixed.png"
+    "version": "2.6",
+    "source": "/download/picpuzzle/screens/zh-hans/v2.4-mixed.png",
+    "captured_version": "2.5"
   },
   "/download/picpuzzle/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "a485f2cb60d6ecb74bcdaf4ba986200f9a23c36aad6ec1d1258aba611112582e",
-    "version": "2.5",
-    "source": "diagram"
+    "version": "2.6",
+    "source": "diagram",
+    "captured_version": "2.5"
   },
   "/download/picpuzzle/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "b8a3b59ae889d442a1635f2d1aae26659fad6509849d25beb488e2bd5b09035c",
-    "version": "2.5",
-    "source": "/download/picpuzzle/screens/en/v2.4-mixed.png"
+    "version": "2.6",
+    "source": "/download/picpuzzle/screens/en/v2.4-mixed.png",
+    "captured_version": "2.5"
   },
   "/paperfold-studio/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
@@ -1584,20 +1596,23 @@
   "/download/amaodash/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "b654919027ca0bf6eeb2433954c11ac1d29c1bea074adebe0f6824427f4f3a16",
-    "version": "1.0.3",
-    "source": "/download/amaodash/screens/zh-hans/02.jpg"
+    "version": "1.0.7",
+    "source": "/download/amaodash/screens/zh-hans/02.jpg",
+    "captured_version": "1.0.3"
   },
   "/download/amaodash/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "3c8e6ce91deaa1c0a8928643091f2c5caa9b9ea51652e944ba72a7cd25d6fe84",
-    "version": "1.0.3",
-    "source": "/download/amaodash/screens/zh-hant/v1.0.3-apps.png"
+    "version": "1.0.7",
+    "source": "/download/amaodash/screens/zh-hant/v1.0.3-apps.png",
+    "captured_version": "1.0.3"
   },
   "/download/amaodash/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "e7e97715266687ebbc205e76d490679ceac1b8c2952ffbfe82a65988df05cd4d",
-    "version": "1.0.3",
-    "source": "/download/amaodash/screens/en/02.jpg"
+    "version": "1.0.7",
+    "source": "/download/amaodash/screens/en/02.jpg",
+    "captured_version": "1.0.3"
   },
   "/download/apkmanager/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",

@@ -1,6 +1,6 @@
 {
   "rideledger": {
-    "version": "0.3.0",
+    "version": "0.4.21",
     "accent": "#123438",
     "editions": {
       "zh-Hans": {
@@ -173,7 +173,7 @@
     }
   },
   "reversi": {
-    "version": "1.0.8",
+    "version": "1.0.13",
     "accent": "#163e31",
     "editions": {
       "zh-Hans": {
@@ -651,7 +651,7 @@
     }
   },
   "picpuzzle": {
-    "version": "2.5",
+    "version": "2.6",
     "accent": "#273764",
     "editions": {
       "zh-Hans": {
@@ -900,7 +900,7 @@
     }
   },
   "amaodash": {
-    "version": "1.0.3",
+    "version": "1.0.7",
     "accent": "#273953",
     "editions": {
       "zh-Hans": {

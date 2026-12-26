@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "picpuzzle-android-2.5-v10",
-    "asset": "PicPuzzle-2.5-10.apk",
-    "version": "2.5",
+    "tag": "picpuzzle-android-2.6-v12",
+    "asset": "PicPuzzle-2.6-12.apk",
+    "version": "2.6",
     "min_android": "10+",
-    "size_bytes": 21094752,
-    "sha256": "5340e5ef76dff4bff8223bab773e4ebbe1f66f3c32cfe697671de35a1fe09b71"
+    "size_bytes": 21111136,
+    "sha256": "e340197d1db9a839632f7f640605a864c1ce9827616e1d1558650df5a7c25d3a"
   },
   "stores": [
     {
@@ -97,13 +97,16 @@
           "height": 1600,
           "caption": "完成提示，本次从打乱到复原共走了 20 步。"
         }
-      ]
+      ],
+      "availability_note": "安装后，桌面名称为「照片滑块拼图」。"
     },
     "zh-Hant": {
       "name": "趣味拼圖",
       "description": "水面拼上了，岸邊的岩石卻斷了一截。別急著把最後一塊往角落裡推，先給它騰出一條路。",
       "screenshots": [],
-      "screenshots_pending": true
+      "screenshots_pending": true,
+      "availability_note": "安裝後，桌面名稱為「照片滑塊拼圖」。"
     }
-  }
+  },
+  "availability_note": "After installation, look for “Photo Slide Puzzle” on your device."
 }

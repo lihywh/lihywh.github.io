@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "amaodash-android-1.0.3-v4",
-    "asset": "AmaoDash-1.0.3-4.apk",
-    "version": "1.0.3",
+    "tag": "amaodash-android-1.0.7-v8",
+    "asset": "AmaoDash-1.0.7-8.apk",
+    "version": "1.0.7",
     "min_android": "8.0+",
-    "size_bytes": 4504391,
-    "sha256": "d22775d3de4cee70c4064b917978cec9a8dfda39b6c45c90dbbe677e445ca60a"
+    "size_bytes": 5890122,
+    "sha256": "6e7d7351ad73faadbadd9069a5f488c3520da363c28675b1cb8fea74795c5a65"
   },
   "stores": [
     {
@@ -76,7 +76,8 @@
           "height": 1440,
           "caption": "查看报表首页"
         }
-      ]
+      ],
+      "availability_note": "安装后，桌面名称为「广告收益」。"
     },
     "zh-Hant": {
       "name": "Amao Dash",
@@ -100,7 +101,9 @@
           "height": 2400,
           "caption": "查看近 7 天的預估收益與曝光次數（示範資料）"
         }
-      ]
+      ],
+      "availability_note": "安裝後，桌面名稱為「廣告收益」。"
     }
-  }
+  },
+  "availability_note": "After installation, look for “Ad Revenue” on your device."
 }

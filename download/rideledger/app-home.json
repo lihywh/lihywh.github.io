@@ -64,7 +64,7 @@
           "caption": "Switch between 3D and the dashboard"
         }
       ],
-      "availability_note": "Download version 0.3.0 here. Google Play is available in the US, Canada, the UK, Australia, New Zealand and Taiwan. The store version may vary.",
+      "availability_note": "Download version 0.4.21 here. Google Play is available in the US, Canada, the UK, Australia, New Zealand and Taiwan. The store version may vary.",
       "privacy_hint": "Outdoor tracking requires location access. Equipment connections require Bluetooth access. 3D requires a compatible Android System WebView and graphics hardware. Simulations are not saved. Workout records stay on your device by default.",
       "resources": [
         {
@@ -114,7 +114,7 @@
           "caption": "室內訓練隨時可切回儀表"
         }
       ],
-      "availability_note": "官網 APK 已更新至 0.3.0。Google Play 在美國、加拿大、英國、澳洲、紐西蘭及台灣提供，商店版本以當地頁面為準。",
+      "availability_note": "官網 APK 已更新至 0.4.21。Google Play 在美國、加拿大、英國、澳洲、紐西蘭及台灣提供，商店版本以當地頁面為準。安裝後，桌面名稱為「踏程：運動軌跡」。",
       "privacy_hint": "記錄戶外軌跡需要位置權限。連接器材需要藍牙權限。3D 需要裝置支援系統 WebView 和圖形加速。模擬體驗不會儲存，運動記錄預設留在本機。",
       "resources": [
         {
@@ -164,7 +164,7 @@
       "caption": "室内训练可以随时切回仪表"
     }
   ],
-  "availability_note": "官网 APK 已更新到 0.3.0。Google Play 在美国、加拿大、英国、澳大利亚、新西兰和台湾提供，商店版本以当地页面为准。",
+  "availability_note": "官网 APK 已更新到 0.4.21。Google Play 在美国、加拿大、英国、澳大利亚、新西兰和台湾提供，商店版本以当地页面为准。安装后，桌面名称为「踏程：运动轨迹」。",
   "privacy_hint": "记录户外轨迹需要位置权限。连接器械需要相应的蓝牙权限。3D 需要设备支持系统 WebView 和图形加速。模拟体验不保存，运动记录默认留在本机。",
   "resources": [
     {
@@ -174,11 +174,11 @@
   ],
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "rideledger-android-0.3.0",
-    "asset": "WorkoutTrace-0.3.0.apk",
-    "version": "0.3.0",
+    "tag": "rideledger-android-0.4.21-v101",
+    "asset": "WorkoutTrace-0.4.21-101.apk",
+    "version": "0.4.21",
     "min_android": "8.0+",
-    "size_bytes": 6065729,
-    "sha256": "7d9b61a4ff9d3293b438e13fbd329a1e2beebe67ecce38cc28283d5b7a268d85"
+    "size_bytes": 12894323,
+    "sha256": "4e48b69f6ccbbb6cc4b9cef0a3ea74b82a078a0dcfacf4aef7215bc8f9b07693"
   }
 }
