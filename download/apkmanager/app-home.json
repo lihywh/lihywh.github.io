@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "apkmanager-android-4.10-v39",
-    "asset": "ApkManager-4.10-39.apk",
-    "version": "4.10",
+    "tag": "apkmanager-android-4.12-v44",
+    "asset": "ApkManager-4.12-44.apk",
+    "version": "4.12",
     "min_android": "4.4+",
-    "size_bytes": 1244085,
-    "sha256": "f8cb7ab7efbd35c669b0f5609a3ad19441c44cb70aca437df937c159005c84f2"
+    "size_bytes": 296810,
+    "sha256": "49366a44b4ccf61d8637187c618ab10640771751af8373653d58cde838dfd45e"
   },
   "stores": [
     {
@@ -38,13 +38,13 @@
       "path": "/download/apkmanager/screens/en/v4.10-home.png",
       "width": 780,
       "height": 1600,
-      "caption": "Tap Enable storage scan on Android 11 or later."
+      "caption": "Version 4.10 shown. Start a full scan from the home screen in 4.12."
     },
     {
       "path": "/download/apkmanager/screens/en/v4.10-guide.png",
       "width": 780,
       "height": 1600,
-      "caption": "Grant access in Settings or scan only available locations."
+      "caption": "Earlier version shown. In 4.12, allow All files access in Android settings before scanning."
     },
     {
       "path": "/download/apkmanager/screens/en/v4.8-library.png",
@@ -81,13 +81,13 @@
           "path": "/download/apkmanager/screens/zh-hans/v4.10-home.png",
           "width": 780,
           "height": 1600,
-          "caption": "Android 11 及以上，点「开启存储扫描」。"
+          "caption": "4.10 示例。新版从首页开启全盘扫描。"
         },
         {
           "path": "/download/apkmanager/screens/zh-hans/v4.10-guide.png",
           "width": 780,
           "height": 1600,
-          "caption": "在系统设置中授权，也可以先查可访问的位置。"
+          "caption": "旧版界面示例。4.12 扫描前请在系统设置中允许访问所有文件。"
         },
         {
           "path": "/download/apkmanager/screens/zh-hans/v4.8-library.png",
@@ -130,13 +130,13 @@
           "path": "/download/apkmanager/screens/zh-hant/v4.10-home.png",
           "width": 780,
           "height": 1600,
-          "caption": "Android 11 以上，點選「開啟儲存掃描」。"
+          "caption": "4.10 範例。新版從首頁開啟全機掃描。"
         },
         {
           "path": "/download/apkmanager/screens/zh-hant/v4.10-guide.png",
           "width": 780,
           "height": 1600,
-          "caption": "在系統設定中授權，也可以先查可存取的位置。"
+          "caption": "舊版畫面範例。4.12 掃描前請在系統設定中允許存取所有檔案。"
         },
         {
           "path": "/download/apkmanager/screens/zh-hant/v4.8-library.png",
