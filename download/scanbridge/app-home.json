@@ -90,8 +90,8 @@
         "width": 1080,
         "height": 1920,
         "poster": "/download/scanbridge/short/scanbridge-v5-real-zh-hans.jpg",
-        "title": "观看真机扫码",
-        "disclosure": "扫码桥 1.0.2 通过蓝牙将编号输入 Mac 测试窗口的当前光标处。手机为真实英文界面，配简体中文字幕。画面由手机录屏和 Mac 窗口采样剪辑。",
+        "title": "扫条码，发到 Mac",
+        "disclosure": "Android 版 1.0.2 实扫 LAB-0097，经蓝牙发到已配对 Mac 的文本接收窗。手机录像经剪辑，Mac 画面为采样截图；真实英文应用界面配简体中文字幕。",
         "fallback_label": "打开 MP4"
       }
     },
@@ -106,8 +106,8 @@
         "width": 1080,
         "height": 1920,
         "poster": "/download/scanbridge/short/scanbridge-v5-real-zh-hant.jpg",
-        "title": "觀看實機掃碼",
-        "disclosure": "掃碼橋 1.0.2 透過藍牙將編號輸入 Mac 測試視窗的游標所在處。手機為實際英文介面，搭配繁體中文字幕。畫面由手機錄影與 Mac 視窗取樣剪輯。",
+        "title": "掃條碼，傳到 Mac",
+        "disclosure": "Android 版 1.0.2 實掃 LAB-0097，經藍牙傳到已配對 Mac 的文字接收視窗。手機錄影經剪輯，Mac 畫面為取樣截圖；App 原生英文介面配繁體字幕。",
         "fallback_label": "開啟 MP4"
       }
     }
@@ -117,8 +117,8 @@
     "width": 1080,
     "height": 1920,
     "poster": "/download/scanbridge/short/scanbridge-v5-real-en.jpg",
-    "title": "Watch a real barcode scan",
-    "disclosure": "ScanBridge 1.0.2 on Android sends a barcode ID to a focused Mac text field over Bluetooth. Edited phone recording and sampled images of the Mac test window.",
+    "title": "From Barcode to Mac",
+    "disclosure": "In this demo, ScanBridge 1.0.2 on Android scans LAB-0097 and sends it over Bluetooth to a focused text field in a test window on a paired Mac. The phone footage is edited, and the Mac frames are sampled screenshots from that window.",
     "fallback_label": "Open the MP4"
   }
 }
