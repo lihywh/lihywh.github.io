@@ -35,16 +35,10 @@
   "description": "While you still have the old phone, back up one app. Open the backup library and check its package and version before choosing what to take to the new phone.",
   "screenshots": [
     {
-      "path": "/download/apkmanager/screens/en/v4.10-home.png",
-      "width": 780,
-      "height": 1600,
-      "caption": "Version 4.10 shown. Start a full scan from the home screen in 4.12."
-    },
-    {
-      "path": "/download/apkmanager/screens/en/v4.10-guide.png",
-      "width": 780,
-      "height": 1600,
-      "caption": "Earlier version shown. In 4.12, allow All files access in Android settings before scanning."
+      "path": "/download/apkmanager/screens/en/v4.12-guide.png",
+      "width": 1080,
+      "height": 2400,
+      "caption": "Tap Enable storage scan, then allow access to all files in Android settings."
     },
     {
       "path": "/download/apkmanager/screens/en/v4.8-library.png",
@@ -78,16 +72,10 @@
       "description": "旧手机还在手边，先挑一个想保留的应用做备份。打开备份库，认准包名和版本，再决定要把哪一份带到新手机上。",
       "screenshots": [
         {
-          "path": "/download/apkmanager/screens/zh-hans/v4.10-home.png",
-          "width": 780,
-          "height": 1600,
-          "caption": "4.10 示例。新版从首页开启全盘扫描。"
-        },
-        {
-          "path": "/download/apkmanager/screens/zh-hans/v4.10-guide.png",
-          "width": 780,
-          "height": 1600,
-          "caption": "旧版界面示例。4.12 扫描前请在系统设置中允许访问所有文件。"
+          "path": "/download/apkmanager/screens/zh-hans/v4.12-guide.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "轻点「开启存储扫描」，按系统提示允许访问所有文件。"
         },
         {
           "path": "/download/apkmanager/screens/zh-hans/v4.8-library.png",
@@ -127,16 +115,10 @@
       ],
       "screenshots": [
         {
-          "path": "/download/apkmanager/screens/zh-hant/v4.10-home.png",
-          "width": 780,
-          "height": 1600,
-          "caption": "4.10 範例。新版從首頁開啟全機掃描。"
-        },
-        {
-          "path": "/download/apkmanager/screens/zh-hant/v4.10-guide.png",
-          "width": 780,
-          "height": 1600,
-          "caption": "舊版畫面範例。4.12 掃描前請在系統設定中允許存取所有檔案。"
+          "path": "/download/apkmanager/screens/zh-hant/v4.12-guide.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "點選「開啟儲存掃描」，依照系統提示允許存取所有檔案。"
         },
         {
           "path": "/download/apkmanager/screens/zh-hant/v4.8-library.png",
