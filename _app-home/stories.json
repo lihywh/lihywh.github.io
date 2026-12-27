@@ -252,7 +252,7 @@
     }
   },
   "gopad": {
-    "version": "0.2.12",
+    "version": "0.2.13",
     "accent": "#493622",
     "editions": {
       "zh-Hans": {
@@ -1137,7 +1137,7 @@
     }
   },
   "scanbridge": {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "accent": "#102238",
     "editions": {
       "en": {

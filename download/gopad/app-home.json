@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "gopad-android-0.2.12-v16",
-    "asset": "GoPad-0.2.12-16.apk",
-    "version": "0.2.12",
+    "tag": "gopad-android-0.2.13-v17",
+    "asset": "GoPad-0.2.13-17.apk",
+    "version": "0.2.13",
     "min_android": "8.0+",
     "size_bytes": 13106664,
-    "sha256": "d9c9be9274a746ea25fa436f7fbff3e0384d848c3d3932198dcd2bcabd80502c"
+    "sha256": "c5084c9225cae64518d7c81586a647e36dbdee32c1fa1a48008b78d7e72a63ae"
   },
   "stores": [
     {
@@ -47,7 +47,7 @@
     ]
   },
   "name": "GoPad",
-  "description": "When a group disappears, so does the clue. Step back one move, trace the edge of the white group and predict where Black will play.",
+  "description": "When a group disappears, so does the clue. Step back one move, trace the edge of the white group and predict where Black will play. Look for GoPad: Go Game after installation.",
   "screenshots": [
     {
       "path": "/download/gopad/screens/en/v0.2.8-move-6.png",
