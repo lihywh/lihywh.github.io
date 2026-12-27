@@ -153,7 +153,19 @@ test('Each general download page has a playable same-language lesson and an inde
       assert.equal(new URL(html.match(/property="og:url" content="([^"]+)"/)[1]).pathname,url);
       const movie=lesson.youtube || lesson.illustration;
       assert.ok(!videos.has(movie.file)); videos.add(movie.file);
-      localMovie(html,movie,lang);
+      const short = html.match(/<details class="app-demo" id="short-demo">.*?<\/details>/s)?.[0];
+      const edition = lang === manifest.lang ? manifest : manifest.translations[lang];
+      const clip = edition.video;
+      assert.equal(Boolean(short), Boolean(clip?.disclosure), url);
+      if (short) {
+        assert.ok(short.includes(`poster="${clip.poster}" src="${clip.path}"`), url);
+        assert.ok(short.includes(`href="${clip.path}"`), url);
+        assert.match(short, /<video controls playsinline preload="none"/);
+        assert.doesNotMatch(short, /autoplay/);
+        validateMedia(clip.poster, lang);
+        validateMedia(clip.path, lang);
+      }
+      localMovie(short ? html.replace(short, '') : html,movie,lang);
       const path=guideAddress(slug,lang);
       assert.ok(html.includes('href="'+path+'"'),path);
       assert.ok(listed.has(path),path);

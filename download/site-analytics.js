@@ -874,6 +874,14 @@
       "targets": [
         "xiangqi"
       ]
+    },
+    "am2612-p0120": {
+      "source": "linkedin",
+      "medium": "organic_social",
+      "entry": "/download/scanbridge/",
+      "targets": [
+        "scanbridge"
+      ]
     }
   };
   const destinations = {

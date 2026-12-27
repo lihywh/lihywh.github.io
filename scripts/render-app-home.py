@@ -153,8 +153,18 @@ def render_video(config):
         return ''
     path, width, height = image_info(video)
     poster = escape(local_file(video['poster']))
+    title = escape(video['title'])
+    if note := video.get('disclosure'):
+        link = f'<a href="{escape(path)}">{escape(video["fallback_label"])}</a>'
+        return (f'<details class="app-demo" id="short-demo">'
+                f'<summary id="short-demo-title">{title}</summary>'
+                f'<p id="short-demo-note">{escape(note)}</p>'
+                f'<video controls playsinline preload="none" poster="{poster}" src="{escape(path)}" '
+                f'width="{width}" height="{height}" style="max-width:17rem" '
+                f'aria-labelledby="short-demo-title" aria-describedby="short-demo-note"></video>'
+                f'<p>{link}</p></details>')
     return (f'<section class="app-demo" id="demo" aria-labelledby="demo-title">'
-            f'<h2 id="demo-title">{escape(video["title"])}</h2>'
+            f'<h2 id="demo-title">{title}</h2>'
             f'<video controls playsinline preload="none" poster="{poster}" src="{escape(path)}" '
             f'width="{width}" height="{height}" aria-labelledby="demo-title"></video></section>')
 
@@ -274,6 +284,9 @@ def render(config, page, links, language_urls=None, channel=None):
             after_hero = '\n    ' + feature
             feature = reading.shelf(slug, lang, on_app=True)
         config['resources'].append({'label': reading.COPY[lang]['hub'], 'url': reading.HUB[lang]})
+        if (config.get('video') or {}).get('disclosure'):
+            after_hero += '\n    ' + render_video(config)
+            local_video = None
     template = Template((ROOT / '_app-home/index.html').read_text(encoding='utf-8'))
     return template.substitute(
         headline=headline, lead=lead, walkthrough=walkthrough,

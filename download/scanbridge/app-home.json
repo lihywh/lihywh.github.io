@@ -84,14 +84,41 @@
           "height": 2052,
           "caption": "查看本次记录"
         }
-      ]
+      ],
+      "video": {
+        "path": "/download/scanbridge/short/scanbridge-v5-real-zh-hans.mp4",
+        "width": 1080,
+        "height": 1920,
+        "poster": "/download/scanbridge/short/scanbridge-v5-real-zh-hans.jpg",
+        "title": "观看真机扫码",
+        "disclosure": "扫码桥 1.0.2 通过蓝牙将编号输入 Mac 测试窗口的当前光标处。手机为真实英文界面，配简体中文字幕。画面由手机录屏和 Mac 窗口采样剪辑。",
+        "fallback_label": "打开 MP4"
+      }
     },
     "zh-Hant": {
       "name": "掃碼橋",
       "description": "用 Android 手機掃描條碼，在配對電腦的游標處輸入編號。請先試打並確認鍵盤配置。介面提供簡體中文及英文。安裝後顯示為「Barcode Keyboard」。",
       "preview_alt": "ScanBridge",
       "screenshots": [],
-      "screenshots_pending": true
+      "screenshots_pending": true,
+      "video": {
+        "path": "/download/scanbridge/short/scanbridge-v5-real-zh-hant.mp4",
+        "width": 1080,
+        "height": 1920,
+        "poster": "/download/scanbridge/short/scanbridge-v5-real-zh-hant.jpg",
+        "title": "觀看實機掃碼",
+        "disclosure": "掃碼橋 1.0.2 透過藍牙將編號輸入 Mac 測試視窗的游標所在處。手機為實際英文介面，搭配繁體中文字幕。畫面由手機錄影與 Mac 視窗取樣剪輯。",
+        "fallback_label": "開啟 MP4"
+      }
     }
+  },
+  "video": {
+    "path": "/download/scanbridge/short/scanbridge-v5-real-en.mp4",
+    "width": 1080,
+    "height": 1920,
+    "poster": "/download/scanbridge/short/scanbridge-v5-real-en.jpg",
+    "title": "Watch a real barcode scan",
+    "disclosure": "ScanBridge 1.0.2 on Android sends a barcode ID to a focused Mac text field over Bluetooth. Edited phone recording and sampled images of the Mac test window.",
+    "fallback_label": "Open the MP4"
   }
 }
