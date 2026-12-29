@@ -1,0 +1,97 @@
+{
+  "lang": "en",
+  "package_id": "aMao.flashlight",
+  "group": "utility",
+  "icon": "/download/flashlight/icon.png",
+  "preview_image": {
+    "path": "/download/flashlight/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "Amao Flashlight"
+  },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "flashlight-android-2.3.1-v19",
+    "asset": "AmaoFlashlight-2.3.1-19.apk",
+    "version": "2.3.1",
+    "min_android": "5.0+",
+    "size_bytes": 238833,
+    "sha256": "ac5d968d88b886539efb92019017305b0f21f4ca481502d9b65ae6ff4d82bae5"
+  },
+  "stores": [],
+  "privacy_policy": "/download/flashlight/privacy.html",
+  "translations": {
+    "zh-Hans": {
+      "name": "阿毛手电筒",
+      "description": "在首页轻点开关就能用后置闪光灯找东西。想要柔一点的光，可以调节屏幕颜色和亮度。自拍时可用倒计时和基础柔肤，拍好后自己选一张保存或分享。",
+      "screenshots": [
+        {
+          "path": "/download/flashlight/screens/zh-hans/main.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "首页可以切换手电筒、屏幕照明和柔光自拍"
+        },
+        {
+          "path": "/download/flashlight/screens/zh-hans/palette.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "从屏幕颜色列表中选淡黄"
+        },
+        {
+          "path": "/download/flashlight/screens/zh-hans/warm.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "亮度 41% 的淡黄色灯面"
+        }
+      ],
+      "preview_alt": "阿毛手电筒"
+    },
+    "zh-Hant": {
+      "name": "阿毛手電筒",
+      "description": "輕觸首頁的開關，就能用手機背面的閃光燈找東西。想讓光線柔和一點，可以調整螢幕顏色和亮度。自拍時可設定倒數計時或開啟基本柔膚，拍好再選一張儲存或分享。",
+      "screenshots": [
+        {
+          "path": "/download/flashlight/screens/zh-hant/main.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "在首頁切換手電筒、螢幕照明和柔光自拍"
+        },
+        {
+          "path": "/download/flashlight/screens/zh-hant/palette.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "從螢幕顏色清單選淡黃"
+        },
+        {
+          "path": "/download/flashlight/screens/zh-hant/warm.png",
+          "width": 1080,
+          "height": 2400,
+          "caption": "亮度 41% 的淡黃色畫面"
+        }
+      ],
+      "preview_alt": "阿毛手電筒"
+    }
+  },
+  "name": "Amao Flashlight",
+  "description": "Tap to turn the rear flash on or off. For a softer light, pick a screen color and adjust the brightness. Use the front camera with a timer and optional skin smoothing, then save or share the photo you choose.",
+  "screenshots": [
+    {
+      "path": "/download/flashlight/screens/en/main.png",
+      "width": 1080,
+      "height": 2400,
+      "caption": "Switch between the flashlight, screen light and selfie mode"
+    },
+    {
+      "path": "/download/flashlight/screens/en/palette.png",
+      "width": 1080,
+      "height": 2400,
+      "caption": "Choose a screen color"
+    },
+    {
+      "path": "/download/flashlight/screens/en/warm.png",
+      "width": 1080,
+      "height": 2400,
+      "caption": "Pale yellow light at 41% brightness"
+    }
+  ]
+}

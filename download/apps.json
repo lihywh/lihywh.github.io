@@ -117,5 +117,12 @@
     "hans": "扫码桥",
     "hant": "掃碼橋",
     "group": "utility"
+  },
+  {
+    "page": "/download/flashlight/",
+    "en": "Amao Flashlight",
+    "hans": "阿毛手电筒",
+    "hant": "阿毛手電筒",
+    "group": "utility"
   }
 ]

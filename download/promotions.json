@@ -27,7 +27,8 @@
       "rideledger",
       "chesstable",
       "scanbridge",
-      "xiangqi"
+      "xiangqi",
+      "flashlight"
     ]
   },
   "guide-0001": {
@@ -820,6 +821,14 @@
     "entry": "/download/scanbridge/",
     "targets": [
       "scanbridge"
+    ]
+  },
+  "guide-0033": {
+    "source": "website",
+    "medium": "referral",
+    "entry": "/guides/flashlight/",
+    "targets": [
+      "flashlight"
     ]
   }
 }

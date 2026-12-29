@@ -88,7 +88,8 @@
         "rideledger",
         "chesstable",
         "scanbridge",
-        "xiangqi"
+        "xiangqi",
+        "flashlight"
       ]
     },
     "guide-0001": {
@@ -882,6 +883,14 @@
       "targets": [
         "scanbridge"
       ]
+    },
+    "guide-0033": {
+      "source": "website",
+      "medium": "referral",
+      "entry": "/guides/flashlight/",
+      "targets": [
+        "flashlight"
+      ]
     }
   };
   const destinations = {
@@ -964,6 +973,11 @@
       "app": "com.amao.scanbridge",
       "path": "/download/scanbridge/",
       "guide": "/guides/scanbridge/"
+    },
+    "flashlight": {
+      "app": "aMao.flashlight",
+      "path": "/download/flashlight/",
+      "guide": "/guides/flashlight/"
     }
   };
   // End of public registry.

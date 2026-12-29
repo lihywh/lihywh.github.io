@@ -812,5 +812,55 @@
         "height": 720
       }
     }
+  },
+  "flashlight": {
+    "en": {
+      "title": "Turn the screen into a warm reading light",
+      "steps": [
+        "Open Screen light on the home screen.",
+        "Move the brightness slider to the left. The example uses 41%.",
+        "Tap Screen color and choose Pale yellow. Check the new color before closing."
+      ],
+      "illustration": {
+        "file": "/download/flashlight/screens/en/screen.mp4",
+        "poster": "/download/flashlight/screens/en/screen.jpg",
+        "seconds": 20,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/flashlight/screens/en/screen.vtt"
+      }
+    },
+    "zh-Hans": {
+      "title": "把手机屏幕调成一盏暖色阅读灯",
+      "steps": [
+        "在首页点「屏幕照明」。",
+        "向左拖动亮度条，图中调到了 41%。",
+        "点「屏幕颜色」选「淡黄」，看一眼灯面再退出。"
+      ],
+      "illustration": {
+        "file": "/download/flashlight/screens/zh-hans/screen.mp4",
+        "poster": "/download/flashlight/screens/zh-hans/screen.jpg",
+        "seconds": 20,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/flashlight/screens/zh-hans/screen.vtt"
+      }
+    },
+    "zh-Hant": {
+      "title": "把手機螢幕調成一盞暖色閱讀燈",
+      "steps": [
+        "在首頁點選「螢幕照明」。",
+        "將亮度滑桿往左拉，圖中的亮度是 41%。",
+        "點選「螢幕顏色」並選擇「淡黃」，確認顏色後再退出。"
+      ],
+      "illustration": {
+        "file": "/download/flashlight/screens/zh-hant/screen.mp4",
+        "poster": "/download/flashlight/screens/zh-hant/screen.jpg",
+        "seconds": 20,
+        "width": 1280,
+        "height": 720,
+        "captions": "/download/flashlight/screens/zh-hant/screen.vtt"
+      }
+    }
   }
 }

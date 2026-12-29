@@ -169,7 +169,11 @@ def generate(page, manifest, catalog):
     </div>
   </article>
 </main>'''
-        yield links[lang], document(lang, links, title + ' | ' + name, intro, movie['poster'], body, catalog)
+        # Only include an independently authored English guide with reciprocal alternates.
+        alternates = links
+        if slug == 'flashlight':
+            alternates = {**links, 'en': address(slug, 'en')}
+        yield links[lang], document(lang, alternates, title + ' | ' + name, intro, movie['poster'], body, catalog)
 
 
 def collections(apps, catalog):

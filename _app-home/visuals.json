@@ -2085,5 +2085,140 @@
     "sha256": "defc083704f52dc5f8737e6e1ab05526f1acf0da09c76a741e64ba790ee3b9c9",
     "version": "4.12",
     "capturedVersion": "4.12"
+  },
+  "/download/flashlight/screens/en/palette.png": {
+    "language": "en",
+    "sha256": "5cd8654377d4baaecd3f15b3ded0e4dc492b0d2e5aa64a23c33bc059714c089e",
+    "version": "2.3.1",
+    "interface": "en",
+    "kind": "screenshot",
+    "captured_version": "2.3.1"
+  },
+  "/download/flashlight/screens/en/main.png": {
+    "language": "en",
+    "sha256": "fabb6cec9ddcb3a61ae9cc338eb51e8ca88dd6b03460c3b6d240ac87549d91cf",
+    "version": "2.3.1",
+    "interface": "en",
+    "kind": "screenshot",
+    "captured_version": "2.3.1"
+  },
+  "/download/flashlight/screens/en/screen.mp4": {
+    "language": "en",
+    "sha256": "967ef08041923faf78b13e3436072432b82577d50eedeb8019b9e48ac66acda5",
+    "version": "2.3.1"
+  },
+  "/download/flashlight/screens/en/screen.jpg": {
+    "language": "en",
+    "sha256": "6a02b66a705035ba669dd9f69e2bca9a8cf4dcac7a0b058fb54d7a479e5a4d80",
+    "version": "2.3.1"
+  },
+  "/download/flashlight/screens/en/cover.jpg": {
+    "language": "en",
+    "sha256": "1df6593da6b82332df0f630f9e4a98c6e8402ade5fa650dae820c51907b8dcd2",
+    "version": "2.3.1",
+    "source": "/download/flashlight/screens/en/main.png"
+  },
+  "/download/flashlight/screens/en/screen.vtt": {
+    "language": "en",
+    "sha256": "67edb560c0ff7296af4885c6e0a37bb34f9f50e0b474f692ae14fb067a895cfe",
+    "version": "2.3.1"
+  },
+  "/download/flashlight/screens/en/warm.png": {
+    "language": "en",
+    "sha256": "01b1a2047bda681f2b3bb135bf551043b3221513bd350b04430211c0db8e749c",
+    "version": "2.3.1",
+    "interface": "en",
+    "kind": "screenshot",
+    "captured_version": "2.3.1"
+  },
+  "/download/flashlight/screens/zh-hans/palette.png": {
+    "language": "zh-Hans",
+    "sha256": "6d99ab651f3fcd29dd15ca9c05ffe34a5f2fd978ac7d7a7ebd5178ddd8364385",
+    "version": "2.3.1",
+    "interface": "zh-Hans",
+    "kind": "screenshot",
+    "captured_version": "2.3.1"
+  },
+  "/download/flashlight/screens/zh-hans/main.png": {
+    "language": "zh-Hans",
+    "sha256": "ea4029c0437870c50d4c42e1ff466eb1307d9171c0ea69b045a935ad7978b6a5",
+    "version": "2.3.1",
+    "interface": "zh-Hans",
+    "kind": "screenshot",
+    "captured_version": "2.3.1"
+  },
+  "/download/flashlight/screens/zh-hans/screen.mp4": {
+    "language": "zh-Hans",
+    "sha256": "0e3db57496bb6a4eb3646cc0a423b14d98c24688260531050a96bbefc4024a53",
+    "version": "2.3.1"
+  },
+  "/download/flashlight/screens/zh-hans/screen.jpg": {
+    "language": "zh-Hans",
+    "sha256": "2771ed13fdeebcc713eef19f277bf2ae72cf608d349bf9c9e268f1a84e6ad230",
+    "version": "2.3.1"
+  },
+  "/download/flashlight/screens/zh-hans/cover.jpg": {
+    "language": "zh-Hans",
+    "sha256": "43bf2ed0f337961461b025d604bd27e8487a9e2c0fb93fb47d490182e47204ae",
+    "version": "2.3.1",
+    "source": "/download/flashlight/screens/zh-hans/main.png"
+  },
+  "/download/flashlight/screens/zh-hans/screen.vtt": {
+    "language": "zh-Hans",
+    "sha256": "dd3b8fa856a2d538ec4b321f7764d08dc616b1fe8d462b47bee4319c3ddca0ea",
+    "version": "2.3.1"
+  },
+  "/download/flashlight/screens/zh-hans/warm.png": {
+    "language": "zh-Hans",
+    "sha256": "c80b5d797ada342587a3093c5cff03aba7974fe8aff2cd343626250c594d04e9",
+    "version": "2.3.1",
+    "interface": "zh-Hans",
+    "kind": "screenshot",
+    "captured_version": "2.3.1"
+  },
+  "/download/flashlight/screens/zh-hant/palette.png": {
+    "language": "zh-Hant",
+    "sha256": "7e228bf870ec76926cf4d40617debb59a5f66108cb5e892b8be178ec9a08e550",
+    "version": "2.3.1",
+    "interface": "zh-Hant",
+    "kind": "screenshot",
+    "captured_version": "2.3.1"
+  },
+  "/download/flashlight/screens/zh-hant/main.png": {
+    "language": "zh-Hant",
+    "sha256": "6107642657826416fcf8f36cb9cea767d7462eda9ba89028b1c7ff059b1c9f48",
+    "version": "2.3.1",
+    "interface": "zh-Hant",
+    "kind": "screenshot",
+    "captured_version": "2.3.1"
+  },
+  "/download/flashlight/screens/zh-hant/screen.mp4": {
+    "language": "zh-Hant",
+    "sha256": "5df9c1740b4ee838673eaa9f7246bb4a8a6a01563979eff2fb140e79dbbf59d3",
+    "version": "2.3.1"
+  },
+  "/download/flashlight/screens/zh-hant/screen.jpg": {
+    "language": "zh-Hant",
+    "sha256": "4a9546c2b9a2e4b8dfcf4bd377702d7390b315b8c95221b9f495606e0aca4986",
+    "version": "2.3.1"
+  },
+  "/download/flashlight/screens/zh-hant/cover.jpg": {
+    "language": "zh-Hant",
+    "sha256": "dcd53e0de4d4ee82b8b2de4cd7607309db89cdafb6eeb17be2a621bfae549175",
+    "version": "2.3.1",
+    "source": "/download/flashlight/screens/zh-hant/main.png"
+  },
+  "/download/flashlight/screens/zh-hant/screen.vtt": {
+    "language": "zh-Hant",
+    "sha256": "db721ab40052d81e30c549e4abe74e668f0878a6039079ae8c9bfa8f38db6644",
+    "version": "2.3.1"
+  },
+  "/download/flashlight/screens/zh-hant/warm.png": {
+    "language": "zh-Hant",
+    "sha256": "0a39ed777366b2d21ee523e5083006059ba7cf1a506620d09b54f5f49a56d3c2",
+    "version": "2.3.1",
+    "interface": "zh-Hant",
+    "kind": "screenshot",
+    "captured_version": "2.3.1"
   }
 }

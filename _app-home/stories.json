@@ -1309,5 +1309,84 @@
         ]
       }
     }
+  },
+  "flashlight": {
+    "version": "2.3.1",
+    "accent": "#172630",
+    "editions": {
+      "en": {
+        "title": "Flashlight and soft-light selfies",
+        "headline": "Read a note without turning on the room light",
+        "search": "Download Amao Flashlight for Android. Adjust the screen light, switch on the rear flash or take a selfie with soft fill light. The website edition works offline.",
+        "share": "Try a pale yellow screen for reading a note at night. Move the slider to a comfortable brightness and keep that setting for next time.",
+        "question": "Turn the screen into a warm reading light",
+        "panels": [
+          [
+            "Screen light",
+            "Start with a low brightness and hold the screen above the page."
+          ],
+          [
+            "Selfies",
+            "Switch to Soft light selfie for a front camera preview. Photos stay on the device until you share them."
+          ]
+        ],
+        "note": "The website edition has no ads or purchases. It includes three free recipe slots. You can preview advanced colors, but this edition cannot issue new passes.",
+        "cover": "/download/flashlight/screens/en/cover.jpg",
+        "hero": "/download/flashlight/screens/en/main.png",
+        "example": "/download/flashlight/screens/en/warm.png"
+      },
+      "zh-Hans": {
+        "title": "手电筒与柔光自拍",
+        "headline": "不打开房间大灯，也能看清便签",
+        "search": "下载阿毛手电筒 Android 官网版。用后置闪光灯照明，或调节屏幕颜色和亮度给自拍补光。应用可离线使用。",
+        "share": "晚上想看一眼便签？打开屏幕照明，调低亮度，换成淡黄色。还可以记住这组设置。",
+        "question": "把手机屏幕调成一盏暖色阅读灯",
+        "panels": [
+          [
+            "屏幕照明",
+            "先把亮度调低，再让屏幕朝向纸面。看清字就够了。"
+          ],
+          [
+            "柔光自拍",
+            "需要拍照时，再切到「柔光自拍」打开前置预览。照片先保存在本机，由你选择保存或分享。"
+          ]
+        ],
+        "note": "官网版无广告和内购，提供 3 个免费配方位。高级色卡可预览，暂不提供新的解锁方式。",
+        "cover": "/download/flashlight/screens/zh-hans/cover.jpg",
+        "hero": "/download/flashlight/screens/zh-hans/main.png",
+        "example": "/download/flashlight/screens/zh-hans/warm.png",
+        "exercise": [
+          "在「设置」中打开「记住屏幕颜色」和「记住屏幕亮度」。",
+          "返回首页，打开屏幕照明，选择淡黄。把屏幕转向纸面，逐渐调到能看清字的亮度。",
+          "退出再进入屏幕照明，对照颜色名称和亮度百分比。"
+        ]
+      },
+      "zh-Hant": {
+        "title": "手電筒與柔光自拍",
+        "headline": "不開房間大燈，也能看清便條",
+        "search": "下載阿毛手電筒 Android 官網版。使用閃光燈照明，或調整螢幕顏色與亮度為自拍補光。應用程式可離線使用。",
+        "share": "睡前想看一下便條？開啟螢幕照明，調低亮度，換成淡黃色。下次還能沿用這組設定。",
+        "question": "把手機螢幕調成一盞暖色閱讀燈",
+        "panels": [
+          [
+            "螢幕照明",
+            "先調低亮度，再將螢幕朝向紙面。看得清楚就好。"
+          ],
+          [
+            "柔光自拍",
+            "想拍照時再切到「柔光自拍」，開啟前鏡頭預覽。照片留在手機上，由你選擇儲存或分享。"
+          ]
+        ],
+        "note": "官網版沒有廣告或內購，可免費儲存 3 組配方。進階色卡可預覽，暫不提供新的解鎖方式。",
+        "cover": "/download/flashlight/screens/zh-hant/cover.jpg",
+        "hero": "/download/flashlight/screens/zh-hant/main.png",
+        "example": "/download/flashlight/screens/zh-hant/warm.png",
+        "exercise": [
+          "進入「設定」，開啟「記住螢幕顏色」和「記住螢幕亮度」。",
+          "回首頁開啟螢幕照明，選擇淡黃。將螢幕朝向紙面，逐漸調到看得清楚的亮度。",
+          "退出後再開啟螢幕照明，比對顏色名稱和亮度百分比。"
+        ]
+      }
+    }
   }
 }

@@ -13,6 +13,7 @@ const COUNT_KEYS = new Set([
   'com.amao.pipuzzle',
   'com.amao.returnpocket',
   'com.amao.scanbridge',
+  'aMao.flashlight',
   'com.amao.reversi',
   'com.amao.teabanqi',
   'com.amao.xiangqi',
