@@ -1,0 +1,123 @@
+{
+  "lang": "en",
+  "package_id": "com.amao.tidepost",
+  "group": "game",
+  "icon": "/download/tidepost/icon.png",
+  "preview_image": {
+    "path": "/download/tidepost/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "Tide Post: Crate Puzzles"
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.tidepost",
+      "status": "pending"
+    },
+    {
+      "name": "Galaxy Store",
+      "url": "https://galaxystore.samsung.com/detail/com.amao.tidepost",
+      "status": "pending"
+    }
+  ],
+  "privacy_policy": "/download/tidepost/privacy.html",
+  "translations": {
+    "zh-Hans": {
+      "name": "潮汐邮局·推箱子",
+      "description": "每收到一封回信，码头就会多一块礁石。把箱子推上红圈，送完两封信就能收集一枚邮戳。12 座码头、24 道谜题和全部提示都能离线玩。",
+      "privacy_hint": "不用登录。游戏进度保存在本机。",
+      "availability_note": "安卓版正在准备中，暂未开放下载。",
+      "screenshots": [
+        {
+          "path": "/download/tidepost/screens/zh-hans/01.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "向右推两下，送出第一封信"
+        },
+        {
+          "path": "/download/tidepost/screens/zh-hans/05.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "在灯塔湾决定先推哪只箱子"
+        },
+        {
+          "path": "/download/tidepost/screens/zh-hans/02.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "需要时查看下一推"
+        },
+        {
+          "path": "/download/tidepost/screens/zh-hans/04.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "成对解题，收集邮戳"
+        }
+      ],
+      "preview_alt": "潮汐邮局·推箱子"
+    },
+    "zh-Hant": {
+      "name": "潮汐郵局・推箱子",
+      "description": "每收到一封回信，碼頭就會多一塊礁石。把箱子推上紅圈，送完兩封信就能收集一枚郵戳。12 座碼頭、24 道謎題和所有提示都能離線玩。",
+      "privacy_hint": "不必登入。遊戲進度儲存在本機。",
+      "availability_note": "Android 版準備中，尚未開放下載。",
+      "screenshots": [
+        {
+          "path": "/download/tidepost/screens/zh-hant/01.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "往右推兩下，送出第一封信"
+        },
+        {
+          "path": "/download/tidepost/screens/zh-hant/05.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "在燈塔灣決定先推哪只箱子"
+        },
+        {
+          "path": "/download/tidepost/screens/zh-hant/02.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "需要時查看下一推"
+        },
+        {
+          "path": "/download/tidepost/screens/zh-hant/04.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "成對解題，收集郵戳"
+        }
+      ],
+      "preview_alt": "潮汐郵局・推箱子"
+    }
+  },
+  "name": "Tide Post: Crate Puzzles",
+  "description": "One extra rock changes your route. Push crates onto red rings, deliver letters and collect stamps across 12 docks. All 24 puzzles and their hints work offline.",
+  "privacy_hint": "Play without signing in. Progress stays on this device.",
+  "availability_note": "The Android edition is being prepared. There is no public download yet.",
+  "screenshots": [
+    {
+      "path": "/download/tidepost/screens/en/01.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Push twice to deliver your first letter"
+    },
+    {
+      "path": "/download/tidepost/screens/en/05.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Decide which crate to move first at Lighthouse Bay"
+    },
+    {
+      "path": "/download/tidepost/screens/en/02.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Reveal one push when you need a clue"
+    },
+    {
+      "path": "/download/tidepost/screens/en/04.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Collect stamps by solving pairs of puzzles"
+    }
+  ]
+}
