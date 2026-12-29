@@ -9,6 +9,7 @@ const COUNT_KEYS = new Set([
   'com.amao.jungletable',
   'com.amao.junqi',
   'com.amao.origami',
+  'com.amao.paperboatpost',
   'com.amao.paperplanes',
   'com.amao.pipuzzle',
   'com.amao.returnpocket',
