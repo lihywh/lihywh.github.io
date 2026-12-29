@@ -25,7 +25,7 @@
   "translations": {
     "zh-Hans": {
       "name": "潮汐邮局·推箱子",
-      "description": "每收到一封回信，码头就会多一块礁石。把箱子推上红圈，送完两封信就能收集一枚邮戳。12 座码头、24 道谜题和全部提示都能离线玩。",
+      "description": "每收到一封回信，码头就会多一块礁石。把软邮包和木箱推上红圈，送完两封信就能收集一枚邮戳。12 座码头、24 道谜题和全部提示都能离线玩。",
       "privacy_hint": "不用登录。游戏进度保存在本机。",
       "availability_note": "安卓版正在准备中，暂未开放下载。",
       "screenshots": [
@@ -39,7 +39,7 @@
           "path": "/download/tidepost/screens/zh-hans/05.png",
           "width": 1080,
           "height": 1920,
-          "caption": "在灯塔湾决定先推哪只箱子"
+          "caption": "在灯塔湾决定先推哪件包裹"
         },
         {
           "path": "/download/tidepost/screens/zh-hans/02.png",
@@ -58,7 +58,7 @@
     },
     "zh-Hant": {
       "name": "潮汐郵局・推箱子",
-      "description": "每收到一封回信，碼頭就會多一塊礁石。把箱子推上紅圈，送完兩封信就能收集一枚郵戳。12 座碼頭、24 道謎題和所有提示都能離線玩。",
+      "description": "每收到一封回信，碼頭就會多一塊礁石。把軟郵包和木箱推上紅圈，送完兩封信就能收集一枚郵戳。12 座碼頭、24 道謎題和所有提示都能離線玩。",
       "privacy_hint": "不必登入。遊戲進度儲存在本機。",
       "availability_note": "Android 版準備中，尚未開放下載。",
       "screenshots": [
@@ -72,7 +72,7 @@
           "path": "/download/tidepost/screens/zh-hant/05.png",
           "width": 1080,
           "height": 1920,
-          "caption": "在燈塔灣決定先推哪只箱子"
+          "caption": "在燈塔灣決定先推哪件包裹"
         },
         {
           "path": "/download/tidepost/screens/zh-hant/02.png",
@@ -91,7 +91,7 @@
     }
   },
   "name": "Tide Post: Crate Puzzles",
-  "description": "One extra rock changes your route. Push crates onto red rings, deliver letters and collect stamps across 12 docks. All 24 puzzles and their hints work offline.",
+  "description": "One extra rock changes your route. Push springy mailbags and solid wooden crates onto red rings, deliver letters and collect stamps across 12 docks. All 24 puzzles and their hints work offline.",
   "privacy_hint": "Play without signing in. Progress stays on this device.",
   "availability_note": "The Android edition is being prepared. There is no public download yet.",
   "screenshots": [
@@ -105,7 +105,7 @@
       "path": "/download/tidepost/screens/en/05.png",
       "width": 1080,
       "height": 1920,
-      "caption": "Decide which crate to move first at Lighthouse Bay"
+      "caption": "Decide which parcel to move first at Lighthouse Bay"
     },
     {
       "path": "/download/tidepost/screens/en/02.png",
