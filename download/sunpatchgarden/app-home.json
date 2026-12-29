@@ -1,0 +1,94 @@
+{
+  "package_id": "com.amao.sunpatchgarden",
+  "group": "game",
+  "lang": "en",
+  "name": "Tomorrow’s Shade",
+  "description": "Today the tree shades an empty square. Tomorrow its shadow could reach a mushroom. Move the sun to help every flower and mushroom thrive on the same day. Play 48 seasonal gardens and 14 rotating puzzles offline.",
+  "privacy_hint": "Progress stays on the device. No account, ads, purchases or internet permission. You decide whether to share a puzzle or open a feedback email.",
+  "icon": "/download/sunpatchgarden/icon.png",
+  "preview_image": {
+    "path": "/download/sunpatchgarden/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "A fir shades a red mushroom while a coral flower stands in the sunlight."
+  },
+  "screenshots": [
+    {
+      "path": "/download/sunpatchgarden/screens/en/02.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Summer 01, day 1. The tree shades one empty square. Its dotted outline means it will grow tonight."
+    },
+    {
+      "path": "/download/sunpatchgarden/screens/en/03.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Day 2. Keep the sun in the west. The longer shadow reaches the mushroom and stops before the flower."
+    },
+    {
+      "path": "/download/sunpatchgarden/screens/en/04.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Daily garden 13. Which trees will get the light they need to grow?"
+    }
+  ],
+  "translations": {
+    "zh-Hans": {
+      "name": "光影花园",
+      "description": "今天，树影只遮住一格空地。明天，它能不能再长一格，刚好盖住蘑菇？拨动太阳，让花晒到阳光，让蘑菇留在阴影里。48 座四季花园和 14 座轮换花圃都能离线玩。",
+      "privacy_hint": "进度保存在本机。无需账号，没有广告、内购或联网权限。只有你主动选择，才会打开分享面板或邮件应用。",
+      "preview_alt": "松树的影子遮住了红蘑菇，旁边的花还在阳光里。",
+      "screenshots": [
+        {
+          "path": "/download/sunpatchgarden/screens/zh-hans/02.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "夏季第 1 园，第一天。树影只盖住一格空地。树苗周围的虚线表示它会在夜里长高。"
+        },
+        {
+          "path": "/download/sunpatchgarden/screens/zh-hans/03.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "第二天，太阳仍在西边。长出来的树影刚好盖住蘑菇，花还晒得到阳光。"
+        },
+        {
+          "path": "/download/sunpatchgarden/screens/zh-hans/04.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "每日花园第 13 园。哪些树能晒到阳光，今晚继续长高？"
+        }
+      ],
+      "availability_note": "安卓版即将推出，暂未开放下载。"
+    },
+    "zh-Hant": {
+      "name": "光影花園",
+      "description": "今天，樹影只遮住一格空地。明天，它能不能再長一格，剛好蓋住蘑菇？撥動太陽，讓花曬到陽光，讓蘑菇留在陰影裡。48 座四季花園和 14 座輪替花圃都能離線玩。",
+      "privacy_hint": "進度儲存在裝置上。無須帳號，沒有廣告、App 內購買或網路存取權限。只有你主動選擇，才會開啟分享選單或郵件 App。",
+      "preview_alt": "松樹的影子遮住了紅蘑菇，旁邊的花還在陽光裡。",
+      "screenshots": [
+        {
+          "path": "/download/sunpatchgarden/screens/zh-hant/02.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "夏季第 1 園，第一天。樹影只蓋住一格空地。樹苗周圍的虛線表示它會在夜裡長高。"
+        },
+        {
+          "path": "/download/sunpatchgarden/screens/zh-hant/03.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "第二天，太陽仍在西邊。長出來的樹影剛好蓋住蘑菇，花還曬得到陽光。"
+        },
+        {
+          "path": "/download/sunpatchgarden/screens/zh-hant/04.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "每日花園第 13 園。哪些樹能曬到陽光，今晚繼續長高？"
+        }
+      ],
+      "availability_note": "Android 版即將推出，目前尚未開放下載。"
+    }
+  },
+  "privacy_policy": "/download/sunpatchgarden/privacy.html",
+  "stores": [],
+  "availability_note": "The Android version is coming soon. Downloads are not open yet."
+}
