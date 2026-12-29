@@ -51,7 +51,7 @@
           "path": "/download/tidepost/screens/zh-hans/03.png",
           "width": 1080,
           "height": 1920,
-          "caption": "送达回信，看烟花、收邮戳"
+          "caption": "两推送达第一封信，分享这道挑战"
         },
         {
           "path": "/download/tidepost/screens/zh-hans/04.png",
@@ -60,7 +60,13 @@
           "caption": "成对解题，收集邮戳"
         }
       ],
-      "preview_alt": "潮汐邮局·推箱子"
+      "preview_alt": "潮汐邮局·推箱子",
+      "resources": [
+        {
+          "url": "/download/tidepost/posters.html",
+          "label": "九种语言的游戏海报"
+        }
+      ]
     },
     "zh-Hant": {
       "name": "潮汐郵局・推箱子",
@@ -90,7 +96,7 @@
           "path": "/download/tidepost/screens/zh-hant/03.png",
           "width": 1080,
           "height": 1920,
-          "caption": "送達回信，看煙火、收郵戳"
+          "caption": "兩推送達第一封信，分享這道挑戰"
         },
         {
           "path": "/download/tidepost/screens/zh-hant/04.png",
@@ -99,7 +105,13 @@
           "caption": "成對解題，收集郵戳"
         }
       ],
-      "preview_alt": "潮汐郵局・推箱子"
+      "preview_alt": "潮汐郵局・推箱子",
+      "resources": [
+        {
+          "url": "/download/tidepost/posters.html",
+          "label": "九種語言的遊戲海報"
+        }
+      ]
     }
   },
   "name": "Tide Post: Crate Puzzles",
@@ -129,13 +141,19 @@
       "path": "/download/tidepost/screens/en/03.png",
       "width": 1080,
       "height": 1920,
-      "caption": "Celebrate a delivery and collect a stamp"
+      "caption": "Deliver the first letter in two pushes and share the challenge"
     },
     {
       "path": "/download/tidepost/screens/en/04.png",
       "width": 1080,
       "height": 1920,
       "caption": "Collect stamps by solving pairs of puzzles"
+    }
+  ],
+  "resources": [
+    {
+      "url": "/download/tidepost/posters.html",
+      "label": "Game posters in 9 languages"
     }
   ]
 }
