@@ -1,0 +1,115 @@
+{
+  "lang": "en",
+  "package_id": "com.amao.paperboatpost",
+  "group": "game",
+  "icon": "/download/docktheboats/icon.png",
+  "preview_image": {
+    "path": "/download/docktheboats/preview.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "Dock the Boats"
+  },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "docktheboats-android-1.1.1-v3",
+    "asset": "DockTheBoats-1.1.1.apk",
+    "version": "1.1.1",
+    "min_android": "6.0+",
+    "size_bytes": 4526921,
+    "sha256": "45bd36c8e5e4697ce775337f6f0cb02813c5132980a6e56a370a7e4c57799b23"
+  },
+  "stores": [],
+  "privacy_policy": "/download/docktheboats/privacy.html",
+  "translations": {
+    "zh-Hans": {
+      "name": "纸船入港",
+      "description": "把红船停在圆圈上，再借它留下的木桩挡住蓝船，刚好停在菱形上。六座海港、48 道主线谜题和每日挑战，全部免费，离线也能玩。",
+      "screenshots": [
+        {
+          "path": "/download/docktheboats/screens/zh-hans/red.jpg",
+          "width": 1080,
+          "height": 1920,
+          "caption": "红船和圆圈在同一列"
+        },
+        {
+          "path": "/download/docktheboats/screens/zh-hans/blue.jpg",
+          "width": 1080,
+          "height": 1920,
+          "caption": "红船留下的木桩正好挡住蓝船"
+        },
+        {
+          "path": "/download/docktheboats/screens/zh-hans/won.jpg",
+          "width": 1080,
+          "height": 1920,
+          "caption": "两步让两艘船都入港"
+        },
+        {
+          "path": "/download/docktheboats/screens/zh-hans/second.jpg",
+          "width": 1080,
+          "height": 1920,
+          "caption": "在下一关里规划路线"
+        }
+      ],
+      "preview_alt": "纸船入港"
+    },
+    "zh-Hant": {
+      "name": "紙船入港",
+      "description": "讓紅船停在圓圈上，再用它留下的木樁擋住藍船，剛好停在菱形上。六座海港、48 道主線謎題和每日挑戰，全都免費，離線也能玩。",
+      "screenshots": [
+        {
+          "path": "/download/docktheboats/screens/zh-hant/red.jpg",
+          "width": 1080,
+          "height": 1920,
+          "caption": "紅船和圓圈在同一直線上"
+        },
+        {
+          "path": "/download/docktheboats/screens/zh-hant/blue.jpg",
+          "width": 1080,
+          "height": 1920,
+          "caption": "紅船留下的木樁剛好擋住藍船"
+        },
+        {
+          "path": "/download/docktheboats/screens/zh-hant/won.jpg",
+          "width": 1080,
+          "height": 1920,
+          "caption": "兩步就讓兩艘船都入港"
+        },
+        {
+          "path": "/download/docktheboats/screens/zh-hant/second.jpg",
+          "width": 1080,
+          "height": 1920,
+          "caption": "在下一關規劃路線"
+        }
+      ],
+      "preview_alt": "紙船入港"
+    }
+  },
+  "name": "Dock the Boats",
+  "description": "Slide a paper boat until it stops on the right symbol. A wooden post stays behind each time you dock. Where could it help the next boat stop? Explore 48 puzzles in six harbors and a daily challenge, offline and free.",
+  "screenshots": [
+    {
+      "path": "/download/docktheboats/screens/en/red.jpg",
+      "width": 1080,
+      "height": 1920,
+      "caption": "The red boat is lined up with the circle"
+    },
+    {
+      "path": "/download/docktheboats/screens/en/blue.jpg",
+      "width": 1080,
+      "height": 1920,
+      "caption": "A new post beside the diamond stops the blue boat"
+    },
+    {
+      "path": "/download/docktheboats/screens/en/won.jpg",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Two moves bring both boats home"
+    },
+    {
+      "path": "/download/docktheboats/screens/en/second.jpg",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Plan a route around the next obstacle"
+    }
+  ]
+}
