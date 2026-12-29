@@ -17,6 +17,7 @@ const COUNT_KEYS = new Set([
   'aMao.flashlight',
   'com.amao.reversi',
   'com.amao.teabanqi',
+  'com.amao.tidepost',
   'com.amao.xiangqi',
   'cycling.rideledger.app',
 ]);
