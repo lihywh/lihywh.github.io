@@ -33,7 +33,7 @@
           "path": "/download/tidepost/screens/zh-hans/01.png",
           "width": 1080,
           "height": 1920,
-          "caption": "向右推两下，送出第一封信"
+          "caption": "跟着手势，把邮包推向红圈"
         },
         {
           "path": "/download/tidepost/screens/zh-hans/05.png",
@@ -46,6 +46,12 @@
           "width": 1080,
           "height": 1920,
           "caption": "需要时查看下一推"
+        },
+        {
+          "path": "/download/tidepost/screens/zh-hans/03.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "送达回信，看烟花、收邮戳"
         },
         {
           "path": "/download/tidepost/screens/zh-hans/04.png",
@@ -66,7 +72,7 @@
           "path": "/download/tidepost/screens/zh-hant/01.png",
           "width": 1080,
           "height": 1920,
-          "caption": "往右推兩下，送出第一封信"
+          "caption": "跟著手勢，把郵包推向紅圈"
         },
         {
           "path": "/download/tidepost/screens/zh-hant/05.png",
@@ -79,6 +85,12 @@
           "width": 1080,
           "height": 1920,
           "caption": "需要時查看下一推"
+        },
+        {
+          "path": "/download/tidepost/screens/zh-hant/03.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "送達回信，看煙火、收郵戳"
         },
         {
           "path": "/download/tidepost/screens/zh-hant/04.png",
@@ -99,7 +111,7 @@
       "path": "/download/tidepost/screens/en/01.png",
       "width": 1080,
       "height": 1920,
-      "caption": "Push twice to deliver your first letter"
+      "caption": "Follow the hand to push the mailbag"
     },
     {
       "path": "/download/tidepost/screens/en/05.png",
@@ -112,6 +124,12 @@
       "width": 1080,
       "height": 1920,
       "caption": "Reveal one push when you need a clue"
+    },
+    {
+      "path": "/download/tidepost/screens/en/03.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Celebrate a delivery and collect a stamp"
     },
     {
       "path": "/download/tidepost/screens/en/04.png",
