@@ -1104,7 +1104,7 @@
     "language": "zh-Hans",
     "sha256": "d3c60a4ba062af013ce0db675c0227f8121b57f32380fad4cc304c3a97ae8874",
     "captured_version": "0.2.8",
-    "version": "0.2.13"
+    "version": "0.2.15"
   },
   "/download/gopad/screens/zh-hans/v0.2.8-move-7.png": {
     "language": "zh-Hans",
@@ -1116,7 +1116,7 @@
     "language": "zh-Hant",
     "sha256": "7a8e27136504715dc1dcaaa0fb65acb55fa35b681a98016865cef84ec4afe41c",
     "captured_version": "0.2.8",
-    "version": "0.2.13"
+    "version": "0.2.15"
   },
   "/download/gopad/screens/zh-hant/v0.2.8-move-7.png": {
     "language": "zh-Hant",
@@ -1128,7 +1128,7 @@
     "language": "en",
     "sha256": "f69e82746ba67c09c1bcd271ede356845492fc24347b6b33018547937e26b4b6",
     "captured_version": "0.2.8",
-    "version": "0.2.13"
+    "version": "0.2.15"
   },
   "/download/gopad/screens/en/v0.2.8-move-7.png": {
     "language": "en",
@@ -1434,21 +1434,21 @@
   "/download/gopad/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
     "sha256": "882f461ce8fab14d8d75e4abdd29c20655577a8ec895231c81408b16ccaf84ac",
-    "version": "0.2.13",
+    "version": "0.2.15",
     "source": "/download/gopad/screens/zh-hans/v0.2.8-move-6.png",
     "captured_version": "0.2.10"
   },
   "/download/gopad/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
     "sha256": "6d7213270f3102ff9162c0e6f9a7ddf179d5fba042cb97682e9844813f80d644",
-    "version": "0.2.13",
+    "version": "0.2.15",
     "source": "/download/gopad/screens/zh-hant/v0.2.8-move-6.png",
     "captured_version": "0.2.10"
   },
   "/download/gopad/screens/en/cover.jpg": {
     "language": "en",
     "sha256": "e6110df7a50fb58c17fc39f093c72293ef5af084c114e4f9a05b37afbd9c8bd8",
-    "version": "0.2.13",
+    "version": "0.2.15",
     "source": "/download/gopad/screens/en/v0.2.8-move-6.png",
     "captured_version": "0.2.10"
   },
