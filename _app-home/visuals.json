@@ -2250,5 +2250,23 @@
     "language": "zh-Hant",
     "sha256": "6cc4120d1535a48363a7bf5d5b6ec81cba7a385ec14584d359efbb6b59c2e515",
     "version": "1.0.12"
+  },
+  "/download/gopad/screens/zh-hans/v0.2.15-scoring.png": {
+    "language": "zh-Hans",
+    "sha256": "c9c80ccb83aff86aae3d1c54867fb83ab8e206edef4ca914bef49ce0f213d3df",
+    "captured_version": "0.2.15",
+    "version": "0.2.15"
+  },
+  "/download/gopad/screens/zh-hant/v0.2.15-scoring.png": {
+    "language": "zh-Hant",
+    "sha256": "f9b87533cd3476e5a971542264ace301d4e3bfb1064a5b36e56ede64dffa4ebd",
+    "captured_version": "0.2.15",
+    "version": "0.2.15"
+  },
+  "/download/gopad/screens/en/v0.2.15-scoring.png": {
+    "language": "en",
+    "sha256": "c28596e347fd3309a845c637b4e6a38eae7ee4680d8c1000828b74d3f16bce66",
+    "captured_version": "0.2.15",
+    "version": "0.2.15"
   }
 }

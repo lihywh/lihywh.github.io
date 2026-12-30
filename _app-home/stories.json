@@ -252,7 +252,7 @@
     }
   },
   "gopad": {
-    "version": "0.2.13",
+    "version": "0.2.15",
     "accent": "#493622",
     "editions": {
       "zh-Hans": {
@@ -270,7 +270,7 @@
             "黑下 D5。双方各停一手，确认结果，选择复盘本局。走到第六手再前进一步，比较 D4 的变化。"
           ]
         ],
-        "note": "这盘棋只示範一次提子，提前停一手的比分不适合用来判断棋力。",
+        "note": "这盘棋只示範一次提子，提前停一手的比分不适合用来判断棋力。 旧版教学截图保留提子示例；新增的 0.2.15 数子截图来自官网签名版。官网直装版 0.2.15：中断后重新打开应用，可从最近保存的局面继续，查看双方用时。优化了标记死子时的棋盘绘制。手动保存棋谱时，写入成功后才会提示已保存。",
         "exercise": [
           "新开双人 9 路局，依次落在 C4、D4、E4、G7、D3、G6、D5。双方各停一手，确认结果后复盘本局。",
           "回放到第六手。把指尖压在白棋 D4 上，逐个报出左、右、下方的颜色，最后看上方。",
@@ -296,7 +296,7 @@
             "黑下 D5。雙方各停一手，確認結果，選擇復盤本局。走到第六手再前進一步，比較 D4 的變化。"
           ]
         ],
-        "note": "這盤棋只示範一次提子，提前停一手的比分不適合用來判斷棋力。",
+        "note": "這盤棋只示範一次提子，提前停一手的比分不適合用來判斷棋力。 舊版教學截圖保留提子範例；新增的 0.2.15 數子截圖取自官網簽名版。官網直裝版 0.2.15：重新開啟應用程式後，可從最近儲存的局面繼續對弈，查看雙方用時。改善標記死子時的棋盤繪製。手動儲存棋譜時，寫入成功後才會顯示已儲存。",
         "exercise": [
           "新開雙人 9 路局，依次落在 C4、D4、E4、G7、D3、G6、D5。雙方各停一手，確認結果後復盤本局。",
           "回放到第六手。把指尖壓在白棋 D4 上，逐個報出左、右、下方的顏色，最後看上方。",
@@ -322,7 +322,7 @@
             "Play Black at D5. Pass for both players, confirm the score and replay this game. Advance to move six, then step once more. Watch D4."
           ]
         ],
-        "note": "The early finish is deliberate. Use this position to study a capture, not the score.",
+        "note": "The early finish is deliberate. Use this position to study a capture, not the score. The earlier tutorial images show the same capture example; the new 0.2.15 scoring screenshot is from the website build. Website APK 0.2.15: Resume an interrupted game from the last saved position with both players’ recorded times. GoPad redraws less of the board when you mark dead stones and confirms a manual save only after writing the game record.",
         "hero": "/download/gopad/screens/en/v0.2.8-move-6.png",
         "example": "/download/gopad/screens/en/v0.2.8-move-6.png",
         "cover": "/download/gopad/screens/en/cover.jpg",

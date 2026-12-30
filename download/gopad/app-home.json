@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "gopad-android-0.2.13-v17",
-    "asset": "GoPad-0.2.13-17.apk",
-    "version": "0.2.13",
+    "tag": "gopad-android-0.2.15-v19",
+    "asset": "GoPad-0.2.15-19.apk",
+    "version": "0.2.15",
     "min_android": "8.0+",
-    "size_bytes": 13106664,
-    "sha256": "c5084c9225cae64518d7c81586a647e36dbdee32c1fa1a48008b78d7e72a63ae"
+    "size_bytes": 13123048,
+    "sha256": "f3cef90667f7a45ba684d96f4b9cc2bed9fb203c430499551cb53238d7955353"
   },
   "stores": [
     {
@@ -66,6 +66,12 @@
       "width": 810,
       "height": 1440,
       "caption": "Play a local game"
+    },
+    {
+      "path": "/download/gopad/screens/en/v0.2.15-scoring.png",
+      "width": 1080,
+      "height": 2340,
+      "caption": "Website APK 0.2.15: Both players have passed on a 9×9 board. Select the white stone to preview the score."
     }
   ],
   "resources": [
@@ -100,6 +106,12 @@
           "width": 810,
           "height": 1440,
           "caption": "本地对局"
+        },
+        {
+          "path": "/download/gopad/screens/zh-hans/v0.2.15-scoring.png",
+          "width": 1080,
+          "height": 2340,
+          "caption": "官网直装版 0.2.15：九路棋局，双方停一手后，点选白子预览数子结果。"
         }
       ],
       "resources": [
@@ -134,6 +146,12 @@
           "width": 1080,
           "height": 2400,
           "caption": "開啟新局，查看棋盤座標"
+        },
+        {
+          "path": "/download/gopad/screens/zh-hant/v0.2.15-scoring.png",
+          "width": 1080,
+          "height": 2340,
+          "caption": "官網直裝版 0.2.15：九路棋局，雙方停一手後，點選白子預覽數子結果。"
         }
       ],
       "resources": [
