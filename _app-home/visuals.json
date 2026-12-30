@@ -1577,21 +1577,21 @@
   },
   "/download/returnpocket/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
-    "sha256": "c862d021a2e7fcc1f1f2a508b770a9e0621950aab4a44c6b6d5f6a1428ed1484",
-    "version": "1.0.2",
-    "source": "/download/returnpocket/screens/zh-hans/v1.0.2-refunded.png"
+    "sha256": "3e0865ce17acd99403ea11695e96ec97f2c19a764918352891d194f26f7b7060",
+    "version": "1.0.12",
+    "source": "/download/returnpocket/screens/zh-hans/v1.0.12-refunded.png"
   },
   "/download/returnpocket/screens/zh-hant/cover.jpg": {
     "language": "zh-Hant",
-    "sha256": "65cea6f67e5ccd326899dee664015f3c32c0a6ab55b2ac56a6bf2c942acfd370",
-    "version": "1.0.2",
-    "source": "diagram"
+    "sha256": "561c96408fb918f1fb5077b937d98722ed4854f5752a4403abb1f38fe7455e62",
+    "version": "1.0.12",
+    "source": "/download/returnpocket/screens/zh-hant/v1.0.12-refunded.png"
   },
   "/download/returnpocket/screens/en/cover.jpg": {
     "language": "en",
-    "sha256": "7b0713f81d8b51ff6c2dd78877a9d991100f162da4aaa97015d68c91f3ae9caa",
-    "version": "1.0.2",
-    "source": "/download/returnpocket/screens/en/v1.0.2-refunded.png"
+    "sha256": "738d40623decfe6518abc228977f480694adcee86926c37021a58bf2db4f7a8e",
+    "version": "1.0.12",
+    "source": "/download/returnpocket/screens/en/v1.0.12-refunded.png"
   },
   "/download/amaodash/screens/zh-hans/cover.jpg": {
     "language": "zh-Hans",
@@ -2220,5 +2220,35 @@
     "interface": "zh-Hant",
     "kind": "screenshot",
     "captured_version": "2.3.1"
+  },
+  "/download/returnpocket/screens/en/v1.0.12-returned.png": {
+    "language": "en",
+    "sha256": "3e297d6528ac357b0297cfc303b9fe9aa9dfdaa10dc30111f25da99aae78aeb8",
+    "version": "1.0.12"
+  },
+  "/download/returnpocket/screens/en/v1.0.12-refunded.png": {
+    "language": "en",
+    "sha256": "141f0fc83b4da49be3667822a5d1135a7e14253766db33dcca8ee01c8712121e",
+    "version": "1.0.12"
+  },
+  "/download/returnpocket/screens/zh-hans/v1.0.12-returned.png": {
+    "language": "zh-Hans",
+    "sha256": "4ad732d2424be97cc74790b965b38d2f2059d343f548f76c1cf21eabd961ea80",
+    "version": "1.0.12"
+  },
+  "/download/returnpocket/screens/zh-hans/v1.0.12-refunded.png": {
+    "language": "zh-Hans",
+    "sha256": "d49077eaab90b9b5d4ed9eb847af7698d850cecc54996166d66afa4bfc092c38",
+    "version": "1.0.12"
+  },
+  "/download/returnpocket/screens/zh-hant/v1.0.12-returned.png": {
+    "language": "zh-Hant",
+    "sha256": "8364ffd24d9d7e2587b4423c05659ae6bc4239d0ffd91378d5676b97b5b54a5a",
+    "version": "1.0.12"
+  },
+  "/download/returnpocket/screens/zh-hant/v1.0.12-refunded.png": {
+    "language": "zh-Hant",
+    "sha256": "6cc4120d1535a48363a7bf5d5b6ec81cba7a385ec14584d359efbb6b59c2e515",
+    "version": "1.0.12"
   }
 }

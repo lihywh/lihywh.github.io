@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "returnpocket-android-1.0.2-v3",
-    "asset": "ReturnPocket-1.0.2-3.apk",
-    "version": "1.0.2",
+    "tag": "returnpocket-android-1.0.12-v13",
+    "asset": "ReturnPocket-1.0.12-13.apk",
+    "version": "1.0.12",
     "min_android": "8.0+",
-    "size_bytes": 1867823,
-    "sha256": "c8cbcdc0bd01822d8e397ac5b1710c2104788f820275dab5312a1c8d9eea026b"
+    "size_bytes": 2233821,
+    "sha256": "86fcc49eea2dc52cb00cabe5ebd9484ca5b7bcea8210d25dc78e4304ecdcb5e5"
   },
   "stores": [
     {
@@ -44,16 +44,16 @@
   "description": "The parcel arrived back at the shop. The refund hasn’t. Keep those two dates separate so the amount and receipt are ready when you follow up.",
   "screenshots": [
     {
-      "path": "/download/returnpocket/screens/en/v1.0.2-history.png",
-      "width": 780,
-      "height": 1600,
-      "caption": "Find the headphones under Purchases. Return and warranty deadlines are shown separately."
+      "path": "/download/returnpocket/screens/en/v1.0.12-returned.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "The headphones have been returned. Keep the receipt handy while you wait for the refund."
     },
     {
-      "path": "/download/returnpocket/screens/en/v1.0.2-refunded.png",
-      "width": 780,
-      "height": 1600,
-      "caption": "Example purchase. Refunded status and the date received after confirming the ¥89 credit."
+      "path": "/download/returnpocket/screens/en/v1.0.12-refunded.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Once the 89 CNY refund arrives, record the date. These examples use the direct APK."
     }
   ],
   "translations": {
@@ -62,30 +62,39 @@
       "description": "快递显示签收，银行卡里却还没动静。把退货和到账分开记，下一次催退款时，购买金额、日期和小票就在同一笔记录里。",
       "screenshots": [
         {
-          "path": "/download/returnpocket/screens/zh-hans/v1.0.2-dates.png",
-          "width": 780,
-          "height": 1600,
-          "caption": "练习数据。耳机 89 元，退货截止日和保修截止日分别记录。"
+          "path": "/download/returnpocket/screens/zh-hans/v1.0.12-returned.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "耳机已经退回。退款还没到账时，可以在这里查看收据、补充预计退款日期。"
         },
         {
-          "path": "/download/returnpocket/screens/zh-hans/v1.0.2-returned.png",
-          "width": 780,
-          "height": 1600,
-          "caption": "商品已退还，钱还未到账，仍可填写预计退款日期。"
-        },
-        {
-          "path": "/download/returnpocket/screens/zh-hans/v1.0.2-refunded.png",
-          "width": 780,
-          "height": 1600,
-          "caption": "耳机示例。确认收到 89 元后，详情显示已退款和到账日期。"
+          "path": "/download/returnpocket/screens/zh-hans/v1.0.12-refunded.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "核对 89 元退款后再确认到账。示例中，退货日期和退款到账日期分别记录。"
         }
-      ]
+      ],
+      "availability_note": "安装后，请在桌面找「退货与保修」。1.0.12 保留旧记录的金额，请对照收据核对。"
     },
     "zh-Hant": {
       "name": "ReturnPocket",
       "description": "包裹已經簽收，退款卻還沒入帳。把退貨和入帳分開記，下一次催退款時，購買金額、日期和收據就在同一筆記錄裡。",
-      "screenshots": [],
-      "screenshots_pending": true
+      "screenshots": [
+        {
+          "path": "/download/returnpocket/screens/zh-hant/v1.0.12-returned.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "耳機已退回。退款還沒入帳時，可在這裡查看收據、補上預計退款日期。"
+        },
+        {
+          "path": "/download/returnpocket/screens/zh-hant/v1.0.12-refunded.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "核對 89 元的退款後再確認入帳。範例中，退貨日期和退款入帳日期分開記錄。"
+        }
+      ],
+      "availability_note": "安裝後，請在主畫面找「退貨與保固」。1.0.12 會保留原有紀錄的金額，請對照收據核對。"
     }
-  }
+  },
+  "availability_note": "The app appears as Return Tracker on your home screen. Version 1.0.12 leaves past amounts unchanged. Check older entries against your receipts."
 }

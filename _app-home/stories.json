@@ -817,7 +817,7 @@
     }
   },
   "returnpocket": {
-    "version": "1.0.2",
+    "version": "1.0.12",
     "accent": "#214b3d",
     "editions": {
       "zh-Hans": {
@@ -838,11 +838,11 @@
         "note": "购买记录和收据副本保存在本机。删除记录也会删掉对应副本，请另存重要凭证。退款状态由你确认，应用不会查询银行流水。",
         "exercise": [
           "为外套试填 10 月 6 日、89.90 欧元和 10 月 25 日。再和商家的说明核对，不要直接套用快捷天数。",
-          "寄回后先标记已退货。对照另一笔耳机示例，找到预计退款日期。商家确认到账前，先别点确认退款。",
+          "寄回后先标记为已退货。对照下方的耳机示例，找到预计退款日期。请在钱实际到账后再确认退款。",
           "如果最后决定留下外套，换到购买记录，搜索商品名并查看保修日期。收据副本保存在本机，重要原件另存。"
         ],
-        "hero": "/download/returnpocket/screens/zh-hans/v1.0.2-refunded.png",
-        "example": "/download/returnpocket/screens/zh-hans/v1.0.2-returned.png",
+        "hero": "/download/returnpocket/screens/zh-hans/v1.0.12-refunded.png",
+        "example": "/download/returnpocket/screens/zh-hans/v1.0.12-returned.png",
         "cover": "/download/returnpocket/screens/zh-hans/cover.jpg",
         "title": "收好小票，跟进退货和保修"
       },
@@ -864,17 +864,13 @@
         "note": "購買紀錄和收據副本儲存在本機。刪除記錄也會刪掉對應副本，請另存重要憑證。退款狀態由你確認，應用不會查詢銀行流水。",
         "exercise": [
           "替外套填入 10 月 6 日、89.90 歐元和 10 月 25 日。再對照店家說明核對期限。",
-          "寄回後先標記已退貨，找到預計退款日期。下方耳機圖解是另一筆範例。實際入帳後才確認退款。",
+          "寄回後先標記為已退貨。對照下方的耳機範例，找到預計退款日期。實際入帳後才確認退款。",
           "若決定保留外套，從購買紀錄搜尋商品，查看保固日期。收據副本留在裝置，請另存重要憑證。"
         ],
-        "diagram": [
-          "耳機　¥89",
-          "已退貨　等待入帳",
-          "核對 ¥89　確認退款"
-        ],
-        "interface": "英文",
         "cover": "/download/returnpocket/screens/zh-hant/cover.jpg",
-        "title": "收好收據，追蹤退貨和保固"
+        "title": "收好收據，追蹤退貨和保固",
+        "example": "/download/returnpocket/screens/zh-hant/v1.0.12-returned.png",
+        "hero": "/download/returnpocket/screens/zh-hant/v1.0.12-refunded.png"
       },
       "en": {
         "headline": "Parcel returned. Money back?",
@@ -892,8 +888,8 @@
           ]
         ],
         "note": "Records and receipt copies are stored on the device. Deleting a record also deletes its copy, so keep important originals. You confirm the refund yourself. The app doesn’t check your bank.",
-        "hero": "/download/returnpocket/screens/en/v1.0.2-refunded.png",
-        "example": "/download/returnpocket/screens/en/v1.0.2-refunded.png",
+        "hero": "/download/returnpocket/screens/en/v1.0.12-refunded.png",
+        "example": "/download/returnpocket/screens/en/v1.0.12-returned.png",
         "cover": "/download/returnpocket/screens/en/cover.jpg",
         "title": "Keep receipts and track refunds"
       }
