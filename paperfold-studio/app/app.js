@@ -31,6 +31,7 @@ const pick=pair=>pair[lang==='zh'?0:1];
 let saved=readLocal('paperfold-progress',{});
 let activeId=null, lessons=[], paper=null, courseViews=[];
 let lastSave=-1;
+let inDemo=false;
 const clipEnglish=[
   'Lift the front wall while keeping the back wall flat. Locate the opening.',
   'Follow the dashed opening. The orange point slides between the front and back walls.',
@@ -118,7 +119,7 @@ function currentPose(){
   return null;
 }
 function saveProgress(force=false){
-  if(!activeId||!paper)return;
+  if(inDemo||!activeId||!paper)return;
   const stamp=performance.now();
   if(!force&&stamp-lastSave<400)return;
   lastSave=stamp;
@@ -147,7 +148,6 @@ function localize(){
   };
   for(const name of [...Object.keys(views),...paperViews])labels[name]=name;
   for(const [id,key] of Object.entries(labels))$(id).textContent=id.startsWith('clip-')?'↻ '+words(key):words(key);
-  $('focus').firstChild.textContent=words('focus')+' ';
   for(const id of ['handle','minus','plus'])$(id).setAttribute('aria-label',words(id));
 }
 const hasCourse=id=>Object.prototype.hasOwnProperty.call(courseText,id);
@@ -204,6 +204,8 @@ function rebuildLessons(){
   $('course-name').textContent=pick(info.names);
   $('course-detail').textContent=pick(info.details)+' · '+lessons.length+(lang==='zh'?' 步':' steps');
   $('focus').hidden=activeId!=='bookmark';
+  $('focus').firstChild.textContent=(inDemo ? pick(['返回课程','Back to lesson']) : words('focus'))+' ';
+  if(inDemo) $('course-detail').textContent=pick(['演示不保存进度','Practice progress is not saved']);
   navButtons=lessons.map(([name],i)=>{
     const button=document.createElement('button');
     button.title=name;
@@ -216,7 +218,9 @@ function rebuildLessons(){
 function showRoute(){
   saveProgress(true);
   const route=location.hash.slice(1);
-  const id=route==='pocket'||route==='cutaway'?'bookmark':route;
+  // Save the outgoing lesson first. select() also saves, so set the new mode before it runs.
+  inDemo=route==='pocket'||route==='cutaway';
+  const id=inDemo?'bookmark':route;
   if(!hasCourse(id)){
     activeId=null;
     playing=false;
@@ -235,12 +239,11 @@ function showRoute(){
   rebuildLessons();
   $('library').hidden=true;
   $('lesson-view').hidden=false;
-  const special=route==='pocket'||route==='cutaway';
   const record=saved[id];
   const initial=clamp(record?.step||0,0,lessons.length-1);
-  select(special?3:initial,special?.52:clamp(record?.progress||0));
+  select(inDemo ? 3 : initial, inDemo ? .52 : clamp(record?.progress||0));
   if(route==='cutaway')paperView='cutaway';
-  else if(!special&&isTuck()&&paperViews.includes(record?.view))paperView=record.view;
+  else if(!inDemo&&isTuck()&&paperViews.includes(record?.view))paperView=record.view;
   setView(...courseViews[step],true);
   saveProgress(true);
   window.scrollTo(0,0);
@@ -284,7 +287,7 @@ $('course-search').oncompositionend=renderLibrary;
 $('resume-course').onclick=()=>{location.hash=saved.recent;};
 $('library-link').onclick=()=>{location.hash='library';};
 $('mark-done').onclick=()=>{
-  if(!activeId||step!==lessons.length-1||progress<1)return;
+  if(inDemo||!activeId||step!==lessons.length-1||progress<1)return;
   saved[activeId]={...saved[activeId],done:true};
   saveProgress(true);
   updateUI();
@@ -325,7 +328,7 @@ function updateUI() {
   $('prev').disabled=step===0;$('next').disabled=final;
   $('play').textContent=words(playing?'pause':replay!==null&&progress<pocketClips[replay].end?'replay':
     final&&progress>=1?'restart':step===0&&progress===0?'play':'continue');
-  $('mark-done').hidden=!final||progress<1;
+  $('mark-done').hidden=inDemo||!final||progress<1;
   $('mark-done').disabled=!!saved[activeId]?.done;
   $('mark-done').textContent=words(saved[activeId]?.done?'done':'mark');
   navButtons.forEach((b,i)=>{b.className=i<step?'past':i===step?'now':'';if(i===step)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
@@ -364,7 +367,7 @@ for(const id of Object.keys(views))$(id).onclick=()=>{
     setView(...courseViews[step]);
   }else setView(id,...views[id]);
 };
-$('focus').onclick=()=>{select(3,.52);};
+$('focus').onclick=()=>{location.hash=inDemo?'bookmark':'pocket';};
 for(const id of paperViews)$(id).onclick=()=>{
   paperView=id;
   playing=false;

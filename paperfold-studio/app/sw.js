@@ -1,5 +1,5 @@
 const prefix = 'paperfold-offline-';
-const cacheName = prefix + '00d409e21c81';
+const cacheName = prefix + '15f027f32469';
 const files = ["app.js", "beginner.js", "courses.js", "fold-guide.js", "icon-192.png", "icon-512.png", "index.html", "manifest.webmanifest", "paper.js", "shadow.js", "software-renderer.js", "studio-courses.js", "studio-paper.js", "style.css", "thumb-bookmark.png", "thumb-bridge.png", "thumb-cup.png", "thumb-dart.png", "thumb-dog.png", "thumb-envelope.png", "thumb-frame.png", "thumb-hat.png", "thumb-heart.png", "thumb-house.png", "thumb-leaf.png", "thumb-penguin.png", "thumb-pinwheel.png", "thumb-rabbit.png", "thumb-rocket.png", "thumb-sailboat.png", "thumb-shield.png", "thumb-tent.png", "thumb-tulip.png", "thumb-whale.png", "vendor/THREE-LICENSE.txt", "vendor/three.core.min.js", "vendor/three.module.min.js"];
 self.addEventListener('install', event => event.waitUntil(caches.open(cacheName).then(cache =>
   cache.addAll(files.map(path => new Request(path, {cache:'reload'}))))));
