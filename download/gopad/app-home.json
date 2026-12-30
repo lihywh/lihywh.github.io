@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "gopad-android-0.2.15-v19",
-    "asset": "GoPad-0.2.15-19.apk",
-    "version": "0.2.15",
+    "tag": "gopad-android-0.2.16-v20",
+    "asset": "GoPad-0.2.16-20.apk",
+    "version": "0.2.16",
     "min_android": "8.0+",
     "size_bytes": 13123048,
-    "sha256": "f3cef90667f7a45ba684d96f4b9cc2bed9fb203c430499551cb53238d7955353"
+    "sha256": "f67dacf8f03315544dd170f1df52506c52ad3ea2c3a80108ec2c873841f97390"
   },
   "stores": [
     {
@@ -30,7 +30,7 @@
       "status": "public"
     }
   ],
-  "privacy_policy": "https://lihywh.github.io/GoGame-privacy-policy/privacy-policy.html",
+  "privacy_policy": "/download/gopad/privacy.html",
   "galaxy": {
     "stores": [
       {
