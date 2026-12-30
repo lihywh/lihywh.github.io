@@ -9,7 +9,7 @@ import {Script} from 'node:vm';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = path => readFileSync(join(root, path), 'utf8');
 const load = path => JSON.parse(read(path));
-const apps = load('/download/apps.json');
+const apps = load('/download/apps.json').filter(a=>a.presentation!=='profile');
 const lessons = load('/_app-home/lessons.json');
 const visuals = load('/_app-home/visuals.json');
 const player = new Script(read('/download/lessons.js'));

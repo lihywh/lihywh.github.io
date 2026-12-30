@@ -7,7 +7,7 @@ const bytes = path => readFileSync(new URL('..'+path,import.meta.url));
 const read = path => bytes(path).toString('utf8');
 const json = path => JSON.parse(read(path));
 const html = path => read(path+'index.html');
-const apps = json('/download/apps.json');
+const apps = json('/download/apps.json').filter(a=>a.presentation!=='profile');
 const stories = json('/_app-home/stories.json');
 const blurbs = json('/_app-home/blurbs.json');
 const lessons = json('/_app-home/lessons.json');

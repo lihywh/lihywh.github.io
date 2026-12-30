@@ -56,17 +56,19 @@ test('each directory uses the shared mark while product pages keep their own ico
     assert.ok(page.indexOf('class="read-pilots"') < page.indexOf('data-slug='));
     assert.ok(page.includes('src="/guides/find.js" defer'));
     for(const app of apps) {
+      if (path.startsWith('/guides/') && app.presentation==='profile') continue;
       const slug=app.page.split('/').at(-2);
       const aliases=page.split('data-slug="'+slug+'" data-alias="')[1].split('"')[0];
       for (const name of [app.hans,app.hant,app.en]) assert.ok(aliases.includes(name),path+name);
     }
   }
-  for (const {page} of apps) {
+  for (const {page,presentation} of apps) {
     const config=load(page+'app-home.json');
     for (const path of [page,...Object.keys(config.translations).map(lang=>page+lang.toLowerCase()+'/')]) {
       assert.ok(html(path).includes('<link rel="icon" href="'+config.icon+'">'),path);
       assert.ok(!html(path).includes('/site.webmanifest'));
     }
+    if(presentation==='profile') continue;
     const english=html('/guides/'+page.split('/').at(-2)+'/');
     assert.doesNotMatch(english,/<footer>(?:(?!<\/footer>)[\s\S])*<footer/);
     assert.equal((english.match(/data-analytics-settings/g)||[]).length,1);

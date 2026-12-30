@@ -10,7 +10,7 @@ import re
 from string import Template
 
 from site_origins import SITE, localized_paths
-from app_channels import install_channels
+from app_channels import directory_channels
 from lessons import matches
 import reading
 import site_brand
@@ -119,10 +119,13 @@ def render_catalog(apps, current, lang, channel=None):
     for app in others:
         page = escape(app['page'], quote=True)
         link = page + f'{channel}/' if channel else localized_href(page, lang, manifest_for(page))
+        label = app
+        if app.get('distribution') == 'store':
+            label = {k: app[k] + ' · Google Play' for k in NAME_FIELDS.values()}
         lines.extend([
             f'    <li><a href="{link}">',
             f'      <img src="{page}icon.png" width="28" height="28" alt="" loading="lazy">',
-            f'      <span {local_label(app, lang)}</span>',
+            f'      <span {local_label(label, lang)}</span>',
             '      <span class="catalog-arrow" aria-hidden="true">›</span>',
             '    </a></li>',
         ])
@@ -144,15 +147,34 @@ def update_html(html, section):
         raise ValueError('Expected one main element to insert catalogue')
     return html.replace('</main>', section + '\n</main>')
 
+def profile_excerpt(app, lang):
+    # Use the already published locale, without introducing editorial copy or guide data.
+    m = app['config']
+    cfg = m if m['lang'] == lang else m['translations'][lang]
+    summary = re.split(r'(?<=。)|(?<=[.!?])\s+', cfg['description'], maxsplit=1)[0]
+    shots = cfg['screenshots']
+    shot = shots[min(1, len(shots) - 1)]
+    prefix = app['page'] + 'screens/' + lang.lower() + '/'
+    if not summary.strip() or not shot['caption'].strip() or not shot['path'].startswith(prefix):
+        raise ValueError('Missing localized profile material: ' + app['page'])
+    return summary, shot
+
+
 def directory_card(app, lang, labels):
     page = app['page']
     config = app['config']
     apk, stores = app['channels']
     slug = page.rstrip('/').split('/')[-1]
-    description = reading.BLURBS[slug][lang]
+    profile = app.get('presentation') == 'profile'
+    description = profile_excerpt(app, lang)[0] if profile else reading.BLURBS[slug][lang]
     official = localized_href(page, lang, config)
     name = app[NAME_FIELDS[lang]]
-    channels = [(labels['apk'], apk['url'])]
+    channels = [(labels['apk'], apk['url'])] if apk else []
+    related = '' if profile else reading.directory_links(slug, lang)
+    if profile and not apk:
+        related = (
+            '<p class="store-note">' + {'zh-Hans': '仅商店安装 · 无官网直装包',
+            'zh-Hant': '僅限商店安裝 · 無官網安裝包', 'en': 'Store only · No direct download'}[lang] + '</p>')
     channels.extend((store['name'], store['url']) for store in stores)
     downloads = []
     for index, (label, url) in enumerate(channels):
@@ -168,7 +190,7 @@ def directory_card(app, lang, labels):
         '            </div>',
         '            <span class="app-arrow" aria-hidden="true">→</span>',
         '          </a>',
-        '          ' + reading.directory_links(slug, lang),
+        *(['          ' + related] if related else []),
         f'          <div class="app-downloads" role="group" aria-label="{escape(labels["downloads"].format(name=name))}">',
         *downloads,
         '          </div>',
@@ -192,6 +214,7 @@ def render_gallery(apps, lang):
                             config['translations'].get(lang, config)['name']}
     slides, icons = [], []
     order = [key for key in featured if key in items]
+    order[4:4] = [slug for slug, app in items.items() if app.get('presentation') == 'profile']
     for i, slug in enumerate(dict.fromkeys([*order, *items])):
         app = items[slug]
         name = escape(app[NAME_FIELDS[lang]])
@@ -202,7 +225,13 @@ def render_gallery(apps, lang):
         image = folder + 'cover.jpg'
         caption = ''
         kind = 'print'
-        if slug in featured:
+        if app.get('presentation') == 'profile':
+            _, shot = profile_excerpt(app, lang)
+            kind = 'profile-art'
+            image = shot['path']
+            caption = (f'<div class="pitch"><h2>{name}</h2><p>{escape(shot["caption"])}</p>'
+                       f'<strong>{action} →</strong></div>')
+        elif slug in featured:
             asset = featured[slug][0]
             kind = 'framed ' + slug if asset == 'cover.jpg' else slug
             image = icon if asset == 'icon.png' else folder + asset
@@ -317,9 +346,7 @@ def main():
         if not site_file(page + 'icon.png').is_file():
             raise ValueError(f'Missing app icon: {page}')
         config = manifest_for(page)
-        apk, stores = install_channels(config)
-        if config.get('preview') or not apk:
-            raise ValueError(f'Homepage apps require a public GitHub Release APK: {page}')
+        apk, stores = directory_channels(app, config)
         directory_apps.append({**app, 'config': config, 'channels': (apk, stores)})
         path = site_file(page + 'index.html')
         before = path.read_text(encoding='utf-8')

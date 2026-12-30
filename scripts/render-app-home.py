@@ -12,7 +12,7 @@ from urllib.parse import urlsplit
 from xml.sax.saxutils import escape as xml_escape
 
 from site_origins import BRAND, LEGACY, SITE, app_links, localized_paths
-from app_channels import https_link, install_channels
+from app_channels import directory_channels, install_channels, https_link
 from lessons import TEXT, LESSONS, matches, render_lesson
 import editorial
 import reading
@@ -177,8 +177,9 @@ def render(config, page, links, language_urls=None, channel=None):
     apps = json.loads((ROOT / 'download/apps.json').read_text(encoding='utf-8'))
     listed = next((app for app in apps if app['page'] == page), None)
     preview = config.get('preview', False)
-    if listed and not channel and (preview or not config.get('apk')):
-        raise ValueError(f'Homepage apps require a public GitHub Release APK: {page}')
+    if listed and not channel:
+        directory_channels(listed, config)
+    guided = listed and listed.get('presentation') != 'profile'
     if general_url := links.get('general_url'):
         installs += (f'\n          <p class="install-note"><a href="{escape(general_url)}">'
                      f'{labels["all_downloads_label"]}</a></p>')
@@ -187,9 +188,9 @@ def render(config, page, links, language_urls=None, channel=None):
     if listed and icon != page + 'icon.png':
         raise ValueError('A listed page must use the same icon.png as the catalogue')
     slug = page.rstrip('/').split('/')[-1]
-    lesson = LESSONS[slug][lang] if listed else None
+    lesson = LESSONS[slug][lang] if guided else None
     headline = lead = walkthrough = ''
-    story = editorial.edition(slug, lang, config) if listed else None
+    story = editorial.edition(slug, lang, config) if guided else None
     share_title = config['name']
     share_description = config['description']
     if story:
@@ -203,6 +204,12 @@ def render(config, page, links, language_urls=None, channel=None):
         walkthrough = editorial.walkthrough(slug, lang, story, config)
     else:
         image = config['preview_image']
+        if listed and not matches(image['path'], lang):
+            # Reuse an approved screenshot in this locale for the card and hero.
+            shot = config['screenshots'][0]
+            if not matches(shot['path'], lang):
+                raise ValueError('Missing localized profile preview ' + slug)
+            image = dict(shot, alt=shot['caption'])
     src, width, height = image_info(image)
     page_title = f'{config["name"]} · {labels["home_label"]}'
     search_description = config['description']
@@ -223,7 +230,8 @@ def render(config, page, links, language_urls=None, channel=None):
     else:
         art = config.get('hero_image', image)
         path, w, h = image_info(art)
-        feature = (f'<figure class="app-art">\n'
+        style = 'app-art story-shot' if listed and h > w else 'app-art'
+        feature = (f'<figure class="{style}">\n'
                    f'        <img src="{escape(path)}" alt="{escape(art["alt"])}" width="{w}" height="{h}" fetchpriority="high">\n'
                    '      </figure>')
     screens = []
@@ -267,7 +275,7 @@ def render(config, page, links, language_urls=None, channel=None):
             for locale, path in (*indexed.items(), ('x-default', default_path))
         )
     after_hero = jump = guide = ''
-    if listed and not channel:
+    if guided and not channel:
         lesson_assets += '\n  <link rel="stylesheet" href="/guides/reading.css">'
         config = {**config, 'resources': tutorials.resources(slug, lang, config.get('resources', []))}
         guide = '\n        ' + reading.guide_link(slug, lang)
@@ -384,6 +392,8 @@ def main():
         parser.error('--links needs exactly one app-home.json')
     apps = json.loads((ROOT / 'download/apps.json').read_text(encoding='utf-8'))
     catalogue_paths = {item['page'] for item in apps}
+    guided_apps = [item for item in apps if item.get('presentation') != 'profile']
+    guided_paths = {item['page'] for item in guided_apps}
     if not args.links and not args.manifest:
         for path, content in ride_notes.generate(CATALOG):
             write_generated(path, content, args.check)
@@ -407,7 +417,7 @@ def main():
                 origin = {'legacy': LEGACY, 'brand': BRAND}.get(args.target, SITE)
                 print(json.dumps(app_links(links, config, origin), ensure_ascii=False, indent=2))
                 continue
-            if page in catalogue_paths:
+            if page in guided_paths:
                 for url, content in tutorials.generate(page, config, CATALOG):
                     write_generated(ROOT / url.lstrip('/') / 'index.html', content, args.check)
                     sitemap_paths.add(url)
@@ -422,7 +432,7 @@ def main():
             parser.exit(1, f'{manifest}: {error}\n')
     if not args.manifest and not args.links:
         try:
-            for url, content in tutorials.collections(apps, CATALOG):
+            for url, content in tutorials.collections(guided_apps, CATALOG):
                 write_generated(ROOT / url.lstrip('/') / 'index.html', content, args.check)
                 sitemap_paths.add(url)
             physical_paths = {urlsplit(path).path for path in sitemap_paths}

@@ -33,6 +33,15 @@
 .pitch p { margin:0; max-width:24em; font-size:clamp(1rem,1.42vw,1.2rem); }
 .pitch strong { display:inline-block; background:#fff; color:#123b36; padding:.65rem 1.3rem; margin-top:1.6rem; border-radius:2rem; }
 .poster:hover strong { background:#deffad; }
+.profile-art { background:linear-gradient(125deg,#073c49,#107c82); }
+/* Keep the entire existing portrait screenshot visible. */
+.profile-art .art {
+  width:auto; height:89%; top:5.5%; right:13%; border-radius:1.15rem;
+  box-shadow:0 1rem 2.4rem #00212f80; object-fit:contain;
+}
+@media(max-width:760px) {
+  .profile-art .art { height:16rem; top:auto; bottom:.75rem; right:50%; transform:translateX(50%); }
+}
 .junqi { background:radial-gradient(circle at 75% 55%,#8b8448,#313a22 45%,#1b231b); }
 .gomoku { background:radial-gradient(circle at 75% 55%,#c08341,#66301c 48%,#361913); }
 .junqi .art,.gomoku .art {
@@ -83,7 +92,7 @@
   .rideledger .art { transform:scale(1.82); transform-origin:46% 62%; }
   .rideledger::before { background:linear-gradient(0deg,transparent 11rem,#102f32 17rem); }
   .junqi .art,.gomoku .art { top:calc(100% - 17rem); }
-  .junqi .pitch,.gomoku .pitch { padding-bottom:17.5rem; }
+  .junqi .pitch,.gomoku .pitch,.profile-art .pitch { padding-bottom:17.5rem; }
   .framed .art { width:13.5rem; height:23rem; right:50%; transform:translateX(50%); top:calc(100% - 14rem); }
 }
 @media(max-width:760px) {

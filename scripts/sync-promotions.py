@@ -9,16 +9,22 @@ ROOT = Path(__file__).resolve().parents[1]
 def read(name):
     return json.loads((ROOT/name).read_text())
 
-def catalog():
+def catalog(routes):
+    registered = {slug for route in routes.values() for slug in route['targets']}
     result = {}
     for row in read('download/apps.json'):
         base = row['page']
         slug = base.strip('/').split('/')[-1]
+        # Directory membership alone never enrolls a profile in a campaign.
+        if row.get('presentation') == 'profile' and slug not in registered:
+            continue
         meta = read(base[1:]+'app-home.json')
         path = base + ('' if meta['lang']=='en' else 'en/')
         if not (ROOT/path[1:]/'index.html').exists():
             raise ValueError('missing destination '+slug)
-        result[slug] = dict(app=meta['package_id'], path=path, guide='/guides/'+slug+'/')
+        result[slug] = dict(app=meta['package_id'], path=path)
+        if row.get('presentation') != 'profile':
+            result[slug]['guide'] = '/guides/'+slug+'/'
     return result
 
 def compile_routes(routes, targets):
@@ -31,7 +37,9 @@ def compile_routes(routes, targets):
         apps = r['targets']
         if not apps or len(set(apps))!=len(apps) or not set(apps)<=targets.keys():
             raise ValueError('invalid packages '+code)
-        valid = ['/guides/','/en/'] if len(apps)>1 else [targets[apps[0]]['path'],targets[apps[0]]['guide']]
+        valid = ['/guides/','/en/'] if len(apps)>1 else [targets[apps[0]]['path'],targets[apps[0]].get('guide')]
+        if not isinstance(r['entry'], str) or (r['entry'] == '/guides/' and any('guide' not in targets[a] for a in apps)):
+            raise ValueError('no guide for '+code)
         if r['entry'] not in valid:
             raise ValueError('invalid landing '+code)
     def emit(x):
@@ -48,7 +56,8 @@ def main():
     old=js.read_text()
     start=old.index('  const articles = ')
     end=old.index('  // End of public registry.')
-    new=old[:start]+compile_routes(read('download/promotions.json'),catalog())+old[end:]
+    routes=read('download/promotions.json')
+    new=old[:start]+compile_routes(routes,catalog(routes))+old[end:]
     if args.check:
         if old!=new:
             raise SystemExit('Stale routes. Run python3 -B scripts/sync-promotions.py')

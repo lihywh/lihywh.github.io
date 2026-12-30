@@ -13,7 +13,7 @@ from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
-from app_channels import install_channels
+from app_channels import directory_channels
 from site_brand import ICONS
 from site_origins import BRAND, LEGACY, WEB_APP, production_build
 
@@ -118,9 +118,9 @@ def check(out, live):
                         targets.add(dest)
     all_channels = []
     for path, meta in manifests.items():
-        apk, stores = install_channels(meta)
-        require(apk, 'Missing APK: ' + path)
-        expected = [apk['url']] + [s['url'] for s in stores]
+        item = next(a for a in catalog if a['page'] == path)
+        apk, stores = directory_channels(item, meta)
+        expected = ([apk['url']] if apk else []) + [s['url'] for s in stores]
         all_channels.extend(expected)
         targets.add(path + 'app-home.json')
         targets.add(path + 'icon.png')

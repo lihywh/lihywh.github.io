@@ -5,7 +5,7 @@ import {test} from 'node:test';
 const read = path => readFileSync(new URL('..' + path, import.meta.url), 'utf8');
 const load = path => JSON.parse(read(path));
 const html = path => read(path + 'index.html');
-const apps = load('/download/apps.json');
+const apps = load('/download/apps.json').filter(a=>a.presentation!=='profile');
 const blurbs = load('/_app-home/blurbs.json');
 const locations = {'zh-Hans':'/', 'zh-Hant':'/zh-hant/', en:'/en/'};
 const heading = page => page.match(/<h1\b[^>]*>([^<]+)<\/h1>/)[1];
@@ -21,7 +21,7 @@ for (const [lang, directory] of Object.entries(locations)) {
   const articles = load('/_app-home/ride-notes/' + lang + '.json').articles;
   const series = Object.keys(load('/_app-home/ride-notes/examples.json'));
 
-  test(lang + ' has one library entry, direct pilot links and a named guide for every app', () => {
+  test(lang + ' has one library entry, direct pilot links and a named guide for every guided app', () => {
     const main = home.match(/<nav class="category-links".*?<\/nav>/s)[0];
     assert.equal(main.split('href="'+hub+'"').length, 2);
     assert.ok(main.includes('>'+heading(library)+'</a>'));

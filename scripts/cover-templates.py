@@ -8,6 +8,8 @@ from editorial import ROOT, STORIES, LANGS, edition, example
 def templates():
     template = Template((ROOT / '_app-home/cover.html').read_text(encoding='utf-8'))
     for app in json.loads((ROOT / 'download/apps.json').read_text(encoding='utf-8')):
+        if app.get('presentation') == 'profile':
+            continue
         page = app['page']
         slug = page.split('/')[-2]
         manifest = json.loads((ROOT / page[1:] / 'app-home.json').read_text(encoding='utf-8'))

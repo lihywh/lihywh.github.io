@@ -138,6 +138,8 @@ def aliases(app, lang):
     names = [slug, app['hans'], app['hant'], app['en']]
     for locale, row in PILOTS.get(slug, {}).items():
         names.extend((row['name'], PILOT_NAMES[locale]))
+    if app.get('presentation') == 'profile':
+        return e(' '.join(dict.fromkeys(names)))
     return e(' '.join([*dict.fromkeys(names), product(slug, lang)['search']]))
 
 

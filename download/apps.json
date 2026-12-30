@@ -1,5 +1,22 @@
 [
   {
+    "page": "/download/docktheboats/",
+    "en": "Dock the Boats",
+    "hans": "纸船入港",
+    "hant": "紙船入港",
+    "group": "game",
+    "presentation": "profile"
+  },
+  {
+    "page": "/download/tidepost/",
+    "en": "Tide Post: Crate Puzzles",
+    "hans": "潮汐邮局·推箱子",
+    "hant": "潮汐郵局・推箱子",
+    "group": "game",
+    "distribution": "store",
+    "presentation": "profile"
+  },
+  {
     "page": "/download/gomoku/",
     "en": "Gomoku",
     "hans": "五子连珠",

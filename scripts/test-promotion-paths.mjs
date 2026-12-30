@@ -42,9 +42,9 @@ test('guides cannot inflate the anonymous homepage count',()=>{
     for (const consent of ['allow','decline',null]) assert.deepEqual(visit(page,consent).hits,[]);
   }
 });
-const catalog = JSON.parse(read('/download/apps.json'));
+const catalog = JSON.parse(read('/download/apps.json')).filter(a=>a.presentation!=='profile');
 const listedPackages = new Set(catalog.map(({page}) => JSON.parse(read(page+'app-home.json')).package_id));
-for (const qa of [true,false]) test('One YouTube hub linking every distinct catalog package, QA='+qa,()=>{
+for (const qa of [true,false]) test('One YouTube hub linking every distinct package with a guide, QA='+qa,()=>{
   const hub=visit(guide+(qa?'&ga_test=1':''));
   const cards=hub.links.filter(l=>l.tag.includes('class="card"'));
   assert.equal(cards.length,catalog.length);assert.equal(hub.event('promo_arrival').length,1);

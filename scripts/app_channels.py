@@ -52,3 +52,32 @@ def install_channels(config):
         'url': f'{releases}/download/{tag}/{asset}' if tag else f'{releases}/latest/download/{asset}',
         'notes': f'{releases}/tag/{tag}' if tag else f'{releases}/latest',
     }, stores
+
+
+def directory_channels(item, manifest):
+    """Public rendering contract. Publication independently checks private receipts."""
+    apk, stores = install_channels(manifest)
+    kind = item.get('distribution', 'apk')
+    if (manifest.get('preview') or manifest.get('catalog_page')
+            or manifest.get('status', 'public') != 'public'):
+        raise ValueError('Preview or alias cannot enter the directory')
+    pkg = manifest['package_id']
+    destinations = {
+        'Google Play': 'https://play.google.com/store/apps/details?id=' + pkg,
+        'Samsung Galaxy Store': 'https://galaxystore.samsung.com/detail/' + pkg,
+        'Galaxy Store': 'https://galaxystore.samsung.com/detail/' + pkg,
+    }
+    if (any(destinations.get(store['name']) != store['url'] for store in stores)
+            or len({store['url'] for store in stores}) != len(stores)):
+        raise ValueError('Unknown, duplicated or mismatched public store')
+    if kind == 'apk':
+        if not apk or apk.get('status', 'public') != 'public' or item.get('presentation', 'guided') not in ('guided', 'profile'):
+            raise ValueError('Missing public direct APK or invalid presentation')
+    elif kind == 'store':
+        play = destinations['Google Play']
+        if ('apk' in manifest or manifest.get('galaxy') or item.get('galaxy') or item.get('presentation') != 'profile'
+                or [(s['name'], s['url']) for s in stores] != [('Google Play', play)]):
+            raise ValueError('Store listing requires one approved public Google Play link and no APK')
+    else:
+        raise ValueError('Unknown distribution type')
+    return apk, stores
