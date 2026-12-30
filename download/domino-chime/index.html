@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Domino Chime · Ring both bells on the same beat</title>
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Repair a domino run. On marked puzzles, ring both bells on the same beat. Not yet available to download.">
+<link rel="canonical" href="https://amaoapps.com/download/domino-chime/">
+<link rel="alternate" hreflang="en" href="https://amaoapps.com/download/domino-chime/?lang=en">
+<link rel="alternate" hreflang="zh-Hans" href="https://amaoapps.com/download/domino-chime/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://amaoapps.com/download/domino-chime/zh-Hant/">
+<link rel="alternate" hreflang="ja" href="https://amaoapps.com/download/domino-chime/ja/">
+<link rel="alternate" hreflang="de" href="https://amaoapps.com/download/domino-chime/de/">
+<link rel="alternate" hreflang="pt-BR" href="https://amaoapps.com/download/domino-chime/pt-BR/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://amaoapps.com/download/domino-chime/">
+<meta property="og:title" content="Domino Chime · Ring both bells on the same beat">
+<meta property="og:description" content="Repair a domino run. On marked puzzles, ring both bells on the same beat. Not yet available to download.">
+<meta property="og:image" content="https://amaoapps.com/download/domino-chime/featureGraphic.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<script>(() => {
+  const key = 'amao-website-language-v1'
+  const allowed = ['en','zh-Hans','zh-Hant','ja','de','pt-BR']
+  function browserLanguage() {
+    for (const tag of navigator.languages?.length ? navigator.languages : [navigator.language]) {
+      try {
+        const {language:l, script:s, region:r} = new Intl.Locale(tag)
+        if (['en','ja','de'].includes(l)) return l
+        if (l === 'pt' && (!r || r === 'BR')) return 'pt-BR'
+        if (l === 'zh' || l === 'yue') {
+          if (s === 'Hans') return 'zh-Hans'
+          return s === 'Hant' || l === 'yue' || ['TW','HK','MO'].includes(r) ? 'zh-Hant' : 'zh-Hans'
+        }
+      } catch {}
+    }
+    return 'en'
+  }
+  const lang = document.documentElement.lang, url = new URL(location.href)
+  const pin = url.searchParams.get('lang')
+  let saved
+  try { saved = localStorage.getItem(key) } catch {}
+  function destination(l, explicit) {
+    const next = new URL((lang === 'en' ? './' : '../') + (l === 'en' ? '' : l + '/'), url)
+    next.search = url.search
+    next.searchParams.delete('lang')
+    if (explicit && l === 'en') next.searchParams.set('lang','en')
+    next.hash = url.hash
+    return next.href
+  }
+  const preferred = allowed.includes(pin) ? pin : lang !== 'en' ? lang : allowed.includes(saved) ? saved : browserLanguage()
+  if (preferred !== lang) {
+    location.replace(destination(preferred, !!pin))
+    return
+  }
+  document.addEventListener('DOMContentLoaded', () => {
+    const reset = document.querySelector('nav button')
+    reset.hidden = !allowed.includes(saved)
+    document.querySelectorAll('nav a[hreflang]').forEach(a => {
+      a.href = destination(a.hreflang,true)
+      a.addEventListener('click', e => {
+        if (e.button || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return
+        try { localStorage.setItem(key,a.hreflang); reset.hidden = false } catch {}
+      })
+    })
+    reset.addEventListener('click', () => {
+      let failed = false
+      try {localStorage.removeItem(key)} catch {failed = true}
+      location.replace(destination(browserLanguage(),failed))
+    })
+  })
+})()
+</script>
+<link rel="icon" href="./icon.png">
+<link rel="stylesheet" href="./page.css">
+</head>
+<body>
+<header>
+<div class="brand"><img width="48" height="48" src="./icon.png" alt="">Domino Chime</div>
+<nav aria-label="Language"><a lang="en" hreflang="en" href="./?lang=en" aria-current="page">English</a>
+<a lang="zh-Hans" hreflang="zh-Hans" href="./zh-Hans/">简体中文</a>
+<a lang="zh-Hant" hreflang="zh-Hant" href="./zh-Hant/">繁體中文</a>
+<a lang="ja" hreflang="ja" href="./ja/">日本語</a>
+<a lang="de" hreflang="de" href="./de/">Deutsch</a>
+<a lang="pt-BR" hreflang="pt-BR" href="./pt-BR/">Português (Brasil)</a>
+<button type="button" hidden>Use browser language</button></nav></header>
+<main>
+<section class="hero">
+<div><p class="preview">Not yet available to download</p><h1>Ring both bells on the same beat</h1><p>Every domino fell, but bell A rang one beat before bell B. Can you add one beat to the path to A on workbench 12?</p><p class="platform">Free · Offline · Android</p></div>
+<a href="./04-first.png" class="shot"><img fetchpriority="high" src="./04-first.png" alt="First steps on workbench 1" width="1080" height="1920"></a>
+</section>
+<section class="sequence"><h2>Find the difference, beat by beat</h2><div class="grid"><figure><a href="./01-early.png" class="shot"><img loading="lazy" src="./01-early.png" alt="With one straight tile, A rings on beat 3 and B on beat 4." width="1080" height="1920"></a><figcaption><span aria-hidden="true">01</span>With one straight tile, A rings on beat 3 and B on beat 4.</figcaption></figure>
+<figure><a href="./02-fix.png" class="shot"><img loading="lazy" src="./02-fix.png" alt="Swap in two corner tiles to delay bell A by one beat." width="1080" height="1920"></a><figcaption><span aria-hidden="true">02</span>Swap in two corner tiles to delay bell A by one beat.</figcaption></figure>
+<figure><a href="./03-duet.png" class="shot"><img loading="lazy" src="./03-duet.png" alt="On beat 4, both bells ring together." width="1080" height="1920"></a><figcaption><span aria-hidden="true">03</span>On beat 4, both bells ring together.</figcaption></figure></div></section>
+<section class="notes"><p>Choose straight pieces, corners and forks from a limited tray. Tap to place or rotate, then push once. Every piece must fall and each bell must ring. On marked puzzles both bells must ring together.</p><p>Explore 60 puzzles across five chapters and 14 more in an offline rotation. Slow down the replay, undo a move or ask for a hint. The beat counts work with the sound off. Progress stays on your device. Play offline without an account, ads or purchases.</p></section>
+</main>
+<footer><a href="https://amaoapps.com/privacy/domino-chime/#en">Privacy policy</a><a href="https://amaoapps.com/privacy/domino-chime/#rights">Privacy rights and contact</a></footer>
+</body>
+</html>

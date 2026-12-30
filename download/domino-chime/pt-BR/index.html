@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dominó dos Sinos · Faça os dois sinos tocarem na mesma batida</title>
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Conserte os dominós e faça os dois sinos tocarem juntos nas fases marcadas. Ainda não disponível para download.">
+<link rel="canonical" href="https://amaoapps.com/download/domino-chime/pt-BR/">
+<link rel="alternate" hreflang="en" href="https://amaoapps.com/download/domino-chime/?lang=en">
+<link rel="alternate" hreflang="zh-Hans" href="https://amaoapps.com/download/domino-chime/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://amaoapps.com/download/domino-chime/zh-Hant/">
+<link rel="alternate" hreflang="ja" href="https://amaoapps.com/download/domino-chime/ja/">
+<link rel="alternate" hreflang="de" href="https://amaoapps.com/download/domino-chime/de/">
+<link rel="alternate" hreflang="pt-BR" href="https://amaoapps.com/download/domino-chime/pt-BR/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://amaoapps.com/download/domino-chime/pt-BR/">
+<meta property="og:title" content="Dominó dos Sinos · Faça os dois sinos tocarem na mesma batida">
+<meta property="og:description" content="Conserte os dominós e faça os dois sinos tocarem juntos nas fases marcadas. Ainda não disponível para download.">
+<meta property="og:image" content="https://amaoapps.com/download/domino-chime/featureGraphic.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<script>(() => {
+  const key = 'amao-website-language-v1'
+  const allowed = ['en','zh-Hans','zh-Hant','ja','de','pt-BR']
+  function browserLanguage() {
+    for (const tag of navigator.languages?.length ? navigator.languages : [navigator.language]) {
+      try {
+        const {language:l, script:s, region:r} = new Intl.Locale(tag)
+        if (['en','ja','de'].includes(l)) return l
+        if (l === 'pt' && (!r || r === 'BR')) return 'pt-BR'
+        if (l === 'zh' || l === 'yue') {
+          if (s === 'Hans') return 'zh-Hans'
+          return s === 'Hant' || l === 'yue' || ['TW','HK','MO'].includes(r) ? 'zh-Hant' : 'zh-Hans'
+        }
+      } catch {}
+    }
+    return 'en'
+  }
+  const lang = document.documentElement.lang, url = new URL(location.href)
+  const pin = url.searchParams.get('lang')
+  let saved
+  try { saved = localStorage.getItem(key) } catch {}
+  function destination(l, explicit) {
+    const next = new URL((lang === 'en' ? './' : '../') + (l === 'en' ? '' : l + '/'), url)
+    next.search = url.search
+    next.searchParams.delete('lang')
+    if (explicit && l === 'en') next.searchParams.set('lang','en')
+    next.hash = url.hash
+    return next.href
+  }
+  const preferred = allowed.includes(pin) ? pin : lang !== 'en' ? lang : allowed.includes(saved) ? saved : browserLanguage()
+  if (preferred !== lang) {
+    location.replace(destination(preferred, !!pin))
+    return
+  }
+  document.addEventListener('DOMContentLoaded', () => {
+    const reset = document.querySelector('nav button')
+    reset.hidden = !allowed.includes(saved)
+    document.querySelectorAll('nav a[hreflang]').forEach(a => {
+      a.href = destination(a.hreflang,true)
+      a.addEventListener('click', e => {
+        if (e.button || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return
+        try { localStorage.setItem(key,a.hreflang); reset.hidden = false } catch {}
+      })
+    })
+    reset.addEventListener('click', () => {
+      let failed = false
+      try {localStorage.removeItem(key)} catch {failed = true}
+      location.replace(destination(browserLanguage(),failed))
+    })
+  })
+})()
+</script>
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../page.css">
+</head>
+<body>
+<header>
+<div class="brand"><img width="48" height="48" src="../icon.png" alt="">Dominó dos Sinos</div>
+<nav aria-label="Idioma"><a lang="en" hreflang="en" href="../?lang=en">English</a>
+<a lang="zh-Hans" hreflang="zh-Hans" href="../zh-Hans/">简体中文</a>
+<a lang="zh-Hant" hreflang="zh-Hant" href="../zh-Hant/">繁體中文</a>
+<a lang="ja" hreflang="ja" href="../ja/">日本語</a>
+<a lang="de" hreflang="de" href="../de/">Deutsch</a>
+<a lang="pt-BR" hreflang="pt-BR" href="../pt-BR/" aria-current="page">Português (Brasil)</a>
+<button type="button" hidden>Usar o idioma do navegador</button></nav></header>
+<main>
+<section class="hero">
+<div><p class="preview">Ainda não disponível para download</p><h1>Faça os dois sinos tocarem na mesma batida</h1><p>Todas as peças caíram, mas o sino A tocou uma batida antes do B. Na bancada 12, dá para acrescentar uma batida ao caminho até o sino A?</p><p class="platform">Grátis · Offline · Android</p></div>
+<a href="./04-first.png" class="shot"><img fetchpriority="high" src="./04-first.png" alt="Primeiros passos na bancada 1" width="1080" height="1920"></a>
+</section>
+<section class="sequence"><h2>Encontre a diferença, batida por batida</h2><div class="grid"><figure><a href="./01-early.png" class="shot"><img loading="lazy" src="./01-early.png" alt="Com uma peça reta, o sino A toca na 3ª batida e o B, na 4ª." width="1080" height="1920"></a><figcaption><span aria-hidden="true">01</span>Com uma peça reta, o sino A toca na 3ª batida e o B, na 4ª.</figcaption></figure>
+<figure><a href="./02-fix.png" class="shot"><img loading="lazy" src="./02-fix.png" alt="Troque a peça reta por duas curvas para o sino A tocar uma batida depois." width="1080" height="1920"></a><figcaption><span aria-hidden="true">02</span>Troque a peça reta por duas curvas para o sino A tocar uma batida depois.</figcaption></figure>
+<figure><a href="./03-duet.png" class="shot"><img loading="lazy" src="./03-duet.png" alt="Na 4ª batida, os dois sinos tocam juntos." width="1080" height="1920"></a><figcaption><span aria-hidden="true">03</span>Na 4ª batida, os dois sinos tocam juntos.</figcaption></figure></div></section>
+<section class="notes"><p>Escolha retas, curvas e bifurcações. O número de peças na bandeja é limitado. Toque para colocar ou girar uma peça e, depois, dê um único empurrão. Todas as peças precisam cair e todos os sinos precisam tocar. Só nas fases marcadas os dois sinos precisam tocar na mesma batida.</p><p>Explore 60 desafios em cinco capítulos e mais 14 que se alternam no modo offline. Diminua a velocidade da repetição, desfaça uma jogada ou peça uma dica. A contagem das batidas funciona mesmo com o som desligado. Seu progresso fica no dispositivo. Jogue offline sem conta, anúncios ou compras.</p></section>
+</main>
+<footer><a href="https://amaoapps.com/privacy/domino-chime/#pt-BR">Política de privacidade</a><a href="https://amaoapps.com/privacy/domino-chime/#rights-5">Direitos de privacidade e contato</a></footer>
+</body>
+</html>

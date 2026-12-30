@@ -40,7 +40,7 @@
   "translations": {
     "en": {
       "name": "Paper Planes",
-      "description": "A hit on E6. A miss just above it on E5. Cross off any plane whose wing would have to cover both squares.",
+      "description": "The cross at C3 marks a body hit. A plane pointing up with its nose at C2 would also cover A3. Try A3 on your next turn. A miss would rule out that placement.",
       "screenshots": [
         {
           "path": "/download/paperplanes/screens/en/01.jpg",
