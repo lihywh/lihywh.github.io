@@ -2,6 +2,7 @@
 """Regenerate the public app directory and More apps on registered download pages."""
 
 import argparse
+from datetime import date
 from functools import lru_cache
 from html import escape
 import json
@@ -22,18 +23,18 @@ NAME_FIELDS = {'zh-Hans': 'hans', 'en': 'en', 'zh-Hant': 'hant'}
 DIRECTORY_TEXT = {
     'zh-Hans': {
         'heading': '应用目录', 'description': '挑选一款游戏或实用工具，先读一篇文章、试一道练习，或直接下载 Android 应用。',
-        'language': '页面语言', 'categories': '应用分类', 'game': '游戏', 'utility': '工具',
+        'language': '页面语言', 'categories': '应用分类', 'latest': '最新上架', 'game': '游戏', 'utility': '工具',
         'empty': '暂无可公开安装的应用。', 'apk': '下载 APK', 'downloads': '{name}的下载渠道',
     },
     'en': {
         'heading': 'App directory', 'description': 'Explore Android games and tools by amao. Read a featured article, try a guide or download an app.',
-        'language': 'Page language', 'categories': 'App categories', 'game': 'Games', 'utility': 'Tools',
+        'language': 'Page language', 'categories': 'App categories', 'latest': 'Latest releases', 'game': 'Games', 'utility': 'Tools',
         'empty': 'No apps are currently available for public install.', 'apk': 'Download APK',
         'downloads': 'Download options for {name}',
     },
     'zh-Hant': {
         'heading': '應用程式目錄', 'description': '選一款遊戲或實用工具，先讀一篇文章、試做一道練習，或直接下載 Android 應用程式。',
-        'language': '頁面語言', 'categories': '應用程式分類', 'game': '遊戲', 'utility': '工具',
+        'language': '頁面語言', 'categories': '應用程式分類', 'latest': '最新上架', 'game': '遊戲', 'utility': '工具',
         'empty': '目前沒有可公開安裝的應用程式。', 'apk': '下載 APK', 'downloads': '{name}的下載管道',
     },
 }
@@ -197,6 +198,28 @@ def directory_card(app, lang, labels):
         '        </li>',
     ])
 
+# Record the first verified public installation entry once, not the most
+# recent version date. The release workflow retains this field on updates.
+# Older entries without historical evidence keep their existing relative order.
+LATEST_LIMIT = 6
+
+def latest_public_apps(apps):
+    dated = []
+    for app in apps:
+        value = app.get('first_public_install_verified_on')
+        if value is None:
+            continue
+        if not isinstance(value, str) or not re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}', value):
+            raise ValueError(f'Invalid first public install date for {app["page"]}')
+        parsed = date.fromisoformat(value)
+        if not app.get('first_public_install_evidence'):
+            raise ValueError(f'Missing first public install evidence for {app["page"]}')
+        dated.append((parsed, app))
+    # Python sort is stable; same-day entries retain catalog editorial order.
+    dated.sort(key=lambda item: item[0], reverse=True)
+    return [app for _, app in dated[:LATEST_LIMIT]]
+
+
 def render_gallery(apps, lang):
     featured = json.loads(site_file('_app-home/gallery.json').read_text(encoding='utf-8'))
     index = ['zh-Hans', 'zh-Hant', 'en'].index(lang)
@@ -215,6 +238,7 @@ def render_gallery(apps, lang):
     slides, icons = [], []
     order = [key for key in featured if key in items]
     order[4:4] = [slug for slug, app in items.items() if app.get('presentation') == 'profile']
+    order = [app['page'].rstrip('/').split('/')[-1] for app in latest_public_apps(apps)] + order
     for i, slug in enumerate(dict.fromkeys([*order, *items])):
         app = items[slug]
         name = escape(app[NAME_FIELDS[lang]])
@@ -284,11 +308,14 @@ def render_directory(apps, lang):
     if not matches(cover, lang):
         raise ValueError('Wrong directory cover language: ' + cover)
     labels = DIRECTORY_TEXT[lang]
-    groups = {'game': [], 'utility': []}
+    latest = latest_public_apps(apps)
+    latest_pages = {app['page'] for app in latest}
+    groups = {'latest': latest, 'game': [], 'utility': []}
     for app in apps:
-        if app['group'] not in groups:
+        if app['group'] not in ('game', 'utility'):
             raise ValueError(f'Unknown app group: {app["group"]}')
-        groups[app['group']].append(app)
+        if app['page'] not in latest_pages:
+            groups[app['group']].append(app)
 
     sections = []
     navigation = []
