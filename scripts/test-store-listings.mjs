@@ -16,7 +16,11 @@ const html = p => read(p+'index.html');
 
 test('Both directory profile types require matching public evidence on every localized surface',()=>{
   const packages = new Set();
-  assert.ok(listings.some(a=>a.page==='/download/tidepost/' && a.distribution==='store'));
+  assert.ok(listings.some(a=>a.page==='/download/tidepost/' && !a.distribution));
+  const tide=load('/download/tidepost/app-home.json');
+  assert.equal(tide.apk.tag,'tidepost-android-1.0.0-v1');
+  assert.equal(tide.apk.asset,'TidePost-1.0.0-1.apk');
+  assert.equal(tide.apk.sha256,'47e44c35b058ff36731251decb9fb7249cf38699366688a90bf0ef42a6f0513b');
   assert.ok(listings.some(a=>a.page==='/download/docktheboats/' && !a.distribution));
   for(const row of apps) {
     const m=load(row.page+'app-home.json');
@@ -84,7 +88,12 @@ sys.path.insert(0,'scripts')
 from app_channels import directory_channels
 item=next(a for a in json.load(open('download/apps.json')) if a['page']=='/download/tidepost/')
 m=json.load(open(item['page'][1:]+'app-home.json'))
+# Keep the approved store-only fallback as a synthetic fixture when all real products have APKs.
+item=dict(item,distribution='store')
+m.pop('apk')
 play=m['stores'][0]
+apk, stores=directory_channels(item,m)
+assert apk is None and stores==[play]
 direct=json.load(open('download/docktheboats/app-home.json'))
 valid=next(store for store in direct['stores'] if store['status']=='public')
 for invalid in [[valid,valid],[dict(valid,name='Unknown')],[dict(valid,url='https://example.org')],

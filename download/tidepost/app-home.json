@@ -9,6 +9,15 @@
     "height": 630,
     "alt": "Tide Post: Crate Puzzles"
   },
+  "apk": {
+    "repo": "lihywh/lihywh.github.io",
+    "tag": "tidepost-android-1.0.0-v1",
+    "asset": "TidePost-1.0.0-1.apk",
+    "version": "1.0.0",
+    "min_android": "6.0+",
+    "size_bytes": 2924875,
+    "sha256": "47e44c35b058ff36731251decb9fb7249cf38699366688a90bf0ef42a6f0513b"
+  },
   "stores": [
     {
       "name": "Google Play",
