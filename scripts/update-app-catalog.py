@@ -362,6 +362,13 @@ def main():
     options = parser.parse_args()
     apps = json.loads(site_file('download/apps.json').read_text(encoding='utf-8'))
     paths = [app['page'] for app in apps]
+    priority = json.loads(site_file('_app-home/launch-priority.json').read_text(encoding='utf-8'))
+    allowed = {'first_public_install_verified_on', 'first_public_install_evidence'}
+    if not isinstance(priority, dict) or set(priority) - set(paths):
+        raise ValueError('Launch priority must target registered public directory entries')
+    for row in priority.values():
+        if not isinstance(row, dict) or set(row) != allowed:
+            raise ValueError('Invalid launch priority record')
     if len(paths) != len(set(paths)):
         raise ValueError('Duplicate download page in catalogue')
     changes = []
@@ -374,7 +381,7 @@ def main():
             raise ValueError(f'Missing app icon: {page}')
         config = manifest_for(page)
         apk, stores = directory_channels(app, config)
-        directory_apps.append({**app, 'config': config, 'channels': (apk, stores)})
+        directory_apps.append({**app, **priority.get(page, {}), 'config': config, 'channels': (apk, stores)})
         path = site_file(page + 'index.html')
         before = path.read_text(encoding='utf-8')
         after = update_html(before, render_catalog(apps, app, config['lang']))

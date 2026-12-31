@@ -3,7 +3,10 @@ import assert from 'node:assert/strict';
 import {readFileSync, existsSync} from 'node:fs';
 const file = path => new URL('..' + path, import.meta.url);
 const read = path => readFileSync(file(path), 'utf8');
-const apps = JSON.parse(read('/download/apps.json'));
+const launchPriority=JSON.parse(read('/_app-home/launch-priority.json'));
+const directory=JSON.parse(read('/download/apps.json'));
+assert.ok(Object.keys(launchPriority).every(page=>directory.some(a=>a.page===page)));
+const apps=directory.map(a=>({...a,...launchPriority[a.page]}));
 const pages = new Set([...apps.map(a => a.page), '/download/xiangqi/']);
 for (const [lang, home] of [['zh-Hans','/'],['zh-Hant','/zh-hant/'],['en','/en/']]) {
   test('Gallery coverage and localized destinations ' + lang, () => {

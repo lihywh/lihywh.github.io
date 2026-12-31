@@ -5,9 +5,7 @@
     "hans": "纸船入港",
     "hant": "紙船入港",
     "group": "game",
-    "presentation": "profile",
-    "first_public_install_verified_on": "2026-12-29",
-    "first_public_install_evidence": "https://github.com/lihywh/lihywh.github.io/releases/tag/docktheboats-android-1.1.1-v3"
+    "presentation": "profile"
   },
   {
     "page": "/download/tidepost/",
@@ -15,9 +13,7 @@
     "hans": "潮汐邮局·推箱子",
     "hant": "潮汐郵局・推箱子",
     "group": "game",
-    "presentation": "profile",
-    "first_public_install_verified_on": "2026-12-31",
-    "first_public_install_evidence": "https://github.com/lihywh/lihywh.github.io/releases/tag/tidepost-android-1.0.0-v1"
+    "presentation": "profile"
   },
   {
     "page": "/download/gomoku/",

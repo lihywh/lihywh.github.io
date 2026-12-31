@@ -1,0 +1,10 @@
+{
+  "/download/docktheboats/": {
+    "first_public_install_verified_on": "2026-12-29",
+    "first_public_install_evidence": "https://github.com/lihywh/lihywh.github.io/releases/tag/docktheboats-android-1.1.1-v3"
+  },
+  "/download/tidepost/": {
+    "first_public_install_verified_on": "2026-12-31",
+    "first_public_install_evidence": "https://github.com/lihywh/lihywh.github.io/releases/tag/tidepost-android-1.0.0-v1"
+  }
+}
