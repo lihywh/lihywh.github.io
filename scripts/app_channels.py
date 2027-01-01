@@ -12,11 +12,40 @@ def https_link(url):
     return url
 
 
+# The public slug does not encode the Android package. Pin each reviewed
+# listing to its own retail file. Never infer permission from a hostname.
+UPTODOWN = {
+    'com.amao.returnpocket': {
+        'page': '/download/returnpocket/',
+        'url': 'https://returnpocket-return-tracker.en.uptodown.com/android/download',
+        'entry_id': '1000961589',
+        'version_code': 13,
+        'version': '1.0.12',
+        'sha256': '86fcc49eea2dc52cb00cabe5ebd9484ca5b7bcea8210d25dc78e4304ecdcb5e5',
+    },
+}
+
+
+def check_uptodown(config, store):
+    proof = UPTODOWN.get(config.get('package_id'))
+    apk = config.get('apk') or {}
+    if (not proof or store.get('name') != 'Uptodown' or store.get('status') != 'public'
+            or store.get('url') != proof['url'] or store.get('entry_id') != proof['entry_id']
+            or type(store.get('version_code')) is not int or store['version_code'] != proof['version_code']
+            or apk.get('version') != proof['version'] or apk.get('sha256') != proof['sha256']
+            or apk.get('status', 'public') != 'public'):
+        raise ValueError('Expected a verified public Uptodown listing for this APK')
+
+
 def install_channels(config):
     stores = []
     for store in config.get('stores', []):
         url = https_link(store['url'])
         parts = urlsplit(url)
+        if store.get('name') == 'Uptodown' or parts.hostname.endswith('.uptodown.com'):
+            check_uptodown(config, store)
+            if any(s['name'] == 'Uptodown' for s in stores):
+                raise ValueError('Duplicate Uptodown listing')
         if parts.hostname == 'play.google.com' and (
             parts.path != '/store/apps/details' or parse_qs(parts.query).get('id') != [config['package_id']]
         ):
@@ -67,6 +96,11 @@ def directory_channels(item, manifest):
         'Samsung Galaxy Store': 'https://galaxystore.samsung.com/detail/' + pkg,
         'Galaxy Store': 'https://galaxystore.samsung.com/detail/' + pkg,
     }
+    if any(s['name'] == 'Uptodown' for s in stores):
+        proof = UPTODOWN[pkg]
+        if kind != 'apk' or item.get('page') != proof['page']:
+            raise ValueError('Unexpected Uptodown directory entry')
+        destinations['Uptodown'] = proof['url']
     if (any(destinations.get(store['name']) != store['url'] for store in stores)
             or len({store['url'] for store in stores}) != len(stores)):
         raise ValueError('Unknown, duplicated or mismatched public store')

@@ -28,6 +28,13 @@
       "name": "Samsung Galaxy Store",
       "url": "https://galaxystore.samsung.com/detail/com.amao.returnpocket",
       "status": "public"
+    },
+    {
+      "name": "Uptodown",
+      "url": "https://returnpocket-return-tracker.en.uptodown.com/android/download",
+      "status": "public",
+      "entry_id": "1000961589",
+      "version_code": 13
     }
   ],
   "privacy_policy": "/returnpocket/privacy-policy.html",
@@ -74,7 +81,7 @@
           "caption": "核对 89 元退款后再确认到账。示例中，退货日期和退款到账日期分别记录。"
         }
       ],
-      "availability_note": "安装后，请在桌面找「退货与保修」。1.0.12 保留旧记录的金额，请对照收据核对。"
+      "availability_note": "安装后，请在桌面找「退货与保修」。1.0.12 保留旧记录的金额，请对照收据核对。本站和 Uptodown 提供相同的 1.0.12 安装包。不同商店的版本和签名可能不同，请从原渠道更新。若系统提示冲突，请保留现有应用和数据。"
     },
     "zh-Hant": {
       "name": "ReturnPocket",
@@ -93,8 +100,8 @@
           "caption": "核對 89 元的退款後再確認入帳。範例中，退貨日期和退款入帳日期分開記錄。"
         }
       ],
-      "availability_note": "安裝後，請在主畫面找「退貨與保固」。1.0.12 會保留原有紀錄的金額，請對照收據核對。"
+      "availability_note": "安裝後，請在主畫面找「退貨與保固」。1.0.12 會保留原有紀錄的金額，請對照收據核對。本站與 Uptodown 提供相同的 1.0.12 安裝檔。各商店的版本與簽章可能不同，請從原管道更新。若系統提示衝突，請保留現有應用程式與資料。"
     }
   },
-  "availability_note": "The app appears as Return Tracker on your home screen. Version 1.0.12 leaves past amounts unchanged. Check older entries against your receipts."
+  "availability_note": "The app appears as Return Tracker on your home screen. Version 1.0.12 leaves past amounts unchanged. Check older entries against your receipts. This site and Uptodown offer the same 1.0.12 APK. Store versions and signatures may differ. Update from your original source. If Android reports a conflict, keep your installed app and its data."
 }

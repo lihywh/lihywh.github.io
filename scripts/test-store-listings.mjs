@@ -148,3 +148,72 @@ test('Directory-only profiles retain the public product surfaces without enrolli
     }
   }
 });
+
+test('Uptodown is pinned to the reviewed public APK and package, not a domain wildcard',()=>{
+  execFileSync('python3',['-B','-c',`
+import json, sys
+sys.path.insert(0, 'scripts')
+from app_channels import directory_channels, install_channels
+
+item, = [a for a in json.load(open('download/apps.json')) if a['page']=='/download/returnpocket/']
+m = json.load(open('download/returnpocket/app-home.json'))
+apk, stores = directory_channels(item, m)
+play, galaxy, up = stores
+url = 'https://returnpocket-return-tracker.en.uptodown.com/android/download'
+assert up == dict(name='Uptodown', url=url, status='public', entry_id='1000961589', version_code=13)
+assert apk['sha256'] == '86fcc49eea2dc52cb00cabe5ebd9484ca5b7bcea8210d25dc78e4304ecdcb5e5'
+assert [s['name'] for s in stores[:2]] == ['Google Play', 'Samsung Galaxy Store']
+assert directory_channels(item, dict(m, stores=stores[:2])) == (apk, stores[:2])
+
+def reject(candidate, row=item):
+    try:
+        directory_channels(row, candidate)
+    except ValueError:
+        return
+    raise AssertionError(candidate.get('stores'))
+
+for other in ['http:'+url[6:], url+'?download=1', url+'#file', url+'/', url+'/../download',
+              url.replace('.com/', '.com.evil.example/'), url.replace('.com/', '.com:443/'),
+              url.replace('https://', 'https://user@'), url.replace('.en.', '.es.'),
+              url.replace('returnpocket-return-tracker','gopad-go-game-and-ai-practice')]:
+    reject(dict(m, stores=[play, galaxy, dict(up,url=other)]))
+for status in ['pending','pending review','draft','unknown','withdrawn','rejected']:
+    reject(dict(m, stores=[play, galaxy, dict(up,status=status)]))
+for other in [dict(up, name='Mirror'),dict(up, entry_id='1000961568'),dict(up,version_code=20),
+              dict(up, version_code=13.0),dict(up, url=play['url'])]:
+    reject(dict(m, stores=[play,galaxy,other]))
+reject(dict(m, stores=stores+[up]))
+reject(dict(m, package_id='com.amao.gopad'))
+reject(dict(m, apk=dict(m['apk'],sha256='0'*64)))
+reject(dict(m, apk=dict(m['apk'],version='1.0.13')))
+reject(dict(m, apk=None))
+reject(m, dict(item,page='/download/gopad/'))
+reject(m, dict(item,distribution='store'))
+for original in [play,galaxy]:
+    reject(dict(m, stores=[dict(original,url=original['url']+'x'), up]))
+gopad=json.load(open('download/gopad/app-home.json'))
+for status in ('pending','public'):
+    reject(dict(gopad,stores=[dict(up,entry_id='1000961568',version_code=20,status=status,
+        url='https://gopad-go-game-and-ai-practice.en.uptodown.com/android/download')]),
+        dict(item,page='/download/gopad/'))
+`],{cwd:root});
+});
+
+test('ReturnPocket keeps APK first, with the same four actions in every locale',()=>{
+  const path='/download/returnpocket/', m=load(path+'app-home.json');
+  const direct='https://github.com/'+m.apk.repo+'/releases/download/'+m.apk.tag+'/'+m.apk.asset;
+  const expected=[direct,...m.stores.map(s=>s.url)];
+  for(const [lang,home] of text) {
+    const body=html(path+(lang===m.lang?'':lang.toLowerCase()+'/'));
+    const note=(lang===m.lang?m:m.translations[lang]).availability_note;
+    const card=html(home).split('data-analytics-app="com.amao.returnpocket"')[1].split('</li>')[0];
+    assert.match(note,/Uptodown/);
+    assert.ok(body.includes(note));
+    for(const block of [body,card]){
+      const actions=[...block.matchAll(/<a class="(?:install-link|app-download)( primary)?" href="([^"]+)"/g)];
+      assert.deepEqual(actions.map(a=>a[2]),expected);
+      assert.deepEqual(actions.map(a=>!!a[1]),[true,false,false,false]);
+    }
+  }
+  assert.ok(!html(path+'galaxy/').includes('uptodown.com'));
+});
