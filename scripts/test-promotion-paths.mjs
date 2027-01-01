@@ -32,6 +32,10 @@ function visit(address,choice='allow'){
     sessionStorage:{setItem:(k,v)=>storage.set(k,v),getItem:k=>storage.get(k),removeItem:k=>storage.delete(k)},
     fetch:(_,opts)=>{hits.push(opts.body);return Promise.resolve()}});
   return {links,installs,pkg,hits,buttons,click:l=>handlers.click({type:'click',target:{closest:()=>l}}),
+    snapshot:()=>({
+      total:(window.dataLayer||[]).filter(e=>e[0]==='event').length,
+      log:JSON.stringify([window.dataLayer||[],hits])
+    }),
     event:n=>(window.dataLayer||[]).filter(e=>e[0]==='event'&&e[1]===n).map(e=>e[2])};
 }
 test('guides cannot inflate the anonymous homepage count',()=>{
@@ -41,6 +45,45 @@ test('guides cannot inflate the anonymous homepage count',()=>{
   for (const page of [guide, '/guides/apkmanager/', '/download/apkmanager/zh-hant/backup-apk/']) {
     for (const consent of ['allow','decline',null]) assert.deepEqual(visit(page,consent).hits,[]);
   }
+});
+const pocket='com.amao.returnpocket';
+const retail='https://returnpocket-return-tracker.en.uptodown.com/android/download';
+function untrackedLink({pkg,installs}){
+  const extra=installs.filter(link=>!['https://github.com','https://play.google.com',
+    'https://galaxystore.samsung.com'].includes(new URL(link.href).origin));
+  assert.equal(extra.length,pkg===pocket?1:0,'unexpected number of untracked installs');
+  if (extra.length) {
+    assert.equal(extra[0].tag.match(/ href="([^"]+)"/)?.[1],retail,'unexpected raw install URL');
+    assert.equal(extra[0].href,retail,'unexpected resolved install URL');
+    return extra[0];
+  }
+}
+function checkUntracked(page,link){
+  assert.equal(page.pkg,pocket);
+  assert.equal(link.href,retail);
+  const snapshot=()=>({
+    ...page.snapshot(),
+    related:['google_play_click','apk_click','galaxy_store_click','uptodown_click',
+      'promo_arrival','promo_landing','guide_click'].map(name=>page.event(name).length)
+  });
+  const before=snapshot();
+  page.click(link);
+  assert.equal(link.href,retail);
+  assert.deepEqual(snapshot(),before,'untracked click changed analytics');
+}
+test('only the exact ReturnPocket retail install may be untracked',()=>{
+  const anchor=href=>({href,tag:'<a href="'+href+'">'});
+  const check=(pkg,...urls)=>untrackedLink({pkg,installs:urls.map(anchor)});
+  assert.equal(check(pocket,retail).href,retail);
+  assert.throws(()=>check(pocket),/number of untracked/);
+  assert.throws(()=>check(pocket,retail,retail),/number of untracked/);
+  assert.throws(()=>check('com.amao.gopad',retail),/number of untracked/);
+  for (const wrong of ['https://unknown.invalid/android/download',retail+'?utm_source=qa',
+    retail+'#ref',retail+'/',retail.replace('https:','http:'),retail.replace('.com/','.com.invalid/')])
+    assert.throws(()=>check(pocket,wrong),/unexpected raw install URL/);
+  let total=0;
+  assert.throws(()=>checkUntracked({pkg:pocket,event:()=>[],snapshot:()=>({total}),
+    click:()=>{total++;}},anchor(retail)),/untracked click changed analytics/);
 });
 const catalog = JSON.parse(read('/download/apps.json')).filter(a=>a.presentation!=='profile');
 const listedPackages = new Set(catalog.map(({page}) => JSON.parse(read(page+'app-home.json')).package_id));
@@ -67,7 +110,9 @@ for (const qa of [true,false]) test('One YouTube hub linking every distinct pack
     assert.equal(target.hits[0],(qa?'test:':'site:')+target.pkg);
     assert.equal(target.event('promo_landing').length,1);
     assert.equal(target.event('promo_arrival').length,0);
+    const quiet=untrackedLink(target);
     for (const link of target.installs) {
+      if (link===quiet) { checkUntracked(target,link); continue; }
       target.click(link);
       const u=new URL(link.href);
       const name=({'play.google.com':'google_play_click','github.com':'apk_click','galaxystore.samsung.com':'galaxy_store_click'})[u.hostname];
@@ -79,6 +124,10 @@ for (const qa of [true,false]) test('One YouTube hub linking every distinct pack
         assert.equal(ref.get('utm_campaign'),(qa?'qa_':'')+'android_guides');
         assert.equal(u.searchParams.get('utm_campaign'),ref.get('utm_campaign'));
       } else assert.ok(!u.searchParams.has('referrer'));
+    }
+    if (quiet) {
+      target.buttons.decline();
+      checkUntracked(target,quiet);
     }
   }
   assert.equal(pkgs.size,catalog.length);
