@@ -11,12 +11,12 @@
   },
   "apk": {
     "repo": "lihywh/lihywh.github.io",
-    "tag": "docktheboats-android-1.1.1-v3",
-    "asset": "DockTheBoats-1.1.1.apk",
-    "version": "1.1.1",
+    "tag": "docktheboats-android-1.2.0-v7",
+    "asset": "DockTheBoats-1.2.0-7.apk",
+    "version": "1.2.0",
     "min_android": "6.0+",
-    "size_bytes": 4526921,
-    "sha256": "45bd36c8e5e4697ce775337f6f0cb02813c5132980a6e56a370a7e4c57799b23"
+    "size_bytes": 8863081,
+    "sha256": "0c43a75a7649d5c73283cf6688a92ac518ead84f2ce00d5525d995ad7c084981"
   },
   "stores": [
     {
@@ -29,7 +29,7 @@
   "translations": {
     "zh-Hans": {
       "name": "纸船入港",
-      "description": "把红船停在圆圈上，再借它留下的木桩挡住蓝船，刚好停在菱形上。六座海港、48 道主线谜题和每日挑战，全部免费，离线也能玩。请沿用原安装渠道更新，保留本机进度。",
+      "description": "动脑让纸船入港，体验六座海港 48 道主线谜题和 36 种每日挑战题型，共 84 条免费离线谜题路线。把红船停在圆圈上，再借它留下的木桩挡住蓝船，刚好停在菱形上。官网 APK 1.2.0 新增三种海港主题，年满 18 岁的玩家可自愿观看激励广告解锁。原版主题和全部谜题仍免费。请沿用原安装渠道更新，保留本机进度。",
       "screenshots": [
         {
           "path": "/download/docktheboats/screens/zh-hans/red.jpg",
@@ -60,7 +60,7 @@
     },
     "zh-Hant": {
       "name": "紙船入港",
-      "description": "讓紅船停在圓圈上，再用它留下的木樁擋住藍船，剛好停在菱形上。六座海港、48 道主線謎題和每日挑戰，全都免費，離線也能玩。請沿用原安裝管道更新，保留裝置上的進度。",
+      "description": "動腦讓紙船入港，體驗六座海港 48 道主線謎題及 36 種每日挑戰題型，共 84 條免費離線謎題路線。讓紅船停在圓圈上，再用它留下的木樁擋住藍船，剛好停在菱形上。官網 APK 1.2.0 新增三種海港主題，年滿 18 歲的玩家可自願觀看獎勵廣告解鎖。原版主題和所有謎題仍免費。請沿用原安裝管道更新，保留裝置上的進度。",
       "screenshots": [
         {
           "path": "/download/docktheboats/screens/zh-hant/red.jpg",
@@ -91,7 +91,7 @@
     }
   },
   "name": "Dock the Boats",
-  "description": "Slide each paper boat onto its matching symbol. Can the post it leaves behind stop the next boat? Play 48 puzzles in six harbors and a daily challenge offline for free. For updates, use the same store or download source to keep your progress.",
+  "description": "Dock paper boats in 84 free offline puzzle routes: 48 main puzzles across six harbors and 36 daily-challenge designs. Use the post each boat leaves behind to stop the next boat at its matching symbol. The 1.2.0 website APK adds three harbor themes that players aged 18 or older can unlock by voluntarily watching a rewarded ad. The original theme and all puzzles remain free. For updates, use the same store or download source to keep your progress.",
   "screenshots": [
     {
       "path": "/download/docktheboats/screens/en/red.jpg",
