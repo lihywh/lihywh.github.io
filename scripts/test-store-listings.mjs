@@ -18,9 +18,11 @@ test('Both directory profile types require matching public evidence on every loc
   const packages = new Set();
   assert.ok(listings.some(a=>a.page==='/download/tidepost/' && !a.distribution));
   const tide=load('/download/tidepost/app-home.json');
-  assert.equal(tide.apk.tag,'tidepost-android-1.1.0-v3');
-  assert.equal(tide.apk.asset,'TidePost-1.1.0-3.apk');
-  assert.equal(tide.apk.sha256,'ba66e75f36103a919440d5c75d0ef15c3174454bb25758deab4ee21afa0c53ab');
+  assert.equal(tide.apk.tag,'tidepost-android-1.2.0-v4');
+  assert.equal(tide.apk.asset,'TidePost-1.2.0-4.apk');
+  assert.equal(tide.apk.version,'1.2.0');
+  assert.equal(tide.apk.size_bytes,7353215);
+  assert.equal(tide.apk.sha256,'9b844565187a8b4f917c2e98495dfb1869f4d6704c1c6133afc3897491551420');
   assert.ok(listings.some(a=>a.page==='/download/docktheboats/' && !a.distribution));
   for(const row of apps) {
     const m=load(row.page+'app-home.json');
