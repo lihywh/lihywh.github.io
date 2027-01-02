@@ -14,6 +14,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
 from app_channels import directory_channels
+from site_origins import profile_locale_path
 from site_brand import ICONS
 from site_origins import BRAND, LEGACY, WEB_APP, production_build
 
@@ -124,9 +125,8 @@ def check(out, live):
         all_channels.extend(expected)
         targets.add(path + 'app-home.json')
         targets.add(path + 'icon.png')
-        for suffix in ['', *(lang.lower() + '/' for lang in meta.get('translations', {}))]:
-            address = path + suffix
-            pinned = '?lang=' + meta['lang'] if not suffix and meta.get('translations') else ''
+        for address in [path, *(profile_locale_path(path, meta['package_id'], lang) for lang in meta.get('translations', {}))]:
+            pinned = '?lang=' + meta['lang'] if address == path and meta.get('translations') else ''
             require(BRAND + address + pinned in urls, 'Missing locale: ' + address)
             doc = Page(read(address))
             require(doc.links('install-link') == expected, 'Wrong install links: ' + address)
@@ -140,7 +140,7 @@ def check(out, live):
                 if base == path:
                     continue
                 if lang in other.get('translations', {}):
-                    wanted.add(base + lang.lower() + '/')
+                    wanted.add(profile_locale_path(base, other['package_id'], lang))
                 elif lang == other['lang'] and other.get('translations'):
                     wanted.add(base + '?lang=' + lang)
                 else:

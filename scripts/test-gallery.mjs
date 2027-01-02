@@ -1,3 +1,4 @@
+import {profileLocalePath} from './profile-locale-test.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync, existsSync} from 'node:fs';
@@ -38,7 +39,7 @@ for (const [lang, home] of [['zh-Hans','/'],['zh-Hant','/zh-hant/'],['en','/en/'
       assert.ok(page && !seen.has(page), href);
       seen.add(page);
       const config = JSON.parse(read(page + 'app-home.json'));
-      assert.equal(href, page + (config.lang === lang ? '?lang=' + lang : lang.toLowerCase() + '/'));
+      assert.equal(href, (config.lang === lang ? page + '?lang=' + lang : profileLocalePath(page, config, lang)));
       assert.ok(existsSync(file(href.split('?')[0] + 'index.html')));
       assert.ok(existsSync(file(src)));
       assert.ok(src === page + 'icon.png' || src.startsWith(page + 'screens/' + lang.toLowerCase() + '/'));

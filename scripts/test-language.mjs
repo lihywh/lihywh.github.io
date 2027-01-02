@@ -1,3 +1,4 @@
+import {profileLocalePath} from './profile-locale-test.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
@@ -140,10 +141,11 @@ test('unavailable storage and corrupt preferences still allow normal navigation'
 
 test('every catalog app respects saved choices on its default page and keeps localized deep links', () => {
   for (const {page} of apps) {
-    const {lang} = JSON.parse(read(page+'app-home.json'));
+    const config = JSON.parse(read(page+'app-home.json'));
+    const {lang} = config;
     for (const locale of locales) {
       const store = new Map([[key,locale]]);
-      const dest = locale === lang ? page : page+locale.toLowerCase()+'/';
+      const dest = locale === lang ? page : profileLocalePath(page, config, locale);
       const p = visit(page, ['en'], store);
       assert.deepEqual(p.redirects, dest === page ? [] : [origin+dest],page+locale);
       assert.deepEqual(visit(dest,['en'],store).redirects, []);

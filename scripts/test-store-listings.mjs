@@ -1,3 +1,4 @@
+import {profileLocalePath} from './profile-locale-test.mjs';
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {createHash} from 'node:crypto';
@@ -39,7 +40,7 @@ test('Both directory profile types require matching public evidence on every loc
     assert.deepEqual(m.stores.filter(s=>s.status==='public').map(s=>s.url),[play]);
     assert.ok(!load('/download/promotions.json').android_guides.targets.includes(slug));
     for(const [locale,home,field] of text) {
-      const dest=row.page+(locale===m.lang?'?lang='+locale:locale.toLowerCase()+'/');
+      const dest=locale===m.lang?row.page+'?lang='+locale:profileLocalePath(row.page,m,locale);
       const cfg=locale===m.lang?m:m.translations[locale];
       const product=html(dest.split('?')[0]);
       const card=html(home).split('class="app-card" data-analytics-app="'+m.package_id+'">')[1].split('</li>')[0];
@@ -74,7 +75,7 @@ test('Both directory profile types require matching public evidence on every loc
       assert.ok(!html(hub).includes('href="/guides/'+slug+'/'));
       for(const other of apps) {
         const c=load(other.page+'app-home.json');
-        const p=other.page+(c.lang===locale?'':locale.toLowerCase()+'/');
+        const p=c.lang===locale?other.page:profileLocalePath(other.page,c,locale);
         const more=html(p).split('<!-- app-catalog:start -->')[1].split('<!-- app-catalog:end -->')[0];
         assert.equal(more.split('href="'+dest+'"').length-1,other===row?0:1);
         if(other!==row)assert.ok(more.includes(row[field]+(direct?'':' · Google Play')));
@@ -124,7 +125,7 @@ test('Mobile pages retain responsive navigation, touch targets and one active pr
     assert.ok(html(home).includes(viewport));
     for (const row of apps) {
       const m=load(row.page+'app-home.json');
-      const body=html(row.page+(m.lang===lang?'':lang.toLowerCase()+'/'));
+      const body=html(m.lang===lang?row.page:profileLocalePath(row.page,m,lang));
       assert.ok(body.includes(viewport));
       const actions=body.match(/<a class="install-link primary"[^>]*>/g);
       assert.equal(actions.length,1);
@@ -142,7 +143,7 @@ test('Directory-only profiles retain the public product surfaces without enrolli
     for(const book of ['stories','lessons','practice'])assert.ok(!Object.hasOwn(load('/_app-home/'+book+'.json'),slug));
     const m=load(page+'app-home.json');
     for(const [lang] of text) {
-      const dest=page+(lang===m.lang?'?lang='+lang:lang.toLowerCase()+'/');
+      const dest=lang===m.lang?page+'?lang='+lang:profileLocalePath(page,m,lang);
       assert.ok(read('/sitemap.xml').includes('<loc>https://amaoapps.com'+dest+'</loc>'));
       assert.ok(!read('/sitemap.xml').includes('/guides/'+slug+'/'));
     }
