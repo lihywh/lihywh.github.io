@@ -2413,5 +2413,45 @@
     "language": "en",
     "sha256": "b09131e8d1c7dedd924dfadcfcbf532b72fd7d3dec1ea5e092c208bd454c2115",
     "version": "1.1.1"
+  },
+  "/download/softlight/preview.png": {
+    "language": "neutral",
+    "sha256": "bf100d8ed47c07d6a5781590bb803b9b7b21237262f822d9da33d96465e7a729"
+  },
+  "/download/softlight/screens/en/01.png": {
+    "language": "en",
+    "sha256": "1e0e368a9a0e0a2fa9d140a36d9a0594cdd8b9497b6b500f846d92a7d067f122"
+  },
+  "/download/softlight/screens/en/02.png": {
+    "language": "en",
+    "sha256": "37c8fd4a01ee65757564df9698d496dc4ceaa089dfd2d0b0e6cc4d038d7ed0bf"
+  },
+  "/download/softlight/screens/en/03.png": {
+    "language": "en",
+    "sha256": "ebcc82a3243c1df2384b3aab5b7f1a8d931cac9a477df6a67b2eb5d54cdf3a97"
+  },
+  "/download/softlight/screens/zh-hans/01.png": {
+    "language": "zh-Hans",
+    "sha256": "94a55ee3ecca10a6ab2e6d44b4d60ee033eda1808b5a8e6cbfb7463d8c121e19"
+  },
+  "/download/softlight/screens/zh-hans/02.png": {
+    "language": "zh-Hans",
+    "sha256": "c9ffc53b061a41244cf77dfbf5bec083b11265d1009d92031d9de48026d28273"
+  },
+  "/download/softlight/screens/zh-hans/03.png": {
+    "language": "zh-Hans",
+    "sha256": "3f8a242cd192e3e4c610befd2ed8055c79d5998757ab17d3ffd933f0ec26fe1c"
+  },
+  "/download/softlight/screens/zh-hant/01.png": {
+    "language": "zh-Hant",
+    "sha256": "9b3e2f4e3f1ba514d763eed369d6d60c967d1d3adf230de1d03314603ef4e44e"
+  },
+  "/download/softlight/screens/zh-hant/02.png": {
+    "language": "zh-Hant",
+    "sha256": "b7ad8f53f4fe6ce19368aff564f575cc59115c0a36ed497c6c0d0fccd7a6cef6"
+  },
+  "/download/softlight/screens/zh-hant/03.png": {
+    "language": "zh-Hant",
+    "sha256": "5c505cf70c2c46c3bd934674fd9dbac8621313a91c864a96f405751b36e73cc8"
   }
 }

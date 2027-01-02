@@ -1,0 +1,100 @@
+{
+  "lang": "en",
+  "package_id": "com.amao.softlight",
+  "group": "utility",
+  "icon": "/download/softlight/icon.png",
+  "preview_image": {
+    "path": "/download/softlight/preview.png",
+    "width": 1024,
+    "height": 500,
+    "alt": "Four two-tone light recipes"
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.softlight",
+      "status": "public"
+    }
+  ],
+  "privacy_policy": "/download/softlight/privacy.html",
+  "translations": {
+    "zh-Hans": {
+      "name": "阿毛柔光灯",
+      "description": "不用打开相机，就能调节屏幕亮度和灯色。把冷暖两色左右并排或上下分区，常用配方最多可在本机保存 12 份。设备支持前置相机时，还可以自拍。",
+      "privacy_hint": "无需登录，无广告。自拍需要相机权限。",
+      "screenshots": [
+        {
+          "path": "/download/softlight/screens/zh-hans/01.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "选择自拍或单独补光"
+        },
+        {
+          "path": "/download/softlight/screens/zh-hans/02.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "预览左右和上下双色搭配"
+        },
+        {
+          "path": "/download/softlight/screens/zh-hans/03.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "暖白光，亮度 55%"
+        }
+      ],
+      "preview_alt": "四款双色光效配方",
+      "availability_note": "Google Play 版 1.0.4 需要 Android 7.0 或更高版本。"
+    },
+    "zh-Hant": {
+      "name": "阿毛柔光燈",
+      "description": "不用開啟相機，就能調整螢幕亮度和燈色。將冷暖兩色左右並排或上下分區，裝置上最多可儲存 12 組常用配方。裝置支援前置相機時，也可以自拍。",
+      "privacy_hint": "無需登入，沒有廣告。自拍需要相機權限。",
+      "screenshots": [
+        {
+          "path": "/download/softlight/screens/zh-hant/01.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "選擇自拍或單獨補光"
+        },
+        {
+          "path": "/download/softlight/screens/zh-hant/02.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "預覽左右和上下雙色搭配"
+        },
+        {
+          "path": "/download/softlight/screens/zh-hant/03.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "暖白光，亮度 55%"
+        }
+      ],
+      "preview_alt": "四款雙色光效配方",
+      "availability_note": "Google Play 版 1.0.4 需要 Android 7.0 或更新版本。"
+    }
+  },
+  "name": "Amao Soft Light",
+  "description": "Adjust screen brightness and color without opening the camera. Pair warm and cool light side by side or top to bottom, and save up to 12 recipes on your device. On compatible devices, you can also use the front camera for selfies.",
+  "privacy_hint": "No account or ads. Selfies require camera access.",
+  "screenshots": [
+    {
+      "path": "/download/softlight/screens/en/01.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Choose a selfie or use the screen on its own"
+    },
+    {
+      "path": "/download/softlight/screens/en/02.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Try two colors side by side or top to bottom"
+    },
+    {
+      "path": "/download/softlight/screens/en/03.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Warm white at 55%"
+    }
+  ],
+  "availability_note": "Google Play 1.0.4 requires Android 7.0 or later."
+}

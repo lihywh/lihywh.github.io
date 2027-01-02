@@ -6,5 +6,9 @@
   "/download/tidepost/": {
     "first_public_install_verified_on": "2026-12-31",
     "first_public_install_evidence": "https://github.com/lihywh/lihywh.github.io/releases/tag/tidepost-android-1.0.0-v1"
+  },
+  "/download/softlight/": {
+    "first_public_install_verified_on": "2027-01-02",
+    "first_public_install_evidence": "https://play.google.com/store/apps/details?id=com.amao.softlight&hl=en&gl=US"
   }
 }

@@ -1,5 +1,14 @@
 [
   {
+    "page": "/download/softlight/",
+    "en": "Amao Soft Light",
+    "hans": "阿毛柔光灯",
+    "hant": "阿毛柔光燈",
+    "group": "utility",
+    "presentation": "profile",
+    "distribution": "store"
+  },
+  {
     "page": "/download/docktheboats/",
     "en": "Dock the Boats",
     "hans": "纸船入港",
