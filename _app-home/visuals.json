@@ -2501,5 +2501,53 @@
   "/download/domino-chime/screens/zh-hant/04-first.png": {
     "language": "zh-Hant",
     "sha256": "f66f4e44a70087ac59dafcd2c35b06f0877ba9130cda54ca056caa5c85c698e4"
+  },
+  "/download/domino-chime/ja/01-early.png": {
+    "language": "ja",
+    "sha256": "bee489e92027db641d55376e1c6ecf56aecb70d76adb58427da6482d104b3464"
+  },
+  "/download/domino-chime/ja/02-fix.png": {
+    "language": "ja",
+    "sha256": "c5fbef82acb4427915fc80fe41c3d87810b63a98af20b6aa577c091a8d2c529f"
+  },
+  "/download/domino-chime/ja/03-duet.png": {
+    "language": "ja",
+    "sha256": "f2e186c1364b7014d5393db9006ba29ad6a10de841032cea0df119fc30db720d"
+  },
+  "/download/domino-chime/ja/04-first.png": {
+    "language": "ja",
+    "sha256": "12d5023d2137cedfc5079b170318c6f2833ed4dd4c72e56712c71366ee04f8c4"
+  },
+  "/download/domino-chime/de/01-early.png": {
+    "language": "de",
+    "sha256": "1d099ab175d951bddd69857f172fc5eb8696066a4c4c6043752bd59f6943f89b"
+  },
+  "/download/domino-chime/de/02-fix.png": {
+    "language": "de",
+    "sha256": "9f15b54b39a540fc796b79dbc555112da6ee9ebb2c78c35cc94015718e141fec"
+  },
+  "/download/domino-chime/de/03-duet.png": {
+    "language": "de",
+    "sha256": "6109e7571eab21d1f748b9a537b60504994381bbc4984746c225dee0b91f8d0c"
+  },
+  "/download/domino-chime/de/04-first.png": {
+    "language": "de",
+    "sha256": "bbc66d3a5255da5a68a63aa9ef431478b2b3eef4f1e692279d2e7d1264d86fe0"
+  },
+  "/download/domino-chime/pt-BR/01-early.png": {
+    "language": "pt-BR",
+    "sha256": "05aeff050715ad22517781bf78eb0fc9ddbdb88e3c088c2a81e933ee87b2acf9"
+  },
+  "/download/domino-chime/pt-BR/02-fix.png": {
+    "language": "pt-BR",
+    "sha256": "3a46edbc1ff4c0aeeb60bf724a0de4c09aed1391816d57a0876e7ef298149246"
+  },
+  "/download/domino-chime/pt-BR/03-duet.png": {
+    "language": "pt-BR",
+    "sha256": "53b5f17ebed53f997b7d930d126f047cea0a56367c9315e9695b028466f150b8"
+  },
+  "/download/domino-chime/pt-BR/04-first.png": {
+    "language": "pt-BR",
+    "sha256": "954a6ef23d75352d2e4dc0f1980c52625ea65bb5a42a332d3b122261e6d45944"
   }
 }

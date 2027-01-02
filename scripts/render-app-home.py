@@ -269,6 +269,8 @@ def render(config, page, links, language_urls=None, channel=None):
     if language_urls and not preview:
         default_path = next(iter(language_urls.values()))
         indexed = localized_paths(language_urls)
+        if (page, config['package_id']) == ('/download/domino-chime/', 'com.amao.dominochime'):
+            indexed.update({locale: page + locale + '/' for locale in ('ja', 'de', 'pt-BR')})
         canonical_url = SITE + indexed[lang]
         alternates = '\n' + '\n'.join(
             f'  <link rel="alternate" hreflang="{locale}" href="{escape(SITE + path)}">'
@@ -405,6 +407,10 @@ def main():
         '/download/gopad/galaxy/replay-a-go-game/',
         '/download/gopad/replay-ja/',
     }
+    if '/download/domino-chime/' in catalogue_paths:
+        # The existing stand-alone localizations retain their published URL case.
+        sitemap_paths.update('/download/domino-chime/' + lang + '/'
+                             for lang in ('ja', 'de', 'pt-BR'))
     for manifest in manifests:
         try:
             manifest = manifest.absolute()
