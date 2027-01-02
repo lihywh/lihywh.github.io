@@ -30,3 +30,10 @@ def app_links(links, config, origin):
         'privacy_url': (origin + config['privacy_policy'] if config['privacy_policy'].startswith('/')
                         else links['privacy_url']),
     }
+
+def profile_locale_path(page, package, lang):
+    """Keep Domino Chime's existing case-sensitive public Chinese routes."""
+    if (page, package) == ('/download/domino-chime/', 'com.amao.dominochime'):
+        if lang in {'zh-Hans', 'zh-Hant'}:
+            return page + lang + '/'
+    return page + lang.lower() + '/'

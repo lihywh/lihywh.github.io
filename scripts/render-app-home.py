@@ -11,7 +11,7 @@ from string import Template
 from urllib.parse import urlsplit
 from xml.sax.saxutils import escape as xml_escape
 
-from site_origins import BRAND, LEGACY, SITE, app_links, localized_paths
+from site_origins import BRAND, LEGACY, SITE, app_links, profile_locale_path, localized_paths
 from app_channels import directory_channels, install_channels, https_link
 from lessons import TEXT, LESSONS, matches, render_lesson
 import editorial
@@ -326,7 +326,7 @@ def render_languages(config, page, links, official_path, channel=None):
     for locale in translations:
         if locale not in LANGUAGES or locale in urls:
             raise ValueError(f'Invalid translation language: {locale}')
-        urls[locale] = official_path + locale.lower() + '/'
+        urls[locale] = profile_locale_path(official_path, config['package_id'], locale)
     pages = {official_path: render(config, page, links, urls, channel)}
     for locale, values in translations.items():
         localized = {**config, 'lang': locale, 'screenshots_pending': values.get('screenshots_pending', False)}

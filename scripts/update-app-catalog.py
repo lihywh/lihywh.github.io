@@ -10,7 +10,7 @@ from pathlib import Path
 import re
 from string import Template
 
-from site_origins import SITE, localized_paths
+from site_origins import SITE, localized_paths, profile_locale_path
 from app_channels import directory_channels
 from lessons import matches
 import reading
@@ -73,7 +73,7 @@ def manifest_for(page):
 def localized_href(page, lang, config):
     translations = config.get('translations', {})
     if lang in translations:
-        return page + lang.lower() + '/'
+        return profile_locale_path(page, config['package_id'], lang)
     if lang == config['lang'] and translations:
         return page + '?lang=' + lang
     return page
