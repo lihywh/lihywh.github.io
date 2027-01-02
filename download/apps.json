@@ -1,5 +1,14 @@
 [
   {
+    "page": "/download/domino-chime/",
+    "en": "Domino Chime",
+    "hans": "多米诺修复师",
+    "hant": "多米諾修復師",
+    "group": "game",
+    "distribution": "store",
+    "presentation": "profile"
+  },
+  {
     "page": "/download/softlight/",
     "en": "Amao Soft Light",
     "hans": "阿毛柔光灯",

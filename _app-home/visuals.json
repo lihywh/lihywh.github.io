@@ -2453,5 +2453,53 @@
   "/download/softlight/screens/zh-hant/03.png": {
     "language": "zh-Hant",
     "sha256": "5c505cf70c2c46c3bd934674fd9dbac8621313a91c864a96f405751b36e73cc8"
+  },
+  "/download/domino-chime/screens/en/01-early.png": {
+    "language": "en",
+    "sha256": "8f2ef989ea38058120b6d9ffe3ad9a2d0f720efe87b2d8ec545e1235a3959e79"
+  },
+  "/download/domino-chime/screens/en/02-fix.png": {
+    "language": "en",
+    "sha256": "f75e8180304723dfdd48e6e511e5f3c819767a3b4c19c292a1978c7c6286202c"
+  },
+  "/download/domino-chime/screens/en/03-duet.png": {
+    "language": "en",
+    "sha256": "ff878954820a94425763ab3ba665430acc10684c602460c814ac5d42aa7121df"
+  },
+  "/download/domino-chime/screens/en/04-first.png": {
+    "language": "en",
+    "sha256": "0442d657397ce8c2cd6ae468dad16f867cc0489620364e0aa57d1faddd9787fd"
+  },
+  "/download/domino-chime/screens/zh-hans/01-early.png": {
+    "language": "zh-Hans",
+    "sha256": "730028797bf413b580198944cb06be9b4a04afd7ef2a5ad7eead706f49ecf242"
+  },
+  "/download/domino-chime/screens/zh-hans/02-fix.png": {
+    "language": "zh-Hans",
+    "sha256": "f6c0721d4d86c288532902503663410a9de16637fdcd592fcfcf04eb8232776f"
+  },
+  "/download/domino-chime/screens/zh-hans/03-duet.png": {
+    "language": "zh-Hans",
+    "sha256": "56c4677cfcf25fdd6a962169a2b03bf9276e53a47a752a6ef150f0ba9a0ff670"
+  },
+  "/download/domino-chime/screens/zh-hans/04-first.png": {
+    "language": "zh-Hans",
+    "sha256": "a5d48e499a524978791d9f09c7efaa75b028c51e94a6469cafcff09e2d53ff7f"
+  },
+  "/download/domino-chime/screens/zh-hant/01-early.png": {
+    "language": "zh-Hant",
+    "sha256": "ba8d354cc581b76d0ba0422a9c8371adeaee228d3c74dee5b7d888df89b3535e"
+  },
+  "/download/domino-chime/screens/zh-hant/02-fix.png": {
+    "language": "zh-Hant",
+    "sha256": "5be58cf7d2a79ee5ba4a1522625bbc173ce7e313cd15d06aa47e754323001af2"
+  },
+  "/download/domino-chime/screens/zh-hant/03-duet.png": {
+    "language": "zh-Hant",
+    "sha256": "65e1a0af18e3e6be962e320570de916e1be09f9d84390b186a21b6066a7c2cdb"
+  },
+  "/download/domino-chime/screens/zh-hant/04-first.png": {
+    "language": "zh-Hant",
+    "sha256": "f66f4e44a70087ac59dafcd2c35b06f0877ba9130cda54ca056caa5c85c698e4"
   }
 }

@@ -10,5 +10,9 @@
   "/download/softlight/": {
     "first_public_install_verified_on": "2027-01-02",
     "first_public_install_evidence": "https://play.google.com/store/apps/details?id=com.amao.softlight&hl=en&gl=US"
+  },
+  "/download/domino-chime/": {
+    "first_public_install_verified_on": "2027-01-02",
+    "first_public_install_evidence": "https://play.google.com/store/apps/details?id=com.amao.dominochime&hl=en&gl=US"
   }
 }

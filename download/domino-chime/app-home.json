@@ -1,0 +1,155 @@
+{
+  "lang": "en",
+  "package_id": "com.amao.dominochime",
+  "group": "game",
+  "icon": "/download/domino-chime/icon.png",
+  "preview_image": {
+    "path": "/download/domino-chime/screens/en/01-early.png",
+    "width": 1080,
+    "height": 1920,
+    "alt": "With one straight tile, A rings on beat 3 and B on beat 4."
+  },
+  "stores": [
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.amao.dominochime",
+      "status": "public"
+    }
+  ],
+  "privacy_policy": "/privacy/domino-chime/",
+  "name": "Domino Chime",
+  "description": "Repair a domino run. On marked puzzles, ring both bells on the same beat.",
+  "screenshots": [
+    {
+      "path": "/download/domino-chime/screens/en/01-early.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "With one straight tile, A rings on beat 3 and B on beat 4."
+    },
+    {
+      "path": "/download/domino-chime/screens/en/02-fix.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Swap in two corner tiles to delay bell A by one beat."
+    },
+    {
+      "path": "/download/domino-chime/screens/en/03-duet.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "On beat 4, both bells ring together."
+    },
+    {
+      "path": "/download/domino-chime/screens/en/04-first.png",
+      "width": 1080,
+      "height": 1920,
+      "caption": "First steps on workbench 1"
+    }
+  ],
+  "privacy_hint": "No account or internet permission. Progress stays on the device. Feedback opens your mail app. Screenshots from version 1.0.0.",
+  "translations": {
+    "zh-Hans": {
+      "name": "多米诺修复师",
+      "description": "补好缺口，一推全倒。哪只铃早了一拍？慢放找出该绕路的那一边。",
+      "screenshots": [
+        {
+          "path": "/download/domino-chime/screens/zh-hans/01-early.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "放一块直线牌，A 铃第 3 拍响，B 铃第 4 拍响。"
+        },
+        {
+          "path": "/download/domino-chime/screens/zh-hans/02-fix.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "换上两块转角牌，让 A 铃晚一拍响。"
+        },
+        {
+          "path": "/download/domino-chime/screens/zh-hans/03-duet.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "第 4 拍，两只铃一起响了。"
+        },
+        {
+          "path": "/download/domino-chime/screens/zh-hans/04-first.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "第 1 台的补牌演示"
+        }
+      ],
+      "privacy_hint": "无需账号或联网权限。进度保存在本机。反馈会打开邮件应用。 截图来自 1.0.0 版。",
+      "resources": [
+        {
+          "label": "日本語",
+          "url": "/download/domino-chime/ja/"
+        },
+        {
+          "label": "Deutsch",
+          "url": "/download/domino-chime/de/"
+        },
+        {
+          "label": "Português (Brasil)",
+          "url": "https://amaoapps.com/download/domino-chime/pt-BR/"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "name": "多米諾修復師",
+      "description": "補好缺口，一推全倒。哪個鈴早了一拍？慢放重播，找出該繞路的那一邊。",
+      "screenshots": [
+        {
+          "path": "/download/domino-chime/screens/zh-hant/01-early.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "放一塊直線牌，A 鈴在第 3 拍響，B 鈴在第 4 拍響。"
+        },
+        {
+          "path": "/download/domino-chime/screens/zh-hant/02-fix.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "換上兩塊轉角牌，讓 A 鈴晚一拍響。"
+        },
+        {
+          "path": "/download/domino-chime/screens/zh-hant/03-duet.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "第 4 拍，兩個鈴一起響了。"
+        },
+        {
+          "path": "/download/domino-chime/screens/zh-hant/04-first.png",
+          "width": 1080,
+          "height": 1920,
+          "caption": "第 1 台的補牌示範"
+        }
+      ],
+      "privacy_hint": "不用帳號或連網權限。進度存在本機。提供意見會開啟郵件應用程式。 截圖來自 1.0.0 版。",
+      "resources": [
+        {
+          "label": "日本語",
+          "url": "/download/domino-chime/ja/"
+        },
+        {
+          "label": "Deutsch",
+          "url": "/download/domino-chime/de/"
+        },
+        {
+          "label": "Português (Brasil)",
+          "url": "https://amaoapps.com/download/domino-chime/pt-BR/"
+        }
+      ]
+    }
+  },
+  "resources": [
+    {
+      "label": "日本語",
+      "url": "/download/domino-chime/ja/"
+    },
+    {
+      "label": "Deutsch",
+      "url": "/download/domino-chime/de/"
+    },
+    {
+      "label": "Português (Brasil)",
+      "url": "https://amaoapps.com/download/domino-chime/pt-BR/"
+    }
+  ]
+}
